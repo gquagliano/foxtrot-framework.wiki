@@ -1,6 +1,6 @@
 ### Qué es Foxtrot Framework
 
-Foxtrot es un framework _RAD_ de _PWA_ con editor visual de vistas, cliente (_frontend_) en JavaScript y servidor (_backend_) _headless_ en PHP. Desarrollado en Argentina, con su API íntegramente en español.
+Foxtrot es un framework de desarrollo rápido (_RAD_) de aplicaciones web y móviles (_PWA_), con **editor visual** de vistas, que permite integrar el cliente (_frontend_) en JavaScript y el servidor (_backend headless_) en PHP. Desarrollado en Argentina, con su API íntegramente en español.
 
 ### Objetivos
 
