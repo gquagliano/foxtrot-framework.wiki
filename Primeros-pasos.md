@@ -1,5 +1,3 @@
-## Primeros pasos
-
 Configurar el framework es muy sencillo.
 
 1. Clonar el repositorio, o descarlo y extraerlo, dentro del directiorio de archivos de tu servidor local (Apache).
@@ -19,7 +17,7 @@ Configurar el framework es muy sencillo.
 - Para poder realizar la compilación, Java (JRE) debe estar disponible en PATH (puede omitirse utilizando los modos de depuración al construir)
 - Tanto para poder realizar la compilación como para construir Cordova automáticamente desde el gestor, debe estar habilitada la función `exec()`. Además, se recomiendan  valores elevados de `max_execution_time` y `max_input_time` (`0` no es recomendable).
 
-### Acceder a la documentación
+### Acceso a la documentación
 
 #### PHP
 
