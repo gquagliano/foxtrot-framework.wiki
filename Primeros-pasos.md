@@ -2,7 +2,7 @@ Configurar el framework es muy sencillo.
 
 1. Clonar el repositorio, o descarlo y extraerlo, dentro del directiorio de archivos de tu servidor local (Apache).
 
-2. Debe construirse el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework/fuente/construir/` (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor). Ante cambios en el código fuente del núcleo del framework, debe repetirse este proceso.
+2. Debe construirse el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework/construir/` (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor). Ante cambios en el código fuente del núcleo del framework, debe repetirse este proceso.
 
 *Nota:* Esto solo es necesario ya que se está trabajando con el repositorio fuente de Foxtrot. Eventualmente, se realizarán lanzamientos de producción, con el núcleo del framework ya construído, y este paso será necesario solo para aquellos que deseen realizar modificaciones sobre el mismo.
 
