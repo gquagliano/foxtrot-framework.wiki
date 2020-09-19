@@ -2,7 +2,7 @@
 
 (En redacción)
 
-![](https://github.com/gquagliano/experimental-foxtrot-framework/raw/master/docs/img/editor.jpg)
+![](img/editor.jpg)
 
 **Introducción**
 
@@ -18,12 +18,29 @@
 
 - [Guía de instalación e inicio rápido](Primeros-pasos)
 - Estructura del sistema
-- Visión general de las aplicaciones
+- Visión general de las aplicaciones; ciclo de vida de una solicitud
 
 **Documentación**
 
-- PHPDOC
-- JSDOC
+- Cliente:
+  - Vistas; componentes
+  - Controladores JS
+  - Comunicación cliente<->servidor
+  - Expresiones
+  - Visión general del API JS de Foxtrot; funciones más comunes
+  - JSDOC
+- Servidor:
+  - Espacios de nombre
+  - Controladores PHP
+  - Modelo de datos; ORM
+  - Visión general del API PHP de Foxtrot; funciones más comunes
+  - Enrutamiento de aplicaciones y vistas
+  - PHPDOC
+- Contribuyendo o extendiendo Foxtrot:
+  - Estructura de los componentes
+  - Funcionamiento interno de la comunicación cliente<->servidor
+  - Estilo de código y lineamientos generales
+  - Licencias
 
 **Más información**
 
