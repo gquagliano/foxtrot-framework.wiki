@@ -15,7 +15,14 @@ Configurar el framework es muy sencillo.
 **Para el gestor de aplicaciones:**
 
 - Para poder realizar la compilación, Java (JRE) debe estar disponible en PATH (puede omitirse utilizando los modos de depuración al construir)
-- Tanto para poder realizar la compilación como para construir Cordova automáticamente desde el gestor, debe estar habilitada la función `exec()`. Además, se recomiendan  valores elevados de `max_execution_time` y `max_input_time` (`0` no es recomendable).
+- Tanto para poder realizar la compilación como para construir Cordova automáticamente desde el gestor, debe estar habilitada la función `shell_exec()`. Además, se recomiendan  valores elevados de `max_execution_time` y `max_input_time` (`0` no es recomendable).
+
+*Notas:*
+- Utilizando FCGI, los tiempos de ejecución de FCGI (ej. `FcgidIOTimeout`) pueden ser limitantes.
+- Usualmente en instalaciones locales predeterminadas, también suele sobreescribirse el PATH desde la configuración de Apache.
+- Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` son requeridas.
+- Utilizando FCGI, es probable (usualmente en Windows) que las variables de entorno deban establecerse en la configuración de Apache mediante `FcgidInitialEnv`.
+- Luego de intentar la construcción o ejecución de la aplicación, el archivo `desarrollo/exec.log` puede servir para depurar problemas.
 
 ### Acceso a la documentación
 
@@ -29,7 +36,7 @@ https://gquagliano.github.io/experimental-foxtrot-framework/docs/jsdoc/ (en desa
 
 ### Acceso al gestor de aplicaciones
 
-Para ingresar al gestor de aplicaciones, acceder a `http://localhost/experimental-foxtrot-framework/desarrollo/editor/` (reemplazando `http://localhost/experimental-foxtrot-framework/` por la URL del servidor de desarrollo).
+Para ingresar al gestor de aplicaciones, acceder a `http://localhost/experimental-foxtrot-framework/desarrollo/editor/` (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor de desarrollo).
 
 Desde allí se podrá:
 
@@ -72,6 +79,8 @@ Utilizar el comando correspondiente del gestor. Una vez construída la aplicaci�
 
 2- Utilizar el comando correspondiente del gestor. Una vez construída la aplicación, el contenido del directorio `embeber` debe copiarse tal cual al directorio `www` de la aplicación (el gestor de aplicaciones puede hacerlo automáticamente).
 
+*Nota:* Si se ha construido la aplicación previamente desde la línea de comandos o desde el IDE de Android, la construcción desde Foxtrot puede fallar. En ese caso, ejecutar `cordova clean` y desinstalar la aplicación en el dispositivo suelen resolver el problema.
+
 ### Probar una vista para Cordova
 
-Para ejecutar una vista diseñada para Cordova en el navegador web, debe configurarse `/desarrollo/index-cordova.html` para que apunte a la misma y luego acceder a: `http://localhost/experimental-foxtrot-framework/desarrollo/index-cordova.html` (reemplazando `localhost/experimental-foxtrot-framework/` por la URL del servidor de desarrollo).
+Para ejecutar una vista diseñada para Cordova en el navegador web, se debe acceder a `http://localhost/experimental-foxtrot-framework/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
