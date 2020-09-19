@@ -16,7 +16,7 @@
 
 **Primeros pasos**
 
-- Guía de instalación e inicio rápido
+- [Guía de instalación e inicio rápido](Primeros-pasos)
 - Estructura del sistema
 - Visión general de las aplicaciones
 
