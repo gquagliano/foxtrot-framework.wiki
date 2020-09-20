@@ -45,7 +45,7 @@ Desde allí se podrá:
 - Ejecutar los asistentes
 - Construir la aplicación para embeber (Cordova) o producción
 
-Ver [Gestor y editor](editor.md) para más información.
+Ver [Gestor de aplicaciones](Gestor-de-aplicaciones) y [Editor de vistas](Editor-de-vistas) para más información.
 
 ### Crear una aplicación
 
