@@ -9,7 +9,9 @@
 - [¿Qué es? ¿Por qué?](Introducción)
 - Funcionalidad destacada - Visión general
 - Estado del proyecto
-- Funcionalidad futura / propuesta
+- Funcionalidad futura - propuesta
+- [Gestor de aplicaciones](Gestor-de-aplicaciones)
+- [Editor de vistas](Editor-de-vistas)
 - Continuar leyendo:
   - ¿Por qué PHP/JS?
   - Propósito y filosofía de Foxtrot
@@ -18,7 +20,7 @@
 
 - [Guía de instalación e inicio rápido](Primeros-pasos)
 - Estructura del sistema
-- Visión general de las aplicaciones; ciclo de vida de una solicitud
+- Visión general de las aplicaciones - ciclo de vida de una solicitud
 
 **Documentación**
 
