@@ -69,7 +69,7 @@ Ingresar a `http://localhost/experimental-foxtrot-framework/desarrollo/` (reempl
 
 ### Compilación para producción
 
-1. Utilizar el comando ![](img/gestor/produccion.jpg) *Construir para producción* en el gestor.
+1. Utilizar el comando ![](img/gestor/produccion.png) *Construir para producción* en el gestor.
 
 2. Una vez construída la aplicación, puede publicarse el contenido del directorio `produccion` directamente en el servidor web.
 
@@ -83,7 +83,7 @@ Ingresar a `http://localhost/experimental-foxtrot-framework/desarrollo/` (reempl
     cordova create aplicacion
     cordova platform add android
 
-2- Utilizar el comando ![](img/gestor/embebible.jpg) *Construir embebible* del gestor.
+2- Utilizar el comando ![](img/gestor/embebible.png) *Construir embebible* del gestor.
 
 Si se desea construir Cordova manualmente, una vez completada la operación, el contenido del directorio `embeber` debe copiarse tal cual al directorio `www` de la aplicación.
 
