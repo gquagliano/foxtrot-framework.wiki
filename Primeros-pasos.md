@@ -1,14 +1,18 @@
 Configurar el framework es muy sencillo.
 
-1. Clonar el repositorio, o descargarlo y extraerlo, dentro del directiorio de archivos de tu servidor local (Apache).
+1. Contar con un servidor local Apache con la última versión de PHP, o, como mínimo, 7.2+. Para utilizar Nginx, debe crearse la configuración equivalente al `.htaccess` (lo agregaremos a la brevedad).
 
-2. Construir el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework/construir/` (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor). Ante cambios en el código fuente del núcleo del framework, debe repetirse este proceso.
+2. Clonar el repositorio, o descargarlo y extraerlo, dentro del directiorio de archivos del servidor.
+
+3. Construir el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework-master/construir/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor). Ante cambios en el código fuente del núcleo del framework, debe repetirse este proceso.
 
     *Nota:* Esto solo es necesario ya que se está trabajando con el repositorio fuente de Foxtrot. Eventualmente, se realizarán lanzamientos de producción, con el núcleo del framework ya construído, y este paso será necesario solo para aquellos que deseen realizar modificaciones sobre el mismo.
 
+4. Opcionalmente, configurar las credenciales predeterminadas de la base de datos, servidor SMTP y otras características en `desarrollo/config.php` (el asistente realizará la configuración mínima automáticamente) .
+
 #### Requerimientos
 
-- PHP 7.4+
+- PHP 7.2+
 
 **Para la construcción del framework y el gestor de aplicaciones:**
 
@@ -17,7 +21,7 @@ Configurar el framework es muy sencillo.
 
 *Notas:*
 - Utilizando FCGI, los tiempos de ejecución de este pueden ser limitantes (ej. `FcgidIOTimeout`).
-- Usualmente en instalaciones locales predeterminadas, suele sobreescribirse el PATH desde la configuración de Apache.
+- Usualmente en instalaciones locales predeterminadas con FCGI, suele sobreescribirse el PATH desde la configuración de Apache.
 - Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` deben estar establecidas.
 - Utilizando FCGI, es probable que las variables de entorno deban establecerse en la configuración de Apache mediante `FcgidInitialEnv`.
 - Luego de intentar la construcción o ejecución de la aplicación, el archivo `desarrollo/exec.log` puede servir para depurar problemas.
@@ -34,7 +38,7 @@ https://gquagliano.github.io/experimental-foxtrot-framework/docs/jsdoc/ (en desa
 
 ### Acceso al gestor de aplicaciones
 
-Para ingresar al gestor de aplicaciones, acceder a `http://localhost/experimental-foxtrot-framework/desarrollo/editor/` (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor de desarrollo).
+Para ingresar al gestor de aplicaciones, acceder a `http://localhost/experimental-foxtrot-framework-master/desarrollo/editor/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo).
 
 Desde allí se podrá:
 
@@ -65,7 +69,7 @@ La vista de inicio será `inicio`. Puede crearse con el comando ![](img/gestor/v
 
 ### Probar la aplicación
 
-Ingresar a `http://localhost/experimental-foxtrot-framework/desarrollo/` (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor de desarrollo).
+Ingresar a `http://localhost/experimental-foxtrot-framework-master/desarrollo/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo).
 
 ### Compilación para producción
 
@@ -85,10 +89,10 @@ Ingresar a `http://localhost/experimental-foxtrot-framework/desarrollo/` (reempl
 
 2- Utilizar el comando ![](img/gestor/embebible.png) *Construir embebible* del gestor.
 
-Si se desea construir Cordova manualmente, una vez completada la operación, el contenido del directorio `embeber` debe copiarse tal cual al directorio `www` de la aplicación.
+Si se desea construir Cordova manualmente, una vez completada la operación, el contenido del directorio `embeber` debe copiarse tal cual al directorio `www` de la aplicación y debe editarse el `config.xml` para que la página de inicio sea `index-cordova.html`.
 
 *Nota:* Si se ha construido la aplicación previamente desde la línea de comandos o desde el IDE de Android, la construcción desde Foxtrot puede fallar. En ese caso, ejecutar `cordova clean` y desinstalar la aplicación en el dispositivo suele resolver el problema.
 
 #### Probar una vista para Cordova en el navegador web
 
-Acceder a `http://localhost/experimental-foxtrot-framework/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/experimental-foxtrot-framework` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
+Acceder a `http://localhost/experimental-foxtrot-framework-master/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
