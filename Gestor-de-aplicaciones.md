@@ -27,7 +27,7 @@ En el futuro, el gestor de aplicaciones debe evolucionar y llegar a contar con a
 
 #### ![](img/gestor/aplicacion.png) Nueva aplicación
 
-Crea una aplicación en blanco con sus archivos y elementos básicos, y configurará Foxtrot para que la misma se ejecute en el dominio especificado. Los archivos serán creados en `/desarrollo/aplicaciones/nombre/`.
+Crea una aplicación en blanco con sus archivos y elementos básicos, y configurará Foxtrot para que la misma se ejecute en el dominio especificado. Los archivos serán creados en `/desarrollo/aplicaciones/nombre/` (donde `nombre` es el nombre de la aplicación).
 
 Es posible que sea necesario editar el archivo `config.php` de la aplicación para establecer una base de datos diferente u otros ajustes; el asistente creará un archivo de configuración en blanco.
 
@@ -50,9 +50,13 @@ Cliente:
 - *Cordova*: Al guardar, generará un archivo HTML compatible con Cordova.
 - *Escritorio*: Al guardar, generará un archivo HTML compatible con el cliente de escritorio de Foxtrot.
 
+[Más información sobre el editor](Editor-de-vistas).
+
 #### ![](img/gestor/editar.png) Editar una vista
 
-Se puede acceder al editor mediante el comando ubicado a la derecha de cada vista
+Se puede acceder al editor mediante el comando ubicado a la derecha de cada vista.
+
+[Más información sobre el editor](Editor-de-vistas).
 
 #### ![](img/gestor/controlador.png) Nuevo controlador de servidor
 
