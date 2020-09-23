@@ -22,7 +22,7 @@ Configurar el framework es muy sencillo.
 *Notas:*
 - Utilizando FCGI, los tiempos de ejecución de este pueden ser limitantes (ej. `FcgidIOTimeout`).
 - Usualmente en instalaciones locales predeterminadas con FCGI, suele sobreescribirse el PATH desde la configuración de Apache.
-- Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` deben estar establecidas.
+- Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` (JDK) deben estar establecidas.
 - Utilizando FCGI, es probable que las variables de entorno deban establecerse en la configuración de Apache mediante `FcgidInitialEnv`.
 - Luego de intentar la construcción o ejecución de la aplicación, el archivo `desarrollo/exec.log` puede servir para depurar problemas.
 
@@ -38,7 +38,7 @@ https://gquagliano.github.io/experimental-foxtrot-framework/docs/jsdoc/ (en desa
 
 ### Acceso al gestor de aplicaciones
 
-Para ingresar al gestor de aplicaciones, acceder a `http://localhost/experimental-foxtrot-framework-master/desarrollo/editor/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo).
+Para ingresar al gestor de aplicaciones, acceder a `http://localhost/experimental-foxtrot-framework-master/gestor/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo).
 
 Desde allí se podrá:
 
