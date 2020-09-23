@@ -11,7 +11,7 @@ El gestor de aplicaciones permite:
 
 Para acceder al mismo se debe ingresar a la URL:
 
-`http://localhost/experimental-foxtrot-framework/desarrollo/editor/` (reemplazando `http://localhost/experimental-foxtrot-framework/desarrollo/` por la URL del servidor de desarrollo).
+`http://localhost/experimental-foxtrot-framework/gestor/` (reemplazando `http://localhost/experimental-foxtrot-framework/desarrollo/` por la URL del servidor de desarrollo).
 
 *Nota:* Debe haberse construido el framework antes de poder acceder al gestor.
 
@@ -19,7 +19,7 @@ Para acceder al mismo se debe ingresar a la URL:
 
 ### ¡Muy importante!
 
-Actualmente, el gestor está en desarrollo y está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. **Implementar el directorio `/editor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario**. Por el mismo motivo, por el momento no presenta demasiadas validaciones ni control de errores, y debe usarse con precaución.
+Actualmente, el gestor está en desarrollo y está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. **Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario**. Por el mismo motivo, por el momento no presenta demasiadas validaciones ni control de errores, y debe usarse con precaución.
 
 En el futuro, el gestor de aplicaciones debe evolucionar y llegar a contar con autenticación de usuarios y mecanismos de seguridad para trabajo en equipo en servidores de desarrollo, ya sea en la nube o en intranet.
 
@@ -108,7 +108,7 @@ Construye y compila todos los archivos cliente (JS, HTML y CSS) de la aplicació
 
 ## Desarrollo de asistentes
 
-Es posible crear nuevos asistentes, los cuales se mostrarán en el diálogo de Asistentes del gestor de aplicaciones, simplemente agregando un archivo en `/fuente/editor/asistentes`, el cual contenga una clase del mismo nombre extendiendo `asistente`.
+Es posible crear nuevos asistentes, los cuales se mostrarán en el diálogo de Asistentes del gestor de aplicaciones, simplemente agregando un archivo en `/fuente/gestor/asistentes`, el cual contenga una clase del mismo nombre extendiendo `asistente`.
 
 *Nota:* Cuando el nombre de archivo contenga guiones, serán removidos y la primer letra de cada palabra será convertida a mayúscula, por ejemplo `crear-aplicacion` => `crearAplicacion`.
 
