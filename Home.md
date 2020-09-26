@@ -6,6 +6,7 @@
 
 **Introducción**
 
+- [Video de introducción](https://youtu.be/j0hDNhlKW3Q)
 - [¿Qué es? ¿Por qué?](Introducción)
 - Funcionalidad destacada - Visión general
 - Estado del proyecto
