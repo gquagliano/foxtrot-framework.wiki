@@ -1,3 +1,5 @@
+[Video de introducción](https://youtu.be/j0hDNhlKW3Q): Instalación, descripción del gestor, el editor y la estructura del sistema, y vistazo general a las principales funciones.
+
 Configurar el framework es muy sencillo.
 
 1. Contar con un servidor local Apache con la última versión de PHP, o, como mínimo, 7.2+. Para utilizar Nginx, debe crearse la configuración equivalente al `.htaccess` (lo agregaremos a la brevedad).
