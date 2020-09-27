@@ -39,6 +39,7 @@
   - Visión general del API PHP de Foxtrot; funciones más comunes
   - Enrutamiento de aplicaciones y vistas
   - PHPDOC
+- [Módulos (cliente y servidor)](Módulos)
 - Contribuyendo o extendiendo Foxtrot:
   - Estructura de los componentes
   - Funcionamiento interno de la comunicación cliente<->servidor
