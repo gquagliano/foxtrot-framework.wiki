@@ -96,6 +96,8 @@ Por defecto, todos los campos serán de ingreso de texto (en el futuro, variará
 
 Construye y compila todos los archivos cliente (JS, HTML y CSS) de la aplicación, generando los archivos para embeber en Cordova o el cliente de escritorio (`/embeber/`).
 
+En el campo *Incluir módulos* deben específicarse los nombres de los [módulos](Módulos) que se desean integrar en la aplicación, uno por línea. Esta configuración quedará guardada para las compilaciones futuras.
+
 Es posible especificar la ruta al directorio `www` de la aplicación Cordova, en cuyo caso intentará copiar los archivos, y preparar y ejecutar la aplicación. Para que esto sea posible, la ruta debe estar dentro del alcance de PHP.
 
 *Nota:* No hace falta construir la aplicación antes de construir la versión embebible.
@@ -105,6 +107,8 @@ Es posible especificar la ruta al directorio `www` de la aplicación Cordova, en
 #### ![](img/gestor/produccion.png) Construir para producción
 
 Construye y compila todos los archivos cliente (JS, HTML y CSS) de la aplicación, generando el entorno de producción (`/produccion/`).
+
+En el campo *Incluir módulos* deben específicarse los nombres de los [módulos](Módulos) que se desean integrar en la aplicación, uno por línea. Esto incluirá tanto la parte del lado del cliente como la parte de servidor de cada uno de los módulos. Esta configuración quedará guardada para las compilaciones futuras.
 
 *Nota:* Los archivos `/produccion/config.php` y `/produccion/.htaccess` no son reemplazados a fin de preservar la configuración. Es muy probable que se requieran modificaciones en estos archivos para completar la implementación.
 
