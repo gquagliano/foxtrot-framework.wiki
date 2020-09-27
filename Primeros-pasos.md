@@ -16,8 +16,8 @@ Configurar el framework es muy sencillo.
 
 - PHP 7.2+
 
-Para la construcción del framework y el gestor de aplicaciones (excepto cuando se usen los modos de depuración):  
-- Para poder realizar la compilación, Java (JRE) debe estar disponible en el Path y debe establecerse la variable de entorno `JAVA_HOME` (puede omitirse utilizando los modos de depuración al construir).
+Para la construcción del framework y el gestor de aplicaciones:
+- Para poder realizar la compilación (cuando **no** se usen los modos de depuración), Java (JRE) debe estar disponible en el Path y debe establecerse la variable de entorno `JAVA_HOME`.
 - Tanto para poder realizar la compilación como para construir Cordova automáticamente desde el gestor, debe estar habilitada la función `shell_exec()`. Además, se recomiendan valores elevados de `max_execution_time` y `max_input_time` (`0` no es ideal) o bien permitir al gestor establecer estos valores habilitando `set_time_limit()` e `ini_set()`.
 
 Notas:
@@ -28,7 +28,7 @@ Notas:
 - Luego de intentar la construcción o ejecución de la aplicación, el archivo `desarrollo/exec.log` puede servir para depurar problemas.
 
 #### ¡Muy importante!  
-El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio /gestor/ en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
+El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
 
 ### Acceso a la documentación
 
