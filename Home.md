@@ -35,7 +35,7 @@
 - Servidor:
   - Espacios de nombre
   - Controladores PHP
-  - Modelo de datos; ORM
+  - [Modelo de datos y ORM](Modelo-de-datos-y-ORM)
   - Visión general del API PHP de Foxtrot; funciones más comunes
   - Enrutamiento de aplicaciones y vistas
   - PHPDOC
