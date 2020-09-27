@@ -1,4 +1,4 @@
-[Video de introducción](https://youtu.be/j0hDNhlKW3Q): Instalación, descripción del gestor, el editor y la estructura del sistema, y vistazo general a las principales funciones.
+**[Video de introducción](https://youtu.be/j0hDNhlKW3Q):** Instalación, descripción del gestor, el editor y la estructura del sistema, y vistazo general a las principales funciones.
 
 Configurar el framework es muy sencillo.
 
@@ -16,17 +16,19 @@ Configurar el framework es muy sencillo.
 
 - PHP 7.2+
 
-**Para la construcción del framework y el gestor de aplicaciones:**
-
+Para la construcción del framework y el gestor de aplicaciones (excepto cuando se usen los modos de depuración):  
 - Para poder realizar la compilación, Java (JRE) debe estar disponible en el Path y debe establecerse la variable de entorno `JAVA_HOME` (puede omitirse utilizando los modos de depuración al construir).
 - Tanto para poder realizar la compilación como para construir Cordova automáticamente desde el gestor, debe estar habilitada la función `shell_exec()`. Además, se recomiendan valores elevados de `max_execution_time` y `max_input_time` (`0` no es ideal) o bien permitir al gestor establecer estos valores habilitando `set_time_limit()` e `ini_set()`.
 
-*Notas:*
+Notas:
 - Utilizando FCGI, los tiempos de ejecución de este pueden ser limitantes (ej. `FcgidIOTimeout`).
 - Usualmente en instalaciones locales predeterminadas con FCGI, suele sobreescribirse el PATH desde la configuración de Apache.
 - Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` (JDK) deben estar establecidas.
 - Utilizando FCGI, es probable que las variables de entorno deban establecerse en la configuración de Apache mediante `FcgidInitialEnv`.
 - Luego de intentar la construcción o ejecución de la aplicación, el archivo `desarrollo/exec.log` puede servir para depurar problemas.
+
+#### ¡Muy importante!  
+El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio /gestor/ en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
 
 ### Acceso a la documentación
 
