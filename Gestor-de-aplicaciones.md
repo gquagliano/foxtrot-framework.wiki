@@ -68,7 +68,7 @@ Crea las clases para un nuevo modelo de datos con su entidad.
 
 *Nota:* Luego de agregar las propiedades a la clase de la entidad, se puede crear la tabla correspondiente en la base de datos mediante el comando Sincronizar.
 
-[Más información sobre la estrcutrura de las clases del ORM](api/orm.md).
+[Más información sobre la estrcutrura de las clases del ORM](Modelo-de-datos-y-ORM).
 
 #### ![](img/gestor/sincronizar.png) Sincronizar base de datos
 
@@ -86,7 +86,7 @@ Asistentes de creación de vistas y controladores.
 
 El asistente creará vistas, controladores JS y un controlador PHP, y agregará métodos a la clase del modelo que permitan consultar, dar de alta, modificar y eliminar registros para el modelo especificado. No se sobreescribirán archivos si ya existen.
 
-El asistente soporta algunas etiquetas adicionales en las propiedades de la entidad; ver: [ORM](api/orm.md).
+El asistente soporta algunas etiquetas adicionales en las propiedades de la entidad; ver: [ORM](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/Modelo-de-datos-y-ORM).
 
 Por defecto, todos los campos serán de ingreso de texto (en el futuro, variará según el tipo de columna y se añadirá la etiqueta `@tipo` para mayor precisión).
 
