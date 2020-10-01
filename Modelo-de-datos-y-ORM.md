@@ -78,7 +78,7 @@ Existen otras otras etiquetas opcionales que son utilizadas por los asistentes:
 
 `@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` antes de ejecutar una consulta.
 
-`@busqueda campo[,campo,...]` Generará una columna donde se almacenará automáticamente información para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, será actualizado automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* Tampoco es necesario especificar `@tipo`.
+`@busqueda campo[,campo,...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`; tampoco es necesario especificar `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
 
 El modo de uso es tan simple como instanciar el modelo e invocar algunos de sus métodos.
 
