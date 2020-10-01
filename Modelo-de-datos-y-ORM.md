@@ -78,6 +78,8 @@ Existen otras otras etiquetas opcionales que son utilizadas por los asistentes:
 
 `@tamano` Ancho del campo en unidades de la grilla de columnas (1 a 10). Por defecto, será `10`.
 
+`@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` antes de ejecutar una consulta.
+
 El modo de uso es tan simple como instanciar el modelo e invocar algunos de sus métodos.
 
     $usuarios=new usuarios;
