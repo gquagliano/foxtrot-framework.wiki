@@ -52,11 +52,9 @@ La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la 
 
 **Etiquetas:**
 
-`@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero(longitud) sin signo`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, `busqueda(campos,...)` (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero`.
+`@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero(longitud) sin signo`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero`.
 
 *Nota:* En los enteros, `(longitud)` es la longitud **en bytes**, de 1 (`TINYINT`) a 8 (`BIGINT`). Por defecto, es 6 bytes (`INT(6)`).
-
-El tipo **`busqueda(campos,...)`** generará una columna donde se almacenará automáticamente información para búsqueda fonética (*soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda.
 
 `@indice` Define un índice. Puede omitirse el valor para definir un índice normal, o agregar el valor `unico` para definir un índice único.
 
@@ -79,6 +77,8 @@ Existen otras otras etiquetas opcionales que son utilizadas por los asistentes:
 `@tamano` Ancho del campo en unidades de la grilla de columnas (1 a 10). Por defecto, será `10`.
 
 `@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` antes de ejecutar una consulta.
+
+`@busqueda campo[,campo,...]` Generará una columna donde se almacenará automáticamente información para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, será actualizado automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* Tampoco es necesario especificar `@tipo`.
 
 El modo de uso es tan simple como instanciar el modelo e invocar algunos de sus métodos.
 
