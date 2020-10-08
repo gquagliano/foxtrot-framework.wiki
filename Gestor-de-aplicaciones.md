@@ -76,7 +76,7 @@ Crea o actualiza* las tablas a partir de la estructura del modelo de datos de la
 
 En caso de que sea necesario replicar la sincronización en otro servidor, el gestor mostrará las consultas SQL ejecutadas. El historial completo de consultas quedará almacenado en `desarrollo/sincronizacion.sql`.
 
-**Importante:** Al actualizar las tablas, agrega las columnas correspondientes a nuevas propiedades, modifica las columnas que hayan cambiado de tipo u otros parámetros (por ej. valor predeterminado) y elimina las columas correspondientes a propiedades inexistentes o removidas. Por lo tanto, es recomendable realizar una copia de seguridad antes de sincronizar una tabla con datos.
+**Importante:** Al actualizar las tablas, el asistente agrega las columnas correspondientes a nuevas propiedades, modifica las columnas que hayan cambiado de tipo u otros parámetros (por ej. valor predeterminado) y **elimina** las columas correspondientes a propiedades inexistentes o removidas. *Nótese que renombrar una propiedad es equivalente a eliminar la columna anterior y crear una nueva*. **No ejecutes la sincronización sobre bases de datos con contenidos sin haber realizado una copia de seguridad previamente.**
 
 #### ![](img/gestor/asistentes.png) Asistentes
 
