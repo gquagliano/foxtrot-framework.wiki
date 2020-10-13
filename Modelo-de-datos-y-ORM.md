@@ -61,6 +61,8 @@ La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la 
 
 *Nota:* En los enteros, `(longitud)` es la longitud **en bytes**, de 1 (`TINYINT`) a 8 (`BIGINT`). Por defecto, es 6 bytes (`INT(6)`).
 
+*Nota:* En las cadenas, a partir de MySQL 5.0, la longitud está dada en *caracteres*.
+
 `@indice` Define un índice. Puede omitirse el valor para definir un índice normal, o agregar el valor `unico` para definir un índice único.
 
 `@modelo` Nombre del modelo relacionado.
