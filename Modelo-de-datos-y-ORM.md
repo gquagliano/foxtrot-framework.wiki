@@ -20,10 +20,14 @@ Las clases de entidades se corresponden con las filas y definen las propiedades 
         /**
          * @tipo cadena(50)
          * @indice
+         * @publico
          */
         public $usuario;
 
-        /** @tipo cadena(255) */
+        /**
+         * @tipo cadena(255)
+         * @publico
+         */
         public $contrasena;
 
         /**
@@ -70,6 +74,8 @@ La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la 
 `@predeterminado` Valor predeterminado. Si se omite, será `NULL`, o `0` para los campos booleanos.
 
 `@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` antes de ejecutar una consulta. Nótese la diferencia con `@omitir`.
+
+`@publico` Solo los campos que cuenten con esta etiqueta podrán ser asignados mediante `establecerValoresPublicos()`.
 
 `@busqueda campo[,campo,...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`; tampoco es necesario especificar `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
 
