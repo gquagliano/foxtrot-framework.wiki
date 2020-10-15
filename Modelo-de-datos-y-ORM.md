@@ -55,6 +55,8 @@ Las clases de entidades se corresponden con las filas y definen las propiedades 
 
 La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la entidad. La clase puede tener otras propiedades que no se correspondan con campos, simplemente evitando el uso de las etiquetas reservadas en su documentación.
 
+Los caracteres especiales en valores de campos de texto son convertidos automáticamente en entidades HTML para ayudar a prevenir inyección de código. Este comportamiento se puede deshabilitar en una propiedad en particular (ver a continuación).
+
 **Etiquetas:**
 
 `@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero(longitud) sin signo`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero`.
@@ -82,6 +84,8 @@ La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la 
 `@busqueda campo[,campo,...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`; tampoco es necesario especificar `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
 
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
+
+`@html` Admite código HTML (deshabilita la conversión de los caracteres `&"'<>`).
 
 Existen otras otras etiquetas opcionales que son utilizadas por los asistentes:
 
