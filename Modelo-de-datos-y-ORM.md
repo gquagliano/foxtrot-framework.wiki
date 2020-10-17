@@ -126,6 +126,8 @@ Durante las operaciones de inserción y actualización, serán procesados los ca
 
 Consultar la documentación de la clase para más información.
 
+**Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.).
+
 **Nota:** Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
 
 **Nota:** El ORM solo está probado con MySQL. Si bien está diseñado de forma que el motor de base de datos pueda variar, desacoplando el modelo de la interfaz con el servidor de bases de datos, es muy probable que el código SQL que genera el modelo no sea 100% compatible con otros motores, aunque se escriba otra interfaz perfectmente funcional. Esto es un tema a mejorar en el futuro.
