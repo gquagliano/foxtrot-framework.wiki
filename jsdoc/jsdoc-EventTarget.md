@@ -37,7 +37,7 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 #### `removerEventos`
 Remueve todos los manejadores de eventos asignados.
 
-Devuelve: {EventTarget}
+Devuelve: `{EventTarget}`
 
 #### `removerEvento`
 

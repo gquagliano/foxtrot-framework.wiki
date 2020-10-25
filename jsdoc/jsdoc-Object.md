@@ -19,7 +19,7 @@ Implementación de forEach en objetos.
 #### `intercambiar`
 Genera y devuelve un nuevo objeto intercambiando las claves por los valores.
 
-Devuelve: {Object}
+Devuelve: `{Object}`
 
 #### `aArray`
 Devuelve un array con los valores del objeto (descartando las propiedades).
@@ -51,5 +51,5 @@ Devuelve el prototipo del objeto (atajo).
 #### `esModulo`
 Determina si un objeto es instancia de un módulo.
 
-Devuelve: {boolean}
+Devuelve: `{boolean}`
 

@@ -22,7 +22,7 @@ Inicia una nueva búsqueda.
 | `texto` | `string` | Búsqueda por texto. |  |  |
 | `valor` | `string` | Busca un elemento específico. | Si |  |
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `abortarBusqueda`
 Aborta la búsqueda actual.
@@ -31,17 +31,17 @@ Aborta la búsqueda actual.
 |--|--|--|--|--|
 | `revertir` | `boolean` | Revertir el valor del campo. | Si | `false` |
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `cerrarResultados`
 Cierra el desplegable de resultados.
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `mostrarResultados`
 Muestra el desplegable de resultados.
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `establecerValor`
 Establece el valor entre los resultados de la búsqueda.
@@ -50,7 +50,7 @@ Establece el valor entre los resultados de la búsqueda.
 |--|--|--|--|--|
 | `indice` | `number\|null` | Índice del elemento a seleccionar, o null para reestablecer el valor. |  |  |
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `moverSeleccion`
 Mueve la selección arriba/abajo.
@@ -66,7 +66,7 @@ Procesa la tecla Intro (distinto al evento Intro).
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `modificacion`
 Evento Modificacion.
@@ -88,7 +88,7 @@ Actualiza el componente.
 #### `listo`
 Evento Listo.
 
-Devuelve: {componente}
+Devuelve: `{componente}`
 
 #### `valor`
 Devuelve o establece el valor del componente.
@@ -97,10 +97,10 @@ Devuelve o establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
-Devuelve: {(*|undefined)}
+Devuelve: `{(*|undefined)}`
 
 #### `obtenerItem`
 Devuelve el objeto correspondiente al item seleccionado.
 
-Devuelve: {Object}
+Devuelve: `{Object}`
 

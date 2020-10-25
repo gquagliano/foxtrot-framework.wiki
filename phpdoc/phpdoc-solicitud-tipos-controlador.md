@@ -8,7 +8,7 @@ Extiende: [`\solicitud`](phpdoc-solicitud)
 #### `ejecutar`
 Ejecuta la solicitud.
 
-Devuelve: \solicitud\tipos\controlador
+Devuelve: `\solicitud\tipos\controlador`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -18,17 +18,17 @@ Determina si los parámetros dados a una solicitud de este tipo.
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
-Devuelve: bool
+Devuelve: `bool`
 
 #### `obtenerControlador`
 Devuelve el nombre del controlador solicitado.
 
-Devuelve: string
+Devuelve: `string`
 
 #### `obtenerMetodo`
 Devuelve el nombre del método solicitado.
 
-Devuelve: string
+Devuelve: `string`
 
 #### `establecerControlador`
 Establece el controlador. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
@@ -37,7 +37,7 @@ Establece el controlador. Nota: Este valor no será sanitizado, no debe pasarse 
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del controlador. |  |  |
 
-Devuelve: \solicitud\tipos\controlador
+Devuelve: `\solicitud\tipos\controlador`
 
 #### `establecerMetodo`
 Establece el método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
@@ -46,5 +46,5 @@ Establece el método. Nota: Este valor no será sanitizado, no debe pasarse un v
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del método. |  |  |
 
-Devuelve: \solicitud\tipos\controlador
+Devuelve: `\solicitud\tipos\controlador`
 

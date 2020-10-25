@@ -24,5 +24,5 @@ Establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. | Si |  |
 
-Devuelve: {(null|componente)}
+Devuelve: `{(null|componente)}`
 

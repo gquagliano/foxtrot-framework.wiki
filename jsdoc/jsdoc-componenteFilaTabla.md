@@ -20,7 +20,7 @@ Genera y devuelve la fila con sus celdas.
 | `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `click`
 Evento Click.

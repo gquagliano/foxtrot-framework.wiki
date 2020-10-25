@@ -8,5 +8,5 @@ Extiende: [`\enrutador`](phpdoc-enrutador)
 #### `analizar`
 Analiza la URL provista, estableciendo las propiedades del entutador.
 
-Devuelve: \enrutador
+Devuelve: `\enrutador`
 

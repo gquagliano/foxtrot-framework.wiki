@@ -21,7 +21,7 @@ Evento Intro.
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `propiedadModificada`
 Actualiza el componente.
@@ -36,12 +36,12 @@ Actualiza el componente.
 #### `abrirCalendario`
 Despliega el calendario.
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `cerrarCalendario`
 Cierra el calendario.
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `establecerValor`
 Establece la fecha.
@@ -50,12 +50,12 @@ Establece la fecha.
 |--|--|--|--|--|
 | `epoch` | `(number\|null)` | Fecha epoch. |  |  |
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `validarValor`
 Valida y convierte el valor actual del campo.
 
-Devuelve: {Componente}
+Devuelve: `{Componente}`
 
 #### `valor`
 Devuelve o establece el valor del componente.
@@ -64,5 +64,5 @@ Devuelve o establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
-Devuelve: {(*|Componente)}
+Devuelve: `{(*|Componente)}`
 
