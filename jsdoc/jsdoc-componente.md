@@ -15,6 +15,8 @@ Asigna el nombre de la vista a la cual pertenece el componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre de la vista. |  |  |
+Devuelve: {componente}
+
 
 #### `obtenerVista`
 Devuelve la instancia de la vista (componente) a la cual pertenece.
@@ -28,11 +30,17 @@ Devuelve si el componente está oculto o no.
 #### `establecerComponenteOculto`
 Establece que el componente está oculto.
 
+Devuelve: {componente}
+
 #### `obtenerTipo`
 Devuelve el nombre del tipo de componente.
 
+Devuelve: {string}
+
 #### `obtenerSelector`
 Devuelve el selector para el elemento.
+
+Devuelve: {string}
 
 #### `generarSelector`
 Genera y asigna un selector automático para el elemento.
@@ -40,6 +48,8 @@ Genera y asigna un selector automático para el elemento.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `asignar` | `boolean` | Determina si debe asignarse el nuevo selector o no. | Si | `true` |
+Devuelve: {string}
+
 
 #### `establecerSelector`
 Establece el selector para el elemento, actualizando los estilos preexistentes.
@@ -48,6 +58,8 @@ Establece el selector para el elemento, actualizando los estilos preexistentes.
 |--|--|--|--|--|
 | `nuevo` | `(string\|null)` | Nuevo selector. Puede ser un ID (#id), clase (.clase) o NULL para remover. |  |  |
 | `actualizar` | `boolean` | Determina si se deben actualizar el elemento y los estilos. | Si | `true` |
+Devuelve: {componente}
+
 
 #### `obtenerElemento`
 Devuelve el elemento correspondiente a esta instancia, o uno nuevo si es una nueva instancia.
@@ -67,6 +79,8 @@ Determina si el componente debe poder arrastrarse para reposicionarse o no.
 #### `obtenerPadre`
 Devuelve el componente padre.
 
+Devuelve: {(Object|null)}
+
 #### `establecerDatos`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva (método para sobreescribir).
 
@@ -74,6 +88,8 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
+Devuelve: Componente
+
 
 #### `establecerDatosComponente`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.
@@ -82,9 +98,13 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
+Devuelve: Componente
+
 
 #### `obtenerDatos`
 Devuelve el origen de datos actual.
+
+Devuelve: {Object}
 
 #### `obtenerParametrosPropiedad`
 Busca una propiedad por su nombre y devuelve sus parámetros.
@@ -92,6 +112,8 @@ Busca una propiedad por su nombre y devuelve sus parámetros.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `strong` | Nombre de la propiedad. |  |  |
+Devuelve: {(Object|null)}
+
 
 #### `fabricarComponente`
 Fabrica una instancia de un componente concreto dada su función.
@@ -108,9 +130,13 @@ Genera y devuelve un nuevo componente con las mismas propiedades y una copia del
 | `padre` | `componente` | Padre del nuevo componente. Puede ser null si se especificará elemento. |  |  |
 | `oculto` | `boolean` | Determina si el componente debe ser visible o permanecer anónimo aunque tenga un nombre asignado (a nivel API, no interfaz). | Si | `false` |
 | `elemento` | `(Node\|Element)` | Elemento del DOM. Si se especifica, en lugar de duplicar el actual, se intentará recuperar el mismo. | Si |  |
+Devuelve: {componente}
+
 
 #### `procesarPropiedades`
 Verifica y procesa las propiedades al inicializarse la instancia.
+
+Devuelve: {componente}
 
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
@@ -124,6 +150,8 @@ Elimina el componente (método para sobreescribir).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `descendencia` |  |  |  |  |
+Devuelve: {componente}
+
 
 #### `eliminarComponente`
 Elimina el componente.
@@ -131,6 +159,8 @@ Elimina el componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `descendencia` | `boolean` | Si está definido y es true, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. | Si |  |
+Devuelve: {componente}
+
 
 #### `restaurar`
 Inicializa la instancia en base a su ID y sus parámetros (método para sobreescribir).
@@ -159,6 +189,8 @@ Establece el nombre de la instancia (método para sobreescribir).
 |--|--|--|--|--|
 | `nombre` | `string` | Nuevo nombre. |  |  |
 | `oculto` | `boolean` | Si es true, permanecerá oculto, es decir que no se publicará en componentes. | Si | `false` |
+Devuelve: {componente}
+
 
 #### `establecerNombreComponente`
 Establece el nombre de la instancia.
@@ -196,6 +228,8 @@ Determina si la propiedad tiene un valor asignado, no vacío y distinto de null,
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Propiedad a evaluar. |  |  |
+Devuelve: {(boolean|null)}
+
 
 #### `propiedadModificada`
 Actualiza el componente tras la modificación de una propiedad (método para sobreescribir).
@@ -224,6 +258,8 @@ Devuelve el valor efectivo de la propiedad, que puede ser heredado desde un tama
 |--|--|--|--|--|
 | `tamano` | `string` | Tamaño de pantalla. |  |  |
 | `nombre` | `string` | Nombre de la propiedad. |  |  |
+Devuelve: {(string|null)}
+
 
 #### `propiedadObj`
 Establece o devuelve el valor de una propiedad como objeto (sin filtrar por tamaño).
@@ -260,6 +296,8 @@ Devuelve o establece el valor del componente (método para sobreescribir).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
+Devuelve: {(*|undefined)}
+
 
 #### `establecerEventos`
 Establece los eventos predeterminados (método para sobreescribir).
@@ -274,6 +312,8 @@ Procesa una cadena que representa el manejador de un evento, almacenada en las p
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre de la propiedad a leer. |  |  |
 | `evento` | `Object` | Objeto del evento. | Si |  |
+Devuelve: {*}
+
 
 #### `procesarEvento`
 Procesa un evento.
@@ -288,6 +328,8 @@ Procesa un evento.
 | `retorno` | `function` | Función de retorno. | Si |  |
 | `silencioso` | `boolean` | Deshabilita la precarga en caso de llamados al servidor. | Si | `false` |
 | `nuevaVentana` | `boolean` | En caso de navegación, abrir la nueva vista o URL en una nueva ventana. | Si | `false` |
+Devuelve: {(ajax|*|undefined)}
+
 
 #### `eventoExterno`
 Recepción de eventos externos (método para sobreescribir).
@@ -296,6 +338,8 @@ Recepción de eventos externos (método para sobreescribir).
 |--|--|--|--|--|
 | `valor` |  |  |  |  |
 | `evento` |  |  |  |  |
+Devuelve: {*}
+
 
 #### `click`
 Evento Click (método para sobreescribir).
@@ -363,20 +407,32 @@ ser movido, únicamente en modo de edición.
 #### `listo`
 Evento Listo (método para sobreescribir).
 
+Devuelve: {componente}
+
 #### `listoComponente`
 Evento Listo.
+
+Devuelve: {componente}
 
 #### `editor`
 Evento `editor` (método para sobreescribir).
 
+Devuelve: {componente}
+
 #### `editorComponente`
 Evento `editor`.
+
+Devuelve: {componente}
 
 #### `editorDesactivado`
 Evento `editorDesactivado` (método para sobreescribir).
 
+Devuelve: {componente}
+
 #### `editorDesactivadoComponente`
 Evento `editorDesactivado`.
+
+Devuelve: {componente}
 
 #### `seleccionado`
 Evento 'Seleccionado' (método para sobreescribir).
@@ -384,6 +440,8 @@ Evento 'Seleccionado' (método para sobreescribir).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `estado` |  |  |  |  |
+Devuelve: {componente}
+
 
 #### `seleccionadoComponente`
 Evento 'Seleccionado'.
@@ -391,6 +449,8 @@ Evento 'Seleccionado'.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `estado` |  |  |  |  |
+Devuelve: {componente}
+
 
 #### `navegacion`
 Evento 'Navegación' (método para sobreescribir).
@@ -402,11 +462,17 @@ Evento 'Navegación' (método para sobreescribir).
 #### `volver`
 Evento 'Volver' (método para sobreescribir).
 
+Devuelve: {boolean}
+
 #### `enviarFormulario`
 Intenta enviar el formulario (componente Formulario) al que pertenece el componente.
 
+Devuelve: {componente}
+
 #### `obtenerConfigComponente`
 Devuelve la configuración del tipo de componente.
+
+Devuelve: {Object}
 
 #### `foco`
 Da foco al componente.
@@ -414,23 +480,37 @@ Da foco al componente.
 #### `habilitado`
 Devuelve si el componente se encuentra habilitado.
 
+Devuelve: {boolean}
+
 #### `habilitar`
 Habilita el componente (acceso directo a establecer la propiedad deshabilitado=false).
+
+Devuelve: {componente}
 
 #### `deshabilitar`
 Deshabilita el componente (acceso directo a establecer la propiedad deshabilitado=true).
 
+Devuelve: {componente}
+
 #### `ocultar`
 Oculta el componente (acceso directo a establecer la propiedad visibilidad=oculto).
+
+Devuelve: {componente}
 
 #### `mostrar`
 Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).
 
+Devuelve: {componente}
+
 #### `obtenerPadre`
 Devuelve el componente padre.
 
+Devuelve: {componente}
+
 #### `obtenerHijos`
 Devuelve un array de componentes hijos.
+
+Devuelve: {Componente[]}
 
 #### `ocultarDescendencia`
 Establece toda la descendencia como oculta.
@@ -438,9 +518,13 @@ Establece toda la descendencia como oculta.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `comp` | `componente` | Uso interno. | Si |  |
+Devuelve: {componente}
+
 
 #### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
+
+Devuelve: {Object}
 
 #### `establecerValores`
 Establece los valores de todos los componentes cuyos nombres coincidan con las propiedades del objeto.
@@ -448,7 +532,11 @@ Establece los valores de todos los componentes cuyos nombres coincidan con las p
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valores` | `Object` | Pares nombre/valor a asignar. |  |  |
+Devuelve: {\Componente}
+
 
 #### `limpiarValores`
 Limpia los valores de todos los componentes con nombre que desciendan de este componente.
+
+Devuelve: {\Componente}
 

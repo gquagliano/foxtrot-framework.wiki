@@ -8,11 +8,17 @@ Extiende: [`componente`](jsdoc-componente)
 #### `controlador`
 Devuelve la instancia del controlador de la vista que contiene.
 
+Devuelve: {controlador|null}
+
 #### `vista`
 Devuelve la instancia de la vista que contiene.
 
+Devuelve: {componente|null}
+
 #### `obtenerNombreVista`
 Devuelve el nombre de la vista que contiene.
+
+Devuelve: {string}
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
@@ -44,6 +50,8 @@ Inicia la carga de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
+Devuelve: {Componente}
+
 
 #### `cerrarVistaActual`
 Cierra la vista actual.
@@ -51,6 +59,8 @@ Cierra la vista actual.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `retorno` |  |  |  |  |
+Devuelve: {Componente}
+
 
 #### `valor`
 Devuelve o establece los valores de la vista que contiene.
@@ -61,4 +71,6 @@ Devuelve o establece los valores de la vista que contiene.
 
 #### `obtenerValores`
 Devuelve los valores de la vista que contiene.
+
+Devuelve: {Object}
 

@@ -28,21 +28,33 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
+Devuelve: Componente
+
 
 #### `actualizar`
 Actualiza el componente.
 
+Devuelve: {Componente}
+
 #### `mostrarMensajeSinDatos`
 Genera la fila con el mensaje de tabla sin datos.
+
+Devuelve: {Componente}
 
 #### `buscarFilas`
 Devuelve los componentes fila que no sean autogenerados.
 
+Devuelve: {Componente[]}
+
 #### `generarEncabezados`
 Genera el encabezado de la tabla
 
+Devuelve: {Componente}
+
 #### `generarFilas`
 Genera las filas de la tabla
+
+Devuelve: {Componente}
 
 #### `valor`
 Devuelve o establece el valor del componente.
@@ -50,12 +62,18 @@ Devuelve o establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer | Si |  |
+Devuelve: {*}
+
 
 #### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
 
+Devuelve: {(Object[])}
+
 #### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
+
+Devuelve: {Object}
 
 #### `agregarFila`
 Agrega una nueva fila.
@@ -63,6 +81,8 @@ Agrega una nueva fila.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
+Devuelve: {componente}
+
 
 #### `removerFila`
 Remueve una fila dado su índice.
@@ -70,4 +90,6 @@ Remueve una fila dado su índice.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `indice` | `number` | Número de fila (basado en 0). |  |  |
+Devuelve: {componente}
+
 

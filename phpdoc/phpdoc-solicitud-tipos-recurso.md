@@ -8,6 +8,8 @@ Extiende: [`\solicitud`](phpdoc-solicitud)
 #### `ejecutar`
 Ejecuta la solicitud.
 
+Devuelve: \solicitud\tipos\recurso
+
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
 
@@ -15,9 +17,13 @@ Determina si los parámetros dados a una solicitud de este tipo.
 |--|--|--|--|--|
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
+Devuelve: bool
+
 
 #### `obtenerRuta`
 Devuelve la ruta local al recurso solicitado.
+
+Devuelve: string
 
 #### `establecerRuta`
 Establece el recurso a devolver. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
@@ -25,4 +31,6 @@ Establece el recurso a devolver. Nota: Este valor no será sanitizado, no debe p
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$ruta` | `string` | Ruta local al archivo. |  |  |
+Devuelve: \solicitud\tipos\recurso
+
 

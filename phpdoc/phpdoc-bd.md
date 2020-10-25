@@ -16,6 +16,9 @@ Constructor. Los parámetros omitidos o nulos serán recuperados desde \configur
 | `$prefijo` |  |  | Si | `null` |
 | `$puerto` |  |  | Si | `3306` |
 
+#### `__destruct`
+
+
 #### `obtenerId`
 Devuelve el último ID insertado.
 
@@ -39,6 +42,8 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 | `$nombre` |  |  | Si | `null` |
 | `$prefijo` |  |  | Si | `null` |
 | `$puerto` |  |  | Si | `3306` |
+Devuelve: \bd
+
 
 #### `conectar`
 Abre la conexión a la base de datos.
@@ -113,4 +118,6 @@ Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL,
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cadena` |  |  |  |  |
+Devuelve: string
+
 

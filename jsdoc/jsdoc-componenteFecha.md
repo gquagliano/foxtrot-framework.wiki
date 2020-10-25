@@ -20,6 +20,8 @@ Evento Intro.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
+Devuelve: {Componente}
+
 
 #### `propiedadModificada`
 Actualiza el componente.
@@ -34,8 +36,12 @@ Actualiza el componente.
 #### `abrirCalendario`
 Despliega el calendario.
 
+Devuelve: {Componente}
+
 #### `cerrarCalendario`
 Cierra el calendario.
+
+Devuelve: {Componente}
 
 #### `establecerValor`
 Establece la fecha.
@@ -43,9 +49,13 @@ Establece la fecha.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `epoch` | `(number\|null)` | Fecha epoch. |  |  |
+Devuelve: {Componente}
+
 
 #### `validarValor`
 Valida y convierte el valor actual del campo.
+
+Devuelve: {Componente}
 
 #### `valor`
 Devuelve o establece el valor del componente.
@@ -53,4 +63,6 @@ Devuelve o establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
+Devuelve: {(*|Componente)}
+
 

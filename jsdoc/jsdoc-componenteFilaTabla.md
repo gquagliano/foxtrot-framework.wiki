@@ -19,6 +19,8 @@ Genera y devuelve la fila con sus celdas.
 | `padre` | `Componente` | Componente padre (tabla). |  |  |
 | `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
+Devuelve: {Componente}
+
 
 #### `click`
 Evento Click.

@@ -10,6 +10,8 @@ Filtra los elementos y devuelve un nuevo listado como array (¡no NodeList!).
 |--|--|--|--|--|
 | `filtro` | `Object` | Filtro (ver documentación de es().) |  |  |
 | `negado` | `boolean` | Negar el filtro. |  |  |
+Devuelve: {Node[]|Element[]}
+
 
 #### `obtener`
 Devuelve un elemento dado su índice, o null.
@@ -178,6 +180,8 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 
 #### `removerEventos`
 Remueve todos los manejadores de eventos asignados.
+
+Devuelve: {EventTarget}
 
 #### `removerEvento`
 

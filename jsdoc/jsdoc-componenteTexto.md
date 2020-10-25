@@ -27,6 +27,8 @@ Reemplaza el contenido del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `html` | `string` | Contenido. |  |  |
+Devuelve: {Componente}
+
 
 #### `establecerTexto`
 Reemplaza el contenido del componente como texto plano (sin HTML).
@@ -34,4 +36,6 @@ Reemplaza el contenido del componente como texto plano (sin HTML).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `texto` | `string` | Contenido. |  |  |
+Devuelve: {Componente}
+
 

@@ -27,7 +27,11 @@ Abre el diálogo.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `retorno` | `function` | Función de retorno al cerrar el diálogo. | Si |  |
+Devuelve: Componente
+
 
 #### `cerrar`
 Cierra el diálogo.
+
+Devuelve: Componente
 

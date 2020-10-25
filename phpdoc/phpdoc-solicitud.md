@@ -15,8 +15,12 @@ Constructor.
 #### `obtenerTipo`
 Devuelve el nombre del tipo de solicitud.
 
+Devuelve: string
+
 #### `ejecutar`
 Ejecuta la solicitud.
+
+Devuelve: \solicitud
 
 #### `ejecutarMetodo` (protegido)
 Intenta ejecutar el método en el objeto especificado.
@@ -26,9 +30,13 @@ Intenta ejecutar el método en el objeto especificado.
 | `$obj` | `object` | Instancia. |  |  |
 | `$metodo` | `string` | Nombre del método. Si es nulo, utilizará el parámetro __m de la solicitud. | Si | `null` |
 | `$params` |  |  | Si | `null` |
+Devuelve: \solicitud
+
 
 #### `error` (protegido)
 Establece que la solicitud es errónea.
+
+Devuelve: \solicitud
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -37,4 +45,6 @@ Determina si los parámetros dados a una solicitud de este tipo.
 |--|--|--|--|--|
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
+Devuelve: bool
+
 

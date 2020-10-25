@@ -3,6 +3,9 @@ Gestor/iterador de resultados de consultas a la base de datos.
 
 ### Métodos
 
+#### `__destruct`
+
+
 #### `establecer`
 Establece el objeto resultado con el que se va a trabajar.
 

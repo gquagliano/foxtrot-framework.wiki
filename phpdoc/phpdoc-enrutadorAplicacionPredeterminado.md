@@ -3,3 +3,15 @@ Enrutador de aplicaciones predeterminado, determina la aplicación a ejecutar en
 
 Extiende: [`\enrutadorAplicacion`](phpdoc-enrutadorAplicacion)
 
+### Métodos
+
+#### `__construct`
+
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$dominios` |  |  |  |  |
+
+#### `determinarAplicacion`
+
+

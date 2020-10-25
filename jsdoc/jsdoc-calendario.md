@@ -26,6 +26,8 @@ Establece las opciones de configuración del calendario. No actualizará ni reco
 |--|--|--|--|--|
 | `valor` | `number` | Valor en tiempo epoch. | Si |  |
 | `retorno` | `function` | Función a invocar cuando cambie el valor seleccionado. Recibirá como parámetros el nuevo valor y la instancia del calendario. | Si |  |
+Devuelve: {Calendario}
+
 
 #### `construir`
 Construye el calendario dentro del elemento especificado.
@@ -33,9 +35,13 @@ Construye el calendario dentro del elemento especificado.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `destino` | `(Node\|Element)` | Elemento de destino. |  |  |
+Devuelve: {Calendario}
+
 
 #### `construirCuerpo`
 Construye o reconstruye el cuerpo del calendario.
+
+Devuelve: {Calendario}
 
 #### `valor`
 Establece o devuelve la fecha actual en tiempo epoch.
@@ -43,7 +49,11 @@ Establece o devuelve la fecha actual en tiempo epoch.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `number` | Valor a establecer. | Si |  |
+Devuelve: {(number|Object)}
+
 
 #### `destruir`
 Remueve y destruye el DOM del calendario.
+
+Devuelve: {Calendario}
 

@@ -11,7 +11,11 @@ Establece el nombre de la vista de inicio. Este método puede ser invocado en el
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
+Devuelve: \enrutador
+
 
 #### `analizar`
 Analiza la URL provista, estableciendo las propiedades del entutador.
+
+Devuelve: \enrutador
 

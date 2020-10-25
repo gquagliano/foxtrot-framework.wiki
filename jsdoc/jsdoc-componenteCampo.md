@@ -17,6 +17,8 @@ Evento Intro.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
+Devuelve: {Componente}
+
 
 #### `propiedadModificada`
 Actualiza el componente.

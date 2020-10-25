@@ -9,6 +9,8 @@ Establece las opciones predeterminadas.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` | `*` | Opciones. Ver documentación de invocarMetodo(). |  |  |
+Devuelve: {servidor}
+
 
 #### `establecerUrl`
 Establece la URL para las próximas consultas.
@@ -16,9 +18,13 @@ Establece la URL para las próximas consultas.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `url` |  |  |  |  |
+Devuelve: {servidor}
+
 
 #### `abortarTodo`
 Aborta todas las solicitudes en curso.
+
+Devuelve: {servidor}
 
 #### `invocarMetodo`
 Invoca un método en un controlador de servidor.
@@ -46,6 +52,8 @@ Invoca un método en un controlador de servidor.
 | `formulario` | `boolean` | Envía la solicitud como datos de formulario (FormData). | Si | `false` |
 | `progreso` | `function` | Función de notificación de progreso. Recibirá el progreso de 0 a 1 como argumento. | Si |  |
 | `tiempo` | `number` | Tiempo límite (si se omite, será el valor por defecto de ajax). | Si |  |
+Devuelve: {Ajax}
+
 
 #### `establecerOpcionesProximaConsulta`
 Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.
@@ -53,6 +61,8 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` |  |  |  |  |
+Devuelve: {servidor}
+
 
 #### `evaluarRespuesta`
 Evalúa y ejecuta la respuesta recibida desde el servidor.
@@ -61,6 +71,8 @@ Evalúa y ejecuta la respuesta recibida desde el servidor.
 |--|--|--|--|--|
 | `resp` | `string` | Respuesta recibida. |  |  |
 | `opciones` | `Object` | Opciones establecidas al iniciar la solicitud. |  |  |
+Devuelve: {servidor}
+
 
 #### `fabricar`
 Genera una instancia de una clase que redirigirá todas las llamadas a métodos al controlador de servidor especificado.
@@ -69,6 +81,8 @@ Genera una instancia de una clase que redirigirá todas las llamadas a métodos 
 |--|--|--|--|--|
 | `controlador` | `string` | Nombre del controlador, o null. | Si | `null` |
 | `controladorOrigen` | `(string\|Controlador)` | Instancia o nombre del controlador que está fabricando la instancia. | Si |  |
+Devuelve: {Proxy}
+
 
 #### `establecerPredeterminados`
 Establece las opciones predeterminadas.
@@ -76,6 +90,8 @@ Establece las opciones predeterminadas.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` | `*` | Opciones. Ver documentación de servidor.invocarMetodo(). |  |  |
+Devuelve: {*}
+
 
 #### `establecerOpcionesProximaConsulta`
 Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.
@@ -83,4 +99,6 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` |  |  |  |  |
+Devuelve: {*}
+
 

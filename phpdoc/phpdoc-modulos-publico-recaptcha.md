@@ -8,3 +8,5 @@ Extiende: [`\modulo`](phpdoc-modulo)
 #### `obtenerConfiguracion`
 Devuelve la configuración pública de Recaptcha.
 
+Devuelve: object
+
