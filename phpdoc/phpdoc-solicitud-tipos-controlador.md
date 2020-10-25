@@ -1,6 +1,6 @@
-## `\solicitud\tipos\modulo`
-Tipo de solicitud concreta que representa el acceso a un método de la clase pública de un módulo.
-Extiende: [`\solicitud`](solicitud.md)
+## `\solicitud\tipos\controlador`
+Tipo de solicitud concreta que representa el acceso a un método de un controlador.
+Extiende: [`\solicitud`](phpdoc-solicitud.md)
 
 ### Métodos
 
@@ -15,21 +15,21 @@ Determina si los parámetros dados a una solicitud de este tipo.
 | $url | string | URL |  |  |
 | $parametros | object | Parámetros de la solicitud. |  |  |
 
-### `obtenerModulo`
-Devuelve el nombre del módulo solicitado.
+### `obtenerControlador`
+Devuelve el nombre del controlador solicitado.
 
 ### `obtenerMetodo`
 Devuelve el nombre del método solicitado.
 
-### `establecerModulo`
-Establece el nombre del módulo. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+### `establecerControlador`
+Establece el controlador. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
 
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
-| $nombre | string | Nombre del módulo. |  |  |
+| $nombre | string | Nombre del controlador. |  |  |
 
 ### `establecerMetodo`
-Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+Establece el método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
 
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|

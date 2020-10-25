@@ -1,6 +1,6 @@
 ## `\enrutadorUnaPagina`
 Enrutador de solicitudes predeterminado para aplicaciones de una sola página.
-Extiende: [`\enrutador`](enrutador.md)
+Extiende: [`\enrutador`](phpdoc-enrutador.md)
 
 ### Métodos
 

@@ -1,6 +1,6 @@
 ## `\solicitud\tipos\aplicacion`
 Tipo de solicitud concreta que representa el acceso a un método del controlador público de la aplicación.
-Extiende: [`\solicitud`](solicitud.md)
+Extiende: [`\solicitud`](phpdoc-solicitud.md)
 
 ### Métodos
 

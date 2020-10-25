@@ -1,6 +1,6 @@
 ## `\solicitud\tipos\recurso`
 Tipo de solicitud concreta que representa el acceso a recursos (CSS, JS, imágenes, etc.) de la aplicación.
-Extiende: [`\solicitud`](solicitud.md)
+Extiende: [`\solicitud`](phpdoc-solicitud.md)
 
 ### Métodos
 

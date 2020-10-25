@@ -3,7 +3,7 @@ Módulo concreto Recaptcha (privado).
 El módulo define dos propiedades en la configuración de Foxtrot (global o de la aplicación):
 - recaptchaPublico
 - recaptchaPrivado
-Extiende: [`\modulo`](modulo.md)
+Extiende: [`\modulo`](phpdoc-modulo.md)
 
 ### Métodos
 

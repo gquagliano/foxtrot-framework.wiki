@@ -1,6 +1,6 @@
 ## `\modulos\email`
 Módulo concreto email. Implementa PHPMailer versión 6.1.8.
-Extiende: [`\modulo`](modulo.md)
+Extiende: [`\modulo`](phpdoc-modulo.md)
 
 ### Métodos
 

@@ -1,6 +1,6 @@
 ## `\solicitud\tipos\componente`
 Tipo de solicitud concreta que representa el acceso a un método de un componente.
-Extiende: [`\solicitud`](solicitud.md)
+Extiende: [`\solicitud`](phpdoc-solicitud.md)
 
 ### Métodos
 
