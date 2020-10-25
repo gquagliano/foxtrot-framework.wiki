@@ -1,45 +1,45 @@
 ## Funciones globales (PHP)
 
-### `redir`
+#### `redir`
 Realiza un redireccionamiento.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $uri |  |  |  |  |
+| `$uri` | `` |  |  | `` |
 
-### `h`
+#### `h`
 Alias de htmlentites().
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $cadena |  |  |  |  |
+| `$cadena` | `` |  |  | `` |
 
-### `uh`
+#### `uh`
 Alias de html_entity_decode().
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $cadena |  |  |  |  |
+| `$cadena` | `` |  |  | `` |
 
-### `mime`
+#### `mime`
 Determina y devuelve el tipo MIME de un archivo.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $ruta |  |  |  |  |
+| `$ruta` | `` |  |  | `` |
 
-### `str_replace_array`
+#### `str_replace_array`
 Alias de str_replace() donde $arr es un array asociativo.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $arr |  |  |  |  |
-| $cadena |  |  |  |  |
+| `$arr` | `` |  |  | `` |
+| `$cadena` | `` |  |  | `` |
 
-### `minutosAHoras`
+#### `minutosAHoras`
 Convierte el número de minutos en H:i.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $min |  |  |  |  |
+| `$min` | `` |  |  | `` |
 

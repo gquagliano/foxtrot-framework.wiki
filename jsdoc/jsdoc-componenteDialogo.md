@@ -1,3 +1,31 @@
-## `componenteDialogo`
+### `componenteDialogo`
 Componente concreto Diálogo (pop-up).
+
+### Métodos
+
+#### `inicializar`
+Inicializa la instancia tras ser creada o restaurada.
+
+#### `propiedadModificada`
+Actualiza el componente tras modificarse el valor de una propiedad.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `propiedad` | `` |  |  | `` |
+| `valor` | `` |  |  | `` |
+| `tamano` | `` |  |  | `` |
+| `valorAnterior` | `` |  |  | `` |
+
+#### `crear`
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
+#### `abrir`
+Abre el diálogo.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `retorno` | `function` | Función de retorno al cerrar el diálogo. | Si | `` |
+
+#### `cerrar`
+Cierra el diálogo.
 

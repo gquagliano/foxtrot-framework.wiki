@@ -1,44 +1,44 @@
-## `\http`
+### `\http`
 Métodos útiles para realizar consultas HTTP.
 
 ### Métodos
 
-### `obtenerInstanciaCurl` (estático)
+#### `obtenerInstanciaCurl` (estático)
 Devuelve la última instancia de CURL.
 
-### `obtenerCodigoHttp` (estático)
+#### `obtenerCodigoHttp` (estático)
 Devuelve el código HTTP de retorno de la última solicitud.
 
-### `obtenerError` (estático)
+#### `obtenerError` (estático)
 Devuelve el error de la última solicitud.
 
-### `solicitud` (estático)
+#### `solicitud` (protegido, estático)
 Realiza una solicitud HTTP y devuelve el cuerpo de la respuesta
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $tipo | string | Tipo de solicitud, 'get' o 'post'. |  |  |
-| $url | string | URL. |  |  |
-| $campos | array | Array asociativo de campos. |  |  |
-| $encabezados | array | Array de encabezados adicionales. | Si | null |
-| $opciones | array | Array de opciones de CURL adicionales. | Si | null |
-| $mantener | bool | Si es true, no se cerrará la instancia de CURL luego de realizar la solicitud. | Si | false |
+| `$tipo` | `string` | Tipo de solicitud, 'get' o 'post'. |  | `` |
+| `$url` | `string` | URL. |  | `` |
+| `$campos` | `array` | Array asociativo de campos. |  | `` |
+| `$encabezados` | `array` | Array de encabezados adicionales. | Si | `null` |
+| `$opciones` | `array` | Array de opciones de CURL adicionales. | Si | `null` |
+| `$mantener` | `bool` | Si es true, no se cerrará la instancia de CURL luego de realizar la solicitud. | Si | `false` |
 
-### `post` (estático)
+#### `post` (estático)
 Realiza una solicitud HTTP GET y devuelve el cuerpo de la respuesta
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $url | string | URL. |  |  |
-| $campos | array | Array asociativo de campos. |  |  |
-| $encabezados | array | Array de encabezados adicionales. | Si | null |
+| `$url` | `string` | URL. |  | `` |
+| `$campos` | `array` | Array asociativo de campos. |  | `` |
+| `$encabezados` | `array` | Array de encabezados adicionales. | Si | `null` |
 
-### `get` (estático)
+#### `get` (estático)
 Realiza una solicitud HTTP POST y devuelve el cuerpo de la respuesta
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $url | string | URL. |  |  |
-| $campos | array | Array asociativo de campos. |  |  |
-| $encabezados | array | Array de encabezados adicionales. | Si | null |
+| `$url` | `string` | URL. |  | `` |
+| `$campos` | `array` | Array asociativo de campos. |  | `` |
+| `$encabezados` | `array` | Array de encabezados adicionales. | Si | `null` |
 

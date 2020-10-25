@@ -1,10 +1,18 @@
-## `ajax`
+### `ajax`
 Utilidades para consultas AJAX
 
-#### Parámetros del constructor
+##### Parámetros del constructor
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| param |  |  |  |  |
+| `param` | `` |  |  | `` |
+
+
+### Métodos
+
+#### `obtenerXhr`
+
+
+#### `abortar`
 
 

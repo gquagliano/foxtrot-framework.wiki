@@ -1,3 +1,41 @@
-## `componenteItemMenu`
+### `componenteItemMenu`
 Componente concreto Item de menú.
+
+### Métodos
+
+#### `inicializar`
+Inicializa la instancia tras ser creada o restaurada.
+
+#### `crear`
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
+#### `establecerEventos`
+Establece los eventos.
+
+#### `propiedadModificada`
+Actualiza el componente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `propiedad` | `` |  |  | `` |
+| `valor` | `` |  |  | `` |
+| `tamano` | `` |  |  | `` |
+| `valorAnterior` | `` |  |  | `` |
+
+#### `establecerEtiqueta`
+Modifica el texto de la etiqueta del menú.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `valor` | `string` | Valor a establecer (puede contener HTML.) |  | `` |
+
+#### `eliminar`
+Elimina el componente (método para sobreescribir).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `descendencia` | `` |  |  | `` |
+
+#### `cerrarContenedor`
+Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.
 

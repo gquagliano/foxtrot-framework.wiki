@@ -43,15 +43,22 @@
 - [`editable`](jsdoc-editable)
 - [`enrutador`](jsdoc-enrutador)
 - [`enrutadorPredeterminado`](jsdoc-enrutadorPredeterminado)
+- [`expresion`](jsdoc-expresion)
 - [`Funciones globales`](jsdoc-funciones)
 - [`modulo`](jsdoc-modulo)
 - [`moduloRecaptcha`](jsdoc-moduloRecaptcha)
 - [`servidor`](jsdoc-servidor)
 - [`sesion`](jsdoc-sesion)
-- [`tipos`](jsdoc-tipos)
+- [`Tipos`](jsdoc-tipos)
 - [`ui`](jsdoc-ui)
+- [`util`](jsdoc-util)
 
-### Externos
-Prototipos extendidos por Foxtrot.
+#### Externos
+- [`EventTarget`](jsdoc-externo-EventTarget)
+- [`HTMLDocument`](jsdoc-externo-HTMLDocument)
+- [`Node`](jsdoc-externo-Node)
+- [`NodeList`](jsdoc-externo-NodeList)
+- [`Object`](jsdoc-externo-Object)
+- [`Window`](jsdoc-externo-Window)
 
 *Autogenerado por el script de documentación de Foxtrot el 25 de Octubre de 2020*

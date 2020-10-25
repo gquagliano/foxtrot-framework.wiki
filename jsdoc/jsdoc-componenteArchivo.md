@@ -1,3 +1,58 @@
-## `componenteArchivo`
+### `componenteArchivo`
 Componente concreto Campo de carga de archivo.
+
+### Métodos
+
+#### `inicializar`
+Inicializa la instancia tras ser creada o restaurada.
+
+#### `crear`
+Crea el elemento del DOM para esta instancia.
+
+#### `establecerEventos`
+Establece los eventos predeterminados.
+
+#### `abortar`
+Aborta la carga en curso.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `limpiar` | `boolean` | Si es true, limpiará el valor del componente y del campo de archivo. | Si | `true` |
+
+#### `subirArchivos`
+Envía los archivos seleccionados al servidor.
+
+#### `procesarArchivos`
+Genera el valor de archivos.
+
+#### `subiendo`
+Devuelve true si la carga de archivos se encuentra en curso.
+
+#### `obtenerArchivos`
+Devuelve el listado de archivos con todas sus propiedades, incluyendo la instancia nativa de File y el contenido del archivo en base 64 (luego de,
+haber invocado obtenerBase64()), a diferencia de valor() que devuelve un listado de objetos resumidos para la carga en el servidor.
+
+#### `obtenerBase64`
+Devuelve a la función de retorno un array de objetos {nombre,datos}, donde nombre es el nombre local del archivo y datos es el contenido codificado en Base64.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `funcion` | `` |  |  | `` |
+
+#### `propiedadModificada`
+Actualiza el componente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `propiedad` | `` |  |  | `` |
+| `valor` | `` |  |  | `` |
+| `tamano` | `` |  |  | `` |
+| `valorAnterior` | `` |  |  | `` |
+
+#### `valor`
+Devuelve o establece el valor del componente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `valor` | `null` | Valor a establecer. Si se omite, devolverá el valor actual. Nótese que el único valor admitido es null para reestablecer el campo. | Si | `` |
 

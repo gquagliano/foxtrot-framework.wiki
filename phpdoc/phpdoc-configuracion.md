@@ -1,12 +1,12 @@
-## `\configuracion`
+### `\configuracion`
 Gestor de la configuración del sistema.
 
 ### Métodos
 
-### `obtener` (estático)
+#### `obtener` (estático)
 Devuelve el valor de un parámetro.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $nombre | string | Nombre del parámetro. |  |  |
+| `$nombre` | `string` | Nombre del parámetro. |  | `` |
 

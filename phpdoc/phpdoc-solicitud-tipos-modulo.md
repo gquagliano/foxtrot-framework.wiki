@@ -1,38 +1,38 @@
-## `\solicitud\tipos\modulo`
+### `\solicitud\tipos\modulo`
 Tipo de solicitud concreta que representa el acceso a un método de la clase pública de un módulo.
 
 Extiende: [`\solicitud`](phpdoc-solicitud)
 
 ### Métodos
 
-### `ejecutar`
+#### `ejecutar`
 Ejecuta la solicitud.
 
-### `es` (estático)
+#### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $url | string | URL |  |  |
-| $parametros | object | Parámetros de la solicitud. |  |  |
+| `$url` | `string` | URL |  | `` |
+| `$parametros` | `object` | Parámetros de la solicitud. |  | `` |
 
-### `obtenerModulo`
+#### `obtenerModulo`
 Devuelve el nombre del módulo solicitado.
 
-### `obtenerMetodo`
+#### `obtenerMetodo`
 Devuelve el nombre del método solicitado.
 
-### `establecerModulo`
+#### `establecerModulo`
 Establece el nombre del módulo. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $nombre | string | Nombre del módulo. |  |  |
+| `$nombre` | `string` | Nombre del módulo. |  | `` |
 
-### `establecerMetodo`
+#### `establecerMetodo`
 Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $nombre | string | Nombre del método. |  |  |
+| `$nombre` | `string` | Nombre del método. |  | `` |
 

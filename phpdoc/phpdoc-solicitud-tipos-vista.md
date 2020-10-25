@@ -1,28 +1,28 @@
-## `\solicitud\tipos\vista`
+### `\solicitud\tipos\vista`
 Tipo de solicitud concreta que representa el acceso a una vista.
 
 Extiende: [`\solicitud`](phpdoc-solicitud)
 
 ### Métodos
 
-### `ejecutar`
+#### `ejecutar`
 Ejecuta la solicitud.
 
-### `es` (estático)
+#### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $url | string | URL |  |  |
-| $parametros | object | Parámetros de la solicitud. |  |  |
+| `$url` | `string` | URL |  | `` |
+| `$parametros` | `object` | Parámetros de la solicitud. |  | `` |
 
-### `obtenerVista`
+#### `obtenerVista`
 Devuelve el nombre de la vista solicitada
 
-### `establecerVista`
+#### `establecerVista`
 Establece el nombre de la vista.
 
-| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| $nombre | string | Nombre de la vista. |  |  |
+| `$nombre` | `string` | Nombre de la vista. |  | `` |
 

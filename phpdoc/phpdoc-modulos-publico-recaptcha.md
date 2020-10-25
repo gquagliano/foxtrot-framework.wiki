@@ -1,10 +1,10 @@
-## `\modulos\publico\recaptcha`
+### `\modulos\publico\recaptcha`
 Módulo concreto Recaptcha (público).
 
 Extiende: [`\modulo`](phpdoc-modulo)
 
 ### Métodos
 
-### `obtenerConfiguracion`
+#### `obtenerConfiguracion`
 Devuelve la configuración pública de Recaptcha.
 

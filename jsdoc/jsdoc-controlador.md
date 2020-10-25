@@ -1,3 +1,106 @@
-## `controlador`
+### `controlador`
 Objeto base para los controladores.
+
+### Métodos
+
+#### `obtenerNombre`
+Devuelve el nombre de la instancia.
+
+#### `obtenerServidor`
+Devuelve la instancia del gestor de la interfaz con el servidor.
+
+#### `obtenerNombreVista`
+Devuelve el nombre de la vista que está controlando actualmente.
+
+#### `establecerVista`
+Establece la instancia de la vista que está controlando actualmente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `vista` | `` |  |  | `` |
+
+#### `obtenerVista`
+Devuelve la instancia de la vista que está controlando actualmente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `vista` | `` |  |  | `` |
+
+#### `obtenerComponentes`
+Devuelve el listado de componentes.
+
+#### `agregarComponente`
+Agrega la instancia del componente al repositorio.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | `componente` | Componente. |  | `` |
+| `nombre` | `string` | Si se especifica el nombre, será agregado a componentes en lugar de instanciasComponentes. | Si | `` |
+
+#### `removerComponente`
+Elimina las referencias a la instancia del componente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | `componente` | Componente. |  | `` |
+
+#### `establecerNombre`
+Establece el nombre de la instancia (método para sobreescribir).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombre` | `` |  |  | `` |
+
+#### `establecerNombreControlador`
+Establece el nombre de la instancia.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombre` | `` |  |  | `` |
+
+#### `fabricarControlador`
+Fabrica una instancia de un controlador concreto dada su función.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombre` | `` |  |  | `` |
+| `fn` | `` |  |  | `` |
+
+#### `inicializar`
+Inicializa la instancia (método para sobreescribir).
+
+#### `inicializarControlador`
+Inicializa la instancia.
+
+#### `obtenerPropiedades`
+Devuelve los parámetros del controlador para su almacenamiento.
+
+#### `obtenerValores`
+Devuelve los valores del controlador (propiedades asignadas en this.valores).
+
+#### `establecerValores`
+Establece los valores del controlador.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `obj` | `Object` | Objeto {valores:propiedades} a asignar. |  | `` |
+
+#### `inicializado`
+Evento 'Inicializado' (método para sobreescribir).
+
+#### `listo`
+Evento 'Listo' (método para sobreescribir).
+
+#### `navegacion`
+Evento 'Navegación' (método para sobreescribir).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombreVista` | `string` | Nombre de la vista de destino. |  | `` |
+
+#### `volver`
+Evento 'Volver' (método para sobreescribir).
+
+#### `errorServidor`
+Evento 'Error Servidor' (método para sobreescribir).
 
