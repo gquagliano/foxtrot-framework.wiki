@@ -1,0 +1,27 @@
+## `\solicitud\tipos\aplicacion`
+Tipo de solicitud concreta que representa el acceso a un método del controlador público de la aplicación.
+Extiende: [`\solicitud`](solicitud.md)
+
+### Métodos
+
+### `ejecutar`
+Ejecuta la solicitud.
+
+### `es` (estático)
+Determina si los parámetros dados a una solicitud de este tipo.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $url | string | URL |  |  |
+| $parametros | object | Parámetros de la solicitud. |  |  |
+
+### `obtenerMetodo`
+Devuelve el nombre del método solicitado.
+
+### `establecerMetodo`
+Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre | string | Nombre del método. |  |  |
+

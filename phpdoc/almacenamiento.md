@@ -1,0 +1,104 @@
+## `\almacenamiento`
+Clase de asistencia y utilidades para el almacenamiento de archivos.
+
+### Métodos
+
+### `separarNombre` (estático)
+Separa un nombre de archivo o ruta en sus componentes, devolviendo un objeto con las propiedades 'nombre', 'extension' y 'ruta'.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre | string | Nombre de archivo a procesar. |  |  |
+
+### `limpiarNombre` (estático)
+Limpia un nombre de archivos para remover caracteres especiales o riesgosos.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre | string | Nombre a analizar. |  |  |
+
+### `obtenerNombreLibre` (estático)
+Reserva y devuelve un nombre de archivo libre.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $directorio | string | Directorio de destino. |  |  |
+| $nombre | string | Nombre propuesto. | Si | null |
+
+### `almacenarTemporal` (estático)
+Almacena un archivo temporal y devuelve su nombre, o null.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $contenido | mixed | Contenido del archivo. |  |  |
+
+### `obtenerTamanoArchivo` (estático)
+Devuelve el tamaño del archivo en MB.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $ruta | string | Ruta local. |  |  |
+
+### `obtenerTamanoTemporal` (estático)
+Devuelve el tamaño de un archivo temporal en MB.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre | string | Nombre del archivo temporal. |  |  |
+
+### `subirTemporal` (estático)
+Mueve un archivo subido al directorio temporal y devuelve su nombre, o null.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $archivo | array | Elemento de $__FILES. |  |  |
+
+### `moverTemporalLocal` (estático)
+Mueve un archivo temporal al almacenamiento local. Devuelve el nombre final, o null.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $temporal | string | Nombre del archivo temporal devuelvo por almacenarTemporal(). |  |  |
+| $nombre | string | Nombre de destino. Será sanitizado y se validará que sea único. |  |  |
+| $destino | string | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | null |
+| $mantenerCodificacion |  |  | Si | false |
+
+### `moverLocal` (estático)
+Mueve un archivo al almacenamiento local. Devuelve el nombre final, o null.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $ruta | string | Ruta de origen. |  |  |
+| $nombre | string | Nombre de destino. Será sanitizado y se validará que sea único. |  |  |
+| $destino | string | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | null |
+| $codificar |  |  | Si | false |
+
+### `almacenarLocal` (estático)
+Almacena un archivo en el almacenamiento local. Devuelve el nombre final, o null.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $contenido | mixed | Contenido del archivo. |  |  |
+| $nombre | string | Nombre de destino. Será sanitizado y se validará que sea único. |  |  |
+| $destino | string | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | null |
+| $codificar |  |  | Si | false |
+
+### `obtenerArchivoLocal` (estático)
+Devuelve el contenido de un archivo en el almacenamiento local, o null.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre | string | Nombre del archivo. |  |  |
+| $ruta | string | Ruta de origen. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | null |
+| $decodificar | bool | Decodifica un archivo almacenado mediante almacenarLocal(), moverLocal() o moverTemporalLocal(). | Si | false |
+
+### `enviarArchivoLocal` (estático)
+Envía un archivo desde el almacenamiento local al cliente. Devuelve null en caso de error.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre | string | Nombre del archivo. |  |  |
+| $ruta | string | Ruta de origen. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | null |
+| $descargar | bool | Si es true, enviará los encabezados para forzar la descarga del archivo. | Si | false |
+| $decodificar | bool | Decodifica un archivo almacenado mediante almacenarLocal(), moverLocal() o moverTemporalLocal(). | Si | false |
+

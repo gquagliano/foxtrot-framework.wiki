@@ -1,0 +1,27 @@
+## `\solicitud\tipos\foxtrot`
+Tipo de solicitud concreta que representa una solicitud a una función interna de Foxtrot.
+Extiende: [`\solicitud`](solicitud.md)
+
+### Métodos
+
+### `ejecutar`
+Ejecuta la solicitud.
+
+### `es` (estático)
+Determina si los parámetros dados a una solicitud de este tipo.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $url | string | URL |  |  |
+| $parametros | object | Parámetros de la solicitud. |  |  |
+
+### `obtenerOperacion`
+Devuelve el nombre de la operación solicitada.
+
+### `establecerOperacion`
+Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre | string | Nombre de la operación. |  |  |
+

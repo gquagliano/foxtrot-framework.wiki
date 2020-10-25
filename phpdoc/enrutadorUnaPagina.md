@@ -1,0 +1,16 @@
+## `\enrutadorUnaPagina`
+Enrutador de solicitudes predeterminado para aplicaciones de una sola página.
+Extiende: [`\enrutador`](enrutador.md)
+
+### Métodos
+
+### `establecerVistaInicio`
+Establece el nombre de la vista de inicio. Este método puede ser invocado en el constructor del controlador de la aplicación, el cual es instanciado previo al análisis.
+
+| Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
+|--|--|--|--|--|
+| $nombre |  |  |  |  |
+
+### `analizar`
+Analiza la URL provista, estableciendo las propiedades del entutador.
+
