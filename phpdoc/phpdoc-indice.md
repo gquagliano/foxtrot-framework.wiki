@@ -27,6 +27,7 @@
 - [`\modulos\recaptcha`](phpdoc-modulos-recaptcha)
 - [`\nulo`](phpdoc-nulo)
 - [`\resultado`](phpdoc-resultado)
+- [`\sesion`](phpdoc-sesion)
 - [`\solicitud`](phpdoc-solicitud)
 - [`\solicitud\tipos\aplicacion`](phpdoc-solicitud-tipos-aplicacion)
 - [`\solicitud\tipos\componente`](phpdoc-solicitud-tipos-componente)

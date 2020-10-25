@@ -45,29 +45,3 @@ Convierte el número de minutos en H:i.
 
 Devuelve: `string`
 
-#### `inicializar` (estático)
-
-
-#### `establecerUsuario` (estático)
-
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$usuario` |  |  |  |  |
-| `$datosPublicos` |  |  |  |  |
-
-#### `cerrarSesion` (estático)
-
-
-#### `obtenerUsuario` (estático)
-
-
-#### `obtenerDatosPublicos` (estático)
-
-
-#### `verificarUsuario` (estático)
-
-
-#### `responderSolicitud` (estático)
-
-
