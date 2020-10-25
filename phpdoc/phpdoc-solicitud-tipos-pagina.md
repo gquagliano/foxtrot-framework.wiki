@@ -1,6 +1,7 @@
 ## `\solicitud\tipos\pagina`
 Tipo de solicitud concreta que representa una página HTML, existente en el sistema de archivos.
-Extiende: [`\solicitud`](phpdoc-solicitud.md)
+
+Extiende: [`\solicitud`](phpdoc-solicitud)
 
 ### Métodos
 

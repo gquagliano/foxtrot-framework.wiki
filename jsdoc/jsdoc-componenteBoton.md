@@ -1,0 +1,3 @@
+## `componenteBoton`
+Componente concreto Botón.
+

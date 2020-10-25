@@ -1,6 +1,3 @@
-## `\nulo`
-Valor nulo. Permite insertar un valor NULL en la base de datos, a diferencia de un valor NULL real, que es ignorado.
-
 ## `\modelo`
 Clase base de los repositorios del modelo de datos.
 
@@ -150,27 +147,24 @@ Agrega una condición.
 ### `dondeComparar`
 Agrega una condición.
 
-
 #### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
 | $condicion | object | Nombre del campo a filtrar. |  |  |
 | $operador | string | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | $valor | mixed | Valor a evaluar. | Si | null |
-
 #### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
 | $condicion | object | Array campo=>valor a utilizar como filtro. |  |  |
 | $operador | string | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
-| $valor |  |  | Si | null |
-
+| $valor | mixed | Valor a evaluar. | Si | null |
 #### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
 | $condicion | object | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
 | $operador | string | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
-| $valor |  |  | Si | null |
+| $valor | mixed | Valor a evaluar. | Si | null |
 
 ### `oDonde`
 Agrega una condición OR.
@@ -183,27 +177,24 @@ Agrega una condición OR.
 ### `oDondeComparar`
 Agrega una condición.
 
-
 #### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
 | $condicion | object | Nombre del campo a filtrar. |  |  |
 | $operador | string | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | $valor | mixed | Valor a evaluar. | Si | null |
-
 #### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
 | $condicion | object | Array campo=>valor a utilizar como filtro. |  |  |
 | $operador | string | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
-| $valor |  |  | Si | null |
-
+| $valor | mixed | Valor a evaluar. | Si | null |
 #### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
 | $condicion | object | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
 | $operador | string | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
-| $valor |  |  | Si | null |
+| $valor | mixed | Valor a evaluar. | Si | null |
 
 ### `dondeEn`
 Agrega una condición IN().
@@ -388,13 +379,11 @@ Ejecuta la consulta y devuelve un array de elementos.
 ### `obtenerListadoAsociativo`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 
-
 #### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|
 | $clave |  |  |  |  |
 | $valor |  |  |  |  |
-
 #### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Valor predeterminado |
 |--|--|--|--|--|

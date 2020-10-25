@@ -1,0 +1,3 @@
+## `componenteEspaciador`
+Componente concreto Espaciador.
+

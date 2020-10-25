@@ -1,6 +1,7 @@
 ## `\componentes\archivo`
 Clase privada del componente Archivo.
-Extiende: [`\componente`](phpdoc-componente.md)
+
+Extiende: [`\componente`](phpdoc-componente)
 
 ### Métodos
 

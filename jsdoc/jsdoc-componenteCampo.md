@@ -1,0 +1,3 @@
+## `componenteCampo`
+Componente concreto Campo.
+

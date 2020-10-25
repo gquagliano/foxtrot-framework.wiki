@@ -1,0 +1,3 @@
+## `componenteIcono`
+Componente concreto Ícono.
+

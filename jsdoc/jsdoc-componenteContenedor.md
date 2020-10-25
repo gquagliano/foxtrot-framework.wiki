@@ -1,0 +1,3 @@
+## `componenteContenedor`
+Componente concreto Contenedor.
+

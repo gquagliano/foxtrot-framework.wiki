@@ -1,4 +1,5 @@
 ## `\aplicacion`
 Clase base de las aplicaciones.
-Extiende: [`\controlador`](phpdoc-controlador.md)
+
+Extiende: [`\controlador`](phpdoc-controlador)
 

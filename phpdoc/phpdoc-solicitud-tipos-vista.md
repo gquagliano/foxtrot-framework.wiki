@@ -1,6 +1,7 @@
 ## `\solicitud\tipos\vista`
 Tipo de solicitud concreta que representa el acceso a una vista.
-Extiende: [`\solicitud`](phpdoc-solicitud.md)
+
+Extiende: [`\solicitud`](phpdoc-solicitud)
 
 ### Métodos
 

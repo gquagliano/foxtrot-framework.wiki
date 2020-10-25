@@ -1,0 +1,3 @@
+## `componenteAgenda`
+Componente concreto Agenda.
+

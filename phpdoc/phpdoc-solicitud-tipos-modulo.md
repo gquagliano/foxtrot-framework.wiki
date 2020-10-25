@@ -1,6 +1,7 @@
 ## `\solicitud\tipos\modulo`
 Tipo de solicitud concreta que representa el acceso a un método de la clase pública de un módulo.
-Extiende: [`\solicitud`](phpdoc-solicitud.md)
+
+Extiende: [`\solicitud`](phpdoc-solicitud)
 
 ### Métodos
 

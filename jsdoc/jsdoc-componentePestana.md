@@ -1,0 +1,3 @@
+## `componentePestana`
+Componente concreto Pestaña.
+

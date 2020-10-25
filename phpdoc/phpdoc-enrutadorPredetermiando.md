@@ -1,6 +1,7 @@
 ## `\enrutadorPredetermiando`
 Enrutador de solicitudes predeterminado.
-Extiende: [`\enrutador`](phpdoc-enrutador.md)
+
+Extiende: [`\enrutador`](phpdoc-enrutador)
 
 ### Métodos
 

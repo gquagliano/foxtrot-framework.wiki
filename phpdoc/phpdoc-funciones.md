@@ -1,4 +1,4 @@
-## Funciones globales
+## Funciones globales (PHP)
 
 ### `redir`
 Realiza un redireccionamiento.

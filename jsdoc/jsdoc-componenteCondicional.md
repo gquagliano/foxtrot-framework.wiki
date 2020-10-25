@@ -1,0 +1,3 @@
+## `componenteCondicional`
+Componente concreto Condicional.
+

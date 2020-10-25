@@ -1,0 +1,3 @@
+## `componenteTexto`
+Componente concreto Texto.
+

@@ -1,0 +1,3 @@
+## `componenteFila`
+Componente concreto Fila.
+

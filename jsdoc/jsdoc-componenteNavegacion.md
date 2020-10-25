@@ -1,0 +1,3 @@
+## `componenteNavegacion`
+Componente concreto Navegación.
+

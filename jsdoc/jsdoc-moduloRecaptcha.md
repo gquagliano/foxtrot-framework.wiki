@@ -1,0 +1,3 @@
+## `moduloRecaptcha`
+Módulo concreto Recaptcha.
+

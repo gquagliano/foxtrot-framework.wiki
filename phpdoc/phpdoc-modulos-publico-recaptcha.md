@@ -1,6 +1,7 @@
 ## `\modulos\publico\recaptcha`
 Módulo concreto Recaptcha (público).
-Extiende: [`\modulo`](phpdoc-modulo.md)
+
+Extiende: [`\modulo`](phpdoc-modulo)
 
 ### Métodos
 

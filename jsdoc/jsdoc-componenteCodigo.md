@@ -1,0 +1,3 @@
+## `componenteCodigo`
+Componente concreto Código.
+

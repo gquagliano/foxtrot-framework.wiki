@@ -1,0 +1,3 @@
+## `enrutadorPredeterminado`
+Enrutador concreto predeterminado.
+

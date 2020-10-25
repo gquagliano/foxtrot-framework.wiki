@@ -1,0 +1,3 @@
+## `componenteAlternar`
+Componente concreto Opción.
+

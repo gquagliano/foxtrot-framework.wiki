@@ -1,0 +1,3 @@
+## `componenteColumna`
+Componente concreto Columna.
+

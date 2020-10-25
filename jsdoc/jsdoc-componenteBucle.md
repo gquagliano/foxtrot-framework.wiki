@@ -1,0 +1,3 @@
+## `componenteBucle`
+Componente concreto Bucle.
+

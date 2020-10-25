@@ -1,6 +1,7 @@
 ## `\solicitud\tipos\controlador`
 Tipo de solicitud concreta que representa el acceso a un método de un controlador.
-Extiende: [`\solicitud`](phpdoc-solicitud.md)
+
+Extiende: [`\solicitud`](phpdoc-solicitud)
 
 ### Métodos
 

@@ -1,0 +1,3 @@
+## `componenteEtiqueta`
+Componente concreto Etiqueta.
+

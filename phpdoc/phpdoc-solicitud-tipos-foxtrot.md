@@ -1,6 +1,7 @@
 ## `\solicitud\tipos\foxtrot`
 Tipo de solicitud concreta que representa una solicitud a una función interna de Foxtrot.
-Extiende: [`\solicitud`](phpdoc-solicitud.md)
+
+Extiende: [`\solicitud`](phpdoc-solicitud)
 
 ### Métodos
 

@@ -1,0 +1,3 @@
+## `componenteImportar`
+Componente concreto Importar.
+
