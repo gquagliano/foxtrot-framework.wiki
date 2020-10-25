@@ -1,6 +1,8 @@
 ### `componenteBucle`
 Componente concreto Bucle.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

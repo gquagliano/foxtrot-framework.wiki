@@ -1,6 +1,8 @@
 ### `componenteFormulario`
 Componente concreto Formulario.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

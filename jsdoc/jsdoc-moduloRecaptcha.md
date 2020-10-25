@@ -1,6 +1,8 @@
 ### `moduloRecaptcha`
 Módulo concreto Recaptcha.
 
+Extiende: [`modulo`](jsdoc-modulo)
+
 ### Métodos
 
 #### `cargar`

@@ -1,6 +1,8 @@
 ### `componenteEspaciador`
 Componente concreto Espaciador.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

@@ -1,6 +1,8 @@
 ### `componenteFecha`
 Componente concreto Campo de fecha o calendario.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

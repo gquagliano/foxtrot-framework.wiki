@@ -1,6 +1,8 @@
 ### `componenteImagen`
 Componente concreto Imagen.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

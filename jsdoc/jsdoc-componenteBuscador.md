@@ -1,6 +1,8 @@
 ### `componenteBuscador`
 Componente concreto Campo de búsqueda.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

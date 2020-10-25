@@ -1,6 +1,8 @@
 ### `componenteDesplegable`
 Componente concreto Campo desplegable.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

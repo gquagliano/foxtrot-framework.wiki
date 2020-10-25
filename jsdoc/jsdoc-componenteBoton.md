@@ -1,6 +1,8 @@
 ### `componenteBoton`
 Componente concreto Botón.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `crear`

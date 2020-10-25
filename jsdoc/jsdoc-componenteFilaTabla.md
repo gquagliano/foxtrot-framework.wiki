@@ -1,6 +1,8 @@
 ### `componenteFilaTabla`
 Componente concreto Fila de tabla.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

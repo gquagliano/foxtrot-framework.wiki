@@ -1,6 +1,8 @@
 ### `componentePestana`
 Componente concreto Pestaña.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

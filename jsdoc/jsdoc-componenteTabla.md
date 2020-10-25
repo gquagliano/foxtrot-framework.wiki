@@ -1,6 +1,8 @@
 ### `componenteTabla`
 Componente concreto Tabla de datos.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

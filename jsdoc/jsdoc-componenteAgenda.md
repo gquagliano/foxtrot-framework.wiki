@@ -1,6 +1,8 @@
 ### `componenteAgenda`
 Componente concreto Agenda.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

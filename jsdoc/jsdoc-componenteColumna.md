@@ -1,6 +1,8 @@
 ### `componenteColumna`
 Componente concreto Columna.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

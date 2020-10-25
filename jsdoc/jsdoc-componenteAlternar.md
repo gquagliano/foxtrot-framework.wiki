@@ -1,6 +1,8 @@
 ### `componenteAlternar`
 Componente concreto Opción.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

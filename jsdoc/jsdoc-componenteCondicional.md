@@ -1,6 +1,8 @@
 ### `componenteCondicional`
 Componente concreto Condicional.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

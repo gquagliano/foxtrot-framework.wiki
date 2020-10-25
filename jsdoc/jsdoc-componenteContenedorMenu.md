@@ -1,6 +1,8 @@
 ### `componenteContenedorMenu`
 Componente concreto Contenedor de menú.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

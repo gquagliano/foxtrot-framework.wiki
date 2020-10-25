@@ -1,6 +1,8 @@
 ### `componenteEtiqueta`
 Componente concreto Etiqueta.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `crear`

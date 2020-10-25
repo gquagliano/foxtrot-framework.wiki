@@ -1,6 +1,8 @@
 ### `componenteHora`
 Componente concreto Campo de horario.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

@@ -1,6 +1,8 @@
 ### `componenteFila`
 Componente concreto Fila.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

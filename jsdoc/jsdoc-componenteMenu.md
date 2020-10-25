@@ -1,6 +1,8 @@
 ### `componenteMenu`
 Componente concreto Menú contextual.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

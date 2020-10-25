@@ -1,6 +1,8 @@
 ### `componenteArchivo`
 Componente concreto Campo de carga de archivo.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

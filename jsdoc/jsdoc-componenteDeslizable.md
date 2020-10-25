@@ -1,6 +1,8 @@
 ### `componenteDeslizable`
 Componente concreto Deslizable o carrusel.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

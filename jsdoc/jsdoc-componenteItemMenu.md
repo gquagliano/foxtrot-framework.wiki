@@ -1,6 +1,8 @@
 ### `componenteItemMenu`
 Componente concreto Item de menú.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

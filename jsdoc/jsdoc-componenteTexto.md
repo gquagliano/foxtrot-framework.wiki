@@ -1,6 +1,8 @@
 ### `componenteTexto`
 Componente concreto Texto.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

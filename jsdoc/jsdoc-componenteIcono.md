@@ -1,6 +1,8 @@
 ### `componenteIcono`
 Componente concreto Ícono.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

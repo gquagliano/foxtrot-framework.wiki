@@ -1,6 +1,8 @@
 ### `componenteImportar`
 Componente concreto Importar.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `controlador`

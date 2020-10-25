@@ -1,6 +1,8 @@
 ### `componenteCampo`
 Componente concreto Campo.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

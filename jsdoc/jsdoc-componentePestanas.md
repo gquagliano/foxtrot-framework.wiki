@@ -1,6 +1,8 @@
 ### `componentePestanas`
 Componente concreto Bloque de pestañas.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

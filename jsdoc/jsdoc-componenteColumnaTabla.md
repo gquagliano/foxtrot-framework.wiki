@@ -1,6 +1,8 @@
 ### `componenteColumnaTabla`
 Componente concreto Columna de tabla.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

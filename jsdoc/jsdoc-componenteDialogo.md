@@ -1,6 +1,8 @@
 ### `componenteDialogo`
 Componente concreto Diálogo (pop-up).
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

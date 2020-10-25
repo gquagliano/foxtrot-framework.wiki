@@ -1,6 +1,8 @@
 ### `componenteVista`
 Componente concreto Vista.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `obtenerNombreControlador`

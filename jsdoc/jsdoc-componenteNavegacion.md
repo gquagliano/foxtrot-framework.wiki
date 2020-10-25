@@ -1,6 +1,8 @@
 ### `componenteNavegacion`
 Componente concreto Navegación.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

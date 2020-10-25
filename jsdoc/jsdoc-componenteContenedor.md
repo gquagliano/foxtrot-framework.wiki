@@ -1,6 +1,8 @@
 ### `componenteContenedor`
 Componente concreto Contenedor.
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`

@@ -1,6 +1,8 @@
 ### `componenteArbol`
 Componente concreto Lista jerárquica (árbol).
 
+Extiende: [`componente`](jsdoc-componente)
+
 ### Métodos
 
 #### `inicializar`
