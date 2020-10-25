@@ -13,8 +13,8 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$url` | `string` | URL |  | `` |
-| `$parametros` | `object` | Parámetros de la solicitud. |  | `` |
+| `$url` | `string` | URL |  |  |
+| `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
 #### `obtenerOperacion`
 Devuelve el nombre de la operación solicitada.
@@ -24,5 +24,5 @@ Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse u
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` | `string` | Nombre de la operación. |  | `` |
+| `$nombre` | `string` | Nombre de la operación. |  |  |
 

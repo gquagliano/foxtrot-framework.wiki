@@ -8,7 +8,7 @@ Crea y devuelve una instancia de la entidad de este modelo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$fila` | `` |  | Si | `null` |
+| `$fila` |  |  | Si | `null` |
 
 #### `obtenerNombreTabla`
 Devuelve el nombre de la tabla.
@@ -24,8 +24,8 @@ Crea y devuelve una instancia del modelo especificado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modelo` | `` |  |  | `` |
-| `$bd` | `` |  | Si | `null` |
+| `$modelo` |  |  |  |  |
+| `$bd` |  |  | Si | `null` |
 
 #### `cargarEstructura` (protegido)
 Carga la configuración desde los metadatos de la clase de la entidad.
@@ -53,66 +53,66 @@ Establece los campos a seleccionar.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` | `` |  |  | `` |
+| `...$campos` |  |  |  |  |
 
 #### `establecerAlias`
 Establece el alias para la próxima consulta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$alias` | `` |  |  | `` |
+| `$alias` |  |  |  |  |
 
 #### `relacionar`
 Establece una relación con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `` |  |  | `` |
-| `$tipo` | `` |  |  | `` |
-| `$modelo` | `` |  |  | `` |
-| `$alias` | `` |  |  | `` |
-| `$condicion` | `` |  |  | `` |
-| `$parametros` | `` |  | Si | `null` |
+| `$campo` |  |  |  |  |
+| `$tipo` |  |  |  |  |
+| `$modelo` |  |  |  |  |
+| `$alias` |  |  |  |  |
+| `$condicion` |  |  |  |  |
+| `$parametros` |  |  | Si | `null` |
 
 #### `relacionarUnoAUno`
 Establece una relación 1:1 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `` |  |  | `` |
-| `$modelo` | `` |  |  | `` |
-| `$alias` | `` |  |  | `` |
-| `$condicion` | `` |  |  | `` |
-| `$parametros` | `` |  | Si | `null` |
+| `$campo` |  |  |  |  |
+| `$modelo` |  |  |  |  |
+| `$alias` |  |  |  |  |
+| `$condicion` |  |  |  |  |
+| `$parametros` |  |  | Si | `null` |
 
 #### `relacionarUnoAUnoNulo`
 Establece una relación 1:0 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `` |  |  | `` |
-| `$modelo` | `` |  |  | `` |
-| `$alias` | `` |  |  | `` |
-| `$condicion` | `` |  |  | `` |
-| `$parametros` | `` |  | Si | `null` |
+| `$campo` |  |  |  |  |
+| `$modelo` |  |  |  |  |
+| `$alias` |  |  |  |  |
+| `$condicion` |  |  |  |  |
+| `$parametros` |  |  | Si | `null` |
 
 #### `relacionarUnoAMuchos`
 Establece una relación 1:n con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `` |  |  | `` |
-| `$modelo` | `` |  |  | `` |
-| `$alias` | `` |  |  | `` |
-| `$condicion` | `` |  |  | `` |
-| `$parametros` | `` |  | Si | `null` |
+| `$campo` |  |  |  |  |
+| `$modelo` |  |  |  |  |
+| `$alias` |  |  |  |  |
+| `$condicion` |  |  |  |  |
+| `$parametros` |  |  | Si | `null` |
 
 #### `omitirRelaciones`
 Omite los campos relacionales.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` | `` |  |  | `` |
+| `...$campos` |  |  |  |  |
 
 #### `omitirRelacionesUnoAMuchos`
 Omite solo las relaciones 1:n.
@@ -132,7 +132,7 @@ campos con @omitir.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$item` | `\entidad` | Item a procesar. |  | `` |
+| `$item` | `\entidad` | Item a procesar. |  |  |
 | `$procesarOmitidos` | `bool` | Procesar los campos con @omitir. | Si | `true` |
 | `$procesar1n` | `bool` | Procesar las relaciones 1:n. | Si | `true` |
 
@@ -141,8 +141,8 @@ Agrega una condición.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  | `` |
-| `$parametros` | `` |  | Si | `null` |
+| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
+| `$parametros` |  |  | Si | `null` |
 
 #### `dondeComparar`
 Agrega una condición.
@@ -150,20 +150,20 @@ Agrega una condición.
 ##### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Nombre del campo a filtrar. |  | `` |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  | `` |
+| `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
+| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  | `` |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  | `` |
+| `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
+| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 ##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  | `` |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  | `` |
+| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
+| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
 #### `oDonde`
@@ -171,8 +171,8 @@ Agrega una condición OR.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  | `` |
-| `$parametros` | `` |  | Si | `null` |
+| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
+| `$parametros` |  |  | Si | `null` |
 
 #### `oDondeComparar`
 Agrega una condición.
@@ -180,20 +180,20 @@ Agrega una condición.
 ##### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Nombre del campo a filtrar. |  | `` |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  | `` |
+| `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
+| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  | `` |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  | `` |
+| `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
+| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 ##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  | `` |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  | `` |
+| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
+| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
 #### `dondeEn`
@@ -201,112 +201,112 @@ Agrega una condición IN().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valores` | `array` | Listado de valores posibles. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valores` | `array` | Listado de valores posibles. |  |  |
 
 #### `dondeNoEn`
 Agrega una condición NOT IN() (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valores` | `array` | Listado de valores a excluir. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valores` | `array` | Listado de valores a excluir. |  |  |
 
 #### `oDondeEn`
 Agrega una condición OR IN().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valores` | `array` | Listado de valores posibles. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valores` | `array` | Listado de valores posibles. |  |  |
 
 #### `oDondeNoEn`
 Agrega una condición OR NOT IN() (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valores` | `array` | Listado de valores a excluir. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valores` | `array` | Listado de valores a excluir. |  |  |
 
 #### `dondeComo`
 Agrega una condición LIKE.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valor` | `array` | Valor a evaluar. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `array` | Valor a evaluar. |  |  |
 
 #### `dondeNoComo`
 Agrega una condición NOT LIKE (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valor` | `array` | Valor a evaluar. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `array` | Valor a evaluar. |  |  |
 
 #### `oDondeComo`
 Agrega una condición OR LIKE.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valor` | `array` | Valor a evaluar. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `array` | Valor a evaluar. |  |  |
 
 #### `oDondeNoComo`
 Agrega una condición OR NOT LIKE (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo. |  | `` |
-| `$valor` | `array` | Valor a evaluar. |  | `` |
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `array` | Valor a evaluar. |  |  |
 
 #### `agrupadoPor`
 Establece el o los campos por los cuales se agruparán los
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` | `` |  |  | `` |
+| `...$campos` |  |  |  |  |
 
 #### `teniendo`
 Establece la condición HAVING.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  | `` |
-| `$parametros` | `` |  | Si | `null` |
+| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
+| `$parametros` |  |  | Si | `null` |
 
 #### `generarCondicion` (protegido)
 Genera un objeto representando intermanente una condición a partir de cualquera de los tres formatos que admiten donde() y teniendo().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$condicion` | `` |  |  | `` |
-| `$parametros` | `` |  |  | `` |
-| `$union` | `` |  | Si | `'and'` |
-| `$operador` | `` |  | Si | `'='` |
+| `$condicion` |  |  |  |  |
+| `$parametros` |  |  |  |  |
+| `$union` |  |  | Si | `'and'` |
+| `$operador` |  |  | Si | `'='` |
 
 #### `limite`
 Establece el límite.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$limite` | `` |  |  | `` |
-| `$cantidad` | `` |  |  | `` |
+| `$limite` |  |  |  |  |
+| `$cantidad` |  |  |  |  |
 
 #### `paginacion`
 Establece la paginación.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cantidad` | `` |  |  | `` |
-| `$pagina` | `` |  | Si | `1` |
+| `$cantidad` |  |  |  |  |
+| `$pagina` |  |  | Si | `1` |
 
 #### `ordenadoPor`
 Establece el ordenamiento. Puede invocarse múltiples veces para establecer múltiples columnas de ordenamiento.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo o expresión. |  | `` |
+| `$campo` | `string` | Campo o expresión. |  |  |
 | `$orden` | `string` | Orden ascendente o descendente. Omitir si se establece una expresión en $campo. | Si | `null` |
 
 #### `establecerValores`
@@ -315,22 +315,22 @@ una entidad siempre sobreescribirá la entidad previamente asignada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$objeto` | `object\|array\|\entidad` | Entidad u objeto o array [propiedad=>valor]. |  | `` |
+| `$objeto` | `object\|array\|\entidad` | Entidad u objeto o array [propiedad=>valor]. |  |  |
 
 #### `establecerValor`
 Establece un valor a guardar.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$propiedad` | `string` | Nombre de la propiedad. |  | `` |
-| `$valor` | `mixed` | Valor a asignar. |  | `` |
+| `$propiedad` | `string` | Nombre de la propiedad. |  |  |
+| `$valor` | `mixed` | Valor a asignar. |  |  |
 
 #### `establecerValoresPublicos`
 Crea una nueva entidad, asignando los valores provistos mediante entidad::establecerValoresPublicos(), y la asigna a los valores para la próxima consulta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$valores` | `object\|array` | Valores a asignar. |  | `` |
+| `$valores` | `object\|array` | Valores a asignar. |  |  |
 
 #### `obtenerEntidad`
 Devuelve los valores establecidos para guardar, que pueden haber sido actualizados tras la última consulta (por ejemplo, los IDs tras una inserción.)
@@ -340,7 +340,7 @@ Prepara la consulta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$operacion` | `` |  | Si | `'seleccionar'` |
+| `$operacion` |  |  | Si | `'seleccionar'` |
 
 #### `reutilizarConsulta`
 Reutiliza la consulta preparada en la próxima consulta, reemplazando los parámetros, en lugar de crear una nueva.
@@ -350,7 +350,7 @@ Ejecuta la consulta, sin devolver ningún elemento.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$operacion` | `` |  | Si | `'seleccionar'` |
+| `$operacion` |  |  | Si | `'seleccionar'` |
 
 #### `ejecutarConsultasRelacionadas`
 Ejecuta las consultas de inserción o actualización en los campos relacionales.
@@ -366,15 +366,15 @@ Devuelve un registro dado su ID.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$id` | `` |  |  | `` |
+| `$id` |  |  |  |  |
 
 #### `obtenerListado`
 Ejecuta la consulta y devuelve un array de elementos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$objetoEstandar` | `` |  | Si | `false` |
-| `...$campos` | `` |  |  | `` |
+| `$objetoEstandar` |  |  | Si | `false` |
+| `...$campos` |  |  |  |  |
 
 #### `obtenerListadoAsociativo`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
@@ -382,13 +382,13 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 ##### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$clave` | `` |  |  | `` |
-| `$valor` | `` |  |  | `` |
+| `$clave` |  |  |  |  |
+| `$valor` |  |  |  |  |
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$clave` | `` |  |  | `` |
-| `$valor` | `` |  |  | `` |
+| `$clave` |  |  |  |  |
+| `$valor` |  |  |  |  |
 
 #### `obtenerCantidad`
 Devuelve la cantidad de elementos encontrados o afectados por la última consulta.
@@ -401,7 +401,7 @@ Elimina los elementos que coincidan con la consulta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$e` | `` |  | Si | `1` |
+| `$e` |  |  | Si | `1` |
 
 #### `restaurar`
 Restaura los elementos que coincidan con la consulta.
@@ -433,8 +433,8 @@ Bloquea las tablas dadas las instancias de los modelos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modo` | `` |  |  | `` |
-| `...$modelos` | `` |  |  | `` |
+| `$modo` |  |  |  |  |
+| `...$modelos` |  |  |  |  |
 
 #### `desbloquear`
 Desbloquea las tablas.
@@ -447,24 +447,24 @@ Genera las relaciones automáticas a partir de los campos relacionales.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `&$alias` | `` |  |  | `` |
-| `$recursivo` | `` |  |  | `` |
-| `&$cadenaRelaciones` | `` |  |  | `` |
+| `&$alias` |  |  |  |  |
+| `$recursivo` |  |  |  |  |
+| `&$cadenaRelaciones` |  |  |  |  |
 
 #### `construirCamposYRelaciones`
 Genera el listado de porciones SQL para selección de campos y tablas relacionadas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `&$campos` | `` |  |  | `` |
-| `&$relaciones` | `` |  |  | `` |
+| `&$campos` |  |  |  |  |
+| `&$relaciones` |  |  |  |  |
 
 #### `construirConsulta` (protegido)
 Construye la consulta SQL.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$operacion` | `` |  | Si | `'seleccionar'` |
+| `$operacion` |  |  | Si | `'seleccionar'` |
 
 #### `construirConsultaInsercion` (protegido)
 Construye la consulta SQL para insertar una fila.
@@ -477,16 +477,16 @@ Construye la porción SQL que contiene los campos a insertar o actualizar.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `&$parametros` | `` |  |  | `` |
-| `&$tipos` | `` |  |  | `` |
-| `$alias` | `` |  | Si | `true` |
+| `&$parametros` |  |  |  |  |
+| `&$tipos` |  |  |  |  |
+| `$alias` |  |  | Si | `true` |
 
 #### `determinarTipo` (protegido)
 Determina (o estima) y establece el tipo de un valor dado, devolviendo 'i', 'd', 's' o 'b'.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$valor` | `` |  |  | `` |
+| `$valor` |  |  |  |  |
 
 #### `instalar`
 Instalación de la base de datos. Devuelve el SQL de las consultas ejecutadas (método para sobreescribir).
@@ -496,13 +496,13 @@ Procesa una cadena para realizar una búsqueda fonética o almacenar en el cach�
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` | `` |  |  | `` |
+| `$cadena` |  |  |  |  |
 
 #### `generarConsultaBusquedaFonetica`
 Devuelve la porción de código SQL para realizar una búsqueda fonética. Devuelve un objeto [sql,parametros].
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `` |  |  | `` |
-| `$cadena` | `` |  |  | `` |
+| `$campo` |  |  |  |  |
+| `$cadena` |  |  |  |  |
 

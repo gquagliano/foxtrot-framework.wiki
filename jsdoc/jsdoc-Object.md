@@ -14,7 +14,7 @@ Implementación de forEach en objetos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `fn` | `` |  |  | `` |
+| `fn` |  |  |  |  |
 
 #### `intercambiar`
 Genera y devuelve un nuevo objeto intercambiando las claves por los valores.
@@ -30,15 +30,15 @@ Clona el objeto. El parámetro asignar permite asignar o reemplazar propiedades 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `asignar` | `` |  |  | `` |
+| `asignar` |  |  |  |  |
 
 #### `copiarDe`
 Copia las propiedades desde el objeto asignado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `` |  |  | `` |
-| `reemplazar` | `` |  |  | `` |
+| `obj` |  |  |  |  |
+| `reemplazar` |  |  |  |  |
 
 #### `prototipo`
 Devuelve el prototipo del objeto (atajo).

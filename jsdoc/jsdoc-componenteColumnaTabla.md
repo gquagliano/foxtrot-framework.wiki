@@ -17,10 +17,10 @@ Actualiza el componente tras la modificación de una propiedad.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `generarTh`
 Genera y devuelve la celda <th> para el encabezado de la tabla.
@@ -30,6 +30,6 @@ Genera y devuelve la celda <td> para el cuerpo de la tabla.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `Object` | Objeto a representar (datos de la fila). |  | `` |
-| `indice` | `number` | Indice del origen de datos (índice del elemento). |  | `` |
+| `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
+| `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 

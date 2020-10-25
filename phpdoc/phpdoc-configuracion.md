@@ -8,5 +8,5 @@ Devuelve el valor de un parámetro.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` | `string` | Nombre del parámetro. |  | `` |
+| `$nombre` | `string` | Nombre del parámetro. |  |  |
 

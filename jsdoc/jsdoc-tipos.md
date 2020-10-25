@@ -156,4 +156,5 @@ Gestor de acceso a los datos públicos de la sesión en el servidor.
 ### `util` \*
 Utilidades varias.
 
-\* Tipo definido por una clase (ver documentación en la página de la misma).
+
+*\* Tipo definido por una clase (ver documentación en la página de la misma).*

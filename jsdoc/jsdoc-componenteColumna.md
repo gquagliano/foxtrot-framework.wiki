@@ -14,8 +14,8 @@ Actualiza el componente. propiedad puede estar definido tras la modificación de
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 

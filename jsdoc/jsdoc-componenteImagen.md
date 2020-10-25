@@ -17,10 +17,10 @@ Actualiza el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `obtenerPropiedades`
 Devuelve un objeto con todos los parámetros de configuración.

@@ -8,8 +8,8 @@ Fabrica una instancia de un controlador concreto dada su función.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
-| `fn` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
+| `fn` |  |  |  |  |
 
 #### `inicializar`
 Inicializa la instancia (método para sobreescribir).
@@ -22,12 +22,12 @@ Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ruta` | `string` | Cadena a evaluar. |  | `` |
+| `ruta` | `string` | Cadena a evaluar. |  |  |
 
 #### `obtenerNombreVista`
 Devuelve el nombre de una vista dada su URL (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `url` | `string` | URL a evaluar. |  | `` |
+| `url` | `string` | URL a evaluar. |  |  |
 

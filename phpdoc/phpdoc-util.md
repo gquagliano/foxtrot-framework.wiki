@@ -9,7 +9,7 @@ del sistema de archivos local y admitiendo únicamente / como separador. Nota: N
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$ruta` | `string` | Ruta a procesar. |  | `` |
+| `$ruta` | `string` | Ruta a procesar. |  |  |
 
 #### `limpiarValor` (estático)
 Limpia un valor para ser utilizado como ruta, nombre de aplicación, nombre de clase, nombre de método y afines, removiendo caracteres no seguros, como caracteres
@@ -17,7 +17,7 @@ de control, ASCII extendido, unicode, caracteres codificados, entre otros.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` | `string` | Cadena a procesar. |  | `` |
+| `$cadena` | `string` | Cadena a procesar. |  |  |
 | `$admiteBarra` | `bool` | Determina si debe admitir barras (/) en la cadena. | Si | `false` |
 | `$admitePunto` | `bool` | Determina si debe admitir puntos (.) en la cadena. | Si | `false` |
 | `$otrosAdmitidos` | `string` | Otros caracteres admitidos. Escapar de acuerdo a expresiones regulares. | Si | `''` |
@@ -27,7 +27,7 @@ Dada una cadena, removerá los guiones con el formato: nombre-metodo -> nombreMe
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` | `string` | Cadena a procesar. Nota: No limpia la cadena de entrada. |  | `` |
+| `$cadena` | `string` | Cadena a procesar. Nota: No limpia la cadena de entrada. |  |  |
 
 #### `cadenaAzar` (estático)
 Genera y devuelve una cadena alfanumerica al azar.

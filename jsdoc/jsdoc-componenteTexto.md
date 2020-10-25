@@ -14,22 +14,22 @@ Actualiza el componente tras la modificación de una propiedad (método para sob
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `establecerHtml`
 Reemplaza el contenido del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `html` | `string` | Contenido. |  | `` |
+| `html` | `string` | Contenido. |  |  |
 
 #### `establecerTexto`
 Reemplaza el contenido del componente como texto plano (sin HTML).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `texto` | `string` | Contenido. |  | `` |
+| `texto` | `string` | Contenido. |  |  |
 

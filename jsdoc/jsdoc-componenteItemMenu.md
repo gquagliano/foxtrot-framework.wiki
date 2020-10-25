@@ -17,24 +17,24 @@ Actualiza el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `establecerEtiqueta`
 Modifica el texto de la etiqueta del menú.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `string` | Valor a establecer (puede contener HTML.) |  | `` |
+| `valor` | `string` | Valor a establecer (puede contener HTML.) |  |  |
 
 #### `eliminar`
 Elimina el componente (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `descendencia` | `` |  |  | `` |
+| `descendencia` |  |  |  |  |
 
 #### `cerrarContenedor`
 Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.

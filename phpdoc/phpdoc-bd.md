@@ -8,13 +8,13 @@ Constructor. Los parámetros omitidos o nulos serán recuperados desde \configur
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$conectar` | `` |  | Si | `false` |
-| `$servidor` | `` |  | Si | `null` |
-| `$usuario` | `` |  | Si | `null` |
-| `$contrasena` | `` |  | Si | `null` |
-| `$nombre` | `` |  | Si | `null` |
-| `$prefijo` | `` |  | Si | `null` |
-| `$puerto` | `` |  | Si | `3306` |
+| `$conectar` |  |  | Si | `false` |
+| `$servidor` |  |  | Si | `null` |
+| `$usuario` |  |  | Si | `null` |
+| `$contrasena` |  |  | Si | `null` |
+| `$nombre` |  |  | Si | `null` |
+| `$prefijo` |  |  | Si | `null` |
+| `$puerto` |  |  | Si | `3306` |
 
 #### `obtenerId`
 Devuelve el último ID insertado.
@@ -33,12 +33,12 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$servidor` | `` |  | Si | `null` |
-| `$usuario` | `` |  | Si | `null` |
-| `$contrasena` | `` |  | Si | `null` |
-| `$nombre` | `` |  | Si | `null` |
-| `$prefijo` | `` |  | Si | `null` |
-| `$puerto` | `` |  | Si | `3306` |
+| `$servidor` |  |  | Si | `null` |
+| `$usuario` |  |  | Si | `null` |
+| `$contrasena` |  |  | Si | `null` |
+| `$nombre` |  |  | Si | `null` |
+| `$prefijo` |  |  | Si | `null` |
+| `$puerto` |  |  | Si | `3306` |
 
 #### `conectar`
 Abre la conexión a la base de datos.
@@ -51,7 +51,7 @@ Reemplaza el prefijo #__ antes de los nombres de tabla por el prefijo real de la
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$q` | `` |  |  | `` |
+| `$q` |  |  |  |  |
 
 #### `comenzarTransaccion`
 Abre una transacción.
@@ -67,8 +67,8 @@ Bloquea las tablas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modo` | `` |  |  | `` |
-| `$tablas` | `` |  |  | `` |
+| `$modo` |  |  |  |  |
+| `$tablas` |  |  |  |  |
 
 #### `desbloquear`
 Desbloquea las tablas.
@@ -79,9 +79,9 @@ por el prefijo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$q` | `` |  |  | `` |
-| `$parametros` | `` |  | Si | `null` |
-| `$tipos` | `` |  | Si | `null` |
+| `$q` |  |  |  |  |
+| `$parametros` |  |  | Si | `null` |
+| `$tipos` |  |  | Si | `null` |
 
 #### `preparar`
 Comienza una consulta preparada. La cadena #__ previo a un nombre de tabla se reemplazará
@@ -89,9 +89,9 @@ por el prefijo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$q` | `` |  |  | `` |
-| `$parametros` | `` |  | Si | `null` |
-| `$tipos` | `` |  | Si | `null` |
+| `$q` |  |  |  |  |
+| `$parametros` |  |  | Si | `null` |
+| `$tipos` |  |  | Si | `null` |
 
 #### `ejecutar`
 Ejecuta una sentencia preparada y devuelve una instancia de resultado.
@@ -101,8 +101,8 @@ Asigna nuevos parámetros a una sentencia preparada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$parametros` | `` |  |  | `` |
-| `$tipos` | `` |  | Si | `null` |
+| `$parametros` |  |  |  |  |
+| `$tipos` |  |  | Si | `null` |
 
 #### `liberar`
 Destruye la sentencia preparada.
@@ -112,5 +112,5 @@ Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL,
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` | `` |  |  | `` |
+| `$cadena` |  |  |  |  |
 

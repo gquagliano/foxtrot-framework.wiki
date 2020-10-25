@@ -8,14 +8,14 @@ Carga Recaptcha en la página.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `clave` | `string` | Clave pública de Recaptcha. Si se omite o es nulo, intentará obtener la configuración desde el servidor. | Si | `` |
-| `opciones` | `Object` | Opciones para la comunicación cliente-servidor (ver documentación de servidor.invocarMetodo). | Si | `` |
+| `clave` | `string` | Clave pública de Recaptcha. Si se omite o es nulo, intentará obtener la configuración desde el servidor. | Si |  |
+| `opciones` | `Object` | Opciones para la comunicación cliente-servidor (ver documentación de servidor.invocarMetodo). | Si |  |
 
 #### `recaptchaInvisible`
 Genera un nuevo token. No es necesario verificar que la carga de Recaptcha esté completa antes de invocar esta función.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `retorno` | `function` | Función de retorno. Recibirá como único parámetro el token. |  | `` |
+| `retorno` | `function` | Función de retorno. Recibirá como único parámetro el token. |  |  |
 | `accion` | `string` | Acción. | Si | `submit` |
 

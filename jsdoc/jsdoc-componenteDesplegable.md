@@ -17,17 +17,17 @@ Actualiza el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `establecerOpciones`
 Establece las opciones del desplegable.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `(Object\|Object[])` | Listado u objeto. |  | `` |
+| `obj` | `(Object\|Object[])` | Listado u objeto. |  |  |
 
 #### `actualizar`
 Actualiza el componente.

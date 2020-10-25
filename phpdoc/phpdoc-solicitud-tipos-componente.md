@@ -13,8 +13,8 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$url` | `string` | URL |  | `` |
-| `$parametros` | `object` | Parámetros de la solicitud. |  | `` |
+| `$url` | `string` | URL |  |  |
+| `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
 #### `obtenerComponente`
 Devuelve el nombre del componente solicitado.
@@ -27,12 +27,12 @@ Establece el nombre del componente. Nota: Este valor no será sanitizado, no deb
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` | `string` | Nombre del componente. |  | `` |
+| `$nombre` | `string` | Nombre del componente. |  |  |
 
 #### `establecerMetodo`
 Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` | `string` | Nombre del método. |  | `` |
+| `$nombre` | `string` | Nombre del método. |  |  |
 

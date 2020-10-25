@@ -14,7 +14,7 @@ Asigna el nombre de la vista a la cual pertenece el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nombre de la vista. |  | `` |
+| `nombre` | `string` | Nombre de la vista. |  |  |
 
 #### `obtenerVista`
 Devuelve la instancia de la vista (componente) a la cual pertenece.
@@ -46,7 +46,7 @@ Establece el selector para el elemento, actualizando los estilos preexistentes.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nuevo` | `(string\|null)` | Nuevo selector. Puede ser un ID (#id), clase (.clase) o NULL para remover. |  | `` |
+| `nuevo` | `(string\|null)` | Nuevo selector. Puede ser un ID (#id), clase (.clase) o NULL para remover. |  |  |
 | `actualizar` | `boolean` | Determina si se deben actualizar el elemento y los estilos. | Si | `true` |
 
 #### `obtenerElemento`
@@ -72,7 +72,7 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `Object` | Objeto a asignar. |  | `` |
+| `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
 
 #### `establecerDatosComponente`
@@ -80,7 +80,7 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `Object` | Objeto a asignar. |  | `` |
+| `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
 
 #### `obtenerDatos`
@@ -91,23 +91,23 @@ Busca una propiedad por su nombre y devuelve sus parámetros.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `strong` | Nombre de la propiedad. |  | `` |
+| `nombre` | `strong` | Nombre de la propiedad. |  |  |
 
 #### `fabricarComponente`
 Fabrica una instancia de un componente concreto dada su función.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `fn` | `` |  |  | `` |
+| `fn` |  |  |  |  |
 
 #### `clonar`
 Genera y devuelve un nuevo componente con las mismas propiedades y una copia del elemento del DOM.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `padre` | `componente` | Padre del nuevo componente. Puede ser null si se especificará elemento. |  | `` |
+| `padre` | `componente` | Padre del nuevo componente. Puede ser null si se especificará elemento. |  |  |
 | `oculto` | `boolean` | Determina si el componente debe ser visible o permanecer anónimo aunque tenga un nombre asignado (a nivel API, no interfaz). | Si | `false` |
-| `elemento` | `(Node\|Element)` | Elemento del DOM. Si se especifica, en lugar de duplicar el actual, se intentará recuperar el mismo. | Si | `` |
+| `elemento` | `(Node\|Element)` | Elemento del DOM. Si se especifica, en lugar de duplicar el actual, se intentará recuperar el mismo. | Si |  |
 
 #### `procesarPropiedades`
 Verifica y procesa las propiedades al inicializarse la instancia.
@@ -123,14 +123,14 @@ Elimina el componente (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `descendencia` | `` |  |  | `` |
+| `descendencia` |  |  |  |  |
 
 #### `eliminarComponente`
 Elimina el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `descendencia` | `boolean` | Si está definido y es true, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. | Si | `` |
+| `descendencia` | `boolean` | Si está definido y es true, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. | Si |  |
 
 #### `restaurar`
 Inicializa la instancia en base a su ID y sus parámetros (método para sobreescribir).
@@ -143,21 +143,21 @@ Establece el ID de la instancia. Si se omite id, intentará configurar el DOM de
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `id` | `` |  |  | `` |
+| `id` |  |  |  |  |
 
 #### `establecerIdComponente`
 Establece el ID de la instancia. Si se omite id, intentará configurar el DOM de la instancia con un id previamente asignado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `id` | `` |  |  | `` |
+| `id` |  |  |  |  |
 
 #### `establecerNombre`
 Establece el nombre de la instancia (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nuevo nombre. |  | `` |
+| `nombre` | `string` | Nuevo nombre. |  |  |
 | `oculto` | `boolean` | Si es true, permanecerá oculto, es decir que no se publicará en componentes. | Si | `false` |
 
 #### `establecerNombreComponente`
@@ -165,7 +165,7 @@ Establece el nombre de la instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
 
 #### `actualizar`
 Actualiza el componente y sus hijos en forma recursiva (método para sobreescribir.) Este método no redibuja el componente ni reasigna todas sus propiedades. Está diseñado
@@ -180,86 +180,86 @@ Devuelve los estilos del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `tamano` | `` |  |  | `` |
+| `tamano` |  |  |  |  |
 
 #### `normalizarValorCss`
 Valida, corrige y agrega unidades a los valores de propiedades CSS.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `` |  |  | `` |
-| `tipo` | `` |  |  | `` |
+| `valor` |  |  |  |  |
+| `tipo` |  |  |  |  |
 
 #### `propiedadAsignada`
 Determina si la propiedad tiene un valor asignado, no vacío y distinto de null, ya sea global o en algún tamaño de pantalla.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Propiedad a evaluar. |  | `` |
+| `nombre` | `string` | Propiedad a evaluar. |  |  |
 
 #### `propiedadModificada`
 Actualiza el componente tras la modificación de una propiedad (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `propiedadModificadaComponente`
 Actualiza el componente tras la modificación de una propiedad.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `propiedadAdaptada`
 Devuelve el valor efectivo de la propiedad, que puede ser heredado desde un tamaño de pantalla menor al solicitado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `tamano` | `string` | Tamaño de pantalla. |  | `` |
-| `nombre` | `string` | Nombre de la propiedad. |  | `` |
+| `tamano` | `string` | Tamaño de pantalla. |  |  |
+| `nombre` | `string` | Nombre de la propiedad. |  |  |
 
 #### `propiedadObj`
 Establece o devuelve el valor de una propiedad como objeto (sin filtrar por tamaño).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
+| `valor` |  |  |  |  |
 
 #### `buscarPropiedad`
 Devuelve la definición de una propiedad.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
 
 #### `obtenerListadoPropiedades`
 Devuelve el listado de propiedades ordenadas por grupo con valores.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `tamano` | `` |  |  | `` |
+| `tamano` |  |  |  |  |
 
 #### `establecerPropiedades`
 Reestablece la configuración a partir de un objeto previamente generado con obtenerPropiedades().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `` |  |  | `` |
+| `obj` |  |  |  |  |
 
 #### `valor`
 Devuelve o establece el valor del componente (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si | `` |
+| `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
 #### `establecerEventos`
 Establece los eventos predeterminados (método para sobreescribir).
@@ -272,20 +272,20 @@ Procesa una cadena que representa el manejador de un evento, almacenada en las p
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nombre de la propiedad a leer. |  | `` |
-| `evento` | `Object` | Objeto del evento. | Si | `` |
+| `nombre` | `string` | Nombre de la propiedad a leer. |  |  |
+| `evento` | `Object` | Objeto del evento. | Si |  |
 
 #### `procesarEvento`
 Procesa un evento.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nombre del evento. |  | `` |
-| `propiedad` | `string` | Nombre de la propiedad. |  | `` |
-| `metodo` | `string` | Método interno del componente. | Si | `` |
-| `evento` | `Event` | Objeto nativo del evento. | Si | `` |
-| `parametros` | `*` | Parámetros a pasar a la función. | Si | `` |
-| `retorno` | `function` | Función de retorno. | Si | `` |
+| `nombre` | `string` | Nombre del evento. |  |  |
+| `propiedad` | `string` | Nombre de la propiedad. |  |  |
+| `metodo` | `string` | Método interno del componente. | Si |  |
+| `evento` | `Event` | Objeto nativo del evento. | Si |  |
+| `parametros` | `*` | Parámetros a pasar a la función. | Si |  |
+| `retorno` | `function` | Función de retorno. | Si |  |
 | `silencioso` | `boolean` | Deshabilita la precarga en caso de llamados al servidor. | Si | `false` |
 | `nuevaVentana` | `boolean` | En caso de navegación, abrir la nueva vista o URL en una nueva ventana. | Si | `false` |
 
@@ -294,64 +294,64 @@ Recepción de eventos externos (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `` |  |  | `` |
-| `evento` | `` |  |  | `` |
+| `valor` |  |  |  |  |
+| `evento` |  |  |  |  |
 
 #### `click`
 Evento Click (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `clickComponente`
 Evento Click.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `menuContextual`
 Evento Menú contextual (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `menuContextualComponente`
 Evento Menú contextual.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `intro`
 Evento intro (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `introComponente`
 Evento intro.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `modificacion`
 Evento Modificacion (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `modificacionComponente`
 Evento keydown.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 #### `inicializado`
 Evento 'Inicializado' (método para sobreescribir).
@@ -383,21 +383,21 @@ Evento 'Seleccionado' (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `estado` | `` |  |  | `` |
+| `estado` |  |  |  |  |
 
 #### `seleccionadoComponente`
 Evento 'Seleccionado'.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `estado` | `` |  |  | `` |
+| `estado` |  |  |  |  |
 
 #### `navegacion`
 Evento 'Navegación' (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombreVista` | `string` | Nombre de la vista de destino. |  | `` |
+| `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
 #### `volver`
 Evento 'Volver' (método para sobreescribir).
@@ -437,7 +437,7 @@ Establece toda la descendencia como oculta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `comp` | `componente` | Uso interno. | Si | `` |
+| `comp` | `componente` | Uso interno. | Si |  |
 
 #### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
@@ -447,7 +447,7 @@ Establece los valores de todos los componentes cuyos nombres coincidan con las p
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valores` | `Object` | Pares nombre/valor a asignar. |  | `` |
+| `valores` | `Object` | Pares nombre/valor a asignar. |  |  |
 
 #### `limpiarValores`
 Limpia los valores de todos los componentes con nombre que desciendan de este componente.

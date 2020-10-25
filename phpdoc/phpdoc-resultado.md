@@ -8,14 +8,14 @@ Establece el objeto resultado con el que se va a trabajar.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$r` | `` |  |  | `` |
+| `$r` |  |  |  |  |
 
 #### `establecerStmt`
 Establece el objeto STMT con el que se va a trabajar.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$r` | `` |  |  | `` |
+| `$r` |  |  |  |  |
 
 #### `aObjeto`
 Devuelve la fila actual como objeto y avanza el resultado.
@@ -28,14 +28,14 @@ Devuelve el valor de un campo de la fila actual.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` | `` |  |  | `` |
+| `$nombre` |  |  |  |  |
 
 #### `irA`
 Mueve el puntero al número de fila especificado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$numero` | `` |  |  | `` |
+| `$numero` |  |  |  |  |
 
 #### `primero`
 Mueve el puntero al primer resultado.

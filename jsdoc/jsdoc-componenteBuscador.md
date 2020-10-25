@@ -17,8 +17,8 @@ Inicia una nueva búsqueda.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `texto` | `string` | Búsqueda por texto. |  | `` |
-| `valor` | `string` | Busca un elemento específico. | Si | `` |
+| `texto` | `string` | Búsqueda por texto. |  |  |
+| `valor` | `string` | Busca un elemento específico. | Si |  |
 
 #### `abortarBusqueda`
 Aborta la búsqueda actual.
@@ -38,38 +38,38 @@ Establece el valor entre los resultados de la búsqueda.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `indice` | `number\|null` | Índice del elemento a seleccionar, o null para reestablecer el valor. |  | `` |
+| `indice` | `number\|null` | Índice del elemento a seleccionar, o null para reestablecer el valor. |  |  |
 
 #### `moverSeleccion`
 Mueve la selección arriba/abajo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ev` | `` |  |  | `` |
+| `ev` |  |  |  |  |
 
 #### `procesarIntro`
 Procesa la tecla Intro (distinto al evento Intro).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ev` | `` |  |  | `` |
+| `ev` |  |  |  |  |
 
 #### `modificacion`
 Evento Modificacion.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ev` | `` |  |  | `` |
+| `ev` |  |  |  |  |
 
 #### `propiedadModificada`
 Actualiza el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `listo`
 Evento Listo.
@@ -79,7 +79,7 @@ Devuelve o establece el valor del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si | `` |
+| `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
 #### `obtenerItem`
 Devuelve el objeto correspondiente al item seleccionado.

@@ -14,17 +14,17 @@ Actualiza el componente tras la modificación de una propiedad.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `establecerDatos`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `Object` | Objeto a asignar. |  | `` |
+| `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
 
 #### `actualizar`
@@ -47,7 +47,7 @@ Devuelve o establece el valor del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `*` | Valor a establecer | Si | `` |
+| `valor` | `*` | Valor a establecer | Si |  |
 
 #### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
@@ -60,12 +60,12 @@ Agrega una nueva fila.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` | Elemento a insertar. |  | `` |
+| `obj` | `*` | Elemento a insertar. |  |  |
 
 #### `removerFila`
 Remueve una fila dado su índice.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `indice` | `number` | Número de fila (basado en 0). |  | `` |
+| `indice` | `number` | Número de fila (basado en 0). |  |  |
 

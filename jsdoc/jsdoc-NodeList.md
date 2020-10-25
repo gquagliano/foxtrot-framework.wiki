@@ -8,140 +8,140 @@ Filtra los elementos y devuelve un nuevo listado como array (¡no NodeList!).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `filtro` | `Object` | Filtro (ver documentación de es().) |  | `` |
-| `negado` | `boolean` | Negar el filtro. |  | `` |
+| `filtro` | `Object` | Filtro (ver documentación de es().) |  |  |
+| `negado` | `boolean` | Negar el filtro. |  |  |
 
 #### `obtener`
 Devuelve un elemento dado su índice, o null.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `i` | `` |  |  | `` |
+| `i` |  |  |  |  |
 
 #### `metadato`
 Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadatos común a todos los elementos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `clave` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
+| `clave` |  |  |  |  |
+| `valor` |  |  |  |  |
 
 #### `dato`
 Establece o devuelve datos (dataset) del elemento.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `clave` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
+| `clave` |  |  |  |  |
+| `valor` |  |  |  |  |
 
 #### `valor`
 Devuelve o establece el valor del campo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `` |  |  | `` |
+| `valor` |  |  |  |  |
 
 #### `anexar`
 Agrega los elementos especificados a los elementos de esta instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` | `` |  |  | `` |
+| `elemento` |  |  |  |  |
 
 #### `anteponer`
 Agrega los elementos especificados antes del primer hijo de esta instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` | `` |  |  | `` |
+| `elemento` |  |  |  |  |
 
 #### `insertarAntes`
 Agrega los elementos especificados a antes de los elementos de esta instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` | `` |  |  | `` |
+| `elemento` |  |  |  |  |
 
 #### `insertarDespues`
 Agrega los elementos especificados después de los elementos de esta instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` | `` |  |  | `` |
+| `elemento` |  |  |  |  |
 
 #### `agregarClase`
 Agrega una clase css a los elementos. Soporta múltiples clases separadas por espacios.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `clase` | `` |  |  | `` |
+| `clase` |  |  |  |  |
 
 #### `removerClase`
 Remueve una clase css de los elementos. Soporta RegExp o múltiples clases separadas por espacios.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `clase` | `` |  |  | `` |
+| `clase` |  |  |  |  |
 
 #### `alternarClase`
 Alterna una clase css en los elementos. Soporta RegExp o múltiples clases separadas por espacios.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `clase` | `` |  |  | `` |
+| `clase` |  |  |  |  |
 
 #### `atributo`
 Establece o devuelve el valor de un atributo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
+| `valor` |  |  |  |  |
 
 #### `removerAtributo`
 Remueve un atributo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
 
 #### `propiedad`
 Devuelve o asigna una propiedad.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
+| `valor` |  |  |  |  |
 
 #### `estilos`
 Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Estilo puede ser un objeto para establecer múltiples estilos a la vez.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `estilo` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
+| `estilo` |  |  |  |  |
+| `valor` |  |  |  |  |
 
 #### `estilo`
 Alias de estilos(estilo,valor).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `estilo` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
+| `estilo` |  |  |  |  |
+| `valor` |  |  |  |  |
 
 #### `establecerHtml`
 Acceso a innerHTML.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `html` | `` |  |  | `` |
+| `html` |  |  |  |  |
 
 #### `establecerTexto`
 Acceso a innerText.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `texto` | `` |  |  | `` |
+| `texto` |  |  |  |  |
 
 #### `remover`
 Elimina el elemento.
@@ -154,16 +154,16 @@ Desacopla el elemento del DOM (sin eliminarlo).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
-| `funcion` | `` |  |  | `` |
-| `captura` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
+| `funcion` |  |  |  |  |
+| `captura` |  |  |  |  |
 
 #### `ejecutarEvento`
 Ejecuta todos los manejadores asignados a un evento.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nombre del evento. |  | `` |
+| `nombre` | `string` | Nombre del evento. |  |  |
 
 #### `eventoFiltrado`
 Establece una función que será invocada cuando el evento suceda en los hijos que coincidan con el filtro. Si estricto es true, sólo se invocará cuando el
@@ -171,10 +171,10 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
-| `filtro` | `` |  |  | `` |
-| `funcion` | `` |  |  | `` |
-| `estricto` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
+| `filtro` |  |  |  |  |
+| `funcion` |  |  |  |  |
+| `estricto` |  |  |  |  |
 
 #### `removerEventos`
 Remueve todos los manejadores de eventos asignados.
@@ -184,7 +184,7 @@ Remueve todos los manejadores de eventos asignados.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
-| `funcion` | `` |  |  | `` |
-| `captura` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
+| `funcion` |  |  |  |  |
+| `captura` |  |  |  |  |
 

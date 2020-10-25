@@ -8,5 +8,5 @@ Crea un elemento a partir de su representación HTML. Devuelve un nodo o un Node
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `html` | `` |  |  | `` |
+| `html` |  |  |  |  |
 

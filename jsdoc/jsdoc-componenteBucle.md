@@ -17,7 +17,7 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `Object` | Objeto a asignar. |  | `` |
+| `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
 
 #### `actualizar`
@@ -31,9 +31,9 @@ Genera y devuelve un nuevo item.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `hijo` | `` |  |  | `` |
-| `obj` | `Object` | Objeto a representar (datos del item). |  | `` |
-| `indice` | `number` | Indice del origen de datos (índice del elemento). |  | `` |
+| `hijo` |  |  |  |  |
+| `obj` | `Object` | Objeto a representar (datos del item). |  |  |
+| `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
 #### `generarItems`
 Genera los items del componente.
@@ -43,7 +43,7 @@ Devuelve o establece el valor del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `*` | Valor a establecer | Si | `` |
+| `valor` | `*` | Valor a establecer | Si |  |
 
 #### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
@@ -56,12 +56,12 @@ Agrega un nuevo elemento.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` | Elemento a insertar. |  | `` |
+| `obj` | `*` | Elemento a insertar. |  |  |
 
 #### `removerElemento`
 Remueve un elemento dado su índice.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `indice` | `number` | Número de fila (basado en 0). |  | `` |
+| `indice` | `number` | Número de fila (basado en 0). |  |  |
 

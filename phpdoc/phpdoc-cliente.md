@@ -11,21 +11,21 @@ Envía una respuesta como texto plano al cliente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$data` | `` |  |  | `` |
+| `$data` |  |  |  |  |
 
 #### `invocarAplicacion` (estático)
 Invoca un método en el controlador JS de la aplicación.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$metodo` | `` |  |  | `` |
-| `$args` | `` |  | Si | `null` |
+| `$metodo` |  |  |  |  |
+| `$args` |  |  | Si | `null` |
 
 #### `__call`
 Redirige los llamados a métodos hacia el cliente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` | `` |  |  | `` |
-| `$args` | `` |  |  | `` |
+| `$nombre` |  |  |  |  |
+| `$args` |  |  |  |  |
 

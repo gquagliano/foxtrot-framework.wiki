@@ -11,10 +11,10 @@ Actualiza el componente tras modificarse el valor de una propiedad.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
@@ -24,7 +24,7 @@ Abre el diálogo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `retorno` | `function` | Función de retorno al cerrar el diálogo. | Si | `` |
+| `retorno` | `function` | Función de retorno al cerrar el diálogo. | Si |  |
 
 #### `cerrar`
 Cierra el diálogo.

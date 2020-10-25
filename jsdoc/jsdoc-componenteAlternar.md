@@ -30,22 +30,22 @@ Actualiza el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `valorIndividual`
 Establece o devuelve el valor del componente en forma individual, ignorando la propiedad Grupo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `boolean` | Valor a establecer. | Si | `` |
+| `valor` | `boolean` | Valor a establecer. | Si |  |
 
 #### `valor`
 Establece o devuelve el valor del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `boolean` | Valor a establecer. | Si | `` |
+| `valor` | `boolean` | Valor a establecer. | Si |  |
 

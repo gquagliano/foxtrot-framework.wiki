@@ -26,36 +26,36 @@ Recepción de eventos externos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `` |  |  | `` |
-| `evento` | `` |  |  | `` |
+| `valor` |  |  |  |  |
+| `evento` |  |  |  |  |
 
 #### `navegacion`
 Evento 'navegación'.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombreNuevaVista` | `` |  |  | `` |
+| `nombreNuevaVista` |  |  |  |  |
 
 #### `cargarVista`
 Inicia la carga de una vista.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `` |  |  | `` |
+| `nombre` |  |  |  |  |
 
 #### `cerrarVistaActual`
 Cierra la vista actual.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `retorno` | `` |  |  | `` |
+| `retorno` |  |  |  |  |
 
 #### `valor`
 Devuelve o establece los valores de la vista que contiene.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `Object` | Valores a establecer. | Si | `` |
+| `valor` | `Object` | Valores a establecer. | Si |  |
 
 #### `obtenerValores`
 Devuelve los valores de la vista que contiene.

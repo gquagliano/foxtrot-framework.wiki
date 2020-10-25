@@ -27,12 +27,12 @@ Activa una pestaña dado su orden o instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `pestana` | `(number\|Componente)` | Pestaña a activar. |  | `` |
+| `pestana` | `(number\|Componente)` | Pestaña a activar. |  |  |
 
 #### `pestanaActivada`
 Ejecuta el evento pestanaActivada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `pestana` | `componentePestana` | Pestaña activada. |  | `` |
+| `pestana` | `componentePestana` | Pestaña activada. |  |  |
 

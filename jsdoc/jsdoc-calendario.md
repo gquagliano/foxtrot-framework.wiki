@@ -5,12 +5,12 @@ Constructor de calendarios HTML.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `opciones` | `Object` | Opciones. |  | `` |
+| `opciones` | `Object` | Opciones. |  |  |
 ##### Propiedades de `opciones`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `number` | Valor en tiempo epoch. | Si | `` |
-| `retorno` | `function` | Función a invocar cuando cambie el valor seleccionado. Recibirá como parámetros el nuevo valor y la instancia del calendario. | Si | `` |
+| `valor` | `number` | Valor en tiempo epoch. | Si |  |
+| `retorno` | `function` | Función a invocar cuando cambie el valor seleccionado. Recibirá como parámetros el nuevo valor y la instancia del calendario. | Si |  |
 
 
 ### Métodos
@@ -20,19 +20,19 @@ Establece las opciones de configuración del calendario. No actualizará ni reco
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `opciones` | `Object` | Opciones. |  | `` |
+| `opciones` | `Object` | Opciones. |  |  |
 ##### Propiedades de `opciones`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `number` | Valor en tiempo epoch. | Si | `` |
-| `retorno` | `function` | Función a invocar cuando cambie el valor seleccionado. Recibirá como parámetros el nuevo valor y la instancia del calendario. | Si | `` |
+| `valor` | `number` | Valor en tiempo epoch. | Si |  |
+| `retorno` | `function` | Función a invocar cuando cambie el valor seleccionado. Recibirá como parámetros el nuevo valor y la instancia del calendario. | Si |  |
 
 #### `construir`
 Construye el calendario dentro del elemento especificado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `destino` | `(Node\|Element)` | Elemento de destino. |  | `` |
+| `destino` | `(Node\|Element)` | Elemento de destino. |  |  |
 
 #### `construirCuerpo`
 Construye o reconstruye el cuerpo del calendario.
@@ -42,7 +42,7 @@ Establece o devuelve la fecha actual en tiempo epoch.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `number` | Valor a establecer. | Si | `` |
+| `valor` | `number` | Valor a establecer. | Si |  |
 
 #### `destruir`
 Remueve y destruye el DOM del calendario.

@@ -1,5 +1,9 @@
 ## Documentación JS
 
+- [Funciones globales](jsdoc-funciones)
+- [Tipos](jsdoc-tipos)
+
+#### Clases
 - [`ajax`](jsdoc-ajax)
 - [`aplicacion`](jsdoc-aplicacion)
 - [`calendario`](jsdoc-calendario)
@@ -44,12 +48,10 @@
 - [`enrutador`](jsdoc-enrutador)
 - [`enrutadorPredeterminado`](jsdoc-enrutadorPredeterminado)
 - [`expresion`](jsdoc-expresion)
-- [`Funciones globales`](jsdoc-funciones)
 - [`modulo`](jsdoc-modulo)
 - [`moduloRecaptcha`](jsdoc-moduloRecaptcha)
 - [`servidor`](jsdoc-servidor)
 - [`sesion`](jsdoc-sesion)
-- [`Tipos`](jsdoc-tipos)
 - [`ui`](jsdoc-ui)
 - [`util`](jsdoc-util)
 
@@ -60,5 +62,6 @@
 - [`NodeList`](jsdoc-externo-NodeList)
 - [`Object`](jsdoc-externo-Object)
 - [`Window`](jsdoc-externo-Window)
+
 
 *Autogenerado por el script de documentación de Foxtrot el 25 de Octubre de 2020*

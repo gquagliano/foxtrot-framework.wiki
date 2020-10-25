@@ -8,64 +8,64 @@ Determina si una expresión es indefinida o no.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `expr` | `` |  |  | `` |
+| `expr` |  |  |  |  |
 
 #### `esCadena`
 Determina si una expresión es una cadena.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `expr` | `` |  |  | `` |
+| `expr` |  |  |  |  |
 
 #### `esArray`
 Determina si un objeto es un array.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `` |  |  | `` |
+| `obj` |  |  |  |  |
 
 #### `esObjeto`
 Determina si un objeto es estrictamente un objeto (está definido y no es un array).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `` |  |  | `` |
+| `obj` |  |  |  |  |
 
 #### `esComponente`
 Determina si un objeto es un componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `` |  |  | `` |
+| `obj` |  |  |  |  |
 
 #### `esExpresionRegular`
 Determina si un valor es una expresión regular.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` | Valor a evaluar. |  | `` |
+| `obj` | `*` | Valor a evaluar. |  |  |
 
 #### `esElemento`
 Determina si un valor es un elemento del DOM (Node o Element).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` | Valor a evaluar. |  | `` |
+| `obj` | `*` | Valor a evaluar. |  |  |
 
 #### `esListaDeElementos`
 Determina si un valor es una lista de elementos del DOM (NodeList o HTMLCollection).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` | Valor a evaluar. |  | `` |
+| `obj` | `*` | Valor a evaluar. |  |  |
 
 #### `obtenerPropiedad`
 Busca una propiedad anidada dada su ruta separada por puntos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `objeto` | `Object` | Objeto. |  | `` |
-| `ruta` | `string` | Ruta a evaluar. |  | `` |
+| `objeto` | `Object` | Objeto. |  |  |
+| `ruta` | `string` | Ruta a evaluar. |  |  |
 
 #### `cadenaAzar`
 Genera y devuelve una cadena de caracteres al azar.
@@ -75,76 +75,76 @@ Trim con expresión regular.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `cadena` | `string` | Cadena. |  | `` |
-| `caracteres` | `string` | Caracteres (debe se compatible con expresiones regulares, escapando los caracteres necesarios). |  | `` |
+| `cadena` | `string` | Cadena. |  |  |
+| `caracteres` | `string` | Caracteres (debe se compatible con expresiones regulares, escapando los caracteres necesarios). |  |  |
 
 #### `esObjetoVacio`
 Determina si el valor dado es un objeto vacío.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` | Valor a evaluar. |  | `` |
+| `obj` | `*` | Valor a evaluar. |  |  |
 
 #### `archivoADataUrl`
 Convierte un archivo a una cadena (Data URL).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `archivo` | `File` | Archivo. |  | `` |
-| `retorno` | `function` | Función de retorno. |  | `` |
+| `archivo` | `File` | Archivo. |  |  |
+| `retorno` | `function` | Función de retorno. |  |  |
 
 #### `azar`
 Devuelve un entero aleatoreo en el rango dado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `min` | `number` | Mínimo. |  | `` |
-| `max` | `number` | Máximo. |  | `` |
+| `min` | `number` | Mínimo. |  |  |
+| `max` | `number` | Máximo. |  |  |
 
 #### `nombreDirectorio`
 Devuelve el directorio donde se encuentra el archivo especificado. Siempre incluye / al final.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ruta` | `string` | Ruta a analizar. |  | `` |
+| `ruta` | `string` | Ruta a analizar. |  |  |
 
 #### `hexARgba`
 Dado un color en hexagesimal en this.formato= #RRGGBB, #RRGGBBAA, #RGB o #RGBA, devuelve un objeto con sus componentes RGB y Alpha.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `hex` | `string` | Color. |  | `` |
+| `hex` | `string` | Color. |  |  |
 
 #### `hexARgb`
 Dado un color en hexagesimal en this.formato= #RRGGBB, #RRGGBBAA, #RGB o #RGBA, devuelve un objeto con sus componentes RGB y Alpha.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `hex` | `string` | Color. |  | `` |
+| `hex` | `string` | Color. |  |  |
 
 #### `rgbaAString`
 Convierte y devuelve la representación CSS del color.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `color` | `string` | Color como cadena u objeto RGBA. |  | `` |
+| `color` | `string` | Color como cadena u objeto RGBA. |  |  |
 
 #### `separarUnaVez`
 Separa la cadena por el delimitador solo una vez, aunque el delimitador vuelva a aparecer posteriormente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `cadena` | `string` | Cadena. |  | `` |
-| `delimitador` | `string` | Delimitador. |  | `` |
+| `cadena` | `string` | Cadena. |  |  |
+| `delimitador` | `string` | Delimitador. |  |  |
 
 #### `separarGrupos`
 Divide una cadena por dos delimitadores (comienzo y fin) siempre y cuando estén emparejados y no estén escapados (no tiene en cuenta la presencia de comillas).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `delimitadorComienzo` | `string` | Delimitador de comienzo. |  | `` |
-| `delimitadorFinal` | `string` | Delimitador de final. |  | `` |
-| `cadena` | `string` | Cadena. |  | `` |
+| `delimitadorComienzo` | `string` | Delimitador de comienzo. |  |  |
+| `delimitadorFinal` | `string` | Delimitador de final. |  |  |
+| `cadena` | `string` | Cadena. |  |  |
 | `escape` | `string` | Caracter de escape. | Si | `"\\"` |
 
 #### `procesarValores`
@@ -152,59 +152,59 @@ Procesa una cadena o un array de cadenas y los convierte a sus tipos correspondi
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `data` | `` |  |  | `` |
+| `data` |  |  |  |  |
 
 #### `validarEmail`
 Valida una dirección de email.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `br`
 Convierte los saltos de línea en <br>.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `t` | `` |  |  | `` |
+| `t` |  |  |  |  |
 
 #### `periodo`
 Genera la descripción de un período de tiempo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
-| `format` | `` |  |  | `` |
+| `v` |  |  |  |  |
+| `format` |  |  |  |  |
 
 #### `tamanoArchivo`
 Convierte bytes a formato legible.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `bytes` | `number` | Tamaño en bytes. |  | `` |
-| `si` | `boolean` | Si es true, devolverá en unidades del sistema métrico. Opcional (predeterminado=true). |  | `` |
+| `bytes` | `number` | Tamaño en bytes. |  |  |
+| `si` | `boolean` | Si es true, devolverá en unidades del sistema métrico. Opcional (predeterminado=true). |  |  |
 
 #### `minutosAHoras`
 Convierte una cantidad de minutos (entero) a this.horas=minutos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `q` | `number` | Número de minutos. |  | `` |
-| `str` | `boolean` | Si es true, devolverá el valor como string. En caso contrario, devolverá un array [horas,minutos]. Opcional (predeterminado=true). |  | `` |
+| `q` | `number` | Número de minutos. |  |  |
+| `str` | `boolean` | Si es true, devolverá el valor como string. En caso contrario, devolverá un array [horas,minutos]. Opcional (predeterminado=true). |  |  |
 
 #### `horasAMinutos`
 Convierte una hora (string con formato this.horas=minutos) a un entero representando la cantidad de minutos correspondiente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `q` | `number` | String. |  | `` |
+| `q` | `number` | String. |  |  |
 
 #### `horasASegundos`
 Convierte una hora (string con formato this.horas=minutos) a un entero representando la cantidad de segundos correspondientes.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `q` | `` |  |  | `` |
+| `q` |  |  |  |  |
 
 #### `horasASegundosUtc`
 Convierte una hora (string con formato this.horas=minutos) a un entero representando la cantidad de segundos correspondientes. Convierte
@@ -212,29 +212,29 @@ la salida a UTC según la zona horaria actual.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `q` | `` |  |  | `` |
+| `q` |  |  |  |  |
 
 #### `epochAMinutos`
 Obtiene la cantidad de minutos desde las 0:00 de la fecha epoch especificada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `q` | `` |  |  | `` |
+| `q` |  |  |  |  |
 
 #### `epochAFecha`
 Convierte una fecha epoch (UTC) a un objeto Date.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `diasEntre`
 Devuelve la cantidad de días transcurridos entre dos fechas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `a` | `` |  |  | `` |
-| `b` | `` |  |  | `` |
+| `a` |  |  |  |  |
+| `b` |  |  |  |  |
 
 #### `obtenerSegundosZonaHoraria`
 Devuelve la diferencia UTC en segundos.
@@ -244,67 +244,67 @@ Convierte una fecha a string. La salida será UTC.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `d` | `` |  |  | `` |
-| `f` | `` |  |  | `` |
+| `d` |  |  |  |  |
+| `f` |  |  |  |  |
 
 #### `fechaHora`
 Convierte una fecha a string, incluyendo horas y minutos. La salida será UTC. Esta función es alias de util.dateToString(v,f) con distinto valor predeterminado para f.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
-| `f` | `` |  |  | `` |
+| `v` |  |  |  |  |
+| `f` |  |  |  |  |
 
 #### `fechaLocal`
 Convierte una fecha a string. La salida se convertirá a hora local.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `d` | `` |  |  | `` |
-| `f` | `` |  |  | `` |
+| `d` |  |  |  |  |
+| `f` |  |  |  |  |
 
 #### `fechaHoraLocal`
 Convierte una fecha a string, incluyendo horas y minutos. La salida se convertirá a hora local. Esta función es alias de util.dateToStringLocal(v,f) con distinto valor predeterminado para f.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
-| `f` | `` |  |  | `` |
+| `v` |  |  |  |  |
+| `f` |  |  |  |  |
 
 #### `cadenaAFecha`
 Convierte un string representando una fecha en formato d/m/Y this.H=this.i=s o Y-m-d this.H=this.i=s a un objeto Date.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `cadenaAEpoch`
 Convierte un string representando una fecha en formato d/m/Y this.H=this.i=s (se asume UTC) a tiempo epoch.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `convertirAFecha`
 Convierte una fecha a un objeto Date, autodetectando su formato.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `convertirAEpoch`
 Convierte una fecha a tiempo epoch, autodetectando su formato.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `fechaAEpoch`
 Convierte un objeto Date a tiempo epoch (UTC).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `d` | `` |  |  | `` |
+| `d` |  |  |  |  |
 
 #### `epoch`
 Devuelve el tiempo epoch actual (UTC).
@@ -317,56 +317,56 @@ Convierte un epoch local a UTC.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `epochALocal`
 Convierte un epoch UTC a local.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
+| `v` |  |  |  |  |
 
 #### `medianoche`
 Devuelve un objeto Date a las 0:00 (local) del día de la fecha especificada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `d` | `` |  |  | `` |
+| `d` |  |  |  |  |
 
 #### `formatoNumero`
 Trunca y formatea a string un número a la cantidad de decimales.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
-| `decimalPlaces` | `` |  |  | `` |
+| `v` |  |  |  |  |
+| `decimalPlaces` |  |  |  |  |
 
 #### `redondear`
 Trunca un número a la cantidad de decimales manteniendo el tipo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` | `` |  |  | `` |
-| `decimalPlaces` | `` |  |  | `` |
+| `v` |  |  |  |  |
+| `decimalPlaces` |  |  |  |  |
 
 #### `recorrerSinRecursion`
 Recorre un array de objetos multidimensional sin recursión (utilizando una pila) para mayor eficiencia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `arr` | `` |  |  | `` |
-| `prop` | `` |  |  | `` |
-| `fn` | `` |  |  | `` |
-| `afterFn` | `` |  |  | `` |
-| `par` | `` |  |  | `` |
+| `arr` |  |  |  |  |
+| `prop` |  |  |  |  |
+| `fn` |  |  |  |  |
+| `afterFn` |  |  |  |  |
+| `par` |  |  |  |  |
 
 #### `buscar`
 Permite buscar un elemento de un array de objetos comparando por una propiedad determinada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `arr` | `` |  |  | `` |
-| `prop` | `` |  |  | `` |
-| `val` | `` |  |  | `` |
-| `returnIndex` | `` |  |  | `` |
+| `arr` |  |  |  |  |
+| `prop` |  |  |  |  |
+| `val` |  |  |  |  |
+| `returnIndex` |  |  |  |  |
 

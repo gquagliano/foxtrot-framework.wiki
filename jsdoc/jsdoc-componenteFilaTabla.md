@@ -14,14 +14,14 @@ Genera y devuelve la fila con sus celdas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `padre` | `Componente` | Componente padre (tabla). |  | `` |
-| `obj` | `Object` | Objeto a representar (datos de la fila). |  | `` |
-| `indice` | `number` | Indice del origen de datos (índice del elemento). |  | `` |
+| `padre` | `Componente` | Componente padre (tabla). |  |  |
+| `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
+| `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
 #### `click`
 Evento Click.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  | `` |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 

@@ -8,7 +8,7 @@ Gestión de elementos editables (contenteditable).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elem` | `` |  |  | `` |
+| `elem` |  |  |  |  |
 
 #### `ocultarBarra`
 

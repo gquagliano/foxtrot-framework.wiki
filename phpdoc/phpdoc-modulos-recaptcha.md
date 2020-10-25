@@ -13,5 +13,5 @@ Verifica un token.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$token` | `string` | Token a verificar. |  | `` |
+| `$token` | `string` | Token a verificar. |  |  |
 

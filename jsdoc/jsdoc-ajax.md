@@ -5,7 +5,7 @@ Utilidades para consultas AJAX
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `param` | `` |  |  | `` |
+| `param` |  |  |  |  |
 
 
 ### Métodos

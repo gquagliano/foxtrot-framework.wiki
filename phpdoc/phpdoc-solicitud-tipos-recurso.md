@@ -13,8 +13,8 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$url` | `string` | URL |  | `` |
-| `$parametros` | `object` | Parámetros de la solicitud. |  | `` |
+| `$url` | `string` | URL |  |  |
+| `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
 #### `obtenerRuta`
 Devuelve la ruta local al recurso solicitado.
@@ -24,5 +24,5 @@ Establece el recurso a devolver. Nota: Este valor no será sanitizado, no debe p
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$ruta` | `string` | Ruta local al archivo. |  | `` |
+| `$ruta` | `string` | Ruta local al archivo. |  |  |
 

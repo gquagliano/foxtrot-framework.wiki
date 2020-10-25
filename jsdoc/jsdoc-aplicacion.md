@@ -11,7 +11,7 @@ Fabrica una instancia de una aplicación concreta dada su función.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `fn` | `` |  |  | `` |
+| `fn` |  |  |  |  |
 
 #### `inicializar`
 Inicializa la instancia (método para sobreescribir).
@@ -30,7 +30,7 @@ Evento 'Navegación' (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombreVista` | `string` | Nombre de la vista de destino. |  | `` |
+| `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
 #### `volver`
 Evento 'Volver' (método para sobreescribir).

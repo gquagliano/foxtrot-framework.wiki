@@ -17,17 +17,17 @@ Evento Intro.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ev` | `` |  |  | `` |
+| `ev` |  |  |  |  |
 
 #### `propiedadModificada`
 Actualiza el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `abrirCalendario`
 Despliega el calendario.
@@ -40,7 +40,7 @@ Establece la fecha.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `epoch` | `(number\|null)` | Fecha epoch. |  | `` |
+| `epoch` | `(number\|null)` | Fecha epoch. |  |  |
 
 #### `validarValor`
 Valida y convierte el valor actual del campo.
@@ -50,5 +50,5 @@ Devuelve o establece el valor del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si | `` |
+| `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 

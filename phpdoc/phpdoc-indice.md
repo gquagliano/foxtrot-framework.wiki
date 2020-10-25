@@ -1,5 +1,8 @@
 ## Documentación PHP
 
+- [Funciones globales](phpdoc-funciones)
+
+#### Clases
 - [`\almacenamiento`](phpdoc-almacenamiento)
 - [`\aplicacion`](phpdoc-aplicacion)
 - [`\bd`](phpdoc-bd)
@@ -34,6 +37,6 @@
 - [`\solicitud\tipos\recurso`](phpdoc-solicitud-tipos-recurso)
 - [`\solicitud\tipos\vista`](phpdoc-solicitud-tipos-vista)
 - [`\util`](phpdoc-util)
-- [`Funciones globales`](phpdoc-funciones)
+
 
 *Autogenerado por el script de documentación de Foxtrot el 25 de Octubre de 2020*

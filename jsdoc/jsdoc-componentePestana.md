@@ -17,10 +17,10 @@ Actualiza el componente tras la modificación de una propiedad.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` | `` |  |  | `` |
-| `valor` | `` |  |  | `` |
-| `tamano` | `` |  |  | `` |
-| `valorAnterior` | `` |  |  | `` |
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
 
 #### `actualizarContenedor`
 Actualiza el contenedor de pestañas (componente Pestañas).
@@ -39,5 +39,5 @@ Elimina el componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `descendencia` | `*` | Parámetro de uso interno. |  | `` |
+| `descendencia` | `*` | Parámetro de uso interno. |  |  |
 
