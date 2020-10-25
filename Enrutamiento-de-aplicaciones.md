@@ -1,11 +1,11 @@
 Una instalación de Foxtrot puede servir una o múltiples aplicaciones.
 
-La aplicación a ejecutar en cada solicitud es determinada por la clase `enrutadorAplicacionPredeterminado` o cualquier clase que extienda `enrutadorAplicacion`. La instancia de esta clase se establece en el archivo `config.php` mediante el método `foxtrot::establecerEnrutadorAplicacion()`.
+La aplicación a ejecutar en cada solicitud es determinada por la clase `enrutadorAplicacionPredeterminado` o cualquier clase que extienda `enrutadorAplicacion`. Una instancia de esta clase se establece en el archivo `config.php` mediante el método `foxtrot::establecerEnrutadorAplicacion()`.
 
 `enrutadorAplicacionPredeterminado` determina la aplicación a en base al dominio, a partir de un listado de expresiones regulares. En el archivo `config.php` puede encontrarse este listado. Ejemplo:
 
     $dominios=[
-        '.\.dominio\.com'=>'nombre_aplicacion'
+        '.+?\.dominio\.com'=>'nombre_aplicacion'
     ];
 
 Nótese que las expresiones regulares no deben incluir delimitadores.
