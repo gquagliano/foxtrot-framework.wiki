@@ -28,7 +28,7 @@
 - Cliente:
   - Vistas; componentes
   - Controladores JS
-  - Comunicación cliente<->servidor
+  - [Comunicación cliente<->servidor](Comunicación-cliente---servidor)
   - Expresiones
   - Visión general del API JS de Foxtrot; funciones más comunes
   - JSDOC
@@ -37,7 +37,8 @@
   - Controladores PHP
   - [Modelo de datos y ORM](Modelo-de-datos-y-ORM)
   - Visión general del API PHP de Foxtrot; funciones más comunes
-  - Enrutamiento de aplicaciones y vistas
+  - [Enrutamiento de aplicaciones](Enrutamiento-de-aplicaciones)
+  - [Enrutamiento de solicitudes y vistas](Enrutamiento-de-solicitudes-y-vistas)
   - PHPDOC
 - [Módulos (cliente y servidor)](Módulos)
 - Contribuyendo o extendiendo Foxtrot:
