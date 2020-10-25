@@ -31,7 +31,7 @@
   - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
   - Expresiones
   - Visión general del API JS de Foxtrot; funciones más comunes
-  - JSDOC
+  - [JSDOC](jsdoc-indice)
 - Servidor:
   - Espacios de nombre
   - Controladores PHP
@@ -39,7 +39,7 @@
   - Visión general del API PHP de Foxtrot; funciones más comunes
   - [Enrutamiento de aplicaciones](Enrutamiento-de-aplicaciones)
   - [Enrutamiento de solicitudes y vistas](Enrutamiento-de-solicitudes-y-vistas)
-  - PHPDOC
+  - [PHPDOC](phpdoc-indice)
 - [Módulos (cliente y servidor)](Módulos)
 - Contribuyendo o extendiendo Foxtrot:
   - Estructura de los componentes
