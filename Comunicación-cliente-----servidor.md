@@ -1,0 +1,56 @@
+La comunicación cliente-servidor es posible únicamente entre JS y las clases PHP *públicas*. Estas últimas son aquellas que residen en archivos `.pub.php` dentro de espacios de nombre `...\publico`. Esto es válido para el controlador de la aplicación, controladores, componentes y módulos.
+
+Esto es así porque una clase puede presentar métodos públicos que no necesariamente deban ser públicos *de cara al cliente*. Por eso, cada clase se divide en la clase privada (donde los métodos `public` no son accesibles por HTTP) y la clase pública, `.pub.php`, donde *todos* los métodos `public` son accesibles por HTTP.
+
+En JS:
+
+    this.servidor.metodo(1,2,3);
+
+En PHP:
+
+    public function metodo($a,$b,$c) {
+    }
+
+Si el primer argumento es una función, recibirá el valor de retorno automáticamente. En JS:
+
+    this.servidor.metodo(function(retorno) {
+        //retorno=6
+    },1,2,3);
+
+En PHP:
+
+    public function metodo($a,$b,$c) {
+        return $a+$b+$c;
+    }
+
+En PHP, la propiedad `cliente` permite invocar métodos JS, *siempre como respuesta a una solicitud*.
+
+    public function metodo($a,$b,$c) {
+        $this->cliente->error('Mensaje');
+    }
+
+En JS:
+
+    this.error=function(mensaje) {
+        ui.alerta(mensaje);
+    };
+
+Esto es válido tanto desde controladores como desde el controlador principal de la aplicación.
+
+En los controladores, por defecto, el nombre del controlador JS y del controlador PHP coinciden. Es posible especificar un controlador diferente en JS mediante:
+
+    this.controladorServidor="nombre-controlador";
+
+Por su parte, desde el controlador principal de la aplicación siempre se invocarán métodos de `aplicacion.pub.php`.
+
+El objeto global `servidor` permite realizar otras solicitudes personalizadas desde cualquier parte de la aplicación mediante `servidor.invocarMetodo()`.
+
+Un método útil es `obtenerValores()`, disponible en `ui` y en todos los componentes, que permite obtener un objeto con los valores de todos los componentes con nombre. De esta forma, es muy fácil enviar un formulario al servidor:
+
+    this.enviar=function() {
+        this.servidor.procesarFormulario(ui.obtenerValores());
+    };
+
+*Nota:* En todos los casos, los objetos y array se mantendrán como tales.
+
+*Sección en redacción.*
