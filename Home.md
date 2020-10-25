@@ -28,7 +28,7 @@
 - Cliente:
   - Vistas; componentes
   - Controladores JS
-  - [Comunicación cliente<->servidor](Comunicación-cliente---servidor)
+  - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
   - Expresiones
   - Visión general del API JS de Foxtrot; funciones más comunes
   - JSDOC
