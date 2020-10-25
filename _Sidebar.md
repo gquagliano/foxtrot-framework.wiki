@@ -1,6 +1,6 @@
 [Índice](https://github.com/gquagliano/experimental-foxtrot-framework/wiki)  
-[Primeros pasos](Primeros-pasos)
-[PHPDOC](phpdoc-indice)
+[Primeros pasos](Primeros-pasos)  
+[PHPDOC](phpdoc-indice)  
 [JSDOC](jsdoc-indice)
 
 ### Conversemos
