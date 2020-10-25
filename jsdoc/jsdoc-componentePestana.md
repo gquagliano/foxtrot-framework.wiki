@@ -50,6 +50,6 @@ Elimina el componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `descendencia` | `*` | Parámetro de uso interno. |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 

@@ -108,8 +108,8 @@ Agrega los elementos especificados antes del primer hijo de esta instancia.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
-Devuelve: {Node}
 
+Devuelve: {Node}
 
 #### `insertarAntes`
 Agrega los elementos especificados a antes de los elementos de esta instancia.
@@ -138,8 +138,8 @@ Agrega este elemento como primer hijo de los elementos especificados.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
-Devuelve: {Node}
 
+Devuelve: {Node}
 
 #### `es`
 Determina si el elemento coincide con el filtro. Todas las propiedades deben coincidir, pero todos fitros con múltiples elementos
@@ -162,8 +162,8 @@ se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es s
 | `tipo` | `(string\|RegExp)` | Tipo de campo {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
 | `elemento` | `(Node\|Element)` | Instancia de un nodo o elemento. | Si |  |
 | `visible` | `boolean` | Visibilidad. Nótese que un elemento oculto mediande `visibility` u opacidad se considera visible ya que forma parte del DOM. | Si |  |
-Devuelve: {boolean}
 
+Devuelve: {boolean}
 
 #### `esCampo`
 Determina si el nodo es un campo de formulario.
@@ -282,8 +282,8 @@ Acceso a innerText.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `texto` |  |  |  |  |
-Devuelve: {(Node|Element)}
 
+Devuelve: {(Node|Element)}
 
 #### `obtenerTexto`
 Acceso a innerText.

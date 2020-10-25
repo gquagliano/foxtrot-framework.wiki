@@ -50,8 +50,8 @@ Inicia la carga de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `cerrarVistaActual`
 Cierra la vista actual.
@@ -59,8 +59,8 @@ Cierra la vista actual.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `retorno` |  |  |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `valor`
 Devuelve o establece los valores de la vista que contiene.

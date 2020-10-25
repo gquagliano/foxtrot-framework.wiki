@@ -23,6 +23,6 @@ Establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. | Si |  |
-Devuelve: {(null|componente)}
 
+Devuelve: {(null|componente)}
 

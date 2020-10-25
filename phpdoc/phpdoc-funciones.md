@@ -42,8 +42,8 @@ Convierte el número de minutos en H:i.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$min` |  |  |  |  |
-Devuelve: string
 
+Devuelve: string
 
 #### `inicializar` (estático)
 

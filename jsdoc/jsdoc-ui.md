@@ -48,8 +48,8 @@ Procesa un objeto de estilos y establece los estilos contenidos en el mismo para
 |--|--|--|--|--|
 | `selector` | `string` | Selector. |  |  |
 | `obj` | `Object[]` | Estilos (objeto compatible con la salida de obtenerEstilos()). |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `establecerEstilosSelector`
 Establece los estilos para un selector.
@@ -59,8 +59,8 @@ Establece los estilos para un selector.
 | `selector` | `string` | Selector. |  |  |
 | `css` | `(string\|Object[])` | Estilos. Puede ser código CSS o un objeto compatible con la salida de obtenerEstilos(). |  |  |
 | `tamano` | `(string\|null)` | Tamaño de pantalla. Si se omite, o si es null, se establecerán los estilos generales (sin media query). | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `removerEstilos`
 Elimina los estilos para el selector especificado.
@@ -69,8 +69,8 @@ Elimina los estilos para el selector especificado.
 |--|--|--|--|--|
 | `selector` | `string` | Selector. |  |  |
 | `tamano` | `string` | Tamaño. Si se omite, se eliminarán todos los estilos para todos los tamaños. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `renombrarEstilos`
 Renombra los estilos para un selector dado (todos los tamaños).
@@ -79,8 +79,8 @@ Renombra los estilos para un selector dado (todos los tamaños).
 |--|--|--|--|--|
 | `selector` | `string` | Selector actual. |  |  |
 | `selectorNuevo` | `string` | Selector nuevo. |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `registrarAplicacion`
 Registra e instancia la clase principal de la aplicación.
@@ -109,8 +109,8 @@ Genera y devuelve un selector CSS único.
 |--|--|--|--|--|
 | `tipo` | `string` | Tipo de componente. | Si |  |
 | `nombre` | `string` | Nombre del componente. | Si |  |
-Devuelve: {string}
 
+Devuelve: {string}
 
 #### `registrarComponente`
 
@@ -138,8 +138,8 @@ Crea una instancia de un componente dado su nombre.
 |--|--|--|--|--|
 | `comp` | `(Object\|string)` | Nombre del componente u objeto que representa el componente, si se está creando un componente previamente guardado (desde JSON). |  |  |
 | `vista` | `string` | Nombre de la vista. | Si |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `obtenerInstanciasComponentes`
 Devuelve las instancias de los componentes existentes.
@@ -154,8 +154,8 @@ Devuelve la instancia de un componente dado su ID, instancia, nombre o elemento 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `param` | `*` | Valor a evaluar. |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `componente`
 Devuelve la instancia de un componente dado su ID, instancia, nombre o elemento del DOM (alias de ui.obtenerInstanciaComponente(param)).
@@ -163,8 +163,8 @@ Devuelve la instancia de un componente dado su ID, instancia, nombre o elemento 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `param` | `*` | Valor a evaluar. |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `eliminarInstanciaComponente`
 Elimina la instancia de un componente dado su ID, instancia, nombre o elemento del DOM.
@@ -179,8 +179,8 @@ Busca todos los componentes con nombre y devuelve un objeto con sus valores.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista. Si se omite, se devolverán todos los campos de la página. | Si |  |
-Devuelve: {Object}
 
+Devuelve: {Object}
 
 #### `establecerValores`
 Establece los valores de todos los componentes cuyos nombres coincidan con las propiedades del objeto.
@@ -196,8 +196,8 @@ Devuelve el HTML de la vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `paginaCompleta` | `boolean` | Determina si debe devolver el HTML de la página completa o, por el contrario, solo del cuerpo. | Si | `true` |
-Devuelve: {string}
 
+Devuelve: {string}
 
 #### `obtenerCss`
 Devuelve el CSS de la vista.
@@ -211,8 +211,8 @@ Genera y devuelve el objeto correspondiente a un componente en particular para s
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `*` | Instancia o cualquier valor que identifique al componente compatible con obtenerInstanciaComponente(). |  |  |
-Devuelve: {Object}
 
+Devuelve: {Object}
 
 #### `reemplazarHtml`
 Inserta el código html en el cuerpo del editor. Este método solo debería utilizarse en modo edición.
@@ -235,8 +235,8 @@ Inicializa la vista y sus componentes dado su json.
 |--|--|--|--|--|
 | `json` | `Object` | Objeto (JSON de la vista decodificado). |  |  |
 | `controlador` | `controlador` | Instancia del controlador de la vista. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `crearControlador`
 Crea la instancia del controlador.
@@ -278,8 +278,8 @@ Devuelve la instancia de la vista (es decir, del componente, no del controlador)
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre de la vista embebible. Si se omite, devolverá la vista principal. | Si |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `actualizar`
 Desencadena la actualización de componentes en toda la vista. Este método no redibuja todos los componentes ni reasigna todas las propiedades de cada uno. Está diseñado
@@ -294,8 +294,8 @@ Recupera el código HTML y JSON de una vista embebible y envía un objeto {json,
 | `nombre` | `string` | Nombre de la vista. |  |  |
 | `retorno` | `function` | Función de retoro. |  |  |
 | `precarga` | `boolean\|string` | Mostrar precarga. TRUE para la precarga normal, "barra" para utilizar la barra de progreso o FALSE para deshabilitar. | Si | `"barra"` |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `registrarControlador`
 
@@ -314,8 +314,8 @@ Devuelve la instancia del controlador.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del controlador de vista embebible. Si se omite, devolverá el controlador de la vista principal. | Si |  |
-Devuelve: {Controlador}
 
+Devuelve: {Controlador}
 
 #### `obtenerControladores`
 Devuelve el listado de controladores disponibles.
@@ -337,8 +337,8 @@ Devuelve la instancia del controlador para la vista dada. No creará el controla
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre de la vista. |  |  |
-Devuelve: {controlador|null}
 
+Devuelve: {controlador|null}
 
 #### `registrarModulo`
 Registra un módulo.
@@ -347,8 +347,8 @@ Registra un módulo.
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del módulo. |  |  |
 | `funcion` | `function` | Función. |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `obtenerInstanciaModulo`
 Crea y devuelve una nueva instancia del módulo especificado.
@@ -356,8 +356,8 @@ Crea y devuelve una nueva instancia del módulo especificado.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del módulo. |  |  |
-Devuelve: {Modulo}
 
+Devuelve: {Modulo}
 
 #### `establecerModoEdicion`
 
@@ -432,8 +432,8 @@ Navega a la vista o URL especificada.
 |--|--|--|--|--|
 | `ruta` | `string` | URL o nombre de vista de destino. |  |  |
 | `nuevaVentana` | `boolean` | Abrir en una nueva ventana. | Si | `false` |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `noIrA`
 Cambia la URL hacia la vista o URL especificada, sin navegar hacia ella.
@@ -442,8 +442,8 @@ Cambia la URL hacia la vista o URL especificada, sin navegar hacia ella.
 |--|--|--|--|--|
 | `ruta` | `string` | URL o nombre de vista de destino. |  |  |
 | `nuevaVentana` | `boolean` | Abrir en una nueva ventana. | Si | `false` |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `volver`
 Vuelve a la URL anterior. Este método no invoca el evento 'volver'.
@@ -457,8 +457,8 @@ Cambia la URL sin navegar hacia la misma.
 |--|--|--|--|--|
 | `url` | `string` | URL de destino. |  |  |
 | `estado` | `Object` | Estado. | Si | `null` |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `abrirVentana`
 Abre una ventana emergente con la vista o URL especificada.
@@ -479,8 +479,8 @@ Invoca el método correspondiente al evento en todos los controladores.
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del evento. |  |  |
 | `params` | `*` | Parámetros a pasar al método. | Si |  |
-Devuelve: {boolean}
 
+Devuelve: {boolean}
 
 #### `eventoComponentes`
 Invoca el método correspondiente al evento en todos los componentes.
@@ -491,8 +491,8 @@ Invoca el método correspondiente al evento en todos los componentes.
 | `nombre` | `string` | Nombre del evento. |  |  |
 | `soloImplementados` | `boolean` | Si es true, solo invocará aquellos métodos implementados en el componente concreto (no invocará métodos heredados). | Si | `false` |
 | `params` | `*` | Parámetros a pasar al método. | Si |  |
-Devuelve: {boolean}
 
+Devuelve: {boolean}
 
 #### `establecerCordova`
 
@@ -513,8 +513,8 @@ Devuelve el valor de un parámetro de la URL, o null si no existe.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
-Devuelve: {(string|null)}
 
+Devuelve: {(string|null)}
 
 #### `inicializar`
 Inicializa el sistema.
@@ -542,8 +542,8 @@ Inicializa la vista y ejecuta su controlador.
 | `html` | `string` | Código HTML, en caso de tratarse de una vista secundaria. | Si |  |
 | `destino` | `Node\|Element` | Elemento de destino, en caso de tratarse de una vista secundaria. | Si |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `ejecutar`
 Inicia la ejecución del sistema.
@@ -565,8 +565,8 @@ Construye un menú.
 | `habilitado` | `(function\|boolean)` | Estado del item o función a ejecutar para determinar si el item se encuentra habilitado. | Si | `true` |
 | `separador` | `boolean` | Determina si el item es seguido de un separador. | Si | `false` |
 | `submenu` | `Object[]` | Items del submenú (admiten las mismas propiedades que items). | Si |  |
-Devuelve: {Object}
 
+Devuelve: {Object}
 
 #### `actualizarMenu`
 Actualiza el estado de los items del menú.
@@ -574,8 +574,8 @@ Actualiza el estado de los items del menú.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `menu` | `Object` | Menú generado con ui.construirMenu(). |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `obtenerMenuAbierto`
 Devuelve los menú actualmente abiertos.
@@ -590,8 +590,8 @@ Abre un menú.
 | `obj` | `(Object[]\|Object)` | Array de items de menú, un menú generado con ui.construirMenu() o cualquier elemento del DOM compatible. |  |  |
 | `posicion` | `(Node\|Element\|Object)` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
 | `clase` | `string` | Clase CSS. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `animarAparecer`
 Hace aparecer el elemento en forma animada utilizando animaciones CSS.
@@ -600,8 +600,8 @@ Hace aparecer el elemento en forma animada utilizando animaciones CSS.
 |--|--|--|--|--|
 | `elem` | `(Node\|Element)` | Elemento. |  |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `animarDesaparecer`
 Hace desaparecer y oculta el elemento en forma animada utilizando animaciones CSS.
@@ -610,8 +610,8 @@ Hace desaparecer y oculta el elemento en forma animada utilizando animaciones CS
 |--|--|--|--|--|
 | `elem` | `(Node\|Element)` | Elemento. |  |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `desaparecer`
 Oculta el elemento mediante el mismo mecanismo que animarDesaparecer(), pero de forma inmediata.
@@ -619,8 +619,8 @@ Oculta el elemento mediante el mismo mecanismo que animarDesaparecer(), pero de 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elem` | `(Node\|Element)` | Elemento. |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `detenerAnimacion`
 Detiene la animación en curso.
@@ -628,8 +628,8 @@ Detiene la animación en curso.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elem` | `(Node\|Element)` | Elemento. |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `mostrarPrecarga`
 Muestra una animación de precarga.
@@ -637,8 +637,8 @@ Muestra una animación de precarga.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `tipo` | `string` | Tipo de precarga. "barra" mostrará una barra de progreso superior que no bloquee la vista; cualquier otro valor mostrará la precarga normal a pantalla completa. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `ocultarPrecarga`
 Oculta la animación de precarga.
@@ -646,8 +646,8 @@ Oculta la animación de precarga.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `tipo` | `string` | Tipo de precarga. "barra" mostrará una barra de progreso superior que no bloquee la vista; cualquier otro valor mostrará la precarga normal a pantalla completa. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `construirDialogo`
 Construye un cuadro de diálogo.
@@ -669,8 +669,8 @@ Construye un cuadro de diálogo.
 | `eliminar` | `boolean` | Determina si el diálogo se debe eliminar luego de cerrado. | Si | `false` |
 | `modal` | `boolean` | Si es true, deshabilitará las posibilidades de cancelar el diálogo. | Si | `false` |
 | `sobreponer` | `boolean` | Si es true, se forzará que quede por encima de todo, incluso de la precarga. | Si | `false` |
-Devuelve: {Dialogo}
 
+Devuelve: {Dialogo}
 
 #### `abrirDialogo`
 Abre un diálogo construido con construirDialogo().
@@ -698,8 +698,8 @@ Cierra un diálogo construido con construirDialogo().
 | `opcion` | `number` | Número de opción que cierra el diálogo, o NULL. | Si | `null` |
 | `omitirAnimacion` | `boolean` | Si es true, ierra el diálogo inmediatamente. | Si | `false` |
 | `eliminar` | `boolean` | Eliminar el diálogo luego de cerrar. Si se omite, se tomará de la configuración del diálogo. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `eliminarDialogo`
 Elimina o destruye un diálogo construido con construirDialogo().
@@ -727,6 +727,7 @@ Crea un desplegable debajo de un componente.
 | `retornoCierre` | `function` | Función de retorno al cerrarse el desplegable en forma automática. | Si |  |
 | `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
 | `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
+
 Devuelve: {Desplegable}
 
 ##### Sobrecarga 2
@@ -756,8 +757,8 @@ Devuelve: {Desplegable}
 | `retornoCierre` | `function` | Función de retorno al cerrarse el desplegable en forma automática. | Si |  |
 | `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
 | `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
-Devuelve: {Desplegable}
 
+Devuelve: {Desplegable}
 
 #### `abrirDesplegable`
 Posiciona y muestra un desplegable.
@@ -765,8 +766,8 @@ Posiciona y muestra un desplegable.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `desplegable` | `Desplegable` | Objeto generado con ui.crearDesplegable(). |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `cerrarDesplegable`
 Cierra un desplegable.
@@ -775,8 +776,8 @@ Cierra un desplegable.
 |--|--|--|--|--|
 | `desplegable` | `Desplegable` | Objeto generado con ui.crearDesplegable(). |  |  |
 | `animar` | `boolean` | Cerrar con animación. | Si | `true` |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `alerta`
 Muestra un diálogo de alerta o información (equivalente a alert()).
@@ -829,8 +830,8 @@ Construye un menú.
 | `habilitado` | `(function\|boolean)` | Estado del item o función a ejecutar para determinar si el item se encuentra habilitado. | Si | `true` |
 | `separador` | `boolean` | Determina si el item es seguido de un separador. | Si | `false` |
 | `submenu` | `Object[]` | Items del submenú (admiten las mismas propiedades que items). | Si |  |
-Devuelve: {Object}
 
+Devuelve: {Object}
 
 #### `actualizarMenu`
 Actualiza el estado de los items del menú.
@@ -838,8 +839,8 @@ Actualiza el estado de los items del menú.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `menu` | `Object` | Menú generado con ui.construirMenu(). |  |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 
 #### `obtenerMenuAbierto`
 Devuelve los menú actualmente abiertos.
@@ -854,6 +855,6 @@ Abre un menú.
 | `obj` | `(Object[]\|Object)` | Array de items de menú, un menú generado con ui.construirMenu() o cualquier elemento del DOM compatible. |  |  |
 | `posicion` | `(Node\|Element\|Object)` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
 | `clase` | `string` | Clase CSS. | Si |  |
-Devuelve: {ui}
 
+Devuelve: {ui}
 

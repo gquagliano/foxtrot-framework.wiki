@@ -38,6 +38,6 @@ Genera y devuelve la celda <td> para el cuerpo de la tabla.
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
-Devuelve: {Node}
 
+Devuelve: {Node}
 

@@ -20,8 +20,8 @@ Regenera los botones del encabezado.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `regenerar` | `boolean` | Regenerar botones. | Si | `true` |
-Devuelve: {componentePestanas}
 
+Devuelve: {componentePestanas}
 
 #### `desactivarTodas`
 Desactiva todas las pestañas.
@@ -34,8 +34,8 @@ Activa una pestaña dado su orden o instancia.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `pestana` | `(number\|Componente)` | Pestaña a activar. |  |  |
-Devuelve: {componentePestanas}
 
+Devuelve: {componentePestanas}
 
 #### `pestanaActivada`
 Ejecuta el evento pestanaActivada.
@@ -43,6 +43,6 @@ Ejecuta el evento pestanaActivada.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `pestana` | `componentePestana` | Pestaña activada. |  |  |
-Devuelve: {componentePestanas}
 
+Devuelve: {componentePestanas}
 

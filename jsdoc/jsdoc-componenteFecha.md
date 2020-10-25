@@ -20,8 +20,8 @@ Evento Intro.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `propiedadModificada`
 Actualiza el componente.
@@ -49,8 +49,8 @@ Establece la fecha.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `epoch` | `(number\|null)` | Fecha epoch. |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `validarValor`
 Valida y convierte el valor actual del campo.
@@ -63,6 +63,6 @@ Devuelve o establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
-Devuelve: {(*|Componente)}
 
+Devuelve: {(*|Componente)}
 

@@ -13,8 +13,8 @@ Establece la solicitud a analizar.
 |--|--|--|--|--|
 | `$uri` | `string` | URI. |  |  |
 | `$params` | `object\|array` | Parámetros. |  |  |
-Devuelve: \enrutador
 
+Devuelve: \enrutador
 
 #### `obtenerUrlVista`
 Determina la URL de una vista.
@@ -22,8 +22,8 @@ Determina la URL de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$vista` | `string` | Nombre de la vista. |  |  |
-Devuelve: string
 
+Devuelve: string
 
 #### `obtenerUrlRecursosAplicacion`
 Devuelve la URL de recursos de la aplicación.
@@ -36,8 +36,8 @@ Determina la URL del archivo CSS de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
-Devuelve: string
 
+Devuelve: string
 
 #### `obtenerUrlControlador`
 Determina la URL del controlador de una vista.
@@ -45,8 +45,8 @@ Determina la URL del controlador de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
-Devuelve: string
 
+Devuelve: string
 
 #### `obtenerNombreVistaPrincipal`
 Devuelve el nombre de la vista principal.
@@ -89,8 +89,8 @@ Establece el recurso que responderá a la solicitud.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$recurso` | `\solicitud` | Instancia del recurso. |  |  |
-Devuelve: \enrutador
 
+Devuelve: \enrutador
 
 #### `fabricarRecurso`
 Crea una instancia del recurso y lo establece como el que responderá a la solicitud. Devuelve la instancia del recurso creada. Nota: Este valor no será
@@ -99,8 +99,8 @@ sanitizado, no debe pasarse un valor obtenido desde el cliente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$tipo` | `string` | Nombre del tipo de recurso. |  |  |
-Devuelve: \solicitud
 
+Devuelve: \solicitud
 
 #### `obtenerRedireccionamiento`
 Devuelve un objeto con el redireccionamiento a realizar, o null.
@@ -114,8 +114,8 @@ Establece un redireccionamiento. Únicamente válido durante la etapa de anális
 |--|--|--|--|--|
 | `$destino` |  |  |  |  |
 | `$codigo` |  |  | Si | `'301'` |
-Devuelve: \enrutador
 
+Devuelve: \enrutador
 
 #### `establecerError`
 Establece que la solicitud es errónea. Únicamente válido durante la etapa de análisis.

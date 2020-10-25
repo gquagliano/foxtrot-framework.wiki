@@ -16,8 +16,8 @@ Asigna los elementos o propiedades en las propiedades de esta instancia.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$valores` | `object\|array` | Valores a asignar en las propiedades de la instancia. |  |  |
-Devuelve: \entidad
 
+Devuelve: \entidad
 
 #### `establecerValoresPublicos`
 Asigna los elementos o propiedades provistos en las propiedades de esta instancia que cuenten con la etiqueta @publico. Cuando se reciban datos desde el cliente,
@@ -26,8 +26,8 @@ debe utilizarse este método en lugar de establecerValores().
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$valores` | `object\|array` | Valores a asignar en las propiedades de la instancia. |  |  |
-Devuelve: \entidad
 
+Devuelve: \entidad
 
 #### `procesarValores`
 Método para sobreescribir a ser invocado tras asignarse las propiedades de la instancia, a fin de realizar cualquier postproceso que requiera
@@ -41,8 +41,8 @@ Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entida
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$bd` |  |  | Si | `null` |
-Devuelve: \modelo
 
+Devuelve: \modelo
 
 #### `obtenerObjeto`
 Devuelve un objeto estándar con los valores de la instancia.

@@ -10,8 +10,8 @@ Filtra los elementos y devuelve un nuevo listado como array (¡no NodeList!).
 |--|--|--|--|--|
 | `filtro` | `Object` | Filtro (ver documentación de es().) |  |  |
 | `negado` | `boolean` | Negar el filtro. |  |  |
-Devuelve: {Node[]|Element[]}
 
+Devuelve: {Node[]|Element[]}
 
 #### `obtener`
 Devuelve un elemento dado su índice, o null.

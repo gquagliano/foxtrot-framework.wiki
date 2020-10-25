@@ -27,8 +27,8 @@ Busca y devuelve todos los componentes del grupo.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `desactivar` | `boolean` | Desactiva todos los componentes excepto esta instancia. | Si | `false` |
-Devuelve: {Object}
 
+Devuelve: {Object}
 
 #### `desactivarGrupo`
 Desactiva los demás componentes del grupo.
@@ -51,8 +51,8 @@ Establece o devuelve el valor del componente en forma individual, ignorando la p
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `boolean` | Valor a establecer. | Si |  |
-Devuelve: {(boolean|componente)}
 
+Devuelve: {(boolean|componente)}
 
 #### `valor`
 Establece o devuelve el valor del componente.
@@ -60,6 +60,6 @@ Establece o devuelve el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `boolean` | Valor a establecer. | Si |  |
-Devuelve: {(boolean|componente)}
 
+Devuelve: {(boolean|componente)}
 

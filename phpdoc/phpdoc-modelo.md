@@ -158,8 +158,8 @@ campos con @omitir.
 | `$item` | `\entidad` | Item a procesar. |  |  |
 | `$procesarOmitidos` | `bool` | Procesar los campos con @omitir. | Si | `true` |
 | `$procesar1n` | `bool` | Procesar las relaciones 1:n. | Si | `true` |
-Devuelve: \modelo
 
+Devuelve: \modelo
 
 #### `donde`
 Agrega una condición.
@@ -178,12 +178,14 @@ Agrega una condición.
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
 | `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
 | `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
 ##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -208,12 +210,14 @@ Agrega una condición.
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
 | `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
 | `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
 ##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -341,8 +345,8 @@ una entidad siempre sobreescribirá la entidad previamente asignada.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$objeto` | `object\|array\|\entidad` | Entidad u objeto o array [propiedad=>valor]. |  |  |
-Devuelve: \modelo
 
+Devuelve: \modelo
 
 #### `establecerValor`
 Establece un valor a guardar.
@@ -351,8 +355,8 @@ Establece un valor a guardar.
 |--|--|--|--|--|
 | `$propiedad` | `string` | Nombre de la propiedad. |  |  |
 | `$valor` | `mixed` | Valor a asignar. |  |  |
-Devuelve: \modelo
 
+Devuelve: \modelo
 
 #### `establecerValoresPublicos`
 Crea una nueva entidad, asignando los valores provistos mediante entidad::establecerValoresPublicos(), y la asigna a los valores para la próxima consulta.
@@ -360,8 +364,8 @@ Crea una nueva entidad, asignando los valores provistos mediante entidad::establ
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$valores` | `object\|array` | Valores a asignar. |  |  |
-Devuelve: \modelo
 
+Devuelve: \modelo
 
 #### `obtenerEntidad`
 Devuelve los valores establecidos para guardar, que pueden haber sido actualizados tras la última consulta (por ejemplo, los IDs tras una inserción.)
@@ -398,8 +402,8 @@ Devuelve un registro dado su ID.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$id` |  |  |  |  |
-Devuelve: \entidad
 
+Devuelve: \entidad
 
 #### `obtenerListado`
 Ejecuta la consulta y devuelve un array de elementos.
@@ -408,8 +412,8 @@ Ejecuta la consulta y devuelve un array de elementos.
 |--|--|--|--|--|
 | `$objetoEstandar` |  |  | Si | `false` |
 | `...$campos` |  |  |  |  |
-Devuelve: array
 
+Devuelve: array
 
 #### `obtenerListadoAsociativo`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
@@ -419,6 +423,7 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 |--|--|--|--|--|
 | `$clave` |  |  |  |  |
 | `$valor` |  |  |  |  |
+
 Devuelve: array
 
 ##### Sobrecarga 2
@@ -426,8 +431,8 @@ Devuelve: array
 |--|--|--|--|--|
 | `$clave` |  |  |  |  |
 | `$valor` |  |  |  |  |
-Devuelve: array
 
+Devuelve: array
 
 #### `obtenerCantidad`
 Devuelve la cantidad de elementos encontrados o afectados por la última consulta.
@@ -538,8 +543,8 @@ Procesa una cadena para realizar una búsqueda fonética o almacenar en el cach�
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cadena` |  |  |  |  |
-Devuelve: array
 
+Devuelve: array
 
 #### `generarConsultaBusquedaFonetica`
 Devuelve la porción de código SQL para realizar una búsqueda fonética. Devuelve un objeto [sql,parametros].
@@ -548,6 +553,6 @@ Devuelve la porción de código SQL para realizar una búsqueda fonética. Devue
 |--|--|--|--|--|
 | `$campo` |  |  |  |  |
 | `$cadena` |  |  |  |  |
-Devuelve: object
 
+Devuelve: object
 

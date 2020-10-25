@@ -20,8 +20,8 @@ Aborta la carga en curso.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `limpiar` | `boolean` | Si es true, limpiará el valor del componente y del campo de archivo. | Si | `true` |
-Devuelve: {componente}
 
+Devuelve: {componente}
 
 #### `subirArchivos`
 Envía los archivos seleccionados al servidor.
@@ -50,8 +50,8 @@ Devuelve a la función de retorno un array de objetos {nombre,datos}, donde nomb
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `funcion` |  |  |  |  |
-Devuelve: {Object[]}
 
+Devuelve: {Object[]}
 
 #### `propiedadModificada`
 Actualiza el componente.
@@ -69,6 +69,6 @@ Devuelve o establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `null` | Valor a establecer. Si se omite, devolverá el valor actual. Nótese que el único valor admitido es null para reestablecer el campo. | Si |  |
-Devuelve: {(*|Componente)}
 
+Devuelve: {(*|Componente)}
 

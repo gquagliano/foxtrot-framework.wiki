@@ -30,8 +30,8 @@ Establece las opciones del desplegable.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `(Object\|Object[])` | Listado u objeto. |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `actualizar`
 Actualiza el componente.

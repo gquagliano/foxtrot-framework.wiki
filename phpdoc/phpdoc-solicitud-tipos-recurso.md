@@ -17,8 +17,8 @@ Determina si los parámetros dados a una solicitud de este tipo.
 |--|--|--|--|--|
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
-Devuelve: bool
 
+Devuelve: bool
 
 #### `obtenerRuta`
 Devuelve la ruta local al recurso solicitado.
@@ -31,6 +31,6 @@ Establece el recurso a devolver. Nota: Este valor no será sanitizado, no debe p
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$ruta` | `string` | Ruta local al archivo. |  |  |
-Devuelve: \solicitud\tipos\recurso
 
+Devuelve: \solicitud\tipos\recurso
 

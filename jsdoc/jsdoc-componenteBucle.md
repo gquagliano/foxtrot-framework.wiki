@@ -21,8 +21,8 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
-Devuelve: Componente
 
+Devuelve: Componente
 
 #### `actualizar`
 Actualiza el componente.
@@ -42,8 +42,8 @@ Genera y devuelve un nuevo item.
 | `hijo` |  |  |  |  |
 | `obj` | `Object` | Objeto a representar (datos del item). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `generarItems`
 Genera los items del componente.
@@ -56,8 +56,8 @@ Devuelve o establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer | Si |  |
-Devuelve: {*}
 
+Devuelve: {*}
 
 #### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
@@ -75,8 +75,8 @@ Agrega un nuevo elemento.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
-Devuelve: {componente}
 
+Devuelve: {componente}
 
 #### `removerElemento`
 Remueve un elemento dado su índice.
@@ -84,6 +84,6 @@ Remueve un elemento dado su índice.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `indice` | `number` | Número de fila (basado en 0). |  |  |
-Devuelve: {componente}
 
+Devuelve: {componente}
 

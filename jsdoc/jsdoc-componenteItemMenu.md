@@ -30,8 +30,8 @@ Modifica el texto de la etiqueta del menú.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `string` | Valor a establecer (puede contener HTML.) |  |  |
-Devuelve: Componente
 
+Devuelve: Componente
 
 #### `eliminar`
 Elimina el componente (método para sobreescribir).
@@ -39,8 +39,8 @@ Elimina el componente (método para sobreescribir).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `descendencia` |  |  |  |  |
-Devuelve: {Componente}
 
+Devuelve: {Componente}
 
 #### `cerrarContenedor`
 Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.

@@ -95,8 +95,8 @@ Limpia una URI.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$uri` | `string` | Ruta a procesar. |  |  |
-Devuelve: string
 
+Devuelve: string
 
 #### `prepararNombreClase` (estático)
 Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio
@@ -106,8 +106,8 @@ espacio/consulta-producto -> [nombre=>consultaProducto,espacio=>\espacio).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a procesar. |  |  |
-Devuelve: object
 
+Devuelve: object
 
 #### `prepararNombreMetodo` (estático)
 Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: consulta-producto -> consultaProducto).
@@ -115,8 +115,8 @@ Valida y corrije un nombre de método. Removerá caracteres inválidos y convert
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a procesar. |  |  |
-Devuelve: string
 
+Devuelve: string
 
 #### `obtenerInstanciaBd` (estático)
 Devuelve la instancia de la clase \bd, creándola si es necesario.
@@ -129,8 +129,8 @@ Crea y deuvelve una instancia de un modelo de datos.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del modelo a crear. |  |  |
-Devuelve: \modelo
 
+Devuelve: \modelo
 
 #### `obtenerInstanciaModulo` (estático)
 Crea y deuvelve una instancia de un módulo dado su nombre.
@@ -139,8 +139,8 @@ Crea y deuvelve una instancia de un módulo dado su nombre.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del módulo a crear. |  |  |
 | `$publico` | `bool` | Determina si debe devolver la clase pública (true) o la clase privada (false). | Si | `false` |
-Devuelve: \modulo
 
+Devuelve: \modulo
 
 #### `obtenerInstanciaComponente` (estático)
 Crea y deuvelve una instancia de un componente dado su nombre.
@@ -149,8 +149,8 @@ Crea y deuvelve una instancia de un componente dado su nombre.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del componente a crear. |  |  |
 | `$publico` | `bool` | Determina si debe devolver la clase pública (true) o la clase privada (false). | Si | `false` |
-Devuelve: \modulo
 
+Devuelve: \modulo
 
 #### `obtenerVista` (estático)
 Devuelve un objeto los parámetros y el cuerpo de una vista.
@@ -158,8 +158,8 @@ Devuelve un objeto los parámetros y el cuerpo de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la vista. |  |  |
-Devuelve: object
 
+Devuelve: object
 
 #### `devolverVista` (estático)
 

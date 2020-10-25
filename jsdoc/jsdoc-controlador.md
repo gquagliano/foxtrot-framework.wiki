@@ -40,8 +40,8 @@ Agrega la instancia del componente al repositorio.
 |--|--|--|--|--|
 | `componente` | `componente` | Componente. |  |  |
 | `nombre` | `string` | Si se especifica el nombre, será agregado a componentes en lugar de instanciasComponentes. | Si |  |
-Devuelve: {controlador}
 
+Devuelve: {controlador}
 
 #### `removerComponente`
 Elimina las referencias a la instancia del componente.
@@ -49,8 +49,8 @@ Elimina las referencias a la instancia del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `componente` | `componente` | Componente. |  |  |
-Devuelve: {controlador}
 
+Devuelve: {controlador}
 
 #### `establecerNombre`
 Establece el nombre de la instancia (método para sobreescribir).
@@ -94,8 +94,8 @@ Establece los valores del controlador.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto {valores:propiedades} a asignar. |  |  |
-Devuelve: {controlador}
 
+Devuelve: {controlador}
 
 #### `inicializado`
 Evento 'Inicializado' (método para sobreescribir).

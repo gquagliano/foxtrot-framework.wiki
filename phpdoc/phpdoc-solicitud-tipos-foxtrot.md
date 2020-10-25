@@ -17,8 +17,8 @@ Determina si los parámetros dados a una solicitud de este tipo.
 |--|--|--|--|--|
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
-Devuelve: bool
 
+Devuelve: bool
 
 #### `obtenerOperacion`
 Devuelve el nombre de la operación solicitada.
@@ -31,6 +31,6 @@ Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse u
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la operación. |  |  |
-Devuelve: \solicitud\tipos\foxtrot
 
+Devuelve: \solicitud\tipos\foxtrot
 

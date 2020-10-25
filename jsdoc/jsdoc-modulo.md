@@ -14,8 +14,8 @@ Fabrica una instancia de un módulo concreto dada su función.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `fn` |  |  |  |  |
-Devuelve: {modulo}
 
+Devuelve: {modulo}
 
 #### `inicializar`
 Inicializa la instancia tras ser creada (método para sobreescribir).

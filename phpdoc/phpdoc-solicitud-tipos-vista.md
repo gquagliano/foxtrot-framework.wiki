@@ -17,8 +17,8 @@ Determina si los parámetros dados a una solicitud de este tipo.
 |--|--|--|--|--|
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
-Devuelve: bool
 
+Devuelve: bool
 
 #### `obtenerVista`
 Devuelve el nombre de la vista solicitada
@@ -31,6 +31,6 @@ Establece el nombre de la vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la vista. |  |  |
-Devuelve: \solicitud\tipos\vista
 
+Devuelve: \solicitud\tipos\vista
 
