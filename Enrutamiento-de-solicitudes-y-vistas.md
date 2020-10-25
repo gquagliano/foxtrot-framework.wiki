@@ -32,7 +32,7 @@ Por defecto, se realiza el enrutamiento de la siguiente forma:
 
 Foxtrot ejecuta automáticamente métodos de diferentes clases, tras estrictas validaciones de seguridad, en base a los valores de distintos parámetros POST como `__c`, `__m`, `__a`, etc.
 
-Desde el cliente, se debe utilizar la clase de servidor, la cual abstrae toda la capa de comunicación. Los controladores y el controlador principal de la aplicación presentan, además, una propiedad `servidor` (accesible también mediante `obtenerServidor()`) que redireccionará automáticamente toda llamada a métodos de la misma (`this.servidor.metodo()`) al controlador PHP correspondiente. Ver [Comunicación cliente<->servidor](Comunicación-cliente---servidor) para más información.
+Desde el cliente, se debe utilizar la clase de servidor, la cual abstrae toda la capa de comunicación. Los controladores y el controlador principal de la aplicación presentan, además, una propiedad `servidor` (accesible también mediante `obtenerServidor()`) que redireccionará automáticamente toda llamada a métodos de la misma (`this.servidor.metodo()`) al controlador PHP correspondiente. Ver [Comunicación cliente<->servidor](Comunicación-cliente-servidor) para más información.
 
 Si se está escribiendo un API REST, se debe crear un enrutador que procese las solicitudes, evitando proporcionar al usuario externo URLs que contengan estos parámetros.
 
