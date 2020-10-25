@@ -11,7 +11,7 @@ Inicializa la instancia tras ser creada o restaurada.
 #### `recuperarPropiedades`
 Recupera desde el DOM los valores de las propiedades.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
@@ -35,10 +35,10 @@ Actualiza el componente.
 #### `editor`
 Evento `editor`.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `editorDesactivado`
 Evento `editorDesactivado`.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 

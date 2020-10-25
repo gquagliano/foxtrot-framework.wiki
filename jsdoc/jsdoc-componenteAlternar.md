@@ -14,12 +14,12 @@ Crea el elemento del DOM para esta instancia.
 #### `editor`
 Evento `editor`.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `establecerEventos`
 Establece los eventos predeterminados.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `buscarGrupo`
 Busca y devuelve todos los componentes del grupo.
@@ -28,12 +28,12 @@ Busca y devuelve todos los componentes del grupo.
 |--|--|--|--|--|
 | `desactivar` | `boolean` | Desactiva todos los componentes excepto esta instancia. | Si | `false` |
 
-Devuelve: `{Object}`
+Devuelve: `Object`
 
 #### `desactivarGrupo`
 Desactiva los demás componentes del grupo.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `propiedadModificada`
 Actualiza el componente.
@@ -52,7 +52,7 @@ Establece o devuelve el valor del componente en forma individual, ignorando la p
 |--|--|--|--|--|
 | `valor` | `boolean` | Valor a establecer. | Si |  |
 
-Devuelve: `{(boolean|componente)}`
+Devuelve: `(boolean|componente)`
 
 #### `valor`
 Establece o devuelve el valor del componente.
@@ -61,5 +61,5 @@ Establece o devuelve el valor del componente.
 |--|--|--|--|--|
 | `valor` | `boolean` | Valor a establecer. | Si |  |
 
-Devuelve: `{(boolean|componente)}`
+Devuelve: `(boolean|componente)`
 

@@ -14,7 +14,7 @@ Crea el elemento del DOM para esta instancia (método para sobreescribir).
 #### `editor`
 Evento `editor`.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `propiedadModificada`
 Actualiza el componente tras la modificación de una propiedad.
@@ -29,7 +29,7 @@ Actualiza el componente tras la modificación de una propiedad.
 #### `generarTh`
 Genera y devuelve la celda <th> para el encabezado de la tabla.
 
-Devuelve: `{Node}`
+Devuelve: `Node`
 
 #### `generarTd`
 Genera y devuelve la celda <td> para el cuerpo de la tabla.
@@ -39,5 +39,5 @@ Genera y devuelve la celda <td> para el cuerpo de la tabla.
 | `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
-Devuelve: `{Node}`
+Devuelve: `Node`
 

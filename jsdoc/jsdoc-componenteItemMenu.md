@@ -40,10 +40,10 @@ Elimina el componente (método para sobreescribir).
 |--|--|--|--|--|
 | `descendencia` |  |  |  |  |
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `cerrarContenedor`
 Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 

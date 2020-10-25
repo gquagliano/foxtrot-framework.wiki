@@ -27,12 +27,12 @@ Devuelve: `Componente`
 #### `actualizar`
 Actualiza el componente.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `mostrarMensajeSinDatos`
 Genera el mensaje de bloque sin datos.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `generarItem`
 Genera y devuelve un nuevo item.
@@ -43,12 +43,12 @@ Genera y devuelve un nuevo item.
 | `obj` | `Object` | Objeto a representar (datos del item). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `generarItems`
 Genera los items del componente.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `valor`
 Devuelve o establece el valor del componente.
@@ -57,17 +57,17 @@ Devuelve o establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer | Si |  |
 
-Devuelve: `{*}`
+Devuelve: `*`
 
 #### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
 
-Devuelve: `{(Object[])}`
+Devuelve: `(Object[])`
 
 #### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
 
-Devuelve: `{Object}`
+Devuelve: `Object`
 
 #### `agregarElemento`
 Agrega un nuevo elemento.
@@ -76,7 +76,7 @@ Agrega un nuevo elemento.
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
 
-Devuelve: `{componente}`
+Devuelve: `componente`
 
 #### `removerElemento`
 Remueve un elemento dado su índice.
@@ -85,5 +85,5 @@ Remueve un elemento dado su índice.
 |--|--|--|--|--|
 | `indice` | `number` | Número de fila (basado en 0). |  |  |
 
-Devuelve: `{componente}`
+Devuelve: `componente`
 

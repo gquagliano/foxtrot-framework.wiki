@@ -27,22 +27,22 @@ Actualiza el componente tras la modificación de una propiedad.
 #### `actualizarContenedor`
 Actualiza el contenedor de pestañas (componente Pestañas).
 
-Devuelve: `{componentePestana}`
+Devuelve: `componentePestana`
 
 #### `activar`
 Activa, o trae al frente, la pestaña.
 
-Devuelve: `{componentePestana}`
+Devuelve: `componentePestana`
 
 #### `desactivar`
 Desactiva la pestaña.
 
-Devuelve: `{componentePestana}`
+Devuelve: `componentePestana`
 
 #### `esActiva`
 Devuelve si la pestaña es la pestaña activa o no.
 
-Devuelve: `{boolean}`
+Devuelve: `boolean`
 
 #### `eliminar`
 Elimina el componente.
@@ -51,5 +51,5 @@ Elimina el componente.
 |--|--|--|--|--|
 | `descendencia` | `*` | Parámetro de uso interno. |  |  |
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 

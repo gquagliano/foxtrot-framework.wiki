@@ -28,7 +28,7 @@ Reemplaza el contenido del componente.
 |--|--|--|--|--|
 | `html` | `string` | Contenido. |  |  |
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `establecerTexto`
 Reemplaza el contenido del componente como texto plano (sin HTML).
@@ -37,5 +37,5 @@ Reemplaza el contenido del componente como texto plano (sin HTML).
 |--|--|--|--|--|
 | `texto` | `string` | Contenido. |  |  |
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 

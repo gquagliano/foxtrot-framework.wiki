@@ -34,27 +34,27 @@ Devuelve: `Componente`
 #### `actualizar`
 Actualiza el componente.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `mostrarMensajeSinDatos`
 Genera la fila con el mensaje de tabla sin datos.
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `buscarFilas`
 Devuelve los componentes fila que no sean autogenerados.
 
-Devuelve: `{Componente[]}`
+Devuelve: `Componente[]`
 
 #### `generarEncabezados`
 Genera el encabezado de la tabla
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `generarFilas`
 Genera las filas de la tabla
 
-Devuelve: `{Componente}`
+Devuelve: `Componente`
 
 #### `valor`
 Devuelve o establece el valor del componente.
@@ -63,17 +63,17 @@ Devuelve o establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer | Si |  |
 
-Devuelve: `{*}`
+Devuelve: `*`
 
 #### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
 
-Devuelve: `{(Object[])}`
+Devuelve: `(Object[])`
 
 #### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
 
-Devuelve: `{Object}`
+Devuelve: `Object`
 
 #### `agregarFila`
 Agrega una nueva fila.
@@ -82,7 +82,7 @@ Agrega una nueva fila.
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
 
-Devuelve: `{componente}`
+Devuelve: `componente`
 
 #### `removerFila`
 Remueve una fila dado su índice.
@@ -91,5 +91,5 @@ Remueve una fila dado su índice.
 |--|--|--|--|--|
 | `indice` | `number` | Número de fila (basado en 0). |  |  |
 
-Devuelve: `{componente}`
+Devuelve: `componente`
 

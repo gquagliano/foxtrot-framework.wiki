@@ -75,5 +75,5 @@ Busca y ejecuta todas las expresiones presentes en una cadena. Las llaves pueden
 |--|--|--|--|--|
 | `cadena` |  |  |  |  |
 
-Devuelve: `{*} Cuando la cadena contenga una única expresión, el valor de retorno puede ser cualquier tipo resultante de la misma. Cuando se trate de una cadena con múltiples expresiones, el retorno siempre será una cadena con las expresiones reemplazadas por sus valores.`
+Devuelve: `*} Cuando la cadena contenga una única expresión, el valor de retorno puede ser cualquier tipo resultante de la misma. Cuando se trate de una cadena con múltiples expresiones, el retorno siempre será una cadena con las expresiones reemplazadas por sus valores.`
 
