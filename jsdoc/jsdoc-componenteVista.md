@@ -13,7 +13,7 @@ Establece el nombre del controlador actual de la vista.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` |  |  |  |  |
+| `nombre` | `string` |  |  |  |
 
 #### `restaurar`
 Inicializa la instancia en base a su ID y sus parámetros.

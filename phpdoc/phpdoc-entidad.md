@@ -17,7 +17,7 @@ Asigna los elementos o propiedades en las propiedades de esta instancia.
 |--|--|--|--|--|
 | `$valores` | `object\|array` | Valores a asignar en las propiedades de la instancia. |  |  |
 
-Devuelve: `\entidad`
+**Devuelve:** `\entidad`
 
 #### `establecerValoresPublicos`
 Asigna los elementos o propiedades provistos en las propiedades de esta instancia que cuenten con la etiqueta @publico. Cuando se reciban datos desde el cliente,
@@ -27,13 +27,13 @@ debe utilizarse este método en lugar de establecerValores().
 |--|--|--|--|--|
 | `$valores` | `object\|array` | Valores a asignar en las propiedades de la instancia. |  |  |
 
-Devuelve: `\entidad`
+**Devuelve:** `\entidad`
 
 #### `procesarValores`
 Método para sobreescribir a ser invocado tras asignarse las propiedades de la instancia, a fin de realizar cualquier postproceso que requiera
 la entidad concreta.
 
-Devuelve: `\entidad`
+**Devuelve:** `\entidad`
 
 #### `fabricarModelo`
 Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entidades.
@@ -42,20 +42,20 @@ Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entida
 |--|--|--|--|--|
 | `$bd` |  |  | Si | `null` |
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `obtenerObjeto`
 Devuelve un objeto estándar con los valores de la instancia.
 
-Devuelve: `object`
+**Devuelve:** `object`
 
 #### `procesarRelaciones`
 Procesa los campos relacionales que no hayan sido asignados.
 
-Devuelve: `\entidad`
+**Devuelve:** `\entidad`
 
 #### `obtenerCampos` (estático)
 Devuelve el listado de campos con la configuración de cada uno.
 
-Devuelve: `object[] Objeto nombre->parametros.`
+**Devuelve:** `object[] Objeto nombre->parametros.`
 

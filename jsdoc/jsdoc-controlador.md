@@ -12,26 +12,26 @@ Devuelve la instancia del gestor de la interfaz con el servidor.
 #### `obtenerNombreVista`
 Devuelve el nombre de la vista que está controlando actualmente.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `establecerVista`
 Establece la instancia de la vista que está controlando actualmente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `vista` |  |  |  |  |
+| `vista` | `Componente` |  |  |  |
 
 #### `obtenerVista`
 Devuelve la instancia de la vista que está controlando actualmente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `vista` |  |  |  |  |
+| `vista` | `Componente` |  |  |  |
 
 #### `obtenerComponentes`
 Devuelve el listado de componentes.
 
-Devuelve: `componente[]`
+**Devuelve:** `componente[]`
 
 #### `agregarComponente`
 Agrega la instancia del componente al repositorio.
@@ -41,7 +41,7 @@ Agrega la instancia del componente al repositorio.
 | `componente` | `componente` | Componente. |  |  |
 | `nombre` | `string` | Si se especifica el nombre, será agregado a componentes en lugar de instanciasComponentes. | Si |  |
 
-Devuelve: `controlador`
+**Devuelve:** `controlador`
 
 #### `removerComponente`
 Elimina las referencias a la instancia del componente.
@@ -50,7 +50,7 @@ Elimina las referencias a la instancia del componente.
 |--|--|--|--|--|
 | `componente` | `componente` | Componente. |  |  |
 
-Devuelve: `controlador`
+**Devuelve:** `controlador`
 
 #### `establecerNombre`
 Establece el nombre de la instancia (método para sobreescribir).
@@ -86,7 +86,7 @@ Devuelve los parámetros del controlador para su almacenamiento.
 #### `obtenerValores`
 Devuelve los valores del controlador (propiedades asignadas en this.valores).
 
-Devuelve: `Object`
+**Devuelve:** `Object`
 
 #### `establecerValores`
 Establece los valores del controlador.
@@ -95,7 +95,7 @@ Establece los valores del controlador.
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto {valores:propiedades} a asignar. |  |  |
 
-Devuelve: `controlador`
+**Devuelve:** `controlador`
 
 #### `inicializado`
 Evento 'Inicializado' (método para sobreescribir).
@@ -113,7 +113,7 @@ Evento 'Navegación' (método para sobreescribir).
 #### `volver`
 Evento 'Volver' (método para sobreescribir).
 
-Devuelve: `boolean`
+**Devuelve:** `boolean`
 
 #### `errorServidor`
 Evento 'Error Servidor' (método para sobreescribir).

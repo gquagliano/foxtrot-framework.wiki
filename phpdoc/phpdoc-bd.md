@@ -43,7 +43,7 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 | `$prefijo` |  |  | Si | `null` |
 | `$puerto` |  |  | Si | `3306` |
 
-Devuelve: `\bd`
+**Devuelve:** `\bd`
 
 #### `conectar`
 Abre la conexión a la base de datos.
@@ -119,5 +119,5 @@ Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL,
 |--|--|--|--|--|
 | `$cadena` |  |  |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 

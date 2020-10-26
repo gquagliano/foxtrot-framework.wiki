@@ -43,5 +43,5 @@ Convierte el número de minutos en H:i.
 |--|--|--|--|--|
 | `$min` |  |  |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 

@@ -11,9 +11,9 @@ Devuelve todos los eventos con las funciones asignadas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` |  |  |  |  |
-| `funcion` |  |  |  |  |
-| `captura` |  |  |  |  |
+| `nombre` | `*` |  |  |  |
+| `funcion` | `*` |  |  |  |
+| `captura` | `*` |  |  |  |
 
 #### `ejecutarEvento`
 Ejecuta todos los manejadores asignados a un evento.
@@ -37,14 +37,14 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 #### `removerEventos`
 Remueve todos los manejadores de eventos asignados.
 
-Devuelve: `EventTarget`
+**Devuelve:** `EventTarget`
 
 #### `removerEvento`
 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` |  |  |  |  |
-| `funcion` |  |  |  |  |
+| `nombre` | `*` |  |  |  |
+| `funcion` | `*` |  |  |  |
 | `captura` | `boolean` | Si un manejador se registró dos veces, uno con captura y otro sin, cada uno debe ser eliminado por separado. | Si | `false` |
 

@@ -47,7 +47,7 @@ Aplica pausarArrastre(estado) en el elemento y toda su ascendencia.
 #### `obtenerId`
 Devuelve el ID del elemento, inicializandolo si es necesario.
 
-Devuelve: `number`
+**Devuelve:** `number`
 
 #### `inicializarMetadatos`
 Inicializa los metadatos de un elemento del DOM. Trabaja con una instancia de Element (no objetoDom).
@@ -109,7 +109,7 @@ Agrega los elementos especificados antes del primer hijo de esta instancia.
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-Devuelve: `Node`
+**Devuelve:** `Node`
 
 #### `insertarAntes`
 Agrega los elementos especificados a antes de los elementos de esta instancia.
@@ -139,7 +139,7 @@ Agrega este elemento como primer hijo de los elementos especificados.
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-Devuelve: `Node`
+**Devuelve:** `Node`
 
 #### `es`
 Determina si el elemento coincide con el filtro. Todas las propiedades deben coincidir, pero todos fitros con múltiples elementos
@@ -151,19 +151,19 @@ se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es s
 ##### Propiedades de `filtro`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `clase` | `(string\|RegExp)` | Tiene la(s) clase(s) css. Coincidencia exacta o RegExp. | Si |  |
-| `nombre` | `(string\|RegExp)` | Atributo name. Coincidencia exacta o RegExp. | Si |  |
-| `id` | `(string\|RegExp)` | Atributo id. Coincidencia exacta o RegExp. | Si |  |
-| `etiqueta` | `(string\|RegExp)` | Nombre de tag. Coincidencia exacta o RegExp. | Si |  |
-| `atributos` | `(string\|RegExp)` | Valor de atributos. Objeto {atributo:valor}. Coincidencia exacta o RegExp. | Si |  |
+| `clase` | `string\|RegExp` | Tiene la(s) clase(s) css. Coincidencia exacta o RegExp. | Si |  |
+| `nombre` | `string\|RegExp` | Atributo name. Coincidencia exacta o RegExp. | Si |  |
+| `id` | `string\|RegExp` | Atributo id. Coincidencia exacta o RegExp. | Si |  |
+| `etiqueta` | `string\|RegExp` | Nombre de tag. Coincidencia exacta o RegExp. | Si |  |
+| `atributos` | `string\|RegExp` | Valor de atributos. Objeto {atributo:valor}. Coincidencia exacta o RegExp. | Si |  |
 | `propiedades` | `string\|string[]` | Propiedades (readonly, disabled, etc.). Cadena o Array. Coincidencia exacta. | Si |  |
-| `datos` | `(string\|RegExp)` | Datos (dataset). Objeto {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
-| `metadatos` | `(string\|RegExp)` | Metadatos (internos). Objeto. Coincidencia exacta o RegExp. | Si |  |
-| `tipo` | `(string\|RegExp)` | Tipo de campo {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
-| `elemento` | `(Node\|Element)` | Instancia de un nodo o elemento. | Si |  |
+| `datos` | `string\|RegExp` | Datos (dataset). Objeto {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
+| `metadatos` | `string\|RegExp` | Metadatos (internos). Objeto. Coincidencia exacta o RegExp. | Si |  |
+| `tipo` | `string\|RegExp` | Tipo de campo {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
+| `elemento` | `Node\|Element` | Instancia de un nodo o elemento. | Si |  |
 | `visible` | `boolean` | Visibilidad. Nótese que un elemento oculto mediande `visibility` u opacidad se considera visible ya que forma parte del DOM. | Si |  |
 
-Devuelve: `boolean`
+**Devuelve:** `boolean`
 
 #### `esCampo`
 Determina si el nodo es un campo de formulario.
@@ -283,12 +283,12 @@ Acceso a innerText.
 |--|--|--|--|--|
 | `texto` |  |  |  |  |
 
-Devuelve: `(Node|Element)`
+**Devuelve:** `Node|Element`
 
 #### `obtenerTexto`
 Acceso a innerText.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `clonar`
 Clona el elemento.

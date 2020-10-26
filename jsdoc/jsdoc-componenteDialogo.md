@@ -28,10 +28,10 @@ Abre el diálogo.
 |--|--|--|--|--|
 | `retorno` | `function` | Función de retorno al cerrar el diálogo. | Si |  |
 
-Devuelve: `Componente`
+**Devuelve:** `Componente`
 
 #### `cerrar`
 Cierra el diálogo.
 
-Devuelve: `Componente`
+**Devuelve:** `Componente`
 

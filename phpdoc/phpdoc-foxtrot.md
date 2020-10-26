@@ -35,27 +35,27 @@ Clase principal del sistema (prototipo).
 #### `obtenerAplicacion` (estático)
 Devuelve la instancia de la clase de aplicación.
 
-Devuelve: `\aplicacion`
+**Devuelve:** `\aplicacion`
 
 #### `aplicacion` (estático)
 Alias de obtenerAplicacion().
 
-Devuelve: `\aplicacion`
+**Devuelve:** `\aplicacion`
 
 #### `obtenerAplicacionPublica` (estático)
 Devuelve la instancia de la clase pública de aplicación.
 
-Devuelve: `\aplicacion`
+**Devuelve:** `\aplicacion`
 
 #### `obtenerJsonAplicacion` (estático)
 Devuelve el objeto de parámetros de la aplicación ("JSON").
 
-Devuelve: `object`
+**Devuelve:** `object`
 
 #### `obtenerNombreAplicacion` (estático)
 Devuelve el nombre de la aplicación.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `definirConstantes` (protegido, estático)
 
@@ -96,7 +96,7 @@ Limpia una URI.
 |--|--|--|--|--|
 | `$uri` | `string` | Ruta a procesar. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `prepararNombreClase` (estático)
 Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio
@@ -107,7 +107,7 @@ espacio/consulta-producto -> [nombre=>consultaProducto,espacio=>\espacio).
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a procesar. |  |  |
 
-Devuelve: `object`
+**Devuelve:** `object`
 
 #### `prepararNombreMetodo` (estático)
 Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: consulta-producto -> consultaProducto).
@@ -116,12 +116,12 @@ Valida y corrije un nombre de método. Removerá caracteres inválidos y convert
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a procesar. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerInstanciaBd` (estático)
 Devuelve la instancia de la clase \bd, creándola si es necesario.
 
-Devuelve: `\bd`
+**Devuelve:** `\bd`
 
 #### `obtenerInstanciaModelo` (estático)
 Crea y deuvelve una instancia de un modelo de datos.
@@ -130,7 +130,7 @@ Crea y deuvelve una instancia de un modelo de datos.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del modelo a crear. |  |  |
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `obtenerInstanciaModulo` (estático)
 Crea y deuvelve una instancia de un módulo dado su nombre.
@@ -140,7 +140,7 @@ Crea y deuvelve una instancia de un módulo dado su nombre.
 | `$nombre` | `string` | Nombre del módulo a crear. |  |  |
 | `$publico` | `bool` | Determina si debe devolver la clase pública (true) o la clase privada (false). | Si | `false` |
 
-Devuelve: `\modulo`
+**Devuelve:** `\modulo`
 
 #### `obtenerInstanciaComponente` (estático)
 Crea y deuvelve una instancia de un componente dado su nombre.
@@ -150,7 +150,7 @@ Crea y deuvelve una instancia de un componente dado su nombre.
 | `$nombre` | `string` | Nombre del componente a crear. |  |  |
 | `$publico` | `bool` | Determina si debe devolver la clase pública (true) o la clase privada (false). | Si | `false` |
 
-Devuelve: `\modulo`
+**Devuelve:** `\modulo`
 
 #### `obtenerVista` (estático)
 Devuelve un objeto los parámetros y el cuerpo de una vista.
@@ -159,7 +159,7 @@ Devuelve un objeto los parámetros y el cuerpo de una vista.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la vista. |  |  |
 
-Devuelve: `object`
+**Devuelve:** `object`
 
 #### `devolverVista` (estático)
 

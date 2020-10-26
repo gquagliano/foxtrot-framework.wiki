@@ -10,7 +10,7 @@ Separa un nombre de archivo o ruta en sus componentes, devolviendo un objeto con
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de archivo a procesar. |  |  |
 
-Devuelve: `object`
+**Devuelve:** `object`
 
 #### `limpiarNombre` (estático)
 Limpia un nombre de archivos para remover caracteres especiales o riesgosos.
@@ -19,7 +19,7 @@ Limpia un nombre de archivos para remover caracteres especiales o riesgosos.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a analizar. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerNombreLibre` (estático)
 Reserva y devuelve un nombre de archivo libre.
@@ -29,7 +29,7 @@ Reserva y devuelve un nombre de archivo libre.
 | `$directorio` | `string` | Directorio de destino. |  |  |
 | `$nombre` | `string` | Nombre propuesto. | Si | `null` |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `almacenarTemporal` (estático)
 Almacena un archivo temporal y devuelve su nombre, o null.
@@ -38,7 +38,7 @@ Almacena un archivo temporal y devuelve su nombre, o null.
 |--|--|--|--|--|
 | `$contenido` | `mixed` | Contenido del archivo. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerTamanoArchivo` (estático)
 Devuelve el tamaño del archivo en MB.
@@ -47,7 +47,7 @@ Devuelve el tamaño del archivo en MB.
 |--|--|--|--|--|
 | `$ruta` | `string` | Ruta local. |  |  |
 
-Devuelve: `float`
+**Devuelve:** `float`
 
 #### `obtenerTamanoTemporal` (estático)
 Devuelve el tamaño de un archivo temporal en MB.
@@ -56,7 +56,7 @@ Devuelve el tamaño de un archivo temporal en MB.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del archivo temporal. |  |  |
 
-Devuelve: `float`
+**Devuelve:** `float`
 
 #### `subirTemporal` (estático)
 Mueve un archivo subido al directorio temporal y devuelve su nombre, o null.
@@ -65,7 +65,7 @@ Mueve un archivo subido al directorio temporal y devuelve su nombre, o null.
 |--|--|--|--|--|
 | `$archivo` | `array` | Elemento de $__FILES. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `moverTemporalLocal` (estático)
 Mueve un archivo temporal al almacenamiento local. Devuelve el nombre final, o null.
@@ -77,7 +77,7 @@ Mueve un archivo temporal al almacenamiento local. Devuelve el nombre final, o n
 | `$destino` | `string` | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | `null` |
 | `$mantenerCodificacion` |  |  | Si | `false` |
 
-Devuelve: `bool`
+**Devuelve:** `bool`
 
 #### `moverLocal` (estático)
 Mueve un archivo al almacenamiento local. Devuelve el nombre final, o null.
@@ -89,7 +89,7 @@ Mueve un archivo al almacenamiento local. Devuelve el nombre final, o null.
 | `$destino` | `string` | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | `null` |
 | `$codificar` |  |  | Si | `false` |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `almacenarLocal` (estático)
 Almacena un archivo en el almacenamiento local. Devuelve el nombre final, o null.
@@ -101,7 +101,7 @@ Almacena un archivo en el almacenamiento local. Devuelve el nombre final, o null
 | `$destino` | `string` | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | `null` |
 | `$codificar` |  |  | Si | `false` |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerArchivoLocal` (estático)
 Devuelve el contenido de un archivo en el almacenamiento local, o null.
@@ -112,7 +112,7 @@ Devuelve el contenido de un archivo en el almacenamiento local, o null.
 | `$ruta` | `string` | Ruta de origen. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | `null` |
 | `$decodificar` | `bool` | Decodifica un archivo almacenado mediante almacenarLocal(), moverLocal() o moverTemporalLocal(). | Si | `false` |
 
-Devuelve: `mixed`
+**Devuelve:** `mixed`
 
 #### `enviarArchivoLocal` (estático)
 Envía un archivo desde el almacenamiento local al cliente. Devuelve null en caso de error.
@@ -124,5 +124,5 @@ Envía un archivo desde el almacenamiento local al cliente. Devuelve null en cas
 | `$descargar` | `bool` | Si es true, enviará los encabezados para forzar la descarga del archivo. | Si | `false` |
 | `$decodificar` | `bool` | Decodifica un archivo almacenado mediante almacenarLocal(), moverLocal() o moverTemporalLocal(). | Si | `false` |
 
-Devuelve: `mixed`
+**Devuelve:** `mixed`
 

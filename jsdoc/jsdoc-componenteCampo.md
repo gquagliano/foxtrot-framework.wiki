@@ -18,7 +18,7 @@ Evento Intro.
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
-Devuelve: `Componente`
+**Devuelve:** `Componente`
 
 #### `propiedadModificada`
 Actualiza el componente.

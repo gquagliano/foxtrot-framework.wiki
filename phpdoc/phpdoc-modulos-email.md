@@ -15,7 +15,7 @@ Envía un mensaje de email.
 | `$cuerpo` | `string` | Cuerpo. |  |  |
 | `$parametros` | `object\|array` | Parámetros adicionales. | Si | `null` |
 
-Devuelve: `bool`
+**Devuelve:** `bool`
 
 #### `generarAlternativo` (protegido)
 Genera y devuelve el texto alternativo a partir del código HTML.
@@ -24,5 +24,5 @@ Genera y devuelve el texto alternativo a partir del código HTML.
 |--|--|--|--|--|
 | `$html` |  |  |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 

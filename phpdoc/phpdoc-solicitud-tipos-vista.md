@@ -8,7 +8,7 @@ Extiende: [`\solicitud`](phpdoc-solicitud)
 #### `ejecutar`
 Ejecuta la solicitud.
 
-Devuelve: `\solicitud\tipos\vista`
+**Devuelve:** `\solicitud\tipos\vista`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -18,12 +18,12 @@ Determina si los parámetros dados a una solicitud de este tipo.
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
-Devuelve: `bool`
+**Devuelve:** `bool`
 
 #### `obtenerVista`
 Devuelve el nombre de la vista solicitada
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `establecerVista`
 Establece el nombre de la vista.
@@ -32,5 +32,5 @@ Establece el nombre de la vista.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la vista. |  |  |
 
-Devuelve: `\solicitud\tipos\vista`
+**Devuelve:** `\solicitud\tipos\vista`
 

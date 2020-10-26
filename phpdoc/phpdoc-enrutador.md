@@ -14,7 +14,7 @@ Establece la solicitud a analizar.
 | `$uri` | `string` | URI. |  |  |
 | `$params` | `object\|array` | Parámetros. |  |  |
 
-Devuelve: `\enrutador`
+**Devuelve:** `\enrutador`
 
 #### `obtenerUrlVista`
 Determina la URL de una vista.
@@ -23,12 +23,12 @@ Determina la URL de una vista.
 |--|--|--|--|--|
 | `$vista` | `string` | Nombre de la vista. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerUrlRecursosAplicacion`
 Devuelve la URL de recursos de la aplicación.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerUrlEstilosVista`
 Determina la URL del archivo CSS de una vista.
@@ -37,7 +37,7 @@ Determina la URL del archivo CSS de una vista.
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerUrlControlador`
 Determina la URL del controlador de una vista.
@@ -46,42 +46,42 @@ Determina la URL del controlador de una vista.
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerNombreVistaPrincipal`
 Devuelve el nombre de la vista principal.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `analizar`
 Analiza la URL provista, estableciendo las propiedades del entutador.
 
-Devuelve: `\enrutador`
+**Devuelve:** `\enrutador`
 
 #### `solicitudValida` (protegido)
 Determina si el último análisis resultó en una solicitud válida.
 
-Devuelve: `bool`
+**Devuelve:** `bool`
 
 #### `obtenerUri`
 Devuelve la URI actual.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerParametros`
 Devuelve los parámetros actuales.
 
-Devuelve: `object`
+**Devuelve:** `object`
 
 #### `obtenerError`
 Devuelve si el análisis resultó o no en un error.
 
-Devuelve: `bool`
+**Devuelve:** `bool`
 
 #### `obtenerRecurso`
 Devuelve el recurso establecido.
 
-Devuelve: `\solicitud`
+**Devuelve:** `\solicitud`
 
 #### `establecerRecurso`
 Establece el recurso que responderá a la solicitud.
@@ -90,7 +90,7 @@ Establece el recurso que responderá a la solicitud.
 |--|--|--|--|--|
 | `$recurso` | `\solicitud` | Instancia del recurso. |  |  |
 
-Devuelve: `\enrutador`
+**Devuelve:** `\enrutador`
 
 #### `fabricarRecurso`
 Crea una instancia del recurso y lo establece como el que responderá a la solicitud. Devuelve la instancia del recurso creada. Nota: Este valor no será
@@ -100,12 +100,12 @@ sanitizado, no debe pasarse un valor obtenido desde el cliente.
 |--|--|--|--|--|
 | `$tipo` | `string` | Nombre del tipo de recurso. |  |  |
 
-Devuelve: `\solicitud`
+**Devuelve:** `\solicitud`
 
 #### `obtenerRedireccionamiento`
 Devuelve un objeto con el redireccionamiento a realizar, o null.
 
-Devuelve: `object`
+**Devuelve:** `object`
 
 #### `establecerRedireccionamiento`
 Establece un redireccionamiento. Únicamente válido durante la etapa de análisis.
@@ -115,10 +115,10 @@ Establece un redireccionamiento. Únicamente válido durante la etapa de anális
 | `$destino` |  |  |  |  |
 | `$codigo` |  |  | Si | `'301'` |
 
-Devuelve: `\enrutador`
+**Devuelve:** `\enrutador`
 
 #### `establecerError`
 Establece que la solicitud es errónea. Únicamente válido durante la etapa de análisis.
 
-Devuelve: `\enrutador`
+**Devuelve:** `\enrutador`
 

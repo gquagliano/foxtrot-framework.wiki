@@ -8,7 +8,7 @@ Extiende: [`\solicitud`](phpdoc-solicitud)
 #### `ejecutar`
 Ejecuta la solicitud.
 
-Devuelve: `\solicitud\tipos\foxtrot`
+**Devuelve:** `\solicitud\tipos\foxtrot`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -18,12 +18,12 @@ Determina si los parámetros dados a una solicitud de este tipo.
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
-Devuelve: `bool`
+**Devuelve:** `bool`
 
 #### `obtenerOperacion`
 Devuelve el nombre de la operación solicitada.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `establecerOperacion`
 Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
@@ -32,5 +32,5 @@ Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse u
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la operación. |  |  |
 
-Devuelve: `\solicitud\tipos\foxtrot`
+**Devuelve:** `\solicitud\tipos\foxtrot`
 

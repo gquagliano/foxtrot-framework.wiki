@@ -29,9 +29,9 @@ Establece las opciones del desplegable.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `(Object\|Object[])` | Listado u objeto. |  |  |
+| `obj` | `Object\|Object[]` | Listado u objeto. |  |  |
 
-Devuelve: `Componente`
+**Devuelve:** `Componente`
 
 #### `actualizar`
 Actualiza el componente.
@@ -39,5 +39,5 @@ Actualiza el componente.
 #### `obtenerItem`
 Devuelve el objeto correspondiente al item seleccionado.
 
-Devuelve: `(Object|null)`
+**Devuelve:** `Object|null`
 

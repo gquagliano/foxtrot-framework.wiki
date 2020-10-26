@@ -20,17 +20,17 @@ Crea y devuelve una instancia de la entidad de este modelo.
 #### `obtenerNombreTabla`
 Devuelve el nombre de la tabla.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerNombre`
 Devuelve el nombre del modelo.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `singular`
 Devuelve el nombre de las entidades.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `fabricarModelo` (estático)
 Crea y devuelve una instancia del modelo especificado.
@@ -55,17 +55,17 @@ Devuelve el código de la última consulta realizada.
 #### `mostrarSql` (protegido)
 Devuelve la última consulta SQL ejecutada en formato para exportar.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `obtenerId`
 Devuelve el ID de la entidad. Tras la inserción de una fila, será el último ID insertado.
 
-Devuelve: `int|null`
+**Devuelve:** `int|null`
 
 #### `id`
 Alias de obtenerId().
 
-Devuelve: `int|null`
+**Devuelve:** `int|null`
 
 #### `seleccionar`
 Establece los campos a seleccionar.
@@ -139,12 +139,12 @@ Omite solo las relaciones 1:n.
 #### `incluirOcultos`
 Incluye los valores de campos ocultos en la próxima consulta.
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `excluirOcultos`
 Excluye los valores de campos ocultos en la próxima consulta.
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `seleccionarEliminados`
 Permite que se seleccionen registros eliminados en la próxima consulta.
@@ -159,7 +159,7 @@ campos con @omitir.
 | `$procesarOmitidos` | `bool` | Procesar los campos con @omitir. | Si | `true` |
 | `$procesar1n` | `bool` | Procesar las relaciones 1:n. | Si | `true` |
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `donde`
 Agrega una condición.
@@ -346,7 +346,7 @@ una entidad siempre sobreescribirá la entidad previamente asignada.
 |--|--|--|--|--|
 | `$objeto` | `object\|array\|\entidad` | Entidad u objeto o array [propiedad=>valor]. |  |  |
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `establecerValor`
 Establece un valor a guardar.
@@ -356,7 +356,7 @@ Establece un valor a guardar.
 | `$propiedad` | `string` | Nombre de la propiedad. |  |  |
 | `$valor` | `mixed` | Valor a asignar. |  |  |
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `establecerValoresPublicos`
 Crea una nueva entidad, asignando los valores provistos mediante entidad::establecerValoresPublicos(), y la asigna a los valores para la próxima consulta.
@@ -365,7 +365,7 @@ Crea una nueva entidad, asignando los valores provistos mediante entidad::establ
 |--|--|--|--|--|
 | `$valores` | `object\|array` | Valores a asignar. |  |  |
 
-Devuelve: `\modelo`
+**Devuelve:** `\modelo`
 
 #### `obtenerEntidad`
 Devuelve los valores establecidos para guardar, que pueden haber sido actualizados tras la última consulta (por ejemplo, los IDs tras una inserción.)
@@ -403,7 +403,7 @@ Devuelve un registro dado su ID.
 |--|--|--|--|--|
 | `$id` |  |  |  |  |
 
-Devuelve: `\entidad`
+**Devuelve:** `\entidad`
 
 #### `obtenerListado`
 Ejecuta la consulta y devuelve un array de elementos.
@@ -413,7 +413,7 @@ Ejecuta la consulta y devuelve un array de elementos.
 | `$objetoEstandar` |  |  | Si | `false` |
 | `...$campos` |  |  |  |  |
 
-Devuelve: `array`
+**Devuelve:** `array`
 
 #### `obtenerListadoAsociativo`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
@@ -424,7 +424,7 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 | `$clave` |  |  |  |  |
 | `$valor` |  |  |  |  |
 
-Devuelve: `array`
+**Devuelve:** `array`
 
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -432,7 +432,7 @@ Devuelve: `array`
 | `$clave` |  |  |  |  |
 | `$valor` |  |  |  |  |
 
-Devuelve: `array`
+**Devuelve:** `array`
 
 #### `obtenerCantidad`
 Devuelve la cantidad de elementos encontrados o afectados por la última consulta.
@@ -535,7 +535,7 @@ Determina (o estima) y establece el tipo de un valor dado, devolviendo 'i', 'd',
 #### `instalar`
 Instalación de la base de datos. Devuelve el SQL de las consultas ejecutadas (método para sobreescribir).
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `prepararCadenaBusquedaFonetica`
 Procesa una cadena para realizar una búsqueda fonética o almacenar en el caché de búsqueda fonética.
@@ -544,7 +544,7 @@ Procesa una cadena para realizar una búsqueda fonética o almacenar en el cach�
 |--|--|--|--|--|
 | `$cadena` |  |  |  |  |
 
-Devuelve: `array`
+**Devuelve:** `array`
 
 #### `generarConsultaBusquedaFonetica`
 Devuelve la porción de código SQL para realizar una búsqueda fonética. Devuelve un objeto [sql,parametros].
@@ -554,5 +554,5 @@ Devuelve la porción de código SQL para realizar una búsqueda fonética. Devue
 | `$campo` |  |  |  |  |
 | `$cadena` |  |  |  |  |
 
-Devuelve: `object`
+**Devuelve:** `object`
 

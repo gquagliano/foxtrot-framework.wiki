@@ -37,6 +37,10 @@ Determina si un objeto es un componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
+##### Propiedades de `obj Objeto a evaluar`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `` | `Object` |  |  |  |
 
 #### `esExpresionRegular`
 Determina si un valor es una expresión regular.
@@ -67,12 +71,12 @@ Busca una propiedad anidada dada su ruta separada por puntos.
 | `objeto` | `Object` | Objeto. |  |  |
 | `ruta` | `string` | Ruta a evaluar. |  |  |
 
-Devuelve: `*|undefined`
+**Devuelve:** `*|undefined`
 
 #### `cadenaAzar`
 Genera y devuelve una cadena de caracteres al azar.
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `trim`
 Trim con expresión regular.
@@ -82,7 +86,7 @@ Trim con expresión regular.
 | `cadena` | `string` | Cadena. |  |  |
 | `caracteres` | `string` | Caracteres (debe se compatible con expresiones regulares, escapando los caracteres necesarios). |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `esObjetoVacio`
 Determina si el valor dado es un objeto vacío.
@@ -91,7 +95,7 @@ Determina si el valor dado es un objeto vacío.
 |--|--|--|--|--|
 | `obj` | `*` | Valor a evaluar. |  |  |
 
-Devuelve: `boolean`
+**Devuelve:** `boolean`
 
 #### `archivoADataUrl`
 Convierte un archivo a una cadena (Data URL).
@@ -109,7 +113,7 @@ Devuelve un entero aleatoreo en el rango dado.
 | `min` | `number` | Mínimo. |  |  |
 | `max` | `number` | Máximo. |  |  |
 
-Devuelve: `number`
+**Devuelve:** `number`
 
 #### `nombreDirectorio`
 Devuelve el directorio donde se encuentra el archivo especificado. Siempre incluye / al final.
@@ -118,7 +122,7 @@ Devuelve el directorio donde se encuentra el archivo especificado. Siempre inclu
 |--|--|--|--|--|
 | `ruta` | `string` | Ruta a analizar. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `hexARgba`
 Dado un color en hexagesimal en this.formato= #RRGGBB, #RRGGBBAA, #RGB o #RGBA, devuelve un objeto con sus componentes RGB y Alpha.
@@ -127,7 +131,7 @@ Dado un color en hexagesimal en this.formato= #RRGGBB, #RRGGBBAA, #RGB o #RGBA, 
 |--|--|--|--|--|
 | `hex` | `string` | Color. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `hexARgb`
 Dado un color en hexagesimal en this.formato= #RRGGBB, #RRGGBBAA, #RGB o #RGBA, devuelve un objeto con sus componentes RGB y Alpha.
@@ -136,7 +140,7 @@ Dado un color en hexagesimal en this.formato= #RRGGBB, #RRGGBBAA, #RGB o #RGBA, 
 |--|--|--|--|--|
 | `hex` | `string` | Color. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `rgbaAString`
 Convierte y devuelve la representación CSS del color.
@@ -145,7 +149,7 @@ Convierte y devuelve la representación CSS del color.
 |--|--|--|--|--|
 | `color` | `string` | Color como cadena u objeto RGBA. |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `separarUnaVez`
 Separa la cadena por el delimitador solo una vez, aunque el delimitador vuelva a aparecer posteriormente.
@@ -155,7 +159,7 @@ Separa la cadena por el delimitador solo una vez, aunque el delimitador vuelva a
 | `cadena` | `string` | Cadena. |  |  |
 | `delimitador` | `string` | Delimitador. |  |  |
 
-Devuelve: `string[]`
+**Devuelve:** `string[]`
 
 #### `separarGrupos`
 Divide una cadena por dos delimitadores (comienzo y fin) siempre y cuando estén emparejados y no estén escapados (no tiene en cuenta la presencia de comillas).
@@ -167,7 +171,7 @@ Divide una cadena por dos delimitadores (comienzo y fin) siempre y cuando estén
 | `cadena` | `string` | Cadena. |  |  |
 | `escape` | `string` | Caracter de escape. | Si | `"\\"` |
 
-Devuelve: `string[]`
+**Devuelve:** `string[]`
 
 #### `procesarValores`
 Procesa una cadena o un array de cadenas y los convierte a sus tipos correspondientes.
@@ -176,35 +180,35 @@ Procesa una cadena o un array de cadenas y los convierte a sus tipos correspondi
 |--|--|--|--|--|
 | `data` |  |  |  |  |
 
-Devuelve: `*`
+**Devuelve:** `*`
 
 #### `validarEmail`
 Valida una dirección de email.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` |  |  |  |  |
+| `v` | `string` |  |  |  |
 
-Devuelve: `boolean`
+**Devuelve:** `boolean`
 
-#### `br`
+#### `nl2br`
 Convierte los saltos de línea en <br>.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `t` |  |  |  |  |
+| `t` | `string` |  |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `periodo`
 Genera la descripción de un período de tiempo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `v` |  |  |  |  |
-| `format` |  |  |  |  |
+| `v` | `number` |  |  |  |
+| `format` | `*` |  |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `tamanoArchivo`
 Convierte bytes a formato legible.
@@ -214,7 +218,7 @@ Convierte bytes a formato legible.
 | `bytes` | `number` | Tamaño en bytes. |  |  |
 | `si` | `boolean` | Si es true, devolverá en unidades del sistema métrico. Opcional (predeterminado=true). |  |  |
 
-Devuelve: `string`
+**Devuelve:** `string`
 
 #### `minutosAHoras`
 Convierte una cantidad de minutos (entero) a this.horas=minutos.
@@ -224,7 +228,7 @@ Convierte una cantidad de minutos (entero) a this.horas=minutos.
 | `q` | `number` | Número de minutos. |  |  |
 | `str` | `boolean` | Si es true, devolverá el valor como string. En caso contrario, devolverá un array [horas,minutos]. Opcional (predeterminado=true). |  |  |
 
-Devuelve: `number`
+**Devuelve:** `number`
 
 #### `horasAMinutos`
 Convierte una hora (string con formato this.horas=minutos) a un entero representando la cantidad de minutos correspondiente.
@@ -233,7 +237,7 @@ Convierte una hora (string con formato this.horas=minutos) a un entero represent
 |--|--|--|--|--|
 | `q` | `number` | String. |  |  |
 
-Devuelve: `number`
+**Devuelve:** `number`
 
 #### `horasASegundos`
 Convierte una hora (string con formato this.horas=minutos) a un entero representando la cantidad de segundos correspondientes.
@@ -284,7 +288,7 @@ Convierte una fecha a string. La salida será UTC.
 | `f` |  |  |  |  |
 
 #### `fechaHora`
-Convierte una fecha a string, incluyendo horas y minutos. La salida será UTC. Esta función es alias de util.dateToString(v,f) con distinto valor predeterminado para f.
+Convierte una fecha a string, incluyendo horas y minutos. La salida será UTC. Esta función es alias de this.dateToString(v,f) con distinto valor predeterminado para f.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -300,7 +304,7 @@ Convierte una fecha a string. La salida se convertirá a hora local.
 | `f` |  |  |  |  |
 
 #### `fechaHoraLocal`
-Convierte una fecha a string, incluyendo horas y minutos. La salida se convertirá a hora local. Esta función es alias de util.dateToStringLocal(v,f) con distinto valor predeterminado para f.
+Convierte una fecha a string, incluyendo horas y minutos. La salida se convertirá a hora local. Esta función es alias de this.dateToStringLocal(v,f) con distinto valor predeterminado para f.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -395,6 +399,10 @@ Recorre un array de objetos multidimensional sin recursión (utilizando una pila
 | `fn` |  |  |  |  |
 | `afterFn` |  |  |  |  |
 | `par` |  |  |  |  |
+##### Propiedades de `fn Función`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `Paráthis.metros` | `*` |  |  | `elemento, índice, parent (opcional)` |
 
 #### `buscar`
 Permite buscar un elemento de un array de objetos comparando por una propiedad determinada.

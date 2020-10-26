@@ -21,37 +21,37 @@ Aborta la carga en curso.
 |--|--|--|--|--|
 | `limpiar` | `boolean` | Si es true, limpiará el valor del componente y del campo de archivo. | Si | `true` |
 
-Devuelve: `componente`
+**Devuelve:** `componente`
 
 #### `subirArchivos`
 Envía los archivos seleccionados al servidor.
 
-Devuelve: `componente`
+**Devuelve:** `componente`
 
 #### `procesarArchivos`
 Genera el valor de archivos.
 
-Devuelve: `Componente`
+**Devuelve:** `Componente`
 
 #### `subiendo`
 Devuelve true si la carga de archivos se encuentra en curso.
 
-Devuelve: `boolean`
+**Devuelve:** `boolean`
 
 #### `obtenerArchivos`
 Devuelve el listado de archivos con todas sus propiedades, incluyendo la instancia nativa de File y el contenido del archivo en base 64 (luego de,
 haber invocado obtenerBase64()), a diferencia de valor() que devuelve un listado de objetos resumidos para la carga en el servidor.
 
-Devuelve: `Object[]`
+**Devuelve:** `Object[]`
 
 #### `obtenerBase64`
 Devuelve a la función de retorno un array de objetos {nombre,datos}, donde nombre es el nombre local del archivo y datos es el contenido codificado en Base64.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `funcion` |  |  |  |  |
+| `funcion` | `function` |  |  |  |
 
-Devuelve: `Object[]`
+**Devuelve:** `Object[]`
 
 #### `propiedadModificada`
 Actualiza el componente.
@@ -70,5 +70,5 @@ Devuelve o establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `null` | Valor a establecer. Si se omite, devolverá el valor actual. Nótese que el único valor admitido es null para reestablecer el campo. | Si |  |
 
-Devuelve: `(*|Componente)`
+**Devuelve:** `*|Componente`
 

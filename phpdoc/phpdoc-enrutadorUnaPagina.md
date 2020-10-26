@@ -12,10 +12,10 @@ Establece el nombre de la vista de inicio. Este método puede ser invocado en el
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
 
-Devuelve: `\enrutador`
+**Devuelve:** `\enrutador`
 
 #### `analizar`
 Analiza la URL provista, estableciendo las propiedades del entutador.
 
-Devuelve: `\enrutador`
+**Devuelve:** `\enrutador`
 
