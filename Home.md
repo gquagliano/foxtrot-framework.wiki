@@ -26,7 +26,9 @@
 **Documentación**
 
 - Cliente:
-  - Vistas; componentes
+  - Vistas
+  - Todos los componentes
+  - Eventos
   - Controladores JS
   - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
   - Expresiones
