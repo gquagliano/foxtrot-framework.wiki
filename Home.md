@@ -1,6 +1,6 @@
 ### Bienvenido a la documentación de Foxtrot
 
-(En redacción)
+(En redacción; parte de lo faltante puede encontrarse en https://github.com/gquagliano/experimental-foxtrot-framework/tree/master/docs)
 
 ![](img/editor.jpg)
 
