@@ -25,6 +25,7 @@
 
 **Documentación**
 
+- Aclaraciones generales; Estilo de código; Normalización de nombres
 - Cliente:
   - Vistas
   - Todos los componentes
