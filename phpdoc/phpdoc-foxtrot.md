@@ -78,6 +78,17 @@ Devuelve el nombre de la aplicación.
 |--|--|--|--|--|
 | `$aplicacion` |  |  | Si | `null` |
 
+#### `fabricarEnrutador` (estático)
+Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido removida la base (prefijo).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$enrutador` | `mixed` | Nombre del enrutador, array [base=>nombre] o función. |  |  |
+| `$uri` | `string` | URI actual. |  |  |
+| `$params` | `mixed` | Parámetros de la solicitud actual. |  |  |
+
+**Devuelve:** `string`
+
 #### `inicializar` (estático)
 
 
