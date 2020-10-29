@@ -50,7 +50,7 @@ Convierte el número de minutos en H:i.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$min` |  |  |  |  |
+| `$min` | `integer` | Minutos. Admite valores negativos. |  |  |
 
 **Devuelve:** `string`
 

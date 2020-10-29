@@ -34,7 +34,7 @@ Invoca un método en el controlador JS de la aplicación.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$metodo` |  |  |  |  |
+| `$metodo` | `string` | Nombre del método. |  |  |
 | `$args` |  |  | Si | `null` |
 
 #### `irA` (estático)
@@ -50,5 +50,5 @@ Redirige los llamados a métodos hacia el cliente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
-| `$args` |  |  |  |  |
+| `$args` | `array` | - Argumentos. |  |  |
 

@@ -401,7 +401,7 @@ Devuelve un registro dado su ID.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$id` |  |  |  |  |
+| `$id` | `object` | ID. |  |  |
 
 **Devuelve:** `\entidad`
 
@@ -410,7 +410,7 @@ Ejecuta la consulta y devuelve un array de elementos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$objetoEstandar` |  |  | Si | `false` |
+| `$objetoEstandar` | `boolean` | Si es true, devolverá un listado de objetos anónimos (stdClass) en lugar de instancias de la entidad. | Si | `false` |
 | `...$campos` |  |  |  |  |
 
 **Devuelve:** `array`
@@ -421,16 +421,16 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 ##### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$clave` |  |  |  |  |
-| `$valor` |  |  | Si | `null` |
+| `$clave` | `string` | Campo a utilizar como clave del array. |  |  |
+| `$valor` | `string` | Campo a utilizar como valor del array. Si se omite, se asignará la entidad completa. | Si | `null` |
 
 **Devuelve:** `array`
 
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$clave` |  |  |  |  |
-| `$valor` |  |  | Si | `null` |
+| `$clave` | `string` | Campo a utilizar como clave del array. |  |  |
+| `$valor` | `callable` | Función que devuelve el valor dada la entidad. Si se omite, se asignará la entidad completa. | Si | `null` |
 
 **Devuelve:** `array`
 
@@ -542,7 +542,7 @@ Procesa una cadena para realizar una búsqueda fonética o almacenar en el cach�
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` |  |  |  |  |
+| `$cadena` | `string` | Cadena. |  |  |
 
 **Devuelve:** `array`
 
@@ -551,8 +551,8 @@ Devuelve la porción de código SQL para realizar una búsqueda fonética. Devue
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` |  |  |  |  |
-| `$cadena` |  |  |  |  |
+| `$campo` | `string` | Nombre del campo de búsqueda, listo para usar (incluyendo alias, apóstrofes, etc.). |  |  |
+| `$cadena` | `string` | Cadena a buscar. |  |  |
 
 **Devuelve:** `object`
 

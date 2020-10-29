@@ -8,13 +8,13 @@ Constructor. Los parámetros omitidos o nulos serán recuperados desde \configur
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$conectar` |  |  | Si | `false` |
-| `$servidor` |  |  | Si | `null` |
-| `$usuario` |  |  | Si | `null` |
-| `$contrasena` |  |  | Si | `null` |
-| `$nombre` |  |  | Si | `null` |
-| `$prefijo` |  |  | Si | `null` |
-| `$puerto` |  |  | Si | `3306` |
+| `$conectar` | `bool` | Conectar inmediatamente. | Si | `false` |
+| `$servidor` | `string` | Dirección del servidor. | Si | `null` |
+| `$usuario` | `string` | Nombre de usuario. | Si | `null` |
+| `$contrasena` | `string` | Contraseña. | Si | `null` |
+| `$nombre` | `string` | Nombre de la base de datos. | Si | `null` |
+| `$prefijo` | `string` | Prefijo de las tablas (el prefijo `#__` en los nombres de tablas será reemplazado automáticamente por este valor). | Si | `null` |
+| `$puerto` | `int` | Puerto del servidor. | Si | `3306` |
 
 #### `__destruct`
 
@@ -36,12 +36,12 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$servidor` |  |  | Si | `null` |
-| `$usuario` |  |  | Si | `null` |
-| `$contrasena` |  |  | Si | `null` |
-| `$nombre` |  |  | Si | `null` |
-| `$prefijo` |  |  | Si | `null` |
-| `$puerto` |  |  | Si | `3306` |
+| `$servidor` | `string` | Dirección del servidor. | Si | `null` |
+| `$usuario` | `string` | Nombre de usuario. | Si | `null` |
+| `$contrasena` | `string` | Contraseña. | Si | `null` |
+| `$nombre` | `string` | Nombre de la base de datos. | Si | `null` |
+| `$prefijo` | `string` | Prefijo de las tablas (el prefijo `#__` en los nombres de tablas será reemplazado automáticamente por este valor). | Si | `null` |
+| `$puerto` | `int` | Puerto del servidor. | Si | `3306` |
 
 **Devuelve:** `\bd`
 
@@ -72,8 +72,8 @@ Bloquea las tablas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modo` |  |  |  |  |
-| `$tablas` |  |  |  |  |
+| `$modo` | `string` | Modo: 'lectura' o 'escritura'. |  |  |
+| `$tablas` | `string[]` | Tablas a bloquear. |  |  |
 
 #### `desbloquear`
 Desbloquea las tablas.
