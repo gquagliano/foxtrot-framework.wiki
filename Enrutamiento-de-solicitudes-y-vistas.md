@@ -58,7 +58,7 @@ También es posible definir diferentes *bases* con diferentes enrutadores establ
 Esto último significa que todas las URI con prefijo `/api/` serán procesadas por `enrutadorApi` y cualquier otra por `enrutadorPredeterminado`.
 
 *Nota:* El listado debe estar ordenado de la ruta más específica a la menos específica.  
-*Nota:* Las rutas se toman completas, es decir, sin remover la base. Por lo tanto, si la base es `/api/`, debe existir el controlador (público) o el subdirectorio `api`.
+*Nota:* Las rutas se toman completas, es decir, sin remover la base. Por lo tanto, si la base es `/api/`, debe existir el controlador (público) o el subdirectorio `api`.  
 *Nota:* Las rutas deben comenzar y finalizar con `/`.
 
 Por último, `enrutador` puede ser una función que reciba como parámetros la URI actual y los parámetros, y devuelva la instancia del enrutador.
