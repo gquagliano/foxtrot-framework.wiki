@@ -422,7 +422,7 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$clave` |  |  |  |  |
-| `$valor` |  |  |  |  |
+| `$valor` |  |  | Si | `null` |
 
 **Devuelve:** `array`
 
@@ -430,7 +430,7 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$clave` |  |  |  |  |
-| `$valor` |  |  |  |  |
+| `$valor` |  |  | Si | `null` |
 
 **Devuelve:** `array`
 
