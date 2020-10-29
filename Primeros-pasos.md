@@ -32,13 +32,8 @@ El gestor está pensado para uso personal en un servidor local, por lo que no pr
 
 ### Acceso a la documentación
 
-#### PHP
-
-https://gquagliano.github.io/experimental-foxtrot-framework/docs/phpdoc/ (en desarrollo)
-
-#### JS
-
-https://gquagliano.github.io/experimental-foxtrot-framework/docs/jsdoc/ (en desarrollo)
+- [PHPDOC](phpdoc-indice)
+- [JSDOC](jsdoc-indice)
 
 ### Acceso al gestor de aplicaciones
 
