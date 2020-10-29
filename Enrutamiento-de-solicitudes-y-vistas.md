@@ -2,6 +2,7 @@ Foxtrot determina el significado de cada solicitud HTTP mediante la clase `enrut
 
 - `enrutadorPredetermiando` Procesa todas las solicitudes al API de Foxtrot y además las solicitudes de vistas y recursos
 - `enrutadorUnaPagina` Procesa todas las solicitudes al API de Foxtrot y solicitudes de recursos, pero cuando se solicita una vista siempre carga la vista inicial; este enrutador sirve para crear una aplicación de una sola página con vistas embebibles.
+- `enrutadorApi` Redirige todas las URI a los controladores en lugar de vistas, con el formato `/metodo-aplicacion`, `/controlador/metodo` o `ruta/controlador/metodo`. Este enrutador solo admite como otros tipos de solicitudes el acceso a recursos y páginas estáticas.
 
 Además, existen diferentes tipos de solicitudes que responden de diferente forma. Estos son (en orden de evaluación):
 
@@ -34,18 +35,36 @@ Foxtrot ejecuta automáticamente métodos de diferentes clases, tras estrictas v
 
 Desde el cliente, se debe utilizar la clase de servidor, la cual abstrae toda la capa de comunicación. Los controladores y el controlador principal de la aplicación presentan, además, una propiedad `servidor` (accesible también mediante `obtenerServidor()`) que redireccionará automáticamente toda llamada a métodos de la misma (`this.servidor.metodo()`) al controlador PHP correspondiente. Ver [Comunicación cliente<->servidor](Comunicación-cliente-servidor) para más información.
 
-Si se está escribiendo un API REST, se debe crear un enrutador que procese las solicitudes, evitando proporcionar al usuario externo URLs que contengan estos parámetros.
+Si se está escribiendo un API REST, se debe implementar `enrutadorApi` o crear un enrutador personalizado que procese las solicitudes, evitando proporcionar al usuario externo URLs que contengan estos parámetros.
 
 #### Personalizar el enrutamiento
 
 Cada aplicación puede implementar su propia clase extendiendo `enrutador` o cualquiera de los enrutadores predefinidos para modificar su comportamiento.
 
-En enrutador a utilizar se especifica en el archivo `config.php` (global o de aplicación), o en la clase `configuracion`, propiedad `enrutador`:
+El enrutador a utilizar se especifica en el archivo `config.php` (global o de aplicación), o en la clase `configuracion`, propiedad `enrutador`:
 
     configuracion::establecer([
         'enrutador'=>'miEnrutador',
         ...
     ]);
+
+También es posible definir diferentes *bases* con diferentes enrutadores estableciendo un array en el parámetro `enrutador`:
+
+        'enrutador'=>[
+            '/api/'=>'enrutadorApi',
+            '/'=>'enrutadorPredeterminado'
+        ]
+
+*Nota:* El listado debe estar ordenado de la ruta más específica a la menos específica.
+
+Por último, `enrutador` puede ser una función que reciba como parámetros la URI actual (sanitizada) y los parámetros, y devuelva la instancia del enrutador. Nota: La URI siempre comenzará y finalizará con `/`.
+
+        'enrutador'=>function($uri,$params) {
+            require_once(__DIR__.'/mi-enrutador.php');
+            return new \aplicaciones\aplicacion\miEnrutador;
+        }
+
+Esto último significa que todas las URI con prefijo `/api/` serán procesadas por `enrutadorApi` y cualquier otra por `enrutadorPredeterminado`. Nota: Las rutas deben comenzar y finalizar con `/`.
 
 El valor predeterminado de `enrutador` es `enrutadorPredeterminado`. Cuando su valor difiera de uno de los enrutadores predefinidos, el mismo será buscado en `/aplicaciones/aplicacion/servidor`. Debe pertenecer al espacio de nombres `\aplicaciones\aplicacion\enrutadores` (donde `aplicacion` es el nombre de la aplicación).
 
