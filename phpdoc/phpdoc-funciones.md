@@ -5,7 +5,8 @@ Realiza un redireccionamiento.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$uri` |  |  |  |  |
+| `$uri` | `string` | URI o URL. |  |  |
+| `$params` | `array\|object` | Parámetros adicionales. Utilizando esta opción, se codificarán los valores y se tendrá en cuenta si la URL ya presenta o no parámetros. | Si | `null` |
 
 #### `h`
 Alias de htmlentites().
@@ -14,6 +15,8 @@ Alias de htmlentites().
 |--|--|--|--|--|
 | `$cadena` |  |  |  |  |
 
+**Devuelve:** `string`
+
 #### `uh`
 Alias de html_entity_decode().
 
@@ -21,20 +24,26 @@ Alias de html_entity_decode().
 |--|--|--|--|--|
 | `$cadena` |  |  |  |  |
 
+**Devuelve:** `string`
+
 #### `mime`
 Determina y devuelve el tipo MIME de un archivo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$ruta` |  |  |  |  |
+| `$ruta` | `string` | Ruta local. |  |  |
+
+**Devuelve:** `string`
 
 #### `str_replace_array`
 Alias de str_replace() donde $arr es un array asociativo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$arr` |  |  |  |  |
-| `$cadena` |  |  |  |  |
+| `$arr` | `array` | Array [buscar=>reemplazar]. |  |  |
+| `$cadena` | `string` | Cadena de origen. |  |  |
+
+**Devuelve:** `string`
 
 #### `minutosAHoras`
 Convierte el número de minutos en H:i.
