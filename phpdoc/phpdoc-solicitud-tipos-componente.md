@@ -1,14 +1,14 @@
 ### `\solicitud\tipos\componente`
-Tipo de solicitud concreta que representa el acceso a un método de un componente.
+Tipo de solicitud concreta que representa el acceso a un método de un componente. Parámetros POST: `__o` y `__m`. Parámetros CLI: `-componente` y `-metodo`.
 
-Extiende: [`\solicitud`](phpdoc-solicitud)
+Extiende: [`\tipoSolicitud`](phpdoc-tipoSolicitud)
 
 ### Métodos
 
 #### `ejecutar`
 Ejecuta la solicitud.
 
-**Devuelve:** `\solicitud\tipos\componente`
+**Devuelve:** `\tipoSolicitud\tipos\componente`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -37,7 +37,7 @@ Establece el nombre del componente. Nota: Este valor no será sanitizado, no deb
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del componente. |  |  |
 
-**Devuelve:** `\solicitud\tipos\componente`
+**Devuelve:** `\tipoSolicitud\tipos\componente`
 
 #### `establecerMetodo`
 Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
@@ -46,5 +46,5 @@ Establece el nombre del método. Nota: Este valor no será sanitizado, no debe p
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del método. |  |  |
 
-**Devuelve:** `\solicitud\tipos\componente`
+**Devuelve:** `\tipoSolicitud\tipos\componente`
 

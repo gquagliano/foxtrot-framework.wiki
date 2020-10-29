@@ -1,14 +1,14 @@
 ### `\solicitud\tipos\foxtrot`
-Tipo de solicitud concreta que representa una solicitud a una función interna de Foxtrot.
+Tipo de solicitud concreta que representa una solicitud a una función interna de Foxtrot. Parámetro POST: `__f`. Parámetro CLI: `-foxtrot`.
 
-Extiende: [`\solicitud`](phpdoc-solicitud)
+Extiende: [`\tipoSolicitud`](phpdoc-tipoSolicitud)
 
 ### Métodos
 
 #### `ejecutar`
 Ejecuta la solicitud.
 
-**Devuelve:** `\solicitud\tipos\foxtrot`
+**Devuelve:** `\tipoSolicitud\tipos\foxtrot`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -32,5 +32,5 @@ Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse u
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la operación. |  |  |
 
-**Devuelve:** `\solicitud\tipos\foxtrot`
+**Devuelve:** `\tipoSolicitud\tipos\foxtrot`
 

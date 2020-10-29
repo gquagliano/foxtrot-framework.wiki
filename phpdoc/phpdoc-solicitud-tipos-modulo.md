@@ -1,14 +1,14 @@
 ### `\solicitud\tipos\modulo`
-Tipo de solicitud concreta que representa el acceso a un método de la clase pública de un módulo.
+Tipo de solicitud concreta que representa el acceso a un método de la clase pública de un módulo. Parámetros POST: `__u` y `__m`. Parámetros CLI: `-modulo` y `-metodo`.
 
-Extiende: [`\solicitud`](phpdoc-solicitud)
+Extiende: [`\tipoSolicitud`](phpdoc-tipoSolicitud)
 
 ### Métodos
 
 #### `ejecutar`
 Ejecuta la solicitud.
 
-**Devuelve:** `\solicitud\tipos\modulo`
+**Devuelve:** `\tipoSolicitud\tipos\modulo`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -37,7 +37,7 @@ Establece el nombre del módulo. Nota: Este valor no será sanitizado, no debe p
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del módulo. |  |  |
 
-**Devuelve:** `\solicitud\tipos\modulo`
+**Devuelve:** `\tipoSolicitud\tipos\modulo`
 
 #### `establecerMetodo`
 Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
@@ -46,5 +46,5 @@ Establece el nombre del método. Nota: Este valor no será sanitizado, no debe p
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del método. |  |  |
 
-**Devuelve:** `\solicitud\tipos\modulo`
+**Devuelve:** `\tipoSolicitud\tipos\modulo`
 

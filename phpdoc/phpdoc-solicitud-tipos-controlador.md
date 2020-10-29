@@ -1,14 +1,14 @@
 ### `\solicitud\tipos\controlador`
-Tipo de solicitud concreta que representa el acceso a un método de un controlador.
+Tipo de solicitud concreta que representa el acceso a un método de un controlador. Parámetros POST: `__c` y `__m`. Parámetros CLI: `-controlador` y `-metodo`.
 
-Extiende: [`\solicitud`](phpdoc-solicitud)
+Extiende: [`\tipoSolicitud`](phpdoc-tipoSolicitud)
 
 ### Métodos
 
 #### `ejecutar`
 Ejecuta la solicitud.
 
-**Devuelve:** `\solicitud\tipos\controlador`
+**Devuelve:** `\tipoSolicitud\tipos\controlador`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -37,7 +37,7 @@ Establece el controlador. Nota: Este valor no será sanitizado, no debe pasarse 
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del controlador. |  |  |
 
-**Devuelve:** `\solicitud\tipos\controlador`
+**Devuelve:** `\tipoSolicitud\tipos\controlador`
 
 #### `establecerMetodo`
 Establece el método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
@@ -46,5 +46,5 @@ Establece el método. Nota: Este valor no será sanitizado, no debe pasarse un v
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del método. |  |  |
 
-**Devuelve:** `\solicitud\tipos\controlador`
+**Devuelve:** `\tipoSolicitud\tipos\controlador`
 

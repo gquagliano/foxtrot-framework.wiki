@@ -12,6 +12,11 @@ Clase principal del sistema (prototipo).
 #### `obtenerUrl` (estático)
 
 
+#### `esCli` (estático)
+Devuelve true si la solicitud proviene de la línea de comandos.
+
+**Devuelve:** `bool`
+
 #### `esHttps` (estático)
 
 
@@ -79,6 +84,9 @@ Devuelve el nombre de la aplicación.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$aplicacion` |  |  | Si | `null` |
+
+#### `inicializarCli` (estático)
+Inicializa el framework desde la línea de comandos.
 
 #### `error` (estático)
 

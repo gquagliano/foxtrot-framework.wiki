@@ -1,14 +1,14 @@
 ### `\solicitud\tipos\aplicacion`
-Tipo de solicitud concreta que representa el acceso a un método del controlador público de la aplicación.
+Tipo de solicitud concreta que representa el acceso a un método del controlador público de la aplicación. Parámetro POST: `__a`. Parámetro CLI: `-metodo-apl`.
 
-Extiende: [`\solicitud`](phpdoc-solicitud)
+Extiende: [`\tipoSolicitud`](phpdoc-tipoSolicitud)
 
 ### Métodos
 
 #### `ejecutar`
 Ejecuta la solicitud.
 
-**Devuelve:** `\solicitud\tipos\aplicacion`
+**Devuelve:** `\tipoSolicitud\tipos\aplicacion`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -32,5 +32,5 @@ Establece el nombre del método. Nota: Este valor no será sanitizado, no debe p
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del método. |  |  |
 
-**Devuelve:** `\solicitud\tipos\aplicacion`
+**Devuelve:** `\tipoSolicitud\tipos\aplicacion`
 

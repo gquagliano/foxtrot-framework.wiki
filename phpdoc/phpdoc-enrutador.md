@@ -81,14 +81,14 @@ Devuelve si el análisis resultó o no en un error.
 #### `obtenerRecurso`
 Devuelve el recurso establecido.
 
-**Devuelve:** `\solicitud`
+**Devuelve:** `\tipoSolicitud`
 
 #### `establecerRecurso`
 Establece el recurso que responderá a la solicitud.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$recurso` | `\solicitud` | Instancia del recurso. |  |  |
+| `$recurso` | `\tipoSolicitud` | Instancia del recurso. |  |  |
 
 **Devuelve:** `\enrutador`
 
@@ -100,7 +100,7 @@ sanitizado, no debe pasarse un valor obtenido desde el cliente.
 |--|--|--|--|--|
 | `$tipo` | `string` | Nombre del tipo de recurso. |  |  |
 
-**Devuelve:** `\solicitud`
+**Devuelve:** `\tipoSolicitud`
 
 #### `obtenerRedireccionamiento`
 Devuelve un objeto con el redireccionamiento a realizar, o null.

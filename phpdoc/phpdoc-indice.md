@@ -37,7 +37,8 @@
 - [`\solicitud\tipos\pagina`](phpdoc-solicitud-tipos-pagina)
 - [`\solicitud\tipos\recurso`](phpdoc-solicitud-tipos-recurso)
 - [`\solicitud\tipos\vista`](phpdoc-solicitud-tipos-vista)
+- [`\tipoSolicitud`](phpdoc-tipoSolicitud)
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 26 de Octubre de 2020*
+*Autogenerado por el script de documentación de Foxtrot el 29 de Octubre de 2020*

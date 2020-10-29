@@ -1,14 +1,14 @@
 ### `\solicitud\tipos\vista`
 Tipo de solicitud concreta que representa el acceso a una vista.
 
-Extiende: [`\solicitud`](phpdoc-solicitud)
+Extiende: [`\tipoSolicitud`](phpdoc-tipoSolicitud)
 
 ### Métodos
 
 #### `ejecutar`
 Ejecuta la solicitud.
 
-**Devuelve:** `\solicitud\tipos\vista`
+**Devuelve:** `\tipoSolicitud\tipos\vista`
 
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
@@ -32,5 +32,5 @@ Establece el nombre de la vista.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la vista. |  |  |
 
-**Devuelve:** `\solicitud\tipos\vista`
+**Devuelve:** `\tipoSolicitud\tipos\vista`
 
