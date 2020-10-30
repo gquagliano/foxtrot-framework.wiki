@@ -1,0 +1,64 @@
+### `\cliente`
+Gestor de comunicación servidor->cliente.
+
+### Métodos
+
+#### `__construct`
+Constructor.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$controlador` | `string` | Nombre del controlador. | Si | `null` |
+
+#### `establecerResponderCrudo` (estático)
+Activa o desactiva en envío de la respuesta sin procesar, en formato JSON. Cuando esta opción está desactivada, la respuesta se enviará de acuerdo al protocolo
+de comunicación con el cliente de Foxtrot.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$activar` | `bool` | Activar o desactivar la opción. | Si | `true` |
+
+#### `establecerAplicacion`
+Establece que la instancia del cliente es para comunicación, por defecto, con el controlador de aplicación.
+
+**Devuelve:** [`\cliente`](phpdoc-cliente)
+
+#### `responder` (estático)
+Envía una respuesta como texto plano al cliente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$data` | `mixed` | Datos a devolver. |  |  |
+
+#### `invocar` (estático)
+Invoca un método del lado del cliente (solo como respuesta a solicitudes desde el cliente de Foxtrot).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$controlador` | `string` | Nombre del controlador (cliente). |  |  |
+| `$metodo` | `string` | Nombre del método. |  |  |
+| `$args` | `array`\|`object` | Argumentos. | Si | `null` |
+
+#### `invocarAplicacion` (estático)
+Invoca un método en el controlador JS de la aplicación (solo como respuesta a solicitudes desde el cliente de Foxtrot).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$metodo` | `string` | Nombre del método. |  |  |
+| `$args` |  |  | Si | `null` |
+
+#### `irA` (estático)
+Realiza un redireccionamiento del lado del cliente (solo como respuesta a solicitudes desde el cliente de Foxtrot).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$ruta` | `string` | Ruta o URL de destino. |  |  |
+
+#### `__call`
+Redirige los llamados a métodos no definidos hacia el cliente.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$nombre` |  |  |  |  |
+| `$args` | `array` | - Argumentos. |  |  |
+
