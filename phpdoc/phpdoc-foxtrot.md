@@ -89,6 +89,9 @@ Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido
 
 **Devuelve:** `string`
 
+#### `inicializarEnrutador` (protegido, estático)
+Prepara de enrutador para la ejecución.
+
 #### `inicializar` (estático)
 
 

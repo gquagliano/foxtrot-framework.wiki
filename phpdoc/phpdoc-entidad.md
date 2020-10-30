@@ -47,6 +47,10 @@ Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entida
 #### `obtenerObjeto`
 Devuelve un objeto estándar con los valores de la instancia.
 
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$incluirOcultos` | `bool` | Si es false, omitirá los campos ocultos (`@oculto`). | Si | `false` |
+
 **Devuelve:** `object`
 
 #### `procesarRelaciones`
