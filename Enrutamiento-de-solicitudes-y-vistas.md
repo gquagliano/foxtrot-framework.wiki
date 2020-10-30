@@ -2,7 +2,7 @@ Foxtrot determina el significado de cada solicitud HTTP mediante la clase `enrut
 
 - `enrutadorPredetermiando` Procesa todas las solicitudes al API de Foxtrot y además las solicitudes de vistas y recursos
 - `enrutadorUnaPagina` Procesa todas las solicitudes al API de Foxtrot y solicitudes de recursos, pero cuando se solicita una vista siempre carga la vista inicial; este enrutador sirve para crear una aplicación de una sola página con vistas embebibles.
-- `enrutadorApi` Redirige todas las URI a los controladores en lugar de vistas, con el formato `/metodo-aplicacion`, `/controlador/metodo` o `ruta/controlador/metodo`. Este enrutador solo admite como otros tipos de solicitudes el acceso a recursos y páginas estáticas.
+- `enrutadorApi` Redirige todas las URI a los controladores en lugar de vistas, con el formato `/controlador/metodo` o `/ruta/controlador/metodo`. Este enrutador solo admite como otros tipos de solicitudes el acceso a recursos y páginas estáticas (no hay posibilidad de acceder a métodos del controlador de la aplicación, componentes, etc.).
 
 Además, existen diferentes tipos de solicitudes que responden de diferente forma. Estos son (en orden de evaluación):
 
@@ -55,16 +55,20 @@ También es posible definir diferentes *bases* con diferentes enrutadores establ
             '/'=>'enrutadorPredeterminado'
         ]
 
-*Nota:* El listado debe estar ordenado de la ruta más específica a la menos específica.
+Esto último significa que todas las URI con prefijo `/api/` serán procesadas por `enrutadorApi` y cualquier otra por `enrutadorPredeterminado`.
 
-Por último, `enrutador` puede ser una función que reciba como parámetros la URI actual (sanitizada) y los parámetros, y devuelva la instancia del enrutador. Nota: La URI siempre comenzará y finalizará con `/`.
+*Nota:* El listado debe estar ordenado de la ruta más específica a la menos específica.  
+*Nota:* Las rutas se toman completas, es decir, sin remover la base. Por lo tanto, si la base es `/api/`, debe existir el controlador (público) o el subdirectorio `api`.  
+*Nota:* Las rutas deben comenzar y finalizar con `/`.
+
+Por último, `enrutador` puede ser una función que reciba como parámetros la URI actual y los parámetros, y devuelva la instancia del enrutador.
 
         'enrutador'=>function($uri,$params) {
             require_once(__DIR__.'/mi-enrutador.php');
             return new \aplicaciones\aplicacion\miEnrutador;
         }
 
-Esto último significa que todas las URI con prefijo `/api/` serán procesadas por `enrutadorApi` y cualquier otra por `enrutadorPredeterminado`. Nota: Las rutas deben comenzar y finalizar con `/`.
+*Nota:* La URI siempre estará sanitizada y comenzará y finalizará con `/`.
 
 El valor predeterminado de `enrutador` es `enrutadorPredeterminado`. Cuando su valor difiera de uno de los enrutadores predefinidos, el mismo será buscado en `/aplicaciones/aplicacion/servidor`. Debe pertenecer al espacio de nombres `\aplicaciones\aplicacion\enrutadores` (donde `aplicacion` es el nombre de la aplicación).
 
@@ -74,11 +78,11 @@ Ejemplo:
 
     defined('_inc') or exit;
 
-    class miEnrutadorextends \enrutadorPredetermiando {
+    class miEnrutador extends \enrutadorPredetermiando {
         public function analizar() {
-            $uri=$this->obtenerUri(); //La URI ya fue sanitizada y validada, no incluye ? ni barras inicial ni final
+            $uri=$this->obtenerUri(); //La URI ya fue sanitizada y validada, y no no incluye ?
 
-            if($uri=='api/metodo') {
+            if($uri=='/mi/metodo/') {
                 //Crear una instancia del tipo de recurso 'controlador' que ejecute miControlador::metodo
                 $this->fabricarRecurso('controlador')
                     ->establecerControlador('mi-controlador')
