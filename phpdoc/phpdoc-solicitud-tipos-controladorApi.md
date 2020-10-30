@@ -5,6 +5,17 @@ Extiende: [`\solicitud\tipos\controlador`](phpdoc-solicitud-tipos-controlador)
 
 ### Métodos
 
+#### `ejecutarMetodo` (protegido)
+Intenta ejecutar el método en el objeto especificado.
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$obj` | `object` | Instancia. |  |  |
+| `$metodo` | `string` | Nombre del método. Si es nulo, utilizará el parámetro __m o -metodo (CLI) de la solicitud. | Si | `null` |
+| `$params` |  |  | Si | `null` |
+
+**Devuelve:** `\solicitud\tipos\controladorApi`
+
 #### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.
 

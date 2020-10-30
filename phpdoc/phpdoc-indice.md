@@ -31,7 +31,6 @@
 - [`\sesion`](phpdoc-sesion)
 - [`\solicitud`](phpdoc-solicitud)
 - [`\solicitud\tipos\aplicacion`](phpdoc-solicitud-tipos-aplicacion)
-- [`\solicitud\tipos\aplicacionApi`](phpdoc-solicitud-tipos-aplicacionApi)
 - [`\solicitud\tipos\componente`](phpdoc-solicitud-tipos-componente)
 - [`\solicitud\tipos\controlador`](phpdoc-solicitud-tipos-controlador)
 - [`\solicitud\tipos\controladorApi`](phpdoc-solicitud-tipos-controladorApi)
@@ -44,4 +43,4 @@
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 29 de Octubre de 2020*
+*Autogenerado por el script de documentación de Foxtrot el 30 de Octubre de 2020*
