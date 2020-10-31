@@ -1,6 +1,6 @@
 ## Tipos (JS)
 
-### `ajax` \*
+### [`ajax`](jsdoc-ajax) \*
 Utilidades para consultas AJAX
 
 ### `aplicacion`
@@ -9,139 +9,139 @@ Aplicación concreta.
 ### `componente`
 Componente concreto.
 
-### `componenteAgenda` \*
+### [`componenteAgenda`](jsdoc-componenteagenda) \*
 Componente concreto Agenda.
 
-### `componenteArbol` \*
+### [`componenteArbol`](jsdoc-componentearbol) \*
 Componente concreto Lista jerárquica (árbol).
 
-### `componenteArchivo` \*
+### [`componenteArchivo`](jsdoc-componentearchivo) \*
 Componente concreto Campo de carga de archivo.
 
-### `componenteBoton` \*
+### [`componenteBoton`](jsdoc-componenteboton) \*
 Componente concreto Botón.
 
-### `componenteBucle` \*
+### [`componenteBucle`](jsdoc-componentebucle) \*
 Componente concreto Bucle.
 
-### `componenteBuscador` \*
+### [`componenteBuscador`](jsdoc-componentebuscador) \*
 Componente concreto Campo de búsqueda.
 
-### `componenteCampo` \*
+### [`componenteCampo`](jsdoc-componentecampo) \*
 Componente concreto Campo.
 
-### `componenteCodigo` \*
+### [`componenteCodigo`](jsdoc-componentecodigo) \*
 Componente concreto Código.
 
-### `componenteColumna` \*
+### [`componenteColumna`](jsdoc-componentecolumna) \*
 Componente concreto Columna.
 
-### `componenteCondicional` \*
+### [`componenteCondicional`](jsdoc-componentecondicional) \*
 Componente concreto Condicional.
 
-### `componenteContenedorMenu` \*
+### [`componenteContenedorMenu`](jsdoc-componentecontenedormenu) \*
 Componente concreto Contenedor de menú.
 
-### `componenteContenedor` \*
+### [`componenteContenedor`](jsdoc-componentecontenedor) \*
 Componente concreto Contenedor.
 
-### `componenteDeslizable` \*
+### [`componenteDeslizable`](jsdoc-componentedeslizable) \*
 Componente concreto Deslizable o carrusel.
 
-### `componenteDesplegable` \*
+### [`componenteDesplegable`](jsdoc-componentedesplegable) \*
 Componente concreto Campo desplegable.
 
-### `componenteDialogo` \*
+### [`componenteDialogo`](jsdoc-componentedialogo) \*
 Componente concreto Diálogo (pop-up).
 
-### `componenteEspaciador` \*
+### [`componenteEspaciador`](jsdoc-componenteespaciador) \*
 Componente concreto Espaciador.
 
-### `componenteEtiqueta` \*
+### [`componenteEtiqueta`](jsdoc-componenteetiqueta) \*
 Componente concreto Etiqueta.
 
-### `componenteFecha` \*
+### [`componenteFecha`](jsdoc-componentefecha) \*
 Componente concreto Campo de fecha o calendario.
 
-### `componenteFila` \*
+### [`componenteFila`](jsdoc-componentefila) \*
 Componente concreto Fila.
 
-### `componenteFormulario` \*
+### [`componenteFormulario`](jsdoc-componenteformulario) \*
 Componente concreto Formulario.
 
-### `componenteHora` \*
+### [`componenteHora`](jsdoc-componentehora) \*
 Componente concreto Campo de horario.
 
-### `componenteIcono` \*
+### [`componenteIcono`](jsdoc-componenteicono) \*
 Componente concreto Ícono.
 
-### `componenteImagen` \*
+### [`componenteImagen`](jsdoc-componenteimagen) \*
 Componente concreto Imagen.
 
-### `componenteImportar` \*
+### [`componenteImportar`](jsdoc-componenteimportar) \*
 Componente concreto Importar.
 
-### `componenteItemMenu` \*
+### [`componenteItemMenu`](jsdoc-componenteitemmenu) \*
 Componente concreto Item de menú.
 
-### `componenteMenu` \*
+### [`componenteMenu`](jsdoc-componentemenu) \*
 Componente concreto Menú contextual.
 
-### `componenteNavegacion` \*
+### [`componenteNavegacion`](jsdoc-componentenavegacion) \*
 Componente concreto Navegación.
 
-### `componenteAlternar` \*
+### [`componenteAlternar`](jsdoc-componentealternar) \*
 Componente concreto Opción.
 
-### `componentePestana` \*
+### [`componentePestana`](jsdoc-componentepestana) \*
 Componente concreto Pestaña.
 
-### `componentePestanas` \*
+### [`componentePestanas`](jsdoc-componentepestanas) \*
 Componente concreto Bloque de pestañas.
 
-### `calendario` \*
+### [`calendario`](jsdoc-calendario) \*
 Constructor de calendarios HTML.
 
-### `componenteColumnaTabla` \*
+### [`componenteColumnaTabla`](jsdoc-componentecolumnatabla) \*
 Componente concreto Columna de tabla.
 
-### `componenteFilaTabla` \*
+### [`componenteFilaTabla`](jsdoc-componentefilatabla) \*
 Componente concreto Fila de tabla.
 
-### `componenteTabla` \*
+### [`componenteTabla`](jsdoc-componentetabla) \*
 Componente concreto Tabla de datos.
 
-### `componenteTexto` \*
+### [`componenteTexto`](jsdoc-componentetexto) \*
 Componente concreto Texto.
 
-### `componenteVista` \*
+### [`componenteVista`](jsdoc-componentevista) \*
 Componente concreto Vista.
 
-### `controlador` \*
+### [`controlador`](jsdoc-controlador) \*
 Objeto base para los controladores.
 
-### `editable` \*
+### [`editable`](jsdoc-editable) \*
 Gestión de elementos editables (contenteditable).
 
 ### `enrutador`
 
 
-### `enrutadorPredeterminado` \*
+### [`enrutadorPredeterminado`](jsdoc-enrutadorpredeterminado) \*
 Enrutador concreto predeterminado.
 
-### `expresion` \*
+### [`expresion`](jsdoc-expresion) \*
 Intérprete de expresiones (Versión provisoria simplificada).
 
 ### `modulo`
 
 
-### `moduloRecaptcha` \*
+### [`moduloRecaptcha`](jsdoc-modulorecaptcha) \*
 Módulo concreto Recaptcha.
 
-### `servidor` \*
+### [`servidor`](jsdoc-servidor) \*
 Gestor de comunicación cliente<->servidor.
 
-### `sesion` \*
+### [`sesion`](jsdoc-sesion) \*
 Gestor de acceso a los datos públicos de la sesión en el servidor.
 
 ### `dialogo`
@@ -150,11 +150,11 @@ Gestor de acceso a los datos públicos de la sesión en el servidor.
 ### `desplegable`
 
 
-### `ui` \*
+### [`ui`](jsdoc-ui) \*
 
 
-### `util` \*
+### [`util`](jsdoc-util) \*
 Utilidades varias.
 
 
-*\* Tipo definido por una clase (ver documentación en la página de la misma).*
+*\* Tipo definido por una clase.*
