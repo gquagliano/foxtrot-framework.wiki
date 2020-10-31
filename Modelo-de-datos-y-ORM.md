@@ -1,19 +1,22 @@
-El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (heredan `\modelo`) y entidades (heredan `\entidad`). Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
-
 **Listado de métodos y su documentación**  
-[Modelo (repositorio)](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/phpdoc-modelo)  
-[Entidad (singular)](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/phpdoc-entidad)
+[Modelo](phpdoc-modelo)  
+[Entidad](phpdoc-entidad)
 
-Las clases de modelos, o repositorios, se corresponden con las tablas y heredan métodos para filtrar, crear, actualizar y eliminar registros, a la vez que pueden definir métodos específicos.
+El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
+
+Las clases de modelos se corresponden con las tablas y heredan métodos para filtrar, crear, actualizar y eliminar registros (entidades), a la vez que pueden definir métodos específicos.
 
     namespace aplicaciones\ejemplo\modelo;
     class usuarios extends \modelo {
         protected $tipoEntidad=usuario::class;
+        protected $nombre='tabla_usuarios'; //(opcional)
     }
 
-La propiedad `tipoEntidad` relaciona el modelo con el tipo de entidades que representa.
+La propiedad `tipoEntidad` relaciona el modelo con el tipo de entidades que representa. Puede asignarse la propiedad `$nombre` para cambiar el nombre de la tabla en la base de datos (por defecto, coincide con el nombre de la clase del modelo).
 
 Las clases de entidades se corresponden con las filas y definen las propiedades y relaciones con otros modelos de datos. Estos parámetros se establecen mediante comentarios. Todas las tablas deben tener las columnas `id` como clave principal y autoicremental, y `e` (tipo `tinyint(1)`) a utilizarse como baja lógica (*`e`liminado*).
+
+La forma más fácil de crear clases del modelo de datos es utilizando la opción ![](img/gestor/modelo.png) *Nuevo modelo de datos* del [gestor de aplicaciones](Gestor-de-aplicaciones).
 
     namespace aplicaciones\ejemplo\modelo;
     class usuario extends \entidad {
