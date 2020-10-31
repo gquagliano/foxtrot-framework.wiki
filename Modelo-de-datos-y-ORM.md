@@ -1,6 +1,6 @@
 El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (heredan `\modelo`) y entidades (heredan `\entidad`). Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
 
-**Listado de métodos y su documentación** 
+**Listado de métodos y su documentación**  
 [Modelo (repositorio)](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/phpdoc-modelo)  
 [Entidad (singular)](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/phpdoc-entidad)
 
