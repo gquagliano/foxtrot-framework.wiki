@@ -5,9 +5,7 @@
 
 #### `obtenerMarco`
 
-
 #### `obtenerDocumento`
-
 
 #### `obtenerCuerpo`
 
@@ -18,12 +16,9 @@
 
 #### `obtenerElementoEstilos`
 
-
 #### `obtenerUrlBase`
 
-
 #### `esCordova`
-
 
 #### `obtenerEstilos`
 
@@ -91,16 +86,13 @@ Registra e instancia la clase principal de la aplicación.
 
 #### `obtenerAplicacion`
 Devuelve la instancia de la clase principal de la aplicacion.
-
 **Devuelve:** [`Aplicacion`](jsdoc-aplicacion)
 
 #### `aplicacion`
 Devuelve la instancia de la clase principal de la aplicacion (alias de ui.obtenerAplicacion()).
-
 **Devuelve:** [`Aplicacion`](jsdoc-aplicacion)
 
 #### `generarId`
-
 
 #### `generarSelector`
 Genera y devuelve un selector CSS único.
@@ -129,7 +121,6 @@ Genera y devuelve un selector CSS único.
 | `nombre` |  |  |  |  |
 
 #### `obtenerComponentes`
-
 
 #### `crearComponente`
 Crea una instancia de un componente dado su nombre.
@@ -201,10 +192,8 @@ Devuelve el HTML de la vista.
 
 #### `obtenerCss`
 Devuelve el CSS de la vista.
-
 #### `obtenerJson`
 Genera y devuelve un JSON con las relaciones entre el DOM y los componentes.
-
 #### `obtenerJsonComponente`
 Genera y devuelve el objeto correspondiente a un componente en particular para ser almacenado en el JSON.
 
@@ -248,9 +237,7 @@ Crea la instancia del controlador.
 
 #### `limpiar`
 Limpia todos los parámetros de la ui.
-
 #### `obtenerInstanciasVistas`
-
 
 #### `obtenerInstanciaVista`
 
@@ -268,9 +255,7 @@ Limpia todos los parámetros de la ui.
 
 #### `obtenerNombreVistaPrincipal`
 
-
 #### `obtenerInstanciaVistaPrincipal`
-
 
 #### `vista`
 Devuelve la instancia de la vista (es decir, del componente, no del controlador).
@@ -282,10 +267,9 @@ Devuelve la instancia de la vista (es decir, del componente, no del controlador)
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `actualizar`
-Desencadena la actualización de componentes en toda la vista. Este método no redibuja todos los componentes ni reasigna todas las propiedades de cada uno. Está diseñado
-para poder solicitar a los componentes que se refresquen o vuelvan a cargar determinadas propiedades, como el origen de datos. Cada componente lo implementa, o no, de
+Desencadena la actualización de componentes en toda la vista. Este método no redibuja todos los componentes ni reasigna todas las propiedades de cada uno. Está diseñado  
+para poder solicitar a los componentes que se refresquen o vuelvan a cargar determinadas propiedades, como el origen de datos. Cada componente lo implementa, o no, de  
 forma específica.
-
 #### `obtenerVistaEmbebible`
 Recupera el código HTML y JSON de una vista embebible y envía un objeto {json,html} a la función especificada.
 
@@ -307,7 +291,6 @@ Recupera el código HTML y JSON de una vista embebible y envía un objeto {json,
 
 #### `obtenerInstanciaControladorPrincipal`
 Devuelve el controlador de la vista principal.
-
 #### `controlador`
 Devuelve la instancia del controlador.
 
@@ -319,10 +302,8 @@ Devuelve la instancia del controlador.
 
 #### `obtenerControladores`
 Devuelve el listado de controladores disponibles.
-
 #### `obtenerInstanciasControladores`
 Devuelve el listado de controladores instanciados.
-
 #### `obtenerInstanciaControlador`
 Busca y devuelve un controlador dado su nombre, creándolo si no existe.
 
@@ -361,22 +342,16 @@ Crea y devuelve una nueva instancia del módulo especificado.
 
 #### `establecerModoEdicion`
 
-
 #### `enModoEdicion`
-
 
 #### `obtenerTamano`
 Devuelve el tamaño de pantalla como string: xs|sm|md|lg|xl.
-
 #### `obtenerTamanos`
 Devuelve todos los posibles tamaños con formato {nombre:ancho máximo}.
-
 #### `obtenerArrayTamanos`
 Devuelve los nombres de los posibles tamaños como array ordenado de menor a mayor.
-
 #### `obtenerTamanosPx`
 Devuelve todos los posibles tamaños con formato {ancho máximo:nombre}.
-
 #### `cargarJs`
 Inlcuye un archivo js, invocando el callback cuando el archivo haya sido cargado y ejecutado.
 
@@ -394,7 +369,6 @@ Inlcuye un archivo CSS.
 
 #### `esMovil`
 Determina si se está ejecutando en un dispositivo móvil.
-
 #### `evaluarExpresion`
 Evalúa una expresión utilizando el intérprete configurado con diferentes objetos predefinidos relacionados a la interfaz y la aplicación.
 
@@ -426,10 +400,8 @@ Registra un enrutador.
 
 #### `obtenerEnrutador`
 Devuelve la instancia del enrutador.
-
 #### `enrutador`
 Devuelve la instancia del enrutador (alias de ui.obtenerEnrutador()).
-
 #### `procesarUrl`
 
 
@@ -459,7 +431,6 @@ Cambia la URL hacia la vista o URL especificada, sin navegar hacia ella.
 
 #### `volver`
 Vuelve a la URL anterior. Este método no invoca el evento 'volver'.
-
 **Devuelve:** [`ui`](jsdoc-ui)
 
 #### `cambiarUrl`
@@ -481,7 +452,6 @@ Abre una ventana emergente con la vista o URL especificada.
 
 #### `establecerEventos`
 Establece los eventos globales de la interfaz.
-
 **Devuelve:** [`ui`](jsdoc-ui)
 
 #### `evento`
@@ -508,15 +478,12 @@ Invoca el método correspondiente al evento en todos los componentes.
 
 #### `establecerCordova`
 
-
 #### `salir`
 Si es Cordova o cliente de escritorio, cierra la aplicación.
-
 **Devuelve:** [`ui`](jsdoc-ui)
 
 #### `obtenerParametros`
 Devuelve los parámetros de la URL.
-
 **Devuelve:** `Object`
 
 #### `obtenerParametro`
@@ -559,7 +526,6 @@ Inicializa la vista y ejecuta su controlador.
 
 #### `ejecutar`
 Inicia la ejecución del sistema.
-
 **Devuelve:** [`ui`](jsdoc-ui)
 
 #### `construirMenu`
@@ -591,7 +557,6 @@ Actualiza el estado de los items del menú.
 
 #### `obtenerMenuAbierto`
 Devuelve los menú actualmente abiertos.
-
 **Devuelve:** `Object[]`
 
 #### `abrirMenu`
@@ -693,12 +658,10 @@ Abre un diálogo construido con construirDialogo().
 
 #### `obtenerDialogoAbierto`
 Devuelve el diálogo actualmente abierto.
-
 **Devuelve:** [`Dialogo`](jsdoc-dialogo)|`null`
 
 #### `obtenerDialogosAbiertos`
 Devuelve todos los diálogos abiertos.
-
 **Devuelve:** [`Dialogo[]`](jsdoc-dialogo)
 
 #### `cerrarDialogo`
@@ -814,17 +777,14 @@ Muestra un diálogo de confirmación.
 
 #### `mostrarSombra`
 Muestra la sombra debajo de los diálogos.
-
 **Devuelve:** [`ui`](jsdoc-ui)
 
 #### `ocultarSombra`
 Oculta la sombra debajo de los diálogos.
-
 **Devuelve:** [`ui`](jsdoc-ui)
 
 #### `obtenerElementoSombra`
 Devuelve el emlemento de la sombra.
-
 **Devuelve:** `Node`
 
 #### `construirMenu`
@@ -856,7 +816,6 @@ Actualiza el estado de los items del menú.
 
 #### `obtenerMenuAbierto`
 Devuelve los menú actualmente abiertos.
-
 **Devuelve:** `Object[]`
 
 #### `abrirMenu`

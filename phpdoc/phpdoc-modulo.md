@@ -5,7 +5,5 @@ Clase base de los módulos.
 
 #### `__construct`
 
-
 #### `obtenerCliente`
-
 

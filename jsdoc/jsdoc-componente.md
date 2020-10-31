@@ -5,10 +5,8 @@ Objeto base para los componentes.
 
 #### `obtenerId`
 Devuelve el ID de la instancia.
-
 #### `obtenerNombreVista`
 Devuelve el nombre de la vista a la cual pertenece.
-
 #### `establecerNombreVista`
 Asigna el nombre de la vista a la cual pertenece el componente.
 
@@ -20,26 +18,20 @@ Asigna el nombre de la vista a la cual pertenece el componente.
 
 #### `obtenerVista`
 Devuelve la instancia de la vista (componente) a la cual pertenece.
-
 #### `obtenerNombre`
 Devuelve el nombre de la instancia.
-
 #### `esComponenteOculto`
 Devuelve si el componente está oculto o no.
-
 #### `establecerComponenteOculto`
 Establece que el componente está oculto.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `obtenerTipo`
 Devuelve el nombre del tipo de componente.
-
 **Devuelve:** `string`
 
 #### `obtenerSelector`
 Devuelve el selector para el elemento.
-
 **Devuelve:** `string`
 
 #### `generarSelector`
@@ -63,22 +55,16 @@ Establece el selector para el elemento, actualizando los estilos preexistentes.
 
 #### `obtenerElemento`
 Devuelve el elemento correspondiente a esta instancia, o uno nuevo si es una nueva instancia.
-
 #### `obtenerCampo`
 Devuelve el elemento del campo de esta instancia.
-
 #### `obtenerContenedor`
 Devuelve el elemento correspondiente al contenedor de los hijos de esta instancia.
-
 #### `obtenerPropiedades`
 Devuelve un objeto con todos los parámetros de configuración.
-
 #### `esArrastrable`
 Determina si el componente debe poder arrastrarse para reposicionarse o no.
-
 #### `obtenerPadre`
 Devuelve el componente padre.
-
 **Devuelve:** `Object`|`null`
 
 #### `establecerDatos`
@@ -103,7 +89,6 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 
 #### `obtenerDatos`
 Devuelve el origen de datos actual.
-
 **Devuelve:** `Object`
 
 #### `obtenerParametrosPropiedad`
@@ -133,23 +118,29 @@ Genera y devuelve un nuevo componente con las mismas propiedades y una copia del
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
+#### `inicializar`
+Inicializa la instancia (método para sobreescribir).
+#### `inicializarComponente`
+Inicializa la instancia (método común para todos los componentes).
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `omitirEventos` | `boolean` | Si es true, se omitirá la asignación de los eventos predefinidos. | Si | `false` |
+
 #### `procesarPropiedades`
 Verifica y procesa las propiedades al inicializarse la instancia.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
-
 #### `crearComponente`
 Crea el elemento del DOM para esta instancia.
-
 #### `eliminar`
 Elimina el componente (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `descendencia` |  |  |  |  |
+| `descendencia` | `boolean` | Si está definido y es true, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. Parámetro de uso interno; omitir al solicitar eliminar este componente. | Si |  |
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
@@ -164,10 +155,8 @@ Elimina el componente.
 
 #### `restaurar`
 Inicializa la instancia en base a su ID y sus parámetros (método para sobreescribir).
-
 #### `restaurarComponente`
 Inicializa la instancia en base a su ID y sus parámetros.
-
 #### `establecerId`
 Establece el ID de la instancia. Si se omite id, intentará configurar el DOM de la instancia con un id previamente asignado (método para sobreescribir).
 
@@ -200,13 +189,11 @@ Establece el nombre de la instancia.
 | `nombre` |  |  |  |  |
 
 #### `actualizar`
-Actualiza el componente y sus hijos en forma recursiva (método para sobreescribir.) Este método no redibuja el componente ni reasigna todas sus propiedades. Está diseñado
-para poder solicitar al componente que se refresque o vuelva a cargar determinadas propiedades, como el origen de datos. Cada componente concreto lo implementa, o no, de
+Actualiza el componente y sus hijos en forma recursiva (método para sobreescribir.) Este método no redibuja el componente ni reasigna todas sus propiedades. Está diseñado  
+para poder solicitar al componente que se refresque o vuelva a cargar determinadas propiedades, como el origen de datos. Cada componente concreto lo implementa, o no, de  
 forma específica.
-
 #### `actualizarComponente`
 Actualiza el componente y sus hijos en forma recursiva.
-
 #### `obtenerEstilos`
 Devuelve los estilos del componente.
 
@@ -276,6 +263,23 @@ Devuelve la definición de una propiedad.
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
 
+#### `propiedad`
+Establece o devuelve el valor de una propiedad.
+
+##### Sobrecarga 1
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `a` |  |  |  |  |
+| `b` |  |  |  |  |
+| `c` |  |  |  |  |
+
+##### Sobrecarga 2
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `a` |  |  |  |  |
+| `b` |  |  |  |  |
+| `c` |  |  |  |  |
+
 #### `obtenerListadoPropiedades`
 Devuelve el listado de propiedades ordenadas por grupo con valores.
 
@@ -301,10 +305,8 @@ Devuelve o establece el valor del componente (método para sobreescribir).
 
 #### `establecerEventos`
 Establece los eventos predeterminados (método para sobreescribir).
-
 #### `establecerEventosComponente`
 Establece los eventos predeterminados.
-
 #### `procesarCadenaEvento`
 Procesa una cadena que representa el manejador de un evento, almacenada en las propiedades del componente.
 
@@ -399,39 +401,31 @@ Evento keydown.
 
 #### `inicializado`
 Evento 'Inicializado' (método para sobreescribir).
-
 #### `insertado`
-Evento 'Insertado'. El evento Insertado es invocado cuando el component es insertado en el DOM, ya sea tras ser creado o al
+Evento 'Insertado'. El evento Insertado es invocado cuando el component es insertado en el DOM, ya sea tras ser creado o al  
 ser movido, únicamente en modo de edición.
-
 #### `listo`
 Evento Listo (método para sobreescribir).
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `listoComponente`
 Evento Listo.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `editor`
 Evento `editor` (método para sobreescribir).
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `editorComponente`
 Evento `editor`.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `editorDesactivado`
 Evento `editorDesactivado` (método para sobreescribir).
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `editorDesactivadoComponente`
 Evento `editorDesactivado`.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `seleccionado`
@@ -461,55 +455,44 @@ Evento 'Navegación' (método para sobreescribir).
 
 #### `volver`
 Evento 'Volver' (método para sobreescribir).
-
 **Devuelve:** `boolean`
 
 #### `enviarFormulario`
 Intenta enviar el formulario (componente Formulario) al que pertenece el componente.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `obtenerConfigComponente`
 Devuelve la configuración del tipo de componente.
-
 **Devuelve:** `Object`
 
 #### `foco`
 Da foco al componente.
-
 #### `habilitado`
 Devuelve si el componente se encuentra habilitado.
-
 **Devuelve:** `boolean`
 
 #### `habilitar`
 Habilita el componente (acceso directo a establecer la propiedad deshabilitado=false).
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `deshabilitar`
 Deshabilita el componente (acceso directo a establecer la propiedad deshabilitado=true).
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `ocultar`
 Oculta el componente (acceso directo a establecer la propiedad visibilidad=oculto).
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `mostrar`
 Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `obtenerPadre`
 Devuelve el componente padre.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `obtenerHijos`
 Devuelve un array de componentes hijos.
-
 **Devuelve:** [`Componente[]`](jsdoc-componente)
 
 #### `ocultarDescendencia`
@@ -523,7 +506,6 @@ Establece toda la descendencia como oculta.
 
 #### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
-
 **Devuelve:** `Object`
 
 #### `establecerValores`
@@ -537,6 +519,5 @@ Establece los valores de todos los componentes cuyos nombres coincidan con las p
 
 #### `limpiarValores`
 Limpia los valores de todos los componentes con nombre que desciendan de este componente.
-
 **Devuelve:** [`\Componente`](jsdoc-componente)
 

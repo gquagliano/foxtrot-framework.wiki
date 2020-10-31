@@ -40,7 +40,6 @@ Construye el calendario dentro del elemento especificado.
 
 #### `construirCuerpo`
 Construye o reconstruye el cuerpo del calendario.
-
 **Devuelve:** [`Calendario`](jsdoc-calendario)
 
 #### `valor`
@@ -54,6 +53,5 @@ Establece o devuelve la fecha actual en tiempo epoch.
 
 #### `destruir`
 Remueve y destruye el DOM del calendario.
-
 **Devuelve:** [`Calendario`](jsdoc-calendario)
 

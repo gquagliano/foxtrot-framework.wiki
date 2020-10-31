@@ -7,7 +7,6 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutar`
 Ejecuta la solicitud.
-
 **Devuelve:** [`\tipoSolicitud\tipos\vista`](phpdoc-tiposolicitud-tipos-vista)
 
 #### `es` (estático)
@@ -22,7 +21,6 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 #### `obtenerVista`
 Devuelve el nombre de la vista solicitada
-
 **Devuelve:** `string`
 
 #### `establecerVista`

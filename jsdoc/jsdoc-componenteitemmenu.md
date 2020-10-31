@@ -2,18 +2,14 @@
 Componente concreto Item de menú.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
-
 #### `establecerEventos`
 Establece los eventos.
-
 #### `propiedadModificada`
 Actualiza el componente.
 
@@ -38,12 +34,11 @@ Elimina el componente (método para sobreescribir).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `descendencia` |  |  |  |  |
+| `descendencia` | `boolean` | Si está definido y es true, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. Parámetro de uso interno; omitir al solicitar eliminar este componente. | Si |  |
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `cerrarContenedor`
 Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 

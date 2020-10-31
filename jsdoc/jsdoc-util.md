@@ -75,7 +75,6 @@ Busca una propiedad anidada dada su ruta separada por puntos.
 
 #### `cadenaAzar`
 Genera y devuelve una cadena de caracteres al azar.
-
 **Devuelve:** `string`
 
 #### `trim`
@@ -247,7 +246,7 @@ Convierte una hora (string con formato this.horas=minutos) a un entero represent
 | `q` |  |  |  |  |
 
 #### `horasASegundosUtc`
-Convierte una hora (string con formato this.horas=minutos) a un entero representando la cantidad de segundos correspondientes. Convierte
+Convierte una hora (string con formato this.horas=minutos) a un entero representando la cantidad de segundos correspondientes. Convierte  
 la salida a UTC según la zona horaria actual.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -278,7 +277,6 @@ Devuelve la cantidad de días transcurridos entre dos fechas.
 
 #### `obtenerSegundosZonaHoraria`
 Devuelve la diferencia UTC en segundos.
-
 #### `fecha`
 Convierte una fecha a string. La salida será UTC.
 
@@ -348,10 +346,8 @@ Convierte un objeto Date a tiempo epoch (UTC).
 
 #### `epoch`
 Devuelve el tiempo epoch actual (UTC).
-
 #### `epochLocal`
 Devuelve el tiempo epoch actual (zona local).
-
 #### `epochAUtc`
 Convierte un epoch local a UTC.
 

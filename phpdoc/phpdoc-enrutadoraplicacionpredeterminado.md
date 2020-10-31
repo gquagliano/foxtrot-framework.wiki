@@ -14,4 +14,3 @@ Extiende: [`\enrutadorAplicacion`](phpdoc-enrutadoraplicacion)
 
 #### `determinarAplicacion`
 
-

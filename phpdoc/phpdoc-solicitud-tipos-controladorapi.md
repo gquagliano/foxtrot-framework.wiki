@@ -28,11 +28,9 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 #### `obtenerControlador`
 Devuelve el nombre del controlador solicitado.
-
 **Devuelve:** `string`
 
 #### `obtenerMetodo`
 Devuelve el nombre del método solicitado.
-
 **Devuelve:** `string`
 

@@ -7,4 +7,3 @@ Extiende: [`\enrutador`](phpdoc-enrutador)
 
 #### `__construct`
 Constructor.
-

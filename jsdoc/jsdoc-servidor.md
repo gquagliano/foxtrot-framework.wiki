@@ -23,7 +23,6 @@ Establece la URL para las próximas consultas.
 
 #### `abortarTodo`
 Aborta todas las solicitudes en curso.
-
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `invocarMetodo`

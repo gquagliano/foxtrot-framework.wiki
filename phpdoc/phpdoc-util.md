@@ -4,7 +4,7 @@ Clase de utilidades.
 ### Métodos
 
 #### `separarRuta` (estático)
-Separa una cadena en un objeto con las propiedades 'nombre' y 'ruta' equivalentes a basename() y dirname() respectivamente pero en forma independiente
+Separa una cadena en un objeto con las propiedades 'nombre' y 'ruta' equivalentes a basename() y dirname() respectivamente pero en forma independiente  
 del sistema de archivos local y admitiendo únicamente / como separador. Nota: No limpia la cadena de entrada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -14,7 +14,7 @@ del sistema de archivos local y admitiendo únicamente / como separador. Nota: N
 **Devuelve:** `object`
 
 #### `limpiarValor` (estático)
-Limpia un valor para ser utilizado como ruta, nombre de aplicación, nombre de clase, nombre de método y afines, removiendo caracteres no seguros, como caracteres
+Limpia un valor para ser utilizado como ruta, nombre de aplicación, nombre de clase, nombre de método y afines, removiendo caracteres no seguros, como caracteres  
 de control, ASCII extendido, unicode, caracteres codificados, entre otros.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

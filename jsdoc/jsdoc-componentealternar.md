@@ -2,23 +2,18 @@
 Componente concreto Opción.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia.
-
 #### `editor`
 Evento `editor`.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `establecerEventos`
 Establece los eventos predeterminados.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `buscarGrupo`
@@ -32,7 +27,6 @@ Busca y devuelve todos los componentes del grupo.
 
 #### `desactivarGrupo`
 Desactiva los demás componentes del grupo.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `propiedadModificada`

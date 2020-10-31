@@ -5,9 +5,7 @@ Métodos y propiedades añadidos al prototipo de `Node`.
 
 #### `removerArrastre`
 
-
 #### `removerDestino`
-
 
 #### `arrastrable`
 Hace a los elementos arrastrables. Establecer opciones=false para deshabilitar.
@@ -46,12 +44,10 @@ Aplica pausarArrastre(estado) en el elemento y toda su ascendencia.
 
 #### `obtenerId`
 Devuelve el ID del elemento, inicializandolo si es necesario.
-
 **Devuelve:** `number`
 
 #### `inicializarMetadatos`
 Inicializa los metadatos de un elemento del DOM. Trabaja con una instancia de Element (no objetoDom).
-
 #### `metadato`
 Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadatos común a todos los elementos.
 
@@ -62,7 +58,6 @@ Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadato
 
 #### `metadatos`
 Devuelve todos los metadatos del elemento.
-
 #### `dato`
 Establece o devuelve datos (dataset) del elemento.
 
@@ -73,7 +68,6 @@ Establece o devuelve datos (dataset) del elemento.
 
 #### `datos`
 Devuelve todos los datos (dataset) del elemento.
-
 #### `buscar`
 Acceso directo a querySelectorAll(sel).
 
@@ -107,7 +101,7 @@ Agrega los elementos especificados antes del primer hijo de esta instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` |  |  |  |  |
+| `elemento` | `Node`\|`Element` | Elemento a anteponer. |  |  |
 
 **Devuelve:** `Node`
 
@@ -137,12 +131,12 @@ Agrega este elemento como primer hijo de los elementos especificados.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` |  |  |  |  |
+| `elemento` | `Node`\|`Element` | Elemento de destino. |  |  |
 
 **Devuelve:** `Node`
 
 #### `es`
-Determina si el elemento coincide con el filtro. Todas las propiedades deben coincidir, pero todos fitros con múltiples elementos
+Determina si el elemento coincide con el filtro. Todas las propiedades deben coincidir, pero todos fitros con múltiples elementos  
 se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es sensible al tipo).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -167,7 +161,6 @@ se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es s
 
 #### `esCampo`
 Determina si el nodo es un campo de formulario.
-
 #### `padre`
 Busca en la ascendencia el elemento que coincida con el filtro, o devuelve el padre directo si filtro no está definido.
 
@@ -228,13 +221,10 @@ Devuelve o asigna una propiedad.
 
 #### `posicion`
 Devuelve un objeto {x,y} con la posición relativa del elemento.
-
 #### `posicionEstilos`
 Devuelve un objeto {x,y} con la posición del elemento según está establecido en sus estilos.
-
 #### `posicionAbsoluta`
 Devuelve un objeto {x,y} con la posición absoluta del elemento.
-
 #### `estilos`
 Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Estilo puede ser un objeto para establecer múltiples estilos a la vez.
 
@@ -252,13 +242,11 @@ Alias de estilos(estilo,valor).
 | `valor` |  |  |  |  |
 
 #### `ancho`
-Devuelve el ancho del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el ancho de la página. Si el elemento
+Devuelve el ancho del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el ancho de la página. Si el elemento  
 es window, devolverá el ancho de la ventana (viewport).
-
 #### `alto`
-Devuelve el alto del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el alto de la página. Si el elemento
+Devuelve el alto del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el alto de la página. Si el elemento  
 es window, devolverá el alto de la ventana (viewport).
-
 #### `obtener`
 Devuelve a sí mismo. El único propósito es que pueda llamarse obtener(x) en un elemento tal como si fuera NodeList, ahorrando verificar el tipo primero.
 
@@ -268,7 +256,6 @@ Devuelve a sí mismo. El único propósito es que pueda llamarse obtener(x) en u
 
 #### `obtenerHtml`
 Acceso a innerHTML.
-
 #### `establecerHtml`
 Acceso a innerHTML.
 
@@ -287,7 +274,6 @@ Acceso a innerText.
 
 #### `obtenerTexto`
 Acceso a innerText.
-
 **Devuelve:** `string`
 
 #### `clonar`
@@ -299,10 +285,8 @@ Clona el elemento.
 
 #### `remover`
 Elimina el elemento.
-
 #### `desacoplar`
 Desacopla el elemento del DOM (sin eliminarlo).
-
 #### `editable`
 Establece la propiedad contentEditable.
 
@@ -312,7 +296,5 @@ Establece la propiedad contentEditable.
 
 #### `iniciarEdicion`
 Activa el modo de edición.
-
 #### `finalizarEdicion`
 Desactiva el modo de edición.
-

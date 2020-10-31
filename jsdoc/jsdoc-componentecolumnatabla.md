@@ -2,18 +2,14 @@
 Componente concreto Columna de tabla.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
-
 #### `editor`
 Evento `editor`.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `propiedadModificada`
@@ -28,7 +24,6 @@ Actualiza el componente tras la modificación de una propiedad.
 
 #### `generarTh`
 Genera y devuelve la celda <th> para el encabezado de la tabla.
-
 **Devuelve:** `Node`
 
 #### `generarTd`

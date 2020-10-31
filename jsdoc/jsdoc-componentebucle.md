@@ -2,18 +2,14 @@
 Componente concreto Bucle.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
-
 #### `listo`
 Evento Listo.
-
 #### `establecerDatos`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.
 
@@ -26,12 +22,10 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 
 #### `actualizar`
 Actualiza el componente.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `mostrarMensajeSinDatos`
 Genera el mensaje de bloque sin datos.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `generarItem`
@@ -47,7 +41,6 @@ Genera y devuelve un nuevo item.
 
 #### `generarItems`
 Genera los items del componente.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `valor`
@@ -61,12 +54,10 @@ Devuelve o establece el valor del componente.
 
 #### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
-
 **Devuelve:** `Object[]`
 
 #### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
-
 **Devuelve:** `Object`
 
 #### `agregarElemento`

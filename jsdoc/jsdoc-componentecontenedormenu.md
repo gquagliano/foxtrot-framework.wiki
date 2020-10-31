@@ -2,18 +2,14 @@
 Componente concreto Contenedor de menú.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
-
 #### `editor`
 Evento 'Editor'.
-
 #### `propiedadModificada`
 Actualiza el componente. propiedad puede estar definido tras la modificación de una propiedad.
 
@@ -35,7 +31,6 @@ Evento 'Seleccionado'.
 
 #### `gestionarAncla`
 Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `abrir`
@@ -67,7 +62,6 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 
 #### `cerrar`
 Cierra el menú flotante o deslizable.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `alternar`

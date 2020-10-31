@@ -7,4 +7,3 @@ Extiende: [`\componente`](phpdoc-componente)
 
 #### `recibirArchivos`
 
-

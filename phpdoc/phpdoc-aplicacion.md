@@ -7,4 +7,3 @@ Extiende: [`\controlador`](phpdoc-controlador)
 
 #### `__construct`
 
-

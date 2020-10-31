@@ -5,7 +5,6 @@ Gestor/iterador de resultados de consultas a la base de datos.
 
 #### `__destruct`
 
-
 #### `establecer`
 Establece el objeto resultado con el que se va a trabajar.
 
@@ -22,10 +21,8 @@ Establece el objeto STMT con el que se va a trabajar.
 
 #### `aObjeto`
 Devuelve la fila actual como objeto y avanza el resultado.
-
 #### `aArray`
 Devuelve la fila actual como arreglo asociativo y avanza el resultado.
-
 #### `campo`
 Devuelve el valor de un campo de la fila actual.
 
@@ -42,10 +39,7 @@ Mueve el puntero al número de fila especificado.
 
 #### `primero`
 Mueve el puntero al primer resultado.
-
 #### `siguiente`
 Devuelve la fila actual como objeto y avanza el resultado (alias de aObjeto().)
-
 #### `obtenerNumeroFilas`
 Devuelve el número de filas en el resultado actual.
-

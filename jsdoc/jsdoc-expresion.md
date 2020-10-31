@@ -26,9 +26,7 @@ Intérprete de expresiones (Versión provisoria simplificada).
 
 #### `obtenerVariables`
 
-
 #### `obtenerFunciones`
-
 
 #### `establecerExpresion`
 
@@ -38,7 +36,6 @@ Intérprete de expresiones (Versión provisoria simplificada).
 | `expr` |  |  |  |  |
 
 #### `ejecutar`
-
 
 #### `esExpresion`
 Determina si un objeto es una expresión o no.

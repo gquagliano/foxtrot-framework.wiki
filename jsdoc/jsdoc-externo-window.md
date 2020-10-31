@@ -43,7 +43,7 @@ Devuelve o asigna una propiedad.
 | `valor` | `*` |  |  |  |
 
 #### `ancho`
-Devuelve el ancho del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el ancho de la página. Si el elemento
+Devuelve el ancho del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el ancho de la página. Si el elemento  
 es window, devolverá el ancho de la ventana (viewport).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -51,7 +51,7 @@ es window, devolverá el ancho de la ventana (viewport).
 | (Ninguno) |
 
 #### `alto`
-Devuelve el alto del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el alto de la página. Si el elemento
+Devuelve el alto del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el alto de la página. Si el elemento  
 es window, devolverá el alto de la ventana (viewport).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

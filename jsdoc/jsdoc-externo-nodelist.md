@@ -147,10 +147,8 @@ Acceso a innerText.
 
 #### `remover`
 Elimina el elemento.
-
 #### `desacoplar`
 Desacopla el elemento del DOM (sin eliminarlo).
-
 #### `evento`
 
 
@@ -168,7 +166,7 @@ Ejecuta todos los manejadores asignados a un evento.
 | `nombre` | `string` | Nombre del evento. |  |  |
 
 #### `eventoFiltrado`
-Establece una función que será invocada cuando el evento suceda en los hijos que coincidan con el filtro. Si estricto es true, sólo se invocará cuando el
+Establece una función que será invocada cuando el evento suceda en los hijos que coincidan con el filtro. Si estricto es true, sólo se invocará cuando el  
 elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos (por defecto es false).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -180,7 +178,6 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 
 #### `removerEventos`
 Remueve todos los manejadores de eventos asignados.
-
 **Devuelve:** [`EventTarget`](jsdoc-eventtarget)
 
 #### `removerEvento`

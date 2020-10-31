@@ -75,7 +75,7 @@ Mueve un archivo temporal al almacenamiento local. Devuelve el nombre final, o n
 | `$temporal` | `string` | Nombre del archivo temporal devuelvo por almacenarTemporal(). |  |  |
 | `$nombre` | `string` | Nombre de destino. Será sanitizado y se validará que sea único. |  |  |
 | `$destino` | `string` | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | `null` |
-| `$mantenerCodificacion` |  |  | Si | `false` |
+| `$mantenerCodificacion` | `bool` | Si es true, el archivo permanecerá codificado. En ese caso, será necesario utilizar obtenerArchivoLocal() para leer el mismo, o implementar un proxy que utilice enviarArchivoLocal() para enviar al cliente. | Si | `false` |
 
 **Devuelve:** `bool`
 
@@ -87,7 +87,7 @@ Mueve un archivo al almacenamiento local. Devuelve el nombre final, o null.
 | `$ruta` | `string` | Ruta de origen. |  |  |
 | `$nombre` | `string` | Nombre de destino. Será sanitizado y se validará que sea único. |  |  |
 | `$destino` | `string` | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | `null` |
-| `$codificar` |  |  | Si | `false` |
+| `$codificar` | `bool` | Si es true, el archivo será codificado. En ese caso, será necesario utilizar obtenerArchivoLocal() para leer el mismo, o implementar un proxy que utilice enviarArchivoLocal() para enviar al cliente. | Si | `false` |
 
 **Devuelve:** `string`
 
@@ -99,7 +99,7 @@ Almacena un archivo en el almacenamiento local. Devuelve el nombre final, o null
 | `$contenido` | `mixed` | Contenido del archivo. |  |  |
 | `$nombre` | `string` | Nombre de destino. Será sanitizado y se validará que sea único. |  |  |
 | `$destino` | `string` | Ruta de destino. Por defecto, será la ruta configurada en `rutaArchivos`. | Si | `null` |
-| `$codificar` |  |  | Si | `false` |
+| `$codificar` | `bool` | Si es true, el archivo será codificado. En ese caso, será necesario utilizar obtenerArchivoLocal() para leer el mismo, o implementar un proxy que utilice enviarArchivoLocal() para enviar al cliente. | Si | `false` |
 
 **Devuelve:** `string`
 

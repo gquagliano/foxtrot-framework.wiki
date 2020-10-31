@@ -12,4 +12,3 @@ Gestión de elementos editables (contenteditable).
 
 #### `ocultarBarra`
 
-

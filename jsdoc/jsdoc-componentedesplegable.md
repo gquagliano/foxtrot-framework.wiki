@@ -2,18 +2,14 @@
 Componente concreto Campo desplegable.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
-
 #### `listo`
 Evento Listo.
-
 #### `propiedadModificada`
 Actualiza el componente.
 
@@ -35,9 +31,7 @@ Establece las opciones del desplegable.
 
 #### `actualizar`
 Actualiza el componente.
-
 #### `obtenerItem`
 Devuelve el objeto correspondiente al item seleccionado.
-
 **Devuelve:** `Object`|`null`
 

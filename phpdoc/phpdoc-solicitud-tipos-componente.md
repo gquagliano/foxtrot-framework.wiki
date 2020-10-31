@@ -7,7 +7,6 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutar`
 Ejecuta la solicitud.
-
 **Devuelve:** [`\tipoSolicitud\tipos\componente`](phpdoc-tiposolicitud-tipos-componente)
 
 #### `es` (estático)
@@ -22,12 +21,10 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 #### `obtenerComponente`
 Devuelve el nombre del componente solicitado.
-
 **Devuelve:** `string`
 
 #### `obtenerMetodo`
 Devuelve el nombre del método solicitado.
-
 **Devuelve:** `string`
 
 #### `establecerComponente`

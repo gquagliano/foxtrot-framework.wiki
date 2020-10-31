@@ -5,10 +5,8 @@ Clase de gestión de la solicitud.
 
 #### `incializar` (estático)
 Inicializa la clase.
-
 #### `procesarParametros` (protegido, estático)
 Procesa y almacena los parámetros de la solicitud.
-
 #### `obtenerTodo` (protegido, estático)
 Obtiene todos los parámetros disponibles en la solicitud.
 
@@ -20,7 +18,6 @@ Obtiene todos los parámetros disponibles en la solicitud.
 
 #### `procesarArgv` (protegido, estático)
 Procesa los argumentos de la línea de comandos.
-
 #### `obtenerNombre` (protegido, estático)
 Devuelve un nombre de parámetro sanitizado y sin guiones (nombre-param -> nombreParam).
 
@@ -40,9 +37,8 @@ Establece un encabezado en la respuesta HTTP.
 | `$respuesta` | `int` | Código de respuesta. | Si | `null` |
 
 #### `obtenerParametros` (estático)
-Devuelve los parámetros de la URI actual (`GET`). En el caso de estar ejecutándose desde la línea de comandos, devolverá los argumentos con nombre. Nota: Los nombres
+Devuelve los parámetros de la URI actual (`GET`). En el caso de estar ejecutándose desde la línea de comandos, devolverá los argumentos con nombre. Nota: Los nombres  
 con guiones serás convertidos con al formato nombre-param -> nombreParam.
-
 **Devuelve:** `object`
 
 #### `establecerParametros` (estático)
@@ -60,9 +56,8 @@ Remueve parámetros de la solicitud.
 | `...$parametros` |  |  |  |  |
 
 #### `obtenerCuerpo` (estático)
-Devuelve los parámetros del cuerpo de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Los nombres
+Devuelve los parámetros del cuerpo de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Los nombres  
 con guiones serás convertidos con al formato nombre-param -> nombreParam.
-
 **Devuelve:** `object`
 
 #### `establecerCuerpo` (estático)
@@ -81,13 +76,11 @@ Remueve parámetros del cuerpo de la solicitud.
 
 #### `obtenerArchivos` (estático)
 Devuelve los archivos adjuntos en la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.
-
 **Devuelve:** `object`
 
 #### `obtenerCookies` (estático)
-Devuelve las cookies de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Los nombres
+Devuelve las cookies de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Los nombres  
 con guiones serás convertidos con al formato nombre-param -> nombreParam.
-
 **Devuelve:** `object`
 
 #### `establecerCookie` (estático)
@@ -110,12 +103,10 @@ Remueve una cookie.
 
 #### `obtenerMétodo` (estático)
 Devuelve el método de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.
-
 **Devuelve:** `string`
 
 #### `obtenerEncabezados` (estático)
-Devuelve los encabezados HTTP de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Las claves
+Devuelve los encabezados HTTP de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Las claves  
 con guiones serás convertidas con al formato nombre-param -> nombreParam (ejemplo: Content-Type -> contentType).
-
 **Devuelve:** `object`
 

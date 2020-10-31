@@ -5,12 +5,9 @@ Clase base de los controladores.
 
 #### `__construct`
 
-
 #### `obtenerNombre`
 
-
 #### `obtenerCliente`
-
 
 #### `html`
 

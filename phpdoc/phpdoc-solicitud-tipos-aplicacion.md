@@ -7,7 +7,6 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutar`
 Ejecuta la solicitud.
-
 **Devuelve:** [`\tipoSolicitud\tipos\aplicacion`](phpdoc-tiposolicitud-tipos-aplicacion)
 
 #### `es` (estático)
@@ -22,7 +21,6 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 #### `obtenerMetodo`
 Devuelve el nombre del método solicitado.
-
 **Devuelve:** `string`
 
 #### `establecerMetodo`

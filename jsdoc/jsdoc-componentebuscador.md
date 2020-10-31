@@ -2,18 +2,14 @@
 Componente concreto Campo de búsqueda.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia.
-
 #### `establecerEventos`
 Establece los eventos predeterminados.
-
 #### `buscar`
 Inicia una nueva búsqueda.
 
@@ -35,12 +31,10 @@ Aborta la búsqueda actual.
 
 #### `cerrarResultados`
 Cierra el desplegable de resultados.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `mostrarResultados`
 Muestra el desplegable de resultados.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `establecerValor`
@@ -87,7 +81,6 @@ Actualiza el componente.
 
 #### `listo`
 Evento Listo.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `valor`
@@ -101,6 +94,5 @@ Devuelve o establece el valor del componente.
 
 #### `obtenerItem`
 Devuelve el objeto correspondiente al item seleccionado.
-
 **Devuelve:** `Object`
 

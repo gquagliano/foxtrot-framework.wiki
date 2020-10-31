@@ -18,19 +18,14 @@ Constructor. Los parámetros omitidos o nulos serán recuperados desde \configur
 
 #### `__destruct`
 
-
 #### `obtenerId`
 Devuelve el último ID insertado.
-
 #### `obtenerNumeroFilas`
 Devuelve el número de filas afectadas por la última consulta, ya sea una selección (cantidad de filas seleccionadas) como una actualización (cantidad de filas afectadas.)
-
 #### `obtenerError`
 Devuelve la descripción del último error.
-
 #### `obtenerNumeroError`
 Devuelve el número o código del último error.
-
 #### `establecerCredenciales`
 Establece las credenciales. Los parámetros omitidos o nulos serán recuperados desde \configuracion. No afectará la conexión actualmente establecida.
 
@@ -47,12 +42,10 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 
 #### `conectar`
 Abre la conexión a la base de datos.
-
 #### `desconectar`
 Cierra la conexión a la base de datos.
-
 #### `reemplazarPrefijo`
-Reemplaza el prefijo #__ antes de los nombres de tabla por el prefijo real de las mismas.
+Reemplaza el prefijo `#__` antes de los nombres de tabla por el prefijo real de las mismas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -60,13 +53,10 @@ Reemplaza el prefijo #__ antes de los nombres de tabla por el prefijo real de la
 
 #### `comenzarTransaccion`
 Abre una transacción.
-
 #### `finalizarTransaccion`
 Finaliza la transacción.
-
 #### `descartarTransaccion`
 Descarta la transacción, revirtiendo sus efectos.
-
 #### `bloquear`
 Bloquea las tablas.
 
@@ -77,9 +67,8 @@ Bloquea las tablas.
 
 #### `desbloquear`
 Desbloquea las tablas.
-
 #### `consulta`
-Ejecuta una consulta MySQL y devuelve una instancia de resultado. La cadena #__ previo a un nombre de tabla se reemplazará
+Ejecuta una consulta MySQL y devuelve una instancia de resultado. La cadena `#__` previo a un nombre de tabla se reemplazará  
 por el prefijo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -89,7 +78,7 @@ por el prefijo.
 | `$tipos` |  |  | Si | `null` |
 
 #### `preparar`
-Comienza una consulta preparada. La cadena #__ previo a un nombre de tabla se reemplazará
+Comienza una consulta preparada. La cadena `#__` previo a un nombre de tabla se reemplazará  
 por el prefijo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -100,7 +89,6 @@ por el prefijo.
 
 #### `ejecutar`
 Ejecuta una sentencia preparada y devuelve una instancia de resultado.
-
 #### `asignar`
 Asigna nuevos parámetros a una sentencia preparada.
 
@@ -111,7 +99,6 @@ Asigna nuevos parámetros a una sentencia preparada.
 
 #### `liberar`
 Destruye la sentencia preparada.
-
 #### `escape`
 Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL, tomando en cuenta el conjunto de caracteres actual de la conexión.
 

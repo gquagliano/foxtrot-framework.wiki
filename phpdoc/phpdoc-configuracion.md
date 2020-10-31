@@ -5,9 +5,7 @@ Gestor de la configuración del sistema.
 
 #### `cargar` (estático)
 
-
 #### `cargarConfigAplicacion` (estático)
-
 
 #### `establecer` (estático)
 

@@ -2,18 +2,14 @@
 Componente concreto Campo de carga de archivo.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia.
-
 #### `establecerEventos`
 Establece los eventos predeterminados.
-
 #### `abortar`
 Aborta la carga en curso.
 
@@ -25,23 +21,19 @@ Aborta la carga en curso.
 
 #### `subirArchivos`
 Envía los archivos seleccionados al servidor.
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `procesarArchivos`
 Genera el valor de archivos.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `subiendo`
 Devuelve true si la carga de archivos se encuentra en curso.
-
 **Devuelve:** `boolean`
 
 #### `obtenerArchivos`
-Devuelve el listado de archivos con todas sus propiedades, incluyendo la instancia nativa de File y el contenido del archivo en base 64 (luego de,
+Devuelve el listado de archivos con todas sus propiedades, incluyendo la instancia nativa de File y el contenido del archivo en base 64 (luego de,  
 haber invocado obtenerBase64()), a diferencia de valor() que devuelve un listado de objetos resumidos para la carga en el servidor.
-
 **Devuelve:** `Object[]`
 
 #### `obtenerBase64`

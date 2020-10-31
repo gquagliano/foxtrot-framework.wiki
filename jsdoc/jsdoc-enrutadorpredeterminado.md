@@ -2,7 +2,6 @@
 Enrutador concreto predeterminado.
 
 Extiende: [`enrutador`](jsdoc-enrutador)
-
 ### Métodos
 
 #### `obtenerUrlVista`

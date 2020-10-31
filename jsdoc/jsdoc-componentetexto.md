@@ -2,15 +2,12 @@
 Componente concreto Texto.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).
-
 #### `propiedadModificada`
 Actualiza el componente tras la modificación de una propiedad (método para sobreescribir).
 

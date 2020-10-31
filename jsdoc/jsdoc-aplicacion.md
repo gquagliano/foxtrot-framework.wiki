@@ -5,7 +5,6 @@ Objeto base para las aplicaciones.
 
 #### `obtenerServidor`
 Devuelve la instancia del gestor de la interfaz con el servidor.
-
 #### `fabricarAplicacion`
 Fabrica una instancia de una aplicación concreta dada su función.
 
@@ -15,16 +14,12 @@ Fabrica una instancia de una aplicación concreta dada su función.
 
 #### `inicializar`
 Inicializa la instancia (método para sobreescribir).
-
 #### `inicializarAplicacion`
 Inicializa la instancia.
-
 #### `inicializado`
 Evento 'Inicializado' (método para sobreescribir).
-
 #### `listo`
 Evento 'Listo' (método para sobreescribir).
-
 #### `navegacion`
 Evento 'Navegación' (método para sobreescribir).
 
@@ -34,9 +29,7 @@ Evento 'Navegación' (método para sobreescribir).
 
 #### `volver`
 Evento 'Volver' (método para sobreescribir).
-
 **Devuelve:** `boolean`
 
 #### `errorServidor`
 Evento 'Error Servidor' (método para sobreescribir).
-

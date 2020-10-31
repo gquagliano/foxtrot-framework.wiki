@@ -1,17 +1,41 @@
 ### `controlador`
 Objeto base para los controladores.
 
+### Propiedades
+
+#### `servidor`
+**Tipo:** [`servidor`](jsdoc-servidor)
+Acceso al controlador de servidor.
+
+#### `vista`
+**Tipo:** [`componente`](jsdoc-componente)
+Componente vista.
+
+#### `controladorServidor`
+**Tipo:** `string`
+Nombre del controlador de servidor. Por defecto, coincide con el nombre propio.
+
+#### `instanciasComponentes`
+**Tipo:** [`componente[]`](jsdoc-componente)
+Listado de todos los componentes.
+
+#### `datos`
+**Tipo:** `Object`
+Valores a informar por `obtenerValores()`. Estos valores serán recuperados automáticamente por `ui.obtenerValores()`, por lo que,  
+entre otros casos, serán enviados automáticamente al servidor en eventos con prefijo `enviar:`.
+
 ### Métodos
 
 #### `obtenerNombre`
 Devuelve el nombre de la instancia.
+**Devuelve:** `string`
 
 #### `obtenerServidor`
 Devuelve la instancia del gestor de la interfaz con el servidor.
+**Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `obtenerNombreVista`
 Devuelve el nombre de la vista que está controlando actualmente.
-
 **Devuelve:** `string`
 
 #### `establecerVista`
@@ -30,7 +54,6 @@ Devuelve la instancia de la vista que está controlando actualmente.
 
 #### `obtenerComponentes`
 Devuelve el listado de componentes.
-
 **Devuelve:** [`componente[]`](jsdoc-componente)
 
 #### `agregarComponente`
@@ -76,16 +99,12 @@ Fabrica una instancia de un controlador concreto dada su función.
 
 #### `inicializar`
 Inicializa la instancia (método para sobreescribir).
-
 #### `inicializarControlador`
 Inicializa la instancia.
-
 #### `obtenerPropiedades`
 Devuelve los parámetros del controlador para su almacenamiento.
-
 #### `obtenerValores`
 Devuelve los valores del controlador (propiedades asignadas en this.valores).
-
 **Devuelve:** `Object`
 
 #### `establecerValores`
@@ -99,10 +118,8 @@ Establece los valores del controlador.
 
 #### `inicializado`
 Evento 'Inicializado' (método para sobreescribir).
-
 #### `listo`
 Evento 'Listo' (método para sobreescribir).
-
 #### `navegacion`
 Evento 'Navegación' (método para sobreescribir).
 
@@ -112,9 +129,7 @@ Evento 'Navegación' (método para sobreescribir).
 
 #### `volver`
 Evento 'Volver' (método para sobreescribir).
-
 **Devuelve:** `boolean`
 
 #### `errorServidor`
 Evento 'Error Servidor' (método para sobreescribir).
-

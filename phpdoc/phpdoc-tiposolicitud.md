@@ -14,12 +14,10 @@ Constructor.
 
 #### `obtenerTipo`
 Devuelve el nombre del tipo de solicitud.
-
 **Devuelve:** `string`
 
 #### `ejecutar`
 Ejecuta la solicitud.
-
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutarMetodo` (protegido)
@@ -35,7 +33,6 @@ Intenta ejecutar el método en el objeto especificado.
 
 #### `error` (protegido)
 Establece que la solicitud es errónea.
-
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `es` (estático)

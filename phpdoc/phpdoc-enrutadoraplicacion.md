@@ -5,4 +5,3 @@ Clase base de los enrutadores de aplicación.
 
 #### `determinarAplicacion`
 
-

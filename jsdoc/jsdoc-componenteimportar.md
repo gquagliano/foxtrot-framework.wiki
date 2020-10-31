@@ -2,33 +2,26 @@
 Componente concreto Importar.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `controlador`
 Devuelve la instancia del controlador de la vista que contiene.
-
 **Devuelve:** [`controlador`](jsdoc-controlador)|`null`
 
 #### `vista`
 Devuelve la instancia de la vista que contiene.
-
 **Devuelve:** [`componente`](jsdoc-componente)|`null`
 
 #### `obtenerNombreVista`
 Devuelve el nombre de la vista que contiene.
-
 **Devuelve:** `string`
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia.
-
 #### `listo`
 Evento Listo.
-
 #### `eventoExterno`
 Recepción de eventos externos.
 
@@ -71,6 +64,5 @@ Devuelve o establece los valores de la vista que contiene.
 
 #### `obtenerValores`
 Devuelve los valores de la vista que contiene.
-
 **Devuelve:** `Object`
 

@@ -7,7 +7,6 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutar`
 Ejecuta la solicitud.
-
 **Devuelve:** [`\tipoSolicitud\tipos\recurso`](phpdoc-tiposolicitud-tipos-recurso)
 
 #### `es` (estático)
@@ -22,7 +21,6 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 #### `obtenerRuta`
 Devuelve la ruta local al recurso solicitado.
-
 **Devuelve:** `string`
 
 #### `establecerRuta`

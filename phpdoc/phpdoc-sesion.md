@@ -5,7 +5,6 @@ Gestión de la sesión.
 
 #### `inicializar` (estático)
 
-
 #### `establecerUsuario` (estático)
 
 
@@ -16,16 +15,11 @@ Gestión de la sesión.
 
 #### `cerrarSesion` (estático)
 
-
 #### `obtenerUsuario` (estático)
-
 
 #### `obtenerDatosPublicos` (estático)
 
-
 #### `verificarUsuario` (estático)
 
-
 #### `responderSolicitud` (estático)
-
 

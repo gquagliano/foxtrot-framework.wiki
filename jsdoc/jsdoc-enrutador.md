@@ -13,10 +13,8 @@ Fabrica una instancia de un controlador concreto dada su función.
 
 #### `inicializar`
 Inicializa la instancia (método para sobreescribir).
-
 #### `inicializarControlador`
 Inicializa la instancia.
-
 #### `obtenerUrlVista`
 Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).
 

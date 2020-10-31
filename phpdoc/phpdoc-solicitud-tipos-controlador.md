@@ -7,7 +7,6 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutar`
 Ejecuta la solicitud.
-
 **Devuelve:** [`\tipoSolicitud\tipos\controlador`](phpdoc-tiposolicitud-tipos-controlador)
 
 #### `es` (estático)
@@ -22,12 +21,10 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 #### `obtenerControlador`
 Devuelve el nombre del controlador solicitado.
-
 **Devuelve:** `string`
 
 #### `obtenerMetodo`
 Devuelve el nombre del método solicitado.
-
 **Devuelve:** `string`
 
 #### `establecerControlador`

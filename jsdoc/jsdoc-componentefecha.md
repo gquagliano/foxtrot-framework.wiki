@@ -2,18 +2,14 @@
 Componente concreto Campo de fecha o calendario.
 
 Extiende: [`componente`](jsdoc-componente)
-
 ### Métodos
 
 #### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.
-
 #### `crear`
 Crea el elemento del DOM para esta instancia.
-
 #### `establecerEventos`
 Establece los eventos predeterminados.
-
 #### `intro`
 Evento Intro.
 
@@ -35,12 +31,10 @@ Actualiza el componente.
 
 #### `abrirCalendario`
 Despliega el calendario.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `cerrarCalendario`
 Cierra el calendario.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `establecerValor`
@@ -54,7 +48,6 @@ Establece la fecha.
 
 #### `validarValor`
 Valida y convierte el valor actual del campo.
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `valor`

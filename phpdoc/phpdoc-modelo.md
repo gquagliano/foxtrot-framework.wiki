@@ -1,35 +1,48 @@
 ### `\modelo`
 Clase base de los repositorios del modelo de datos.
 
+### Propiedades
+
+#### `tipoEntidad` (protegido)
+**Tipo:** `string`
+Tipo de las entidades (asignar `entidad::class`).
+
+#### `nombre` (protegido)
+**Tipo:** `string`
+Nombre de la tabla.
+
+#### `ultimoId` (protegido)
+**Tipo:** `int`
+Último ID insertado.
+
 ### Métodos
 
 #### `__construct`
-
+Constructor.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$bd` |  |  | Si | `null` |
+| `$bd` | [`\bd`](phpdoc-bd) | Instancia de la interfaz de base de datos (por defecto, utilizará la conexión abierta, no iniciará una nueva conexión). | Si | `null` |
 
 #### `fabricarEntidad`
 Crea y devuelve una instancia de la entidad de este modelo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$fila` |  |  | Si | `null` |
+| `$fila` | `mixed` | Datos a asignar (objeto, array asociativo o instancia de la entidad). | Si | `null` |
+
+**Devuelve:** [`\entidad`](phpdoc-entidad)
 
 #### `obtenerNombreTabla`
 Devuelve el nombre de la tabla.
-
 **Devuelve:** `string`
 
 #### `obtenerNombre`
 Devuelve el nombre del modelo.
-
 **Devuelve:** `string`
 
 #### `singular`
 Devuelve el nombre de las entidades.
-
 **Devuelve:** `string`
 
 #### `fabricarModelo` (estático)
@@ -37,34 +50,35 @@ Crea y devuelve una instancia del modelo especificado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modelo` |  |  |  |  |
-| `$bd` |  |  | Si | `null` |
+| `$modelo` | `string` | Nombre del modelo. |  |  |
+| `$bd` | [`\bd`](phpdoc-bd) | Instancia de la interfaz de base de datos (por defecto, utilizará la conexión abierta, no iniciará una nueva conexión). | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `cargarEstructura` (protegido)
 Carga la configuración desde los metadatos de la clase de la entidad.
-
 #### `obtenerCampos`
 Devuelve los campos de las entidades de este modelo.
+**Devuelve:** `object`
 
 #### `reiniciar`
 Reinicia el repositorio.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `obtenerUltimaConsulta`
-Devuelve el código de la última consulta realizada.
+Devuelve la información de la última consulta realizada.
+**Devuelve:** `object`
 
 #### `mostrarSql` (protegido)
 Devuelve la última consulta SQL ejecutada en formato para exportar.
-
 **Devuelve:** `string`
 
 #### `obtenerId`
 Devuelve el ID de la entidad. Tras la inserción de una fila, será el último ID insertado.
-
 **Devuelve:** `int`|`null`
 
 #### `id`
-Alias de obtenerId().
-
+Alias de `obtenerId()`.
 **Devuelve:** `int`|`null`
 
 #### `seleccionar`
@@ -72,86 +86,100 @@ Establece los campos a seleccionar.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` |  |  |  |  |
+| `...$campos` | `string` | Nombres de los campos. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `establecerAlias`
 Establece el alias para la próxima consulta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$alias` |  |  |  |  |
+| `$alias` | `string` | Alias. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `relacionar`
-Establece una relación con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
+Establece una relación con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` |  |  |  |  |
-| `$tipo` |  |  |  |  |
-| `$modelo` |  |  |  |  |
-| `$alias` |  |  |  |  |
-| `$condicion` |  |  |  |  |
-| `$parametros` |  |  | Si | `null` |
+| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$tipo` | `string` | Tipo de relación (`1:0`, `1:1`, `1:N`) |  |  |
+| `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
+| `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
+| `$condicion` | `string` | Condición, como SQL. |  |  |
+| `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `relacionarUnoAUno`
-Establece una relación 1:1 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
+Establece una relación 1:1 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` |  |  |  |  |
-| `$modelo` |  |  |  |  |
-| `$alias` |  |  |  |  |
-| `$condicion` |  |  |  |  |
-| `$parametros` |  |  | Si | `null` |
+| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
+| `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
+| `$condicion` | `string` | Condición, como SQL. |  |  |
+| `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `relacionarUnoAUnoNulo`
-Establece una relación 1:0 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
+Establece una relación 1:0 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` |  |  |  |  |
-| `$modelo` |  |  |  |  |
-| `$alias` |  |  |  |  |
-| `$condicion` |  |  |  |  |
-| `$parametros` |  |  | Si | `null` |
+| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
+| `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
+| `$condicion` | `string` | Condición, como SQL. |  |  |
+| `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `relacionarUnoAMuchos`
-Establece una relación 1:n con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato :nombre.
+Establece una relación 1:N con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` |  |  |  |  |
-| `$modelo` |  |  |  |  |
-| `$alias` |  |  |  |  |
-| `$condicion` |  |  |  |  |
-| `$parametros` |  |  | Si | `null` |
+| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
+| `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
+| `$condicion` | `string` | Condición, como SQL. |  |  |
+| `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `omitirRelaciones`
 Omite los campos relacionales.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` |  |  |  |  |
+| `...$campos` | `string` | Si se especifica al menos un argumento, omitirá únicamente el procesamiento de estos campos. En caso contrario, se omitirán todos los campos relacionales. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `omitirRelacionesUnoAMuchos`
-Omite solo las relaciones 1:n.
+Omite solo las relaciones 1:N.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `incluirOcultos`
 Incluye los valores de campos ocultos en la próxima consulta.
-
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `excluirOcultos`
 Excluye los valores de campos ocultos en la próxima consulta.
-
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `seleccionarEliminados`
 Permite que se seleccionen registros eliminados en la próxima consulta.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `procesarRelaciones`
-Procesa los campos relacionados sobre la instancia especificada luego de haber realizado una consulta con las relaciones desactivadas, o cuando la entidad tenga
-campos con @omitir.
+Procesa los campos relacionados sobre la instancia especificada luego de haber realizado una consulta con las relaciones desactivadas, o cuando la entidad tenga  
+campos con `@omitir`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -164,10 +192,29 @@ campos con @omitir.
 #### `donde`
 Agrega una condición.
 
+##### Sobrecarga 1
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 2
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$parametros` |  |  | Si | `null` |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `dondeComparar`
 Agrega una condición.
@@ -176,30 +223,55 @@ Agrega una condición.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
+| `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
+| `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
+| `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
-#### `oDonde`
-Agrega una condición OR.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
+#### `oDonde`
+Agrega una condición `OR`.
+
+##### Sobrecarga 1
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 2
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$parametros` |  |  | Si | `null` |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `oDondeComparar`
 Agrega una condición.
@@ -208,104 +280,185 @@ Agrega una condición.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
+| `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ##### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
+| `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$operador` | `string` | Operador, como cadena ('<','<=','<>','>','>=','like'). |  |  |
+| `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
 | `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### `dondeNo`
+Agrega una condición negativa (los valores deben ser distintos al filtro).
+
+##### Sobrecarga 1
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
+| `$valor` |  |  | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 2
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
+| `$valor` |  |  | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### `oDondeNo`
+Agrega una condición negativa (los valores deben ser distintos al filtro) `OR`.
+
+##### Sobrecarga 1
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
+| `$valor` |  |  | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 2
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
+| `$valor` |  |  | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `dondeEn`
-Agrega una condición IN().
+Agrega una condición `IN()`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valores` | `array` | Listado de valores posibles. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `dondeNoEn`
-Agrega una condición NOT IN() (negado).
+Agrega una condición `NOT IN()` (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valores` | `array` | Listado de valores a excluir. |  |  |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `oDondeEn`
-Agrega una condición OR IN().
+Agrega una condición `OR IN()`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valores` | `array` | Listado de valores posibles. |  |  |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `oDondeNoEn`
-Agrega una condición OR NOT IN() (negado).
+Agrega una condición `OR NOT IN()` (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valores` | `array` | Listado de valores a excluir. |  |  |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `dondeComo`
-Agrega una condición LIKE.
+Agrega una condición `LIKE`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valor` | `array` | Valor a evaluar. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `dondeNoComo`
-Agrega una condición NOT LIKE (negado).
+Agrega una condición `NOT LIKE` (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valor` | `array` | Valor a evaluar. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `oDondeComo`
-Agrega una condición OR LIKE.
+Agrega una condición `OR LIKE`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valor` | `array` | Valor a evaluar. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `oDondeNoComo`
-Agrega una condición OR NOT LIKE (negado).
+Agrega una condición `OR NOT LIKE` (negado).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo. |  |  |
 | `$valor` | `array` | Valor a evaluar. |  |  |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `agrupadoPor`
-Establece el o los campos por los cuales se agruparán los
+Establece el o los campos por los cuales se agruparán los resultados.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `...$campos` |  |  |  |  |
 
-#### `teniendo`
-Establece la condición HAVING.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
+#### `teniendo`
+Establece la condición `HAVING`.
+
+##### Sobrecarga 1
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 2
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+##### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$parametros` |  |  | Si | `null` |
+| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `generarCondicion` (protegido)
-Genera un objeto representando intermanente una condición a partir de cualquera de los tres formatos que admiten donde() y teniendo().
+Genera un objeto representando intermanente una condición a partir de cualquera de los tres formatos que admiten `donde()` y `teniendo()`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -314,21 +467,27 @@ Genera un objeto representando intermanente una condición a partir de cualquera
 | `$union` |  |  | Si | `'and'` |
 | `$operador` |  |  | Si | `'='` |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `limite`
 Establece el límite.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$limite` |  |  |  |  |
-| `$cantidad` |  |  |  |  |
+| `$limite` | `int` | Límite inicial. |  |  |
+| `$cantidad` | `int` | Cantidad de registros a seleccionar/afectar. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `paginacion`
 Establece la paginación.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cantidad` |  |  |  |  |
-| `$pagina` |  |  | Si | `1` |
+| `$cantidad` | `int` | Cantidad de registros a seleccionar. |  |  |
+| `$pagina` | `int` | Número de página (base 1). | Si | `1` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `ordenadoPor`
 Establece el ordenamiento. Puede invocarse múltiples veces para establecer múltiples columnas de ordenamiento.
@@ -336,10 +495,12 @@ Establece el ordenamiento. Puede invocarse múltiples veces para establecer múl
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo o expresión. |  |  |
-| `$orden` | `string` | Orden ascendente o descendente. Omitir si se establece una expresión en $campo. | Si | `null` |
+| `$orden` | `string` | Orden ascendente o descendente. Omitir si se establece una expresión en `$campo`. | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `establecerValores`
-Establece los valores a guardar. En una segunda llamada a este método con un objeto o array, se asignarán los valores a la entidad establecida previamente. Especificar
+Establece los valores a guardar. En una segunda llamada a este método con un objeto o array, se asignarán los valores a la entidad establecida previamente. Especificar  
 una entidad siempre sobreescribirá la entidad previamente asignada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -359,7 +520,7 @@ Establece un valor a guardar.
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `establecerValoresPublicos`
-Crea una nueva entidad, asignando los valores provistos mediante entidad::establecerValoresPublicos(), y la asigna a los valores para la próxima consulta.
+Crea una nueva entidad, asignando los valores provistos mediante `entidad::establecerValoresPublicos()`, y la asigna a los valores para la próxima consulta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -369,6 +530,7 @@ Crea una nueva entidad, asignando los valores provistos mediante entidad::establ
 
 #### `obtenerEntidad`
 Devuelve los valores establecidos para guardar, que pueden haber sido actualizados tras la última consulta (por ejemplo, los IDs tras una inserción.)
+**Devuelve:** `mixed`
 
 #### `prepararConsulta`
 Prepara la consulta.
@@ -377,8 +539,11 @@ Prepara la consulta.
 |--|--|--|--|--|
 | `$operacion` |  |  | Si | `'seleccionar'` |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `reutilizarConsulta`
 Reutiliza la consulta preparada en la próxima consulta, reemplazando los parámetros, en lugar de crear una nueva.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `ejecutarConsulta`
 Ejecuta la consulta, sin devolver ningún elemento.
@@ -387,14 +552,19 @@ Ejecuta la consulta, sin devolver ningún elemento.
 |--|--|--|--|--|
 | `$operacion` |  |  | Si | `'seleccionar'` |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `ejecutarConsultasRelacionadas`
 Ejecuta las consultas de inserción o actualización en los campos relacionales.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `ejecutarConsultasRelacionadasUnoAMuchos`
-Ejecuta las consultas de inserción o actualización en los campos relacionales 1:n.
+Ejecuta las consultas de inserción o actualización en los campos relacionales 1:N.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `obtenerUno`
 Ejecuta la consulta devolviendo un único elemento.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `obtenerItem`
 Devuelve un registro dado su ID.
@@ -410,7 +580,7 @@ Ejecuta la consulta y devuelve un array de elementos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$objetoEstandar` | `boolean` | Si es true, devolverá un listado de objetos anónimos (stdClass) en lugar de instancias de la entidad. | Si | `false` |
+| `$objetoEstandar` | `boolean` | Si es `true`, devolverá un listado de objetos anónimos (`stdClass`) en lugar de instancias de la entidad. | Si | `false` |
 | `...$campos` |  |  |  |  |
 
 **Devuelve:** `array`
@@ -436,9 +606,11 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 
 #### `obtenerCantidad`
 Devuelve la cantidad de elementos encontrados o afectados por la última consulta.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `estimarCantidad`
 Calcula la cantidad de elementos totales que arrojaría la consulta (puede ser aproximado) sin considerar el límite.
+**Devuelve:** `int`
 
 #### `eliminar`
 Elimina los elementos que coincidan con la consulta.
@@ -447,44 +619,58 @@ Elimina los elementos que coincidan con la consulta.
 |--|--|--|--|--|
 | `$e` |  |  | Si | `1` |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `restaurar`
 Restaura los elementos que coincidan con la consulta.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `guardar`
-Guarda el elemento establecido con establecerValores(). El mismo será insertado si no cuenta con campo `id`, o actualizado en caso contrario.
+Guarda el elemento establecido con `establecerValores()`. El mismo será insertado si no cuenta con campo `id`, o actualizado en caso contrario.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `insertar`
 Inserta el elemento establecido con establecerValores().
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `crear`
-Alias de insertar().
+Alias de `insertar()`.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `actualizar`
-Actualiza los elementos que coincidan con la consulta utilizando los campos del el elemento establecido con establecerValores(). Si no se ha establecido una
+Actualiza los elementos que coincidan con la consulta utilizando los campos del el elemento establecido con `establecerValores()`. Si no se ha establecido una  
 condición, utilizará la propiedad `id`.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `comenzarTransaccion`
 Comienza una transacción.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `finalizarTransaccion`
 Finaliza la transacción.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `descartarTransaccion`
 Descarta y revierte la transacción.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `bloquear`
 Bloquea las tablas dadas las instancias de los modelos.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modo` |  |  |  |  |
-| `...$modelos` |  |  |  |  |
+| `$modo` | `string` | Modo (`lectura` o `escritura`). |  |  |
+| `...$modelos` | `string` | Nombre de *las tablas* a bloquear. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `desbloquear`
 Desbloquea las tablas.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `obtenerError`
-
+Devuelve el último mensaje de error.
+**Devuelve:** `string`
 
 #### `prepararRelaciones`
 Genera las relaciones automáticas a partir de los campos relacionales.
@@ -495,6 +681,8 @@ Genera las relaciones automáticas a partir de los campos relacionales.
 | `$recursivo` |  |  |  |  |
 | `&$cadenaRelaciones` |  |  |  |  |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `construirCamposYRelaciones`
 Genera el listado de porciones SQL para selección de campos y tablas relacionadas.
 
@@ -503,6 +691,8 @@ Genera el listado de porciones SQL para selección de campos y tablas relacionad
 | `&$campos` |  |  |  |  |
 | `&$relaciones` |  |  |  |  |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `construirConsulta` (protegido)
 Construye la consulta SQL.
 
@@ -510,12 +700,14 @@ Construye la consulta SQL.
 |--|--|--|--|--|
 | `$operacion` |  |  | Si | `'seleccionar'` |
 
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 #### `construirConsultaInsercion` (protegido)
 Construye la consulta SQL para insertar una fila.
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `asignarCamposRelacionales` (protegido)
-Asigna los valores de las propiedades relacionales a partir de las relaciones 1:1 o 1:0 en consultaValores.
-
+Asigna los valores de las propiedades relacionales a partir de las relaciones 1:1 o 1:0 en `consultaValores`.
 #### `construirCamposInsercionActualizacion` (protegido)
 Construye la porción SQL que contiene los campos a insertar o actualizar.
 
@@ -525,16 +717,19 @@ Construye la porción SQL que contiene los campos a insertar o actualizar.
 | `&$tipos` |  |  |  |  |
 | `$alias` |  |  | Si | `true` |
 
+**Devuelve:** `string`
+
 #### `determinarTipo` (protegido)
-Determina (o estima) y establece el tipo de un valor dado, devolviendo 'i', 'd', 's' o 'b'.
+Determina (o estima) y establece el tipo de un valor dado, devolviendo `i`, `d`, `s` o `b`.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$valor` |  |  |  |  |
+| `$valor` | `mixed` | Valor a analizar. |  |  |
+
+**Devuelve:** `string`
 
 #### `instalar`
 Instalación de la base de datos. Devuelve el SQL de las consultas ejecutadas (método para sobreescribir).
-
 **Devuelve:** `string`
 
 #### `prepararCadenaBusquedaFonetica`

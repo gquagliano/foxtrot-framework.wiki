@@ -18,7 +18,7 @@ Almacena un archivo recibido en su ubicación final. Devuelve la ruta final.
 **Devuelve:** `string`
 
 #### `recibirArchivos`
-Procesa los archivos recibidos desde el cliente, almacenándolos localmente. Devuelve un objeto con las propiedades 'nombre' y 'archivo', con el nombre original y el
+Procesa los archivos recibidos desde el cliente, almacenándolos localmente. Devuelve un objeto con las propiedades 'nombre' y 'archivo', con el nombre original y el  
 nombre local respectivamente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

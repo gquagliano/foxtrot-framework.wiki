@@ -5,20 +5,15 @@ Clase principal del sistema (prototipo).
 
 #### `__destruct`
 
-
 #### `destructor` (estático)
-
 
 #### `obtenerUrl` (estático)
 
-
 #### `esCli` (estático)
 Devuelve true si la solicitud proviene de la línea de comandos.
-
 **Devuelve:** `bool`
 
 #### `esHttps` (estático)
-
 
 #### `establecerEnrutador` (estático)
 
@@ -29,7 +24,6 @@ Devuelve true si la solicitud proviene de la línea de comandos.
 
 #### `obtenerEnrutador` (estático)
 
-
 #### `establecerEnrutadorAplicacion` (estático)
 
 
@@ -39,37 +33,29 @@ Devuelve true si la solicitud proviene de la línea de comandos.
 
 #### `obtenerAplicacion` (estático)
 Devuelve la instancia de la clase de aplicación.
-
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 #### `aplicacion` (estático)
 Alias de obtenerAplicacion().
-
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 #### `obtenerAplicacionPublica` (estático)
 Devuelve la instancia de la clase pública de aplicación.
-
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 #### `obtenerJsonAplicacion` (estático)
 Devuelve el objeto de parámetros de la aplicación ("JSON").
-
 **Devuelve:** `object`
 
 #### `obtenerNombreAplicacion` (estático)
 Devuelve el nombre de la aplicación.
-
 **Devuelve:** `string`
 
 #### `definirConstantes` (protegido, estático)
 
-
 #### `definirConstantesAplicacion` (protegido, estático)
 
-
 #### `incluirArchivos` (protegido, estático)
-
 
 #### `cargarAplicacion` (estático)
 
@@ -91,7 +77,6 @@ Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido
 
 #### `inicializarEnrutador` (protegido, estático)
 Prepara de enrutador para la ejecución.
-
 #### `inicializar` (estático)
 
 
@@ -101,15 +86,11 @@ Prepara de enrutador para la ejecución.
 
 #### `inicializarCli` (estático)
 Inicializa el framework desde la línea de comandos.
-
 #### `error` (estático)
-
 
 #### `ejecutar` (estático)
 
-
 #### `detener` (estático)
-
 
 #### `prepararUri` (estático)
 Limpia una URI.
@@ -121,8 +102,8 @@ Limpia una URI.
 **Devuelve:** `string`
 
 #### `prepararNombreClase` (estático)
-Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio
-de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo:
+Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio  
+de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo:  
 espacio/consulta-producto -> [nombre=>consultaProducto,espacio=>\espacio).
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -142,7 +123,6 @@ Valida y corrije un nombre de método. Removerá caracteres inválidos y convert
 
 #### `obtenerInstanciaBd` (estático)
 Devuelve la instancia de la clase \bd, creándola si es necesario.
-
 **Devuelve:** [`\bd`](phpdoc-bd)
 
 #### `obtenerInstanciaModelo` (estático)

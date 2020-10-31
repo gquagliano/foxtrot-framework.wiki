@@ -5,7 +5,6 @@ Clase base de los enrutadores.
 
 #### `__construct`
 Constructor.
-
 #### `establecerSolicitud`
 Establece la solicitud a analizar.
 
@@ -27,7 +26,6 @@ Determina la URL de una vista.
 
 #### `obtenerUrlRecursosAplicacion`
 Devuelve la URL de recursos de la aplicación.
-
 **Devuelve:** `string`
 
 #### `obtenerUrlEstilosVista`
@@ -50,37 +48,30 @@ Determina la URL del controlador de una vista.
 
 #### `obtenerNombreVistaPrincipal`
 Devuelve el nombre de la vista principal.
-
 **Devuelve:** `string`
 
 #### `analizar`
 Analiza la URL provista, estableciendo las propiedades del entutador.
-
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 #### `solicitudValida` (protegido)
 Determina si el último análisis resultó en una solicitud válida.
-
 **Devuelve:** `bool`
 
 #### `obtenerUri`
 Devuelve la URI actual.
-
 **Devuelve:** `string`
 
 #### `obtenerParametros`
 Devuelve los parámetros actuales.
-
 **Devuelve:** `object`
 
 #### `obtenerError`
 Devuelve si el análisis resultó o no en un error.
-
 **Devuelve:** `bool`
 
 #### `obtenerRecurso`
 Devuelve el recurso establecido.
-
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `establecerRecurso`
@@ -93,7 +84,7 @@ Establece el recurso que responderá a la solicitud.
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 #### `fabricarRecurso`
-Crea una instancia del recurso y lo establece como el que responderá a la solicitud. Devuelve la instancia del recurso creada. Nota: Este valor no será
+Crea una instancia del recurso y lo establece como el que responderá a la solicitud. Devuelve la instancia del recurso creada. Nota: Este valor no será  
 sanitizado, no debe pasarse un valor obtenido desde el cliente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -104,7 +95,6 @@ sanitizado, no debe pasarse un valor obtenido desde el cliente.
 
 #### `obtenerRedireccionamiento`
 Devuelve un objeto con el redireccionamiento a realizar, o null.
-
 **Devuelve:** `object`
 
 #### `establecerRedireccionamiento`
@@ -119,6 +109,5 @@ Establece un redireccionamiento. Únicamente válido durante la etapa de anális
 
 #### `establecerError`
 Establece que la solicitud es errónea. Únicamente válido durante la etapa de análisis.
-
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 

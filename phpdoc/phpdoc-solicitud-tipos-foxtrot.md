@@ -7,7 +7,6 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutar`
 Ejecuta la solicitud.
-
 **Devuelve:** [`\tipoSolicitud\tipos\foxtrot`](phpdoc-tiposolicitud-tipos-foxtrot)
 
 #### `es` (estático)
@@ -22,7 +21,6 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 #### `obtenerOperacion`
 Devuelve el nombre de la operación solicitada.
-
 **Devuelve:** `string`
 
 #### `establecerOperacion`

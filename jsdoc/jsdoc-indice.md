@@ -64,4 +64,4 @@
 - [`Window`](jsdoc-externo-window)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 30 de Octubre de 2020*
+*Autogenerado por el script de documentación de Foxtrot el 31 de Octubre de 2020*
