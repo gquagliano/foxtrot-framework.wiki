@@ -1,5 +1,9 @@
 El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (heredan `\modelo`) y entidades (heredan `\entidad`). Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
 
+**Listado de métodos y su documentación** 
+[Modelo (repositorio)](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/phpdoc-modelo)  
+[Entidad (singular)](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/phpdoc-entidad)
+
 Las clases de modelos, o repositorios, se corresponden con las tablas y heredan métodos para filtrar, crear, actualizar y eliminar registros, a la vez que pueden definir métodos específicos.
 
     namespace aplicaciones\ejemplo\modelo;
@@ -123,8 +127,6 @@ Durante las operaciones de inserción y actualización, serán procesados los ca
     (new usuarios)
         ->establecerValores($usuario)
         ->guardar(); //Creará la foto y luego el usuario
-
-Consultar la documentación de la clase para más información.
 
 **Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.).
 
