@@ -1,15 +1,15 @@
-### `\controlador`
+# `\controlador`
 Clase base de los controladores.
 
-### Métodos
+## Métodos
 
-#### `__construct`
+### `__construct`
   
-#### `obtenerNombre`
+### `obtenerNombre`
   
-#### `obtenerCliente`
+### `obtenerCliente`
   
-#### `html`
+### `html`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

@@ -1,15 +1,15 @@
-### `\solicitud\tipos\pagina`
+# `\solicitud\tipos\pagina`
 Tipo de solicitud concreta que representa una página HTML, existente en el sistema de archivos.
 
 Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
-### Métodos
+## Métodos
 
-#### `ejecutar`
+### `ejecutar`
 Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud\tipos\pagina`](phpdoc-tiposolicitud-tipos-pagina)
 
-#### `es` (estático)
+### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -19,11 +19,11 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 **Devuelve:** `bool`
 
-#### `obtenerRuta`
+### `obtenerRuta`
 Devuelve la ruta local a la página solicitada.  
 **Devuelve:** `string`
 
-#### `establecerRuta`
+### `establecerRuta`
 Establece la página a mostrar. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

@@ -1,14 +1,14 @@
-### `editable`
+# `editable`
 Gestión de elementos editables (contenteditable).
 
-### Métodos
+## Métodos
 
-#### `mostrarBarra`
+### `mostrarBarra`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elem` |  |  |  |  |
 
-#### `ocultarBarra`
+### `ocultarBarra`
   

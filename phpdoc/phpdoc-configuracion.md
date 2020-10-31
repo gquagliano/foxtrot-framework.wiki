@@ -1,20 +1,20 @@
-### `\configuracion`
+# `\configuracion`
 Gestor de la configuración del sistema.
 
-### Métodos
+## Métodos
 
-#### `cargar` (estático)
+### `cargar` (estático)
   
-#### `cargarConfigAplicacion` (estático)
+### `cargarConfigAplicacion` (estático)
   
-#### `establecer` (estático)
+### `establecer` (estático)
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$obj` |  |  |  |  |
 
-#### `obtener` (estático)
+### `obtener` (estático)
 Devuelve el valor de un parámetro.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

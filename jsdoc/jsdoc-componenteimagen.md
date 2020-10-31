@@ -1,18 +1,18 @@
-### `componenteImagen`
+# `componenteImagen`
 Componente concreto Imagen.
 
 Extiende: [`componente`](jsdoc-componente)
-### Métodos
+## Métodos
 
-#### `inicializar`
+### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.  
-#### `recuperarPropiedades`
+### `recuperarPropiedades`
 Recupera desde el DOM los valores de las propiedades.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### `crear`
+### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-#### `propiedadModificada`
+### `propiedadModificada`
 Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -22,15 +22,15 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-#### `obtenerPropiedades`
+### `obtenerPropiedades`
 Devuelve un objeto con todos los parámetros de configuración.  
-#### `actualizar`
+### `actualizar`
 Actualiza el componente.  
-#### `editor`
+### `editor`
 Evento `editor`.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### `editorDesactivado`
+### `editorDesactivado`
 Evento `editorDesactivado`.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 

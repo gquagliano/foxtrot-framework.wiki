@@ -1,35 +1,35 @@
-### `Object`
+# `Object`
 Métodos y propiedades añadidos al prototipo de `Object`.
 
-### Métodos
+## Métodos
 
-#### `esComponente`
+### `esComponente`
 Determina si un objeto es instancia de un componente.  
-#### `esControlador`
+### `esControlador`
 Determina si un objeto es instancia de un controlador.  
-#### `porCada`
+### `porCada`
 Implementación de forEach en objetos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `fn` |  |  |  |  |
 
-#### `intercambiar`
+### `intercambiar`
 Genera y devuelve un nuevo objeto intercambiando las claves por los valores.  
 **Devuelve:** `Object`
 
-#### `aArray`
+### `aArray`
 Devuelve un array con los valores del objeto (descartando las propiedades).  
-#### `vacio`
+### `vacio`
 Determina si el objeto es un objeto vacío.  
-#### `clonar`
+### `clonar`
 Clona el objeto. El parámetro asignar permite asignar o reemplazar propiedades en la nueva instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `asignar` |  |  |  |  |
 
-#### `copiarDe`
+### `copiarDe`
 Copia las propiedades desde el objeto asignado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -37,11 +37,11 @@ Copia las propiedades desde el objeto asignado.
 | `obj` |  |  |  |  |
 | `reemplazar` |  |  |  |  |
 
-#### `prototipo`
+### `prototipo`
 Devuelve el prototipo del objeto (atajo).  
-#### `cttr`
+### `cttr`
 Devuelve el prototipo del objeto (atajo).  
-#### `esModulo`
+### `esModulo`
 Determina si un objeto es instancia de un módulo.  
 **Devuelve:** `boolean`
 

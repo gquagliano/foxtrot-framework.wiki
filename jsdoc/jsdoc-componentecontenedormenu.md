@@ -1,16 +1,16 @@
-### `componenteContenedorMenu`
+# `componenteContenedorMenu`
 Componente concreto Contenedor de menú.
 
 Extiende: [`componente`](jsdoc-componente)
-### Métodos
+## Métodos
 
-#### `inicializar`
+### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.  
-#### `crear`
+### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-#### `editor`
+### `editor`
 Evento 'Editor'.  
-#### `propiedadModificada`
+### `propiedadModificada`
 Actualiza el componente. propiedad puede estar definido tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -20,7 +20,7 @@ Actualiza el componente. propiedad puede estar definido tras la modificación de
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-#### `seleccionado`
+### `seleccionado`
 Evento 'Seleccionado'.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -29,11 +29,11 @@ Evento 'Seleccionado'.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### `gestionarAncla`
+### `gestionarAncla`
 Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### `abrir`
+### `abrir`
 Abre el menú flotante o deslizable de acuerdo a su configuración.  
 
 ##### Sobrecarga 1
@@ -60,11 +60,11 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### `cerrar`
+### `cerrar`
 Cierra el menú flotante o deslizable.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### `alternar`
+### `alternar`
 Abre o cierra el menú flotante o deslizable.  
 
 ##### Sobrecarga 1

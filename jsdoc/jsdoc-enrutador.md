@@ -1,9 +1,9 @@
-### `enrutador`
+# `enrutador`
 Objeto base para los enrutadores.
 
-### Métodos
+## Métodos
 
-#### `fabricarEnrutador`
+### `fabricarEnrutador`
 Fabrica una instancia de un controlador concreto dada su función.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -11,18 +11,18 @@ Fabrica una instancia de un controlador concreto dada su función.
 | `nombre` |  |  |  |  |
 | `fn` |  |  |  |  |
 
-#### `inicializar`
+### `inicializar`
 Inicializa la instancia (método para sobreescribir).  
-#### `inicializarControlador`
+### `inicializarControlador`
 Inicializa la instancia.  
-#### `obtenerUrlVista`
+### `obtenerUrlVista`
 Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ruta` | `string` | Cadena a evaluar. |  |  |
 
-#### `obtenerNombreVista`
+### `obtenerNombreVista`
 Devuelve el nombre de una vista dada su URL (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

@@ -1,4 +1,4 @@
-## Tipos (JS)
+#Tipos (JS)
 
 ### [`ajax`](jsdoc-ajax) \*
 Utilidades para consultas AJAX

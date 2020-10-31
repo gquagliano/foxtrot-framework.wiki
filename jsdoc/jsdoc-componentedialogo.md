@@ -1,12 +1,12 @@
-### `componenteDialogo`
+# `componenteDialogo`
 Componente concreto Diálogo (pop-up).
 
 Extiende: [`componente`](jsdoc-componente)
-### Métodos
+## Métodos
 
-#### `inicializar`
+### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.  
-#### `propiedadModificada`
+### `propiedadModificada`
 Actualiza el componente tras modificarse el valor de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -16,9 +16,9 @@ Actualiza el componente tras modificarse el valor de una propiedad.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-#### `crear`
+### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-#### `abrir`
+### `abrir`
 Abre el diálogo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -27,7 +27,7 @@ Abre el diálogo.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### `cerrar`
+### `cerrar`
 Cierra el diálogo.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 

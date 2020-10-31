@@ -1,9 +1,9 @@
-### `\modulo`
+# `\modulo`
 Clase base de los módulos.
 
-### Métodos
+## Métodos
 
-#### `__construct`
+### `__construct`
   
-#### `obtenerCliente`
+### `obtenerCliente`
   

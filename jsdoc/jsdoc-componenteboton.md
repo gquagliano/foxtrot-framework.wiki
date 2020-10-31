@@ -1,12 +1,12 @@
-### `componenteBoton`
+# `componenteBoton`
 Componente concreto Botón.
 
 Extiende: [`componente`](jsdoc-componente)
-### Métodos
+## Métodos
 
-#### `crear`
+### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-#### `propiedadModificada`
+### `propiedadModificada`
 Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

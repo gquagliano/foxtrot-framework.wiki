@@ -1,9 +1,9 @@
-### `\enrutadorApi`
+# `\enrutadorApi`
 Enrutador de solicitudes predeterminado para.
 
 Extiende: [`\enrutador`](phpdoc-enrutador)
 
-### Métodos
+## Métodos
 
-#### `__construct`
+### `__construct`
 Constructor.  

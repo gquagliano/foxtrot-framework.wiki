@@ -1,9 +1,9 @@
-### `sesion`
+# `sesion`
 Gestor de acceso a los datos públicos de la sesión en el servidor.
 
-### Métodos
+## Métodos
 
-#### `obtenerUsuario`
+### `obtenerUsuario`
 Obtiene los datos públicos de usuario desde la sesión del servidor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -13,7 +13,7 @@ Obtiene los datos públicos de usuario desde la sesión del servidor.
 
 **Devuelve:** [`sesion`](jsdoc-sesion)
 
-#### `mantenerSesion`
+### `mantenerSesion`
 Mantiene la sesión abierta realizando solicitudes periódicamente para prevenir el vencimiento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

@@ -1,8 +1,8 @@
-## Documentación PHP
+# Documentación PHP
 
 - [Funciones globales](phpdoc-funciones)
 
-#### Clases
+## Clases
 - [`\almacenamiento`](phpdoc-almacenamiento)
 - [`\aplicacion`](phpdoc-aplicacion)
 - [`\bd`](phpdoc-bd)

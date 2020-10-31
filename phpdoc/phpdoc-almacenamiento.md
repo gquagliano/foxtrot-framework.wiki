@@ -1,9 +1,9 @@
-### `\almacenamiento`
+# `\almacenamiento`
 Clase de asistencia y utilidades para el almacenamiento de archivos.
 
-### Métodos
+## Métodos
 
-#### `separarNombre` (estático)
+### `separarNombre` (estático)
 Separa un nombre de archivo o ruta en sus componentes, devolviendo un objeto con las propiedades 'nombre', 'extension' y 'ruta'.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -12,7 +12,7 @@ Separa un nombre de archivo o ruta en sus componentes, devolviendo un objeto con
 
 **Devuelve:** `object`
 
-#### `limpiarNombre` (estático)
+### `limpiarNombre` (estático)
 Limpia un nombre de archivos para remover caracteres especiales o riesgosos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -21,7 +21,7 @@ Limpia un nombre de archivos para remover caracteres especiales o riesgosos.
 
 **Devuelve:** `string`
 
-#### `obtenerNombreLibre` (estático)
+### `obtenerNombreLibre` (estático)
 Reserva y devuelve un nombre de archivo libre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -31,7 +31,7 @@ Reserva y devuelve un nombre de archivo libre.
 
 **Devuelve:** `string`
 
-#### `almacenarTemporal` (estático)
+### `almacenarTemporal` (estático)
 Almacena un archivo temporal y devuelve su nombre, o null.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -40,7 +40,7 @@ Almacena un archivo temporal y devuelve su nombre, o null.
 
 **Devuelve:** `string`
 
-#### `obtenerTamanoArchivo` (estático)
+### `obtenerTamanoArchivo` (estático)
 Devuelve el tamaño del archivo en MB.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -49,7 +49,7 @@ Devuelve el tamaño del archivo en MB.
 
 **Devuelve:** `float`
 
-#### `obtenerTamanoTemporal` (estático)
+### `obtenerTamanoTemporal` (estático)
 Devuelve el tamaño de un archivo temporal en MB.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -58,7 +58,7 @@ Devuelve el tamaño de un archivo temporal en MB.
 
 **Devuelve:** `float`
 
-#### `subirTemporal` (estático)
+### `subirTemporal` (estático)
 Mueve un archivo subido al directorio temporal y devuelve su nombre, o null.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -67,7 +67,7 @@ Mueve un archivo subido al directorio temporal y devuelve su nombre, o null.
 
 **Devuelve:** `string`
 
-#### `moverTemporalLocal` (estático)
+### `moverTemporalLocal` (estático)
 Mueve un archivo temporal al almacenamiento local. Devuelve el nombre final, o null.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -79,7 +79,7 @@ Mueve un archivo temporal al almacenamiento local. Devuelve el nombre final, o n
 
 **Devuelve:** `bool`
 
-#### `moverLocal` (estático)
+### `moverLocal` (estático)
 Mueve un archivo al almacenamiento local. Devuelve el nombre final, o null.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -91,7 +91,7 @@ Mueve un archivo al almacenamiento local. Devuelve el nombre final, o null.
 
 **Devuelve:** `string`
 
-#### `almacenarLocal` (estático)
+### `almacenarLocal` (estático)
 Almacena un archivo en el almacenamiento local. Devuelve el nombre final, o null.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -103,7 +103,7 @@ Almacena un archivo en el almacenamiento local. Devuelve el nombre final, o null
 
 **Devuelve:** `string`
 
-#### `obtenerArchivoLocal` (estático)
+### `obtenerArchivoLocal` (estático)
 Devuelve el contenido de un archivo en el almacenamiento local, o null.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -114,7 +114,7 @@ Devuelve el contenido de un archivo en el almacenamiento local, o null.
 
 **Devuelve:** `mixed`
 
-#### `enviarArchivoLocal` (estático)
+### `enviarArchivoLocal` (estático)
 Envía un archivo desde el almacenamiento local al cliente. Devuelve null en caso de error.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

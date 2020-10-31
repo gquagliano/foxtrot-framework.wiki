@@ -1,2 +1,2 @@
-## Funciones globales (JS)
+# Funciones globales (JS)
 

@@ -1,21 +1,21 @@
-### `componenteVista`
+# `componenteVista`
 Componente concreto Vista.
 
 Extiende: [`componente`](jsdoc-componente)
-### Métodos
+## Métodos
 
-#### `obtenerNombreControlador`
+### `obtenerNombreControlador`
 Devuelve el nombre del controlador actual de la vista.  
-#### `establecerControlador`
+### `establecerControlador`
 Establece el nombre del controlador actual de la vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` |  |  |  |
 
-#### `restaurar`
+### `restaurar`
 Inicializa la instancia en base a su ID y sus parámetros.  
-#### `propiedadModificada`
+### `propiedadModificada`
 Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

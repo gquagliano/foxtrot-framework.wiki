@@ -1,9 +1,9 @@
-## Documentación JS
+# Documentación JS
 
 - [Funciones globales](jsdoc-funciones)
 - [Tipos](jsdoc-tipos)
 
-#### Clases
+## Clases
 - [`ajax`](jsdoc-ajax)
 - [`aplicacion`](jsdoc-aplicacion)
 - [`calendario`](jsdoc-calendario)
@@ -55,7 +55,7 @@
 - [`ui`](jsdoc-ui)
 - [`util`](jsdoc-util)
 
-#### Externos
+## Externos
 - [`EventTarget`](jsdoc-externo-eventtarget)
 - [`HTMLDocument`](jsdoc-externo-htmldocument)
 - [`Node`](jsdoc-externo-node)

@@ -1,15 +1,15 @@
-### `\solicitud\tipos\foxtrot`
+# `\solicitud\tipos\foxtrot`
 Tipo de solicitud concreta que representa una solicitud a una función interna de Foxtrot. Parámetro POST: `__f`. Parámetro CLI: `-foxtrot`.
 
 Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
-### Métodos
+## Métodos
 
-#### `ejecutar`
+### `ejecutar`
 Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud\tipos\foxtrot`](phpdoc-tiposolicitud-tipos-foxtrot)
 
-#### `es` (estático)
+### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -19,11 +19,11 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 **Devuelve:** `bool`
 
-#### `obtenerOperacion`
+### `obtenerOperacion`
 Devuelve el nombre de la operación solicitada.  
 **Devuelve:** `string`
 
-#### `establecerOperacion`
+### `establecerOperacion`
 Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

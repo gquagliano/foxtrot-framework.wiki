@@ -1,10 +1,10 @@
-### `componenteHora`
+# `componenteHora`
 Componente concreto Campo de horario.
 
 Extiende: [`componente`](jsdoc-componente)
-### Métodos
+## Métodos
 
-#### `inicializar`
+### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.  
-#### `crear`
+### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  

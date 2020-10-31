@@ -1,4 +1,4 @@
-### `\modulos\recaptcha`
+# `\modulos\recaptcha`
 Módulo concreto Recaptcha (privado).  
 El módulo define dos propiedades en la configuración de Foxtrot (global o de la aplicación):  
 - recaptchaPublico  
@@ -6,9 +6,9 @@ El módulo define dos propiedades en la configuración de Foxtrot (global o de l
 
 Extiende: [`\modulo`](phpdoc-modulo)
 
-### Métodos
+## Métodos
 
-#### `verificar`
+### `verificar`
 Verifica un token.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

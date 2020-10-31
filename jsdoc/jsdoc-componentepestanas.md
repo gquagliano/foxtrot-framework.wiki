@@ -1,16 +1,16 @@
-### `componentePestanas`
+# `componentePestanas`
 Componente concreto Bloque de pestañas.
 
 Extiende: [`componente`](jsdoc-componente)
-### Métodos
+## Métodos
 
-#### `inicializar`
+### `inicializar`
 Inicializa la instancia tras ser creada o restaurada.  
-#### `crear`
+### `crear`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-#### `listo`
+### `listo`
 Evento 'Listo'.  
-#### `actualizarEncabezados`
+### `actualizarEncabezados`
 Regenera los botones del encabezado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -19,11 +19,11 @@ Regenera los botones del encabezado.
 
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
-#### `desactivarTodas`
+### `desactivarTodas`
 Desactiva todas las pestañas.  
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
-#### `activarPestana`
+### `activarPestana`
 Activa una pestaña dado su orden o instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -32,7 +32,7 @@ Activa una pestaña dado su orden o instancia.
 
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
-#### `pestanaActivada`
+### `pestanaActivada`
 Ejecuta el evento pestanaActivada.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

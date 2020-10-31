@@ -1,11 +1,11 @@
-### `\sesion`
+# `\sesion`
 Gestión de la sesión.
 
-### Métodos
+## Métodos
 
-#### `inicializar` (estático)
+### `inicializar` (estático)
   
-#### `establecerUsuario` (estático)
+### `establecerUsuario` (estático)
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -13,13 +13,13 @@ Gestión de la sesión.
 | `$usuario` |  |  |  |  |
 | `$datosPublicos` |  |  |  |  |
 
-#### `cerrarSesion` (estático)
+### `cerrarSesion` (estático)
   
-#### `obtenerUsuario` (estático)
+### `obtenerUsuario` (estático)
   
-#### `obtenerDatosPublicos` (estático)
+### `obtenerDatosPublicos` (estático)
   
-#### `verificarUsuario` (estático)
+### `verificarUsuario` (estático)
   
-#### `responderSolicitud` (estático)
+### `responderSolicitud` (estático)
   

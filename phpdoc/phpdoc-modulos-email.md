@@ -1,21 +1,21 @@
-### `\modulos\email`
+# `\modulos\email`
 Módulo concreto email. Implementa PHPMailer versión 6.1.8.
 
 Extiende: [`\modulo`](phpdoc-modulo)
 
-### Propiedades
+## Propiedades
 
-#### `usarMail`
+### `usarMail`
 **Tipo:** `bool`  
 Fuerza el uso de la función mail() de php. Mantener en false para usar la configuración SMTP de Foxtrot.
 
-#### `usarSendmail`
+### `usarSendmail`
 **Tipo:** `bool`  
 Fuerza el uso de sendmail ($usarMail=true tiene prioridad). Mantener en false para usar la configuración SMTP de Foxtrot.
 
-### Métodos
+## Métodos
 
-#### `enviar`
+### `enviar`
 Envía un mensaje de email.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -27,7 +27,7 @@ Envía un mensaje de email.
 
 **Devuelve:** `bool`
 
-#### `generarAlternativo` (protegido)
+### `generarAlternativo` (protegido)
 Genera y devuelve el texto alternativo a partir del código HTML.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

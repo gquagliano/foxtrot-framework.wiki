@@ -1,15 +1,15 @@
-### `\solicitud\tipos\recurso`
+# `\solicitud\tipos\recurso`
 Tipo de solicitud concreta que representa el acceso a recursos (CSS, JS, imágenes, etc.) de la aplicación.
 
 Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
-### Métodos
+## Métodos
 
-#### `ejecutar`
+### `ejecutar`
 Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud\tipos\recurso`](phpdoc-tiposolicitud-tipos-recurso)
 
-#### `es` (estático)
+### `es` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -19,11 +19,11 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 **Devuelve:** `bool`
 
-#### `obtenerRuta`
+### `obtenerRuta`
 Devuelve la ruta local al recurso solicitado.  
 **Devuelve:** `string`
 
-#### `establecerRuta`
+### `establecerRuta`
 Establece el recurso a devolver. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
