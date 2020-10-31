@@ -6,4 +6,8 @@
 [JSDOC](jsdoc-indice)
 
 ### Conversemos
-contacto@foxtrot.ar
+☝ Comentarios  
+🤷‍♂️ Dudas  
+🤓 Ayuda (sin cargo)  
+⌨ Contribuciones  
+**Escribinos:** contacto@foxtrot.ar
