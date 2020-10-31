@@ -5,15 +5,15 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `actualizar`
-Actualiza el componente.
+Actualiza el componente.  
 #### `listo`
-Evento Listo.
+Evento Listo.  
 #### `valor`
-Establece el valor del componente.
+Establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

@@ -4,32 +4,32 @@ Objeto base para las aplicaciones.
 ### Métodos
 
 #### `obtenerServidor`
-Devuelve la instancia del gestor de la interfaz con el servidor.
+Devuelve la instancia del gestor de la interfaz con el servidor.  
 #### `fabricarAplicacion`
-Fabrica una instancia de una aplicación concreta dada su función.
+Fabrica una instancia de una aplicación concreta dada su función.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `fn` |  |  |  |  |
 
 #### `inicializar`
-Inicializa la instancia (método para sobreescribir).
+Inicializa la instancia (método para sobreescribir).  
 #### `inicializarAplicacion`
-Inicializa la instancia.
+Inicializa la instancia.  
 #### `inicializado`
-Evento 'Inicializado' (método para sobreescribir).
+Evento 'Inicializado' (método para sobreescribir).  
 #### `listo`
-Evento 'Listo' (método para sobreescribir).
+Evento 'Listo' (método para sobreescribir).  
 #### `navegacion`
-Evento 'Navegación' (método para sobreescribir).
+Evento 'Navegación' (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
 #### `volver`
-Evento 'Volver' (método para sobreescribir).
+Evento 'Volver' (método para sobreescribir).  
 **Devuelve:** `boolean`
 
 #### `errorServidor`
-Evento 'Error Servidor' (método para sobreescribir).
+Evento 'Error Servidor' (método para sobreescribir).  

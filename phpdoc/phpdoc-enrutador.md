@@ -4,9 +4,9 @@ Clase base de los enrutadores.
 ### Métodos
 
 #### `__construct`
-Constructor.
+Constructor.  
 #### `establecerSolicitud`
-Establece la solicitud a analizar.
+Establece la solicitud a analizar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -16,7 +16,7 @@ Establece la solicitud a analizar.
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 #### `obtenerUrlVista`
-Determina la URL de una vista.
+Determina la URL de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -25,11 +25,11 @@ Determina la URL de una vista.
 **Devuelve:** `string`
 
 #### `obtenerUrlRecursosAplicacion`
-Devuelve la URL de recursos de la aplicación.
+Devuelve la URL de recursos de la aplicación.  
 **Devuelve:** `string`
 
 #### `obtenerUrlEstilosVista`
-Determina la URL del archivo CSS de una vista.
+Determina la URL del archivo CSS de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -38,7 +38,7 @@ Determina la URL del archivo CSS de una vista.
 **Devuelve:** `string`
 
 #### `obtenerUrlControlador`
-Determina la URL del controlador de una vista.
+Determina la URL del controlador de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -47,35 +47,35 @@ Determina la URL del controlador de una vista.
 **Devuelve:** `string`
 
 #### `obtenerNombreVistaPrincipal`
-Devuelve el nombre de la vista principal.
+Devuelve el nombre de la vista principal.  
 **Devuelve:** `string`
 
 #### `analizar`
-Analiza la URL provista, estableciendo las propiedades del entutador.
+Analiza la URL provista, estableciendo las propiedades del entutador.  
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 #### `solicitudValida` (protegido)
-Determina si el último análisis resultó en una solicitud válida.
+Determina si el último análisis resultó en una solicitud válida.  
 **Devuelve:** `bool`
 
 #### `obtenerUri`
-Devuelve la URI actual.
+Devuelve la URI actual.  
 **Devuelve:** `string`
 
 #### `obtenerParametros`
-Devuelve los parámetros actuales.
+Devuelve los parámetros actuales.  
 **Devuelve:** `object`
 
 #### `obtenerError`
-Devuelve si el análisis resultó o no en un error.
+Devuelve si el análisis resultó o no en un error.  
 **Devuelve:** `bool`
 
 #### `obtenerRecurso`
-Devuelve el recurso establecido.
+Devuelve el recurso establecido.  
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `establecerRecurso`
-Establece el recurso que responderá a la solicitud.
+Establece el recurso que responderá a la solicitud.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -85,7 +85,7 @@ Establece el recurso que responderá a la solicitud.
 
 #### `fabricarRecurso`
 Crea una instancia del recurso y lo establece como el que responderá a la solicitud. Devuelve la instancia del recurso creada. Nota: Este valor no será  
-sanitizado, no debe pasarse un valor obtenido desde el cliente.
+sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -94,11 +94,11 @@ sanitizado, no debe pasarse un valor obtenido desde el cliente.
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `obtenerRedireccionamiento`
-Devuelve un objeto con el redireccionamiento a realizar, o null.
+Devuelve un objeto con el redireccionamiento a realizar, o null.  
 **Devuelve:** `object`
 
 #### `establecerRedireccionamiento`
-Establece un redireccionamiento. Únicamente válido durante la etapa de análisis.
+Establece un redireccionamiento. Únicamente válido durante la etapa de análisis.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -108,6 +108,6 @@ Establece un redireccionamiento. Únicamente válido durante la etapa de anális
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 #### `establecerError`
-Establece que la solicitud es errónea. Únicamente válido durante la etapa de análisis.
+Establece que la solicitud es errónea. Únicamente válido durante la etapa de análisis.  
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 

@@ -6,17 +6,17 @@ Extiende: [`\modulo`](phpdoc-modulo)
 ### Propiedades
 
 #### `usarMail`
-**Tipo:** `bool`
+**Tipo:** `bool`  
 Fuerza el uso de la función mail() de php. Mantener en false para usar la configuración SMTP de Foxtrot.
 
 #### `usarSendmail`
-**Tipo:** `bool`
+**Tipo:** `bool`  
 Fuerza el uso de sendmail ($usarMail=true tiene prioridad). Mantener en false para usar la configuración SMTP de Foxtrot.
 
 ### Métodos
 
 #### `enviar`
-Envía un mensaje de email.
+Envía un mensaje de email.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -28,7 +28,7 @@ Envía un mensaje de email.
 **Devuelve:** `bool`
 
 #### `generarAlternativo` (protegido)
-Genera y devuelve el texto alternativo a partir del código HTML.
+Genera y devuelve el texto alternativo a partir del código HTML.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

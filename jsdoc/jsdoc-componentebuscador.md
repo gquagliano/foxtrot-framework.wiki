@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia.
+Crea el elemento del DOM para esta instancia.  
 #### `establecerEventos`
-Establece los eventos predeterminados.
+Establece los eventos predeterminados.  
 #### `buscar`
-Inicia una nueva búsqueda.
+Inicia una nueva búsqueda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -21,7 +21,7 @@ Inicia una nueva búsqueda.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `abortarBusqueda`
-Aborta la búsqueda actual.
+Aborta la búsqueda actual.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -30,15 +30,15 @@ Aborta la búsqueda actual.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `cerrarResultados`
-Cierra el desplegable de resultados.
+Cierra el desplegable de resultados.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `mostrarResultados`
-Muestra el desplegable de resultados.
+Muestra el desplegable de resultados.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `establecerValor`
-Establece el valor entre los resultados de la búsqueda.
+Establece el valor entre los resultados de la búsqueda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -47,14 +47,14 @@ Establece el valor entre los resultados de la búsqueda.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `moverSeleccion`
-Mueve la selección arriba/abajo.
+Mueve la selección arriba/abajo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` | `Event` |  |  |  |
 
 #### `procesarIntro`
-Procesa la tecla Intro (distinto al evento Intro).
+Procesa la tecla Intro (distinto al evento Intro).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -63,14 +63,14 @@ Procesa la tecla Intro (distinto al evento Intro).
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `modificacion`
-Evento Modificacion.
+Evento Modificacion.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
 #### `propiedadModificada`
-Actualiza el componente.
+Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -80,11 +80,11 @@ Actualiza el componente.
 | `valorAnterior` |  |  |  |  |
 
 #### `listo`
-Evento Listo.
+Evento Listo.  
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `valor`
-Devuelve o establece el valor del componente.
+Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -93,6 +93,6 @@ Devuelve o establece el valor del componente.
 **Devuelve:** `*`|`undefined`
 
 #### `obtenerItem`
-Devuelve el objeto correspondiente al item seleccionado.
+Devuelve el objeto correspondiente al item seleccionado.  
 **Devuelve:** `Object`
 

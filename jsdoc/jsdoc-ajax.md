@@ -11,6 +11,6 @@ Utilidades para consultas AJAX
 ### Métodos
 
 #### `obtenerXhr`
-
+  
 #### `abortar`
-
+  

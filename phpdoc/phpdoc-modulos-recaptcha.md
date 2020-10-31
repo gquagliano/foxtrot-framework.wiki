@@ -9,7 +9,7 @@ Extiende: [`\modulo`](phpdoc-modulo)
 ### Métodos
 
 #### `verificar`
-Verifica un token.
+Verifica un token.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

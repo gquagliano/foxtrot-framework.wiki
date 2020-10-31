@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia.
+Crea el elemento del DOM para esta instancia.  
 #### `establecerEventos`
-Establece los eventos predeterminados.
+Establece los eventos predeterminados.  
 #### `intro`
-Evento Intro.
+Evento Intro.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -20,7 +20,7 @@ Evento Intro.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `propiedadModificada`
-Actualiza el componente.
+Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -30,15 +30,15 @@ Actualiza el componente.
 | `valorAnterior` |  |  |  |  |
 
 #### `abrirCalendario`
-Despliega el calendario.
+Despliega el calendario.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `cerrarCalendario`
-Cierra el calendario.
+Cierra el calendario.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `establecerValor`
-Establece la fecha.
+Establece la fecha.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -47,11 +47,11 @@ Establece la fecha.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `validarValor`
-Valida y convierte el valor actual del campo.
+Valida y convierte el valor actual del campo.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `valor`
-Devuelve o establece el valor del componente.
+Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

@@ -6,11 +6,11 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 ### Métodos
 
 #### `ejecutar`
-Ejecuta la solicitud.
+Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud\tipos\componente`](phpdoc-tiposolicitud-tipos-componente)
 
 #### `es` (estático)
-Determina si los parámetros dados a una solicitud de este tipo.
+Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -20,15 +20,15 @@ Determina si los parámetros dados a una solicitud de este tipo.
 **Devuelve:** `bool`
 
 #### `obtenerComponente`
-Devuelve el nombre del componente solicitado.
+Devuelve el nombre del componente solicitado.  
 **Devuelve:** `string`
 
 #### `obtenerMetodo`
-Devuelve el nombre del método solicitado.
+Devuelve el nombre del método solicitado.  
 **Devuelve:** `string`
 
 #### `establecerComponente`
-Establece el nombre del componente. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+Establece el nombre del componente. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -37,7 +37,7 @@ Establece el nombre del componente. Nota: Este valor no será sanitizado, no deb
 **Devuelve:** [`\tipoSolicitud\tipos\componente`](phpdoc-tiposolicitud-tipos-componente)
 
 #### `establecerMetodo`
-Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

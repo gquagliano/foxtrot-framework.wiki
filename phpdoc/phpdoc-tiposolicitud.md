@@ -4,7 +4,7 @@ Clase base de los tipos de solicitudes.
 ### Métodos
 
 #### `__construct`
-Constructor.
+Constructor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -13,15 +13,15 @@ Constructor.
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
 #### `obtenerTipo`
-Devuelve el nombre del tipo de solicitud.
+Devuelve el nombre del tipo de solicitud.  
 **Devuelve:** `string`
 
 #### `ejecutar`
-Ejecuta la solicitud.
+Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `ejecutarMetodo` (protegido)
-Intenta ejecutar el método en el objeto especificado.
+Intenta ejecutar el método en el objeto especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -32,11 +32,11 @@ Intenta ejecutar el método en el objeto especificado.
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `error` (protegido)
-Establece que la solicitud es errónea.
+Establece que la solicitud es errónea.  
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 #### `es` (estático)
-Determina si los parámetros dados a una solicitud de este tipo.
+Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

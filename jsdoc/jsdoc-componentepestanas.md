@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `listo`
-Evento 'Listo'.
+Evento 'Listo'.  
 #### `actualizarEncabezados`
-Regenera los botones del encabezado.
+Regenera los botones del encabezado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -20,11 +20,11 @@ Regenera los botones del encabezado.
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 #### `desactivarTodas`
-Desactiva todas las pestañas.
+Desactiva todas las pestañas.  
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 #### `activarPestana`
-Activa una pestaña dado su orden o instancia.
+Activa una pestaña dado su orden o instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -33,7 +33,7 @@ Activa una pestaña dado su orden o instancia.
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 #### `pestanaActivada`
-Ejecuta el evento pestanaActivada.
+Ejecuta el evento pestanaActivada.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

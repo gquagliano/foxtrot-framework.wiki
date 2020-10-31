@@ -1,7 +1,7 @@
 ## Funciones globales (PHP)
 
 #### `redir`
-Realiza un redireccionamiento.
+Realiza un redireccionamiento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -9,7 +9,7 @@ Realiza un redireccionamiento.
 | `$params` | `array`\|`object` | Parámetros adicionales. Utilizando esta opción, se codificarán los valores y se tendrá en cuenta si la URL ya presenta o no parámetros. | Si | `null` |
 
 #### `h`
-Alias de htmlentites().
+Alias de htmlentites().  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -18,7 +18,7 @@ Alias de htmlentites().
 **Devuelve:** `string`
 
 #### `uh`
-Alias de html_entity_decode().
+Alias de html_entity_decode().  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -27,7 +27,7 @@ Alias de html_entity_decode().
 **Devuelve:** `string`
 
 #### `mime`
-Determina y devuelve el tipo MIME de un archivo.
+Determina y devuelve el tipo MIME de un archivo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -36,7 +36,7 @@ Determina y devuelve el tipo MIME de un archivo.
 **Devuelve:** `string`
 
 #### `str_replace_array`
-Alias de str_replace() donde $arr es un array asociativo.
+Alias de str_replace() donde $arr es un array asociativo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -46,7 +46,7 @@ Alias de str_replace() donde $arr es un array asociativo.
 **Devuelve:** `string`
 
 #### `minutosAHoras`
-Convierte el número de minutos en H:i.
+Convierte el número de minutos en H:i.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

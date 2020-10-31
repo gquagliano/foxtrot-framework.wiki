@@ -5,11 +5,11 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia.
+Inicializa la instancia.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `propiedadModificada`
-Actualiza el componente tras la modificación de una propiedad (método para sobreescribir).
+Actualiza el componente tras la modificación de una propiedad (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -19,7 +19,7 @@ Actualiza el componente tras la modificación de una propiedad (método para sob
 | `valorAnterior` |  |  |  |  |
 
 #### `establecerHtml`
-Reemplaza el contenido del componente.
+Reemplaza el contenido del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -28,7 +28,7 @@ Reemplaza el contenido del componente.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `establecerTexto`
-Reemplaza el contenido del componente como texto plano (sin HTML).
+Reemplaza el contenido del componente como texto plano (sin HTML).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

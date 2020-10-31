@@ -4,9 +4,9 @@ Métodos y propiedades añadidos al prototipo de `EventTarget`.
 ### Métodos
 
 #### `eventos`
-Devuelve todos los eventos con las funciones asignadas.
+Devuelve todos los eventos con las funciones asignadas.  
 #### `evento`
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -15,7 +15,7 @@ Devuelve todos los eventos con las funciones asignadas.
 | `captura` | `*` |  |  |  |
 
 #### `ejecutarEvento`
-Ejecuta todos los manejadores asignados a un evento.
+Ejecuta todos los manejadores asignados a un evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -23,7 +23,7 @@ Ejecuta todos los manejadores asignados a un evento.
 
 #### `eventoFiltrado`
 Establece una función que será invocada cuando el evento suceda en los hijos que coincidan con el filtro. Si estricto es true, sólo se invocará cuando el  
-elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos (por defecto es false).
+elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos (por defecto es false).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -34,11 +34,11 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 | `captura` |  |  |  |  |
 
 #### `removerEventos`
-Remueve todos los manejadores de eventos asignados.
+Remueve todos los manejadores de eventos asignados.  
 **Devuelve:** [`EventTarget`](jsdoc-eventtarget)
 
 #### `removerEvento`
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

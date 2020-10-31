@@ -6,7 +6,7 @@ Extiende: [`\solicitud\tipos\controlador`](phpdoc-solicitud-tipos-controlador)
 ### Métodos
 
 #### `ejecutarMetodo` (protegido)
-Intenta ejecutar el método en el objeto especificado.
+Intenta ejecutar el método en el objeto especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -17,7 +17,7 @@ Intenta ejecutar el método en el objeto especificado.
 **Devuelve:** [`\solicitud\tipos\controladorApi`](phpdoc-solicitud-tipos-controladorapi)
 
 #### `es` (estático)
-Determina si los parámetros dados a una solicitud de este tipo.
+Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -27,10 +27,10 @@ Determina si los parámetros dados a una solicitud de este tipo.
 **Devuelve:** `bool`
 
 #### `obtenerControlador`
-Devuelve el nombre del controlador solicitado.
+Devuelve el nombre del controlador solicitado.  
 **Devuelve:** `string`
 
 #### `obtenerMetodo`
-Devuelve el nombre del método solicitado.
+Devuelve el nombre del método solicitado.  
 **Devuelve:** `string`
 

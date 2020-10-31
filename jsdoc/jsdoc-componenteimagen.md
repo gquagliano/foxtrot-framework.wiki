@@ -5,15 +5,15 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `recuperarPropiedades`
-Recupera desde el DOM los valores de las propiedades.
+Recupera desde el DOM los valores de las propiedades.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `propiedadModificada`
-Actualiza el componente.
+Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -23,14 +23,14 @@ Actualiza el componente.
 | `valorAnterior` |  |  |  |  |
 
 #### `obtenerPropiedades`
-Devuelve un objeto con todos los parámetros de configuración.
+Devuelve un objeto con todos los parámetros de configuración.  
 #### `actualizar`
-Actualiza el componente.
+Actualiza el componente.  
 #### `editor`
-Evento `editor`.
+Evento `editor`.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `editorDesactivado`
-Evento `editorDesactivado`.
+Evento `editorDesactivado`.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 

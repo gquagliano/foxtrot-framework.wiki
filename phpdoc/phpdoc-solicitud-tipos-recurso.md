@@ -6,11 +6,11 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 ### Métodos
 
 #### `ejecutar`
-Ejecuta la solicitud.
+Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud\tipos\recurso`](phpdoc-tiposolicitud-tipos-recurso)
 
 #### `es` (estático)
-Determina si los parámetros dados a una solicitud de este tipo.
+Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -20,11 +20,11 @@ Determina si los parámetros dados a una solicitud de este tipo.
 **Devuelve:** `bool`
 
 #### `obtenerRuta`
-Devuelve la ruta local al recurso solicitado.
+Devuelve la ruta local al recurso solicitado.  
 **Devuelve:** `string`
 
 #### `establecerRuta`
-Establece el recurso a devolver. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+Establece el recurso a devolver. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `listo`
-Evento Listo.
+Evento Listo.  
 #### `establecerDatos`
-Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.
+Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -21,15 +21,15 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `actualizar`
-Actualiza el componente.
+Actualiza el componente.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `mostrarMensajeSinDatos`
-Genera el mensaje de bloque sin datos.
+Genera el mensaje de bloque sin datos.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `generarItem`
-Genera y devuelve un nuevo item.
+Genera y devuelve un nuevo item.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -40,11 +40,11 @@ Genera y devuelve un nuevo item.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `generarItems`
-Genera los items del componente.
+Genera los items del componente.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `valor`
-Devuelve o establece el valor del componente.
+Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -53,15 +53,15 @@ Devuelve o establece el valor del componente.
 **Devuelve:** `*`
 
 #### `obtenerDatosActualizados`
-Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
+Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)  
 **Devuelve:** `Object[]`
 
 #### `obtenerValores`
-Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
+Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.  
 **Devuelve:** `Object`
 
 #### `agregarElemento`
-Agrega un nuevo elemento.
+Agrega un nuevo elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -70,7 +70,7 @@ Agrega un nuevo elemento.
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `removerElemento`
-Remueve un elemento dado su índice.
+Remueve un elemento dado su índice.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

@@ -6,11 +6,11 @@ Extiende: [`\enrutadorAplicacion`](phpdoc-enrutadoraplicacion)
 ### Métodos
 
 #### `__construct`
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$dominios` |  |  |  |  |
 
 #### `determinarAplicacion`
-
+  

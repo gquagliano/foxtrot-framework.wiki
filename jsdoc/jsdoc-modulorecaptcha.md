@@ -5,7 +5,7 @@ Extiende: [`modulo`](jsdoc-modulo)
 ### Métodos
 
 #### `cargar`
-Carga Recaptcha en la página.
+Carga Recaptcha en la página.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -15,7 +15,7 @@ Carga Recaptcha en la página.
 **Devuelve:** [`Modulo`](jsdoc-modulo)
 
 #### `recaptchaInvisible`
-Genera un nuevo token. No es necesario verificar que la carga de Recaptcha esté completa antes de invocar esta función.
+Genera un nuevo token. No es necesario verificar que la carga de Recaptcha esté completa antes de invocar esta función.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

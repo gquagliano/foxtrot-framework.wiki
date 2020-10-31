@@ -4,68 +4,68 @@ Clase principal del sistema (prototipo).
 ### Métodos
 
 #### `__destruct`
-
+  
 #### `destructor` (estático)
-
+  
 #### `obtenerUrl` (estático)
-
+  
 #### `esCli` (estático)
-Devuelve true si la solicitud proviene de la línea de comandos.
+Devuelve true si la solicitud proviene de la línea de comandos.  
 **Devuelve:** `bool`
 
 #### `esHttps` (estático)
-
+  
 #### `establecerEnrutador` (estático)
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$obj` |  |  |  |  |
 
 #### `obtenerEnrutador` (estático)
-
+  
 #### `establecerEnrutadorAplicacion` (estático)
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$obj` |  |  |  |  |
 
 #### `obtenerAplicacion` (estático)
-Devuelve la instancia de la clase de aplicación.
+Devuelve la instancia de la clase de aplicación.  
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 #### `aplicacion` (estático)
-Alias de obtenerAplicacion().
+Alias de obtenerAplicacion().  
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 #### `obtenerAplicacionPublica` (estático)
-Devuelve la instancia de la clase pública de aplicación.
+Devuelve la instancia de la clase pública de aplicación.  
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 #### `obtenerJsonAplicacion` (estático)
-Devuelve el objeto de parámetros de la aplicación ("JSON").
+Devuelve el objeto de parámetros de la aplicación ("JSON").  
 **Devuelve:** `object`
 
 #### `obtenerNombreAplicacion` (estático)
-Devuelve el nombre de la aplicación.
+Devuelve el nombre de la aplicación.  
 **Devuelve:** `string`
 
 #### `definirConstantes` (protegido, estático)
-
+  
 #### `definirConstantesAplicacion` (protegido, estático)
-
+  
 #### `incluirArchivos` (protegido, estático)
-
+  
 #### `cargarAplicacion` (estático)
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$aplicacion` |  |  | Si | `null` |
 
 #### `fabricarEnrutador` (estático)
-Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido removida la base (prefijo).
+Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido removida la base (prefijo).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -76,24 +76,24 @@ Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido
 **Devuelve:** `string`
 
 #### `inicializarEnrutador` (protegido, estático)
-Prepara de enrutador para la ejecución.
+Prepara de enrutador para la ejecución.  
 #### `inicializar` (estático)
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$aplicacion` |  |  | Si | `null` |
 
 #### `inicializarCli` (estático)
-Inicializa el framework desde la línea de comandos.
+Inicializa el framework desde la línea de comandos.  
 #### `error` (estático)
-
+  
 #### `ejecutar` (estático)
-
+  
 #### `detener` (estático)
-
+  
 #### `prepararUri` (estático)
-Limpia una URI.
+Limpia una URI.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -104,7 +104,7 @@ Limpia una URI.
 #### `prepararNombreClase` (estático)
 Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio  
 de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo:  
-espacio/consulta-producto -> [nombre=>consultaProducto,espacio=>\espacio).
+espacio/consulta-producto -> [nombre=>consultaProducto,espacio=>\espacio).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -113,7 +113,7 @@ espacio/consulta-producto -> [nombre=>consultaProducto,espacio=>\espacio).
 **Devuelve:** `object`
 
 #### `prepararNombreMetodo` (estático)
-Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: consulta-producto -> consultaProducto).
+Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: consulta-producto -> consultaProducto).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -122,11 +122,11 @@ Valida y corrije un nombre de método. Removerá caracteres inválidos y convert
 **Devuelve:** `string`
 
 #### `obtenerInstanciaBd` (estático)
-Devuelve la instancia de la clase \bd, creándola si es necesario.
+Devuelve la instancia de la clase \bd, creándola si es necesario.  
 **Devuelve:** [`\bd`](phpdoc-bd)
 
 #### `obtenerInstanciaModelo` (estático)
-Crea y deuvelve una instancia de un modelo de datos.
+Crea y deuvelve una instancia de un modelo de datos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -135,7 +135,7 @@ Crea y deuvelve una instancia de un modelo de datos.
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 #### `obtenerInstanciaModulo` (estático)
-Crea y deuvelve una instancia de un módulo dado su nombre.
+Crea y deuvelve una instancia de un módulo dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -145,7 +145,7 @@ Crea y deuvelve una instancia de un módulo dado su nombre.
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
 #### `obtenerInstanciaComponente` (estático)
-Crea y deuvelve una instancia de un componente dado su nombre.
+Crea y deuvelve una instancia de un componente dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -155,7 +155,7 @@ Crea y deuvelve una instancia de un componente dado su nombre.
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
 #### `obtenerVista` (estático)
-Devuelve un objeto los parámetros y el cuerpo de una vista.
+Devuelve un objeto los parámetros y el cuerpo de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -164,7 +164,7 @@ Devuelve un objeto los parámetros y el cuerpo de una vista.
 **Devuelve:** `object`
 
 #### `devolverVista` (estático)
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

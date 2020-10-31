@@ -6,7 +6,7 @@ Extiende: [`\enrutador`](phpdoc-enrutador)
 ### Métodos
 
 #### `establecerVistaInicio`
-Establece el nombre de la vista de inicio. Este método puede ser invocado en el constructor del controlador de la aplicación, el cual es instanciado previo al análisis.
+Establece el nombre de la vista de inicio. Este método puede ser invocado en el constructor del controlador de la aplicación, el cual es instanciado previo al análisis.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -15,6 +15,6 @@ Establece el nombre de la vista de inicio. Este método puede ser invocado en el
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 #### `analizar`
-Analiza la URL provista, estableciendo las propiedades del entutador.
+Analiza la URL provista, estableciendo las propiedades del entutador.  
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 

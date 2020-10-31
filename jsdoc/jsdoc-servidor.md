@@ -4,7 +4,7 @@ Gestor de comunicación cliente<->servidor.
 ### Métodos
 
 #### `establecerPredeterminados`
-Establece las opciones predeterminadas.
+Establece las opciones predeterminadas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -13,7 +13,7 @@ Establece las opciones predeterminadas.
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `establecerUrl`
-Establece la URL para las próximas consultas.
+Establece la URL para las próximas consultas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -22,11 +22,11 @@ Establece la URL para las próximas consultas.
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `abortarTodo`
-Aborta todas las solicitudes en curso.
+Aborta todas las solicitudes en curso.  
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `invocarMetodo`
-Invoca un método en un controlador de servidor.
+Invoca un método en un controlador de servidor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -55,7 +55,7 @@ Invoca un método en un controlador de servidor.
 **Devuelve:** [`Ajax`](jsdoc-ajax)
 
 #### `establecerOpcionesProximaConsulta`
-Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.
+Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -64,7 +64,7 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `evaluarRespuesta`
-Evalúa y ejecuta la respuesta recibida desde el servidor.
+Evalúa y ejecuta la respuesta recibida desde el servidor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -74,7 +74,7 @@ Evalúa y ejecuta la respuesta recibida desde el servidor.
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `fabricar`
-Genera una instancia de una clase que redirigirá todas las llamadas a métodos al controlador de servidor especificado.
+Genera una instancia de una clase que redirigirá todas las llamadas a métodos al controlador de servidor especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -84,7 +84,7 @@ Genera una instancia de una clase que redirigirá todas las llamadas a métodos 
 **Devuelve:** [`Proxy`](jsdoc-proxy)
 
 #### `establecerPredeterminados`
-Establece las opciones predeterminadas.
+Establece las opciones predeterminadas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -93,7 +93,7 @@ Establece las opciones predeterminadas.
 **Devuelve:** `*`
 
 #### `establecerOpcionesProximaConsulta`
-Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.
+Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

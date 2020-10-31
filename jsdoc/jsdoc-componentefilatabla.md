@@ -5,11 +5,11 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `generarFila`
-Genera y devuelve la fila con sus celdas.
+Genera y devuelve la fila con sus celdas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -20,7 +20,7 @@ Genera y devuelve la fila con sus celdas.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `click`
-Evento Click.
+Evento Click.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

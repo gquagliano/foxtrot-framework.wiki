@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `listo`
-Evento Listo.
+Evento Listo.  
 #### `propiedadModificada`
-Actualiza el componente.
+Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -21,7 +21,7 @@ Actualiza el componente.
 | `valorAnterior` |  |  |  |  |
 
 #### `establecerOpciones`
-Establece las opciones del desplegable.
+Establece las opciones del desplegable.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -30,8 +30,8 @@ Establece las opciones del desplegable.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `actualizar`
-Actualiza el componente.
+Actualiza el componente.  
 #### `obtenerItem`
-Devuelve el objeto correspondiente al item seleccionado.
+Devuelve el objeto correspondiente al item seleccionado.  
 **Devuelve:** `Object`|`null`
 

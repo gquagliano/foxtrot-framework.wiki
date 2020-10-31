@@ -6,4 +6,4 @@ Extiende: [`\enrutador`](phpdoc-enrutador)
 ### Métodos
 
 #### `__construct`
-Constructor.
+Constructor.  

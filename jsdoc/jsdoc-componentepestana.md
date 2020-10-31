@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `insertado`
-Evento 'Insertado' (componente creado o movido en modo de edición).
+Evento 'Insertado' (componente creado o movido en modo de edición).  
 #### `propiedadModificada`
-Actualiza el componente tras la modificación de una propiedad.
+Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -21,23 +21,23 @@ Actualiza el componente tras la modificación de una propiedad.
 | `valorAnterior` |  |  |  |  |
 
 #### `actualizarContenedor`
-Actualiza el contenedor de pestañas (componente Pestañas).
+Actualiza el contenedor de pestañas (componente Pestañas).  
 **Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 #### `activar`
-Activa, o trae al frente, la pestaña.
+Activa, o trae al frente, la pestaña.  
 **Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 #### `desactivar`
-Desactiva la pestaña.
+Desactiva la pestaña.  
 **Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 #### `esActiva`
-Devuelve si la pestaña es la pestaña activa o no.
+Devuelve si la pestaña es la pestaña activa o no.  
 **Devuelve:** `boolean`
 
 #### `eliminar`
-Elimina el componente.
+Elimina el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

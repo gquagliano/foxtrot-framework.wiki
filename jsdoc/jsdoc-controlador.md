@@ -4,60 +4,60 @@ Objeto base para los controladores.
 ### Propiedades
 
 #### `servidor`
-**Tipo:** [`servidor`](jsdoc-servidor)
+**Tipo:** [`servidor`](jsdoc-servidor)  
 Acceso al controlador de servidor.
 
 #### `vista`
-**Tipo:** [`componente`](jsdoc-componente)
+**Tipo:** [`componente`](jsdoc-componente)  
 Componente vista.
 
 #### `controladorServidor`
-**Tipo:** `string`
+**Tipo:** `string`  
 Nombre del controlador de servidor. Por defecto, coincide con el nombre propio.
 
 #### `instanciasComponentes`
-**Tipo:** [`componente[]`](jsdoc-componente)
+**Tipo:** [`componente[]`](jsdoc-componente)  
 Listado de todos los componentes.
 
 #### `datos`
-**Tipo:** `Object`
+**Tipo:** `Object`  
 Valores a informar por `obtenerValores()`. Estos valores serán recuperados automáticamente por `ui.obtenerValores()`, por lo que,  
 entre otros casos, serán enviados automáticamente al servidor en eventos con prefijo `enviar:`.
 
 ### Métodos
 
 #### `obtenerNombre`
-Devuelve el nombre de la instancia.
+Devuelve el nombre de la instancia.  
 **Devuelve:** `string`
 
 #### `obtenerServidor`
-Devuelve la instancia del gestor de la interfaz con el servidor.
+Devuelve la instancia del gestor de la interfaz con el servidor.  
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 #### `obtenerNombreVista`
-Devuelve el nombre de la vista que está controlando actualmente.
+Devuelve el nombre de la vista que está controlando actualmente.  
 **Devuelve:** `string`
 
 #### `establecerVista`
-Establece la instancia de la vista que está controlando actualmente.
+Establece la instancia de la vista que está controlando actualmente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `vista` | [`Componente`](jsdoc-componente) |  |  |  |
 
 #### `obtenerVista`
-Devuelve la instancia de la vista que está controlando actualmente.
+Devuelve la instancia de la vista que está controlando actualmente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `vista` | [`Componente`](jsdoc-componente) |  |  |  |
 
 #### `obtenerComponentes`
-Devuelve el listado de componentes.
+Devuelve el listado de componentes.  
 **Devuelve:** [`componente[]`](jsdoc-componente)
 
 #### `agregarComponente`
-Agrega la instancia del componente al repositorio.
+Agrega la instancia del componente al repositorio.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -67,7 +67,7 @@ Agrega la instancia del componente al repositorio.
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
 #### `removerComponente`
-Elimina las referencias a la instancia del componente.
+Elimina las referencias a la instancia del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -76,21 +76,21 @@ Elimina las referencias a la instancia del componente.
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
 #### `establecerNombre`
-Establece el nombre de la instancia (método para sobreescribir).
+Establece el nombre de la instancia (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
 
 #### `establecerNombreControlador`
-Establece el nombre de la instancia.
+Establece el nombre de la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
 
 #### `fabricarControlador`
-Fabrica una instancia de un controlador concreto dada su función.
+Fabrica una instancia de un controlador concreto dada su función.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -98,17 +98,17 @@ Fabrica una instancia de un controlador concreto dada su función.
 | `fn` |  |  |  |  |
 
 #### `inicializar`
-Inicializa la instancia (método para sobreescribir).
+Inicializa la instancia (método para sobreescribir).  
 #### `inicializarControlador`
-Inicializa la instancia.
+Inicializa la instancia.  
 #### `obtenerPropiedades`
-Devuelve los parámetros del controlador para su almacenamiento.
+Devuelve los parámetros del controlador para su almacenamiento.  
 #### `obtenerValores`
-Devuelve los valores del controlador (propiedades asignadas en this.valores).
+Devuelve los valores del controlador (propiedades asignadas en this.valores).  
 **Devuelve:** `Object`
 
 #### `establecerValores`
-Establece los valores del controlador.
+Establece los valores del controlador.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -117,19 +117,19 @@ Establece los valores del controlador.
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
 #### `inicializado`
-Evento 'Inicializado' (método para sobreescribir).
+Evento 'Inicializado' (método para sobreescribir).  
 #### `listo`
-Evento 'Listo' (método para sobreescribir).
+Evento 'Listo' (método para sobreescribir).  
 #### `navegacion`
-Evento 'Navegación' (método para sobreescribir).
+Evento 'Navegación' (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
 #### `volver`
-Evento 'Volver' (método para sobreescribir).
+Evento 'Volver' (método para sobreescribir).  
 **Devuelve:** `boolean`
 
 #### `errorServidor`
-Evento 'Error Servidor' (método para sobreescribir).
+Evento 'Error Servidor' (método para sobreescribir).  

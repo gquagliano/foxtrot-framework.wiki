@@ -5,11 +5,11 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `propiedadModificada`
-Actualiza el componente tras la modificación de una propiedad.
+Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -19,7 +19,7 @@ Actualiza el componente tras la modificación de una propiedad.
 | `valorAnterior` |  |  |  |  |
 
 #### `establecerDatos`
-Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.
+Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -29,27 +29,27 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `actualizar`
-Actualiza el componente.
+Actualiza el componente.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `mostrarMensajeSinDatos`
-Genera la fila con el mensaje de tabla sin datos.
+Genera la fila con el mensaje de tabla sin datos.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `buscarFilas`
-Devuelve los componentes fila que no sean autogenerados.
+Devuelve los componentes fila que no sean autogenerados.  
 **Devuelve:** [`Componente[]`](jsdoc-componente)
 
 #### `generarEncabezados`
-Genera el encabezado de la tabla
+Genera el encabezado de la tabla  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `generarFilas`
-Genera las filas de la tabla
+Genera las filas de la tabla  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `valor`
-Devuelve o establece el valor del componente.
+Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -58,15 +58,15 @@ Devuelve o establece el valor del componente.
 **Devuelve:** `*`
 
 #### `obtenerDatosActualizados`
-Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
+Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)  
 **Devuelve:** `Object[]`
 
 #### `obtenerValores`
-Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
+Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.  
 **Devuelve:** `Object`
 
 #### `agregarFila`
-Agrega una nueva fila.
+Agrega una nueva fila.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -75,7 +75,7 @@ Agrega una nueva fila.
 **Devuelve:** [`componente`](jsdoc-componente)
 
 #### `removerFila`
-Remueve una fila dado su índice.
+Remueve una fila dado su índice.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

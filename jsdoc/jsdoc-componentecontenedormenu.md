@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `editor`
-Evento 'Editor'.
+Evento 'Editor'.  
 #### `propiedadModificada`
-Actualiza el componente. propiedad puede estar definido tras la modificación de una propiedad.
+Actualiza el componente. propiedad puede estar definido tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -21,7 +21,7 @@ Actualiza el componente. propiedad puede estar definido tras la modificación de
 | `valorAnterior` |  |  |  |  |
 
 #### `seleccionado`
-Evento 'Seleccionado'.
+Evento 'Seleccionado'.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -30,11 +30,11 @@ Evento 'Seleccionado'.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `gestionarAncla`
-Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.
+Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `abrir`
-Abre el menú flotante o deslizable de acuerdo a su configuración.
+Abre el menú flotante o deslizable de acuerdo a su configuración.  
 
 ##### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -61,11 +61,11 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `cerrar`
-Cierra el menú flotante o deslizable.
+Cierra el menú flotante o deslizable.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `alternar`
-Abre o cierra el menú flotante o deslizable.
+Abre o cierra el menú flotante o deslizable.  
 
 ##### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

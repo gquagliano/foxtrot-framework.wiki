@@ -5,7 +5,7 @@ Extiende: [`enrutador`](jsdoc-enrutador)
 ### Métodos
 
 #### `obtenerUrlVista`
-Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).
+Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

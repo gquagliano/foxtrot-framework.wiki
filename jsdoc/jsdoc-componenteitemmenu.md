@@ -5,13 +5,13 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `establecerEventos`
-Establece los eventos.
+Establece los eventos.  
 #### `propiedadModificada`
-Actualiza el componente.
+Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -21,7 +21,7 @@ Actualiza el componente.
 | `valorAnterior` |  |  |  |  |
 
 #### `establecerEtiqueta`
-Modifica el texto de la etiqueta del menú.
+Modifica el texto de la etiqueta del menú.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -30,7 +30,7 @@ Modifica el texto de la etiqueta del menú.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `eliminar`
-Elimina el componente (método para sobreescribir).
+Elimina el componente (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -39,6 +39,6 @@ Elimina el componente (método para sobreescribir).
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `cerrarContenedor`
-Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.
+Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 

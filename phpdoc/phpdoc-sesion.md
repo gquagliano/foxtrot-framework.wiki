@@ -4,9 +4,9 @@ Gestión de la sesión.
 ### Métodos
 
 #### `inicializar` (estático)
-
+  
 #### `establecerUsuario` (estático)
-
+  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -14,12 +14,12 @@ Gestión de la sesión.
 | `$datosPublicos` |  |  |  |  |
 
 #### `cerrarSesion` (estático)
-
+  
 #### `obtenerUsuario` (estático)
-
+  
 #### `obtenerDatosPublicos` (estático)
-
+  
 #### `verificarUsuario` (estático)
-
+  
 #### `responderSolicitud` (estático)
-
+  

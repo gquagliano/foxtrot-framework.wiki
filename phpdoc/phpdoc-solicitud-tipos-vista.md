@@ -6,11 +6,11 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 ### Métodos
 
 #### `ejecutar`
-Ejecuta la solicitud.
+Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud\tipos\vista`](phpdoc-tiposolicitud-tipos-vista)
 
 #### `es` (estático)
-Determina si los parámetros dados a una solicitud de este tipo.
+Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -20,11 +20,11 @@ Determina si los parámetros dados a una solicitud de este tipo.
 **Devuelve:** `bool`
 
 #### `obtenerVista`
-Devuelve el nombre de la vista solicitada
+Devuelve el nombre de la vista solicitada  
 **Devuelve:** `string`
 
 #### `establecerVista`
-Establece el nombre de la vista.
+Establece el nombre de la vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

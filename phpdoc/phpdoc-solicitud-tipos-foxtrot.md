@@ -6,11 +6,11 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 ### Métodos
 
 #### `ejecutar`
-Ejecuta la solicitud.
+Ejecuta la solicitud.  
 **Devuelve:** [`\tipoSolicitud\tipos\foxtrot`](phpdoc-tiposolicitud-tipos-foxtrot)
 
 #### `es` (estático)
-Determina si los parámetros dados a una solicitud de este tipo.
+Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -20,11 +20,11 @@ Determina si los parámetros dados a una solicitud de este tipo.
 **Devuelve:** `bool`
 
 #### `obtenerOperacion`
-Devuelve el nombre de la operación solicitada.
+Devuelve el nombre de la operación solicitada.  
 **Devuelve:** `string`
 
 #### `establecerOperacion`
-Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.
+Establece la operación. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

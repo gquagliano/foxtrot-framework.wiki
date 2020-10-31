@@ -4,19 +4,19 @@ Métodos útiles para realizar consultas HTTP.
 ### Métodos
 
 #### `obtenerInstanciaCurl` (estático)
-Devuelve la última instancia de CURL.
+Devuelve la última instancia de CURL.  
 **Devuelve:** `resource`
 
 #### `obtenerCodigoHttp` (estático)
-Devuelve el código HTTP de retorno de la última solicitud.
+Devuelve el código HTTP de retorno de la última solicitud.  
 **Devuelve:** `int`
 
 #### `obtenerError` (estático)
-Devuelve el error de la última solicitud.
+Devuelve el error de la última solicitud.  
 **Devuelve:** `string`
 
 #### `solicitud` (protegido, estático)
-Realiza una solicitud HTTP y devuelve el cuerpo de la respuesta
+Realiza una solicitud HTTP y devuelve el cuerpo de la respuesta  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -30,7 +30,7 @@ Realiza una solicitud HTTP y devuelve el cuerpo de la respuesta
 **Devuelve:** `string`|`bool`
 
 #### `post` (estático)
-Realiza una solicitud HTTP GET y devuelve el cuerpo de la respuesta
+Realiza una solicitud HTTP GET y devuelve el cuerpo de la respuesta  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -41,7 +41,7 @@ Realiza una solicitud HTTP GET y devuelve el cuerpo de la respuesta
 **Devuelve:** `string`|`bool`
 
 #### `get` (estático)
-Realiza una solicitud HTTP POST y devuelve el cuerpo de la respuesta
+Realiza una solicitud HTTP POST y devuelve el cuerpo de la respuesta  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

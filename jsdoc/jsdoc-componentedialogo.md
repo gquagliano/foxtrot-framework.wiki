@@ -5,9 +5,9 @@ Extiende: [`componente`](jsdoc-componente)
 ### Métodos
 
 #### `inicializar`
-Inicializa la instancia tras ser creada o restaurada.
+Inicializa la instancia tras ser creada o restaurada.  
 #### `propiedadModificada`
-Actualiza el componente tras modificarse el valor de una propiedad.
+Actualiza el componente tras modificarse el valor de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -17,9 +17,9 @@ Actualiza el componente tras modificarse el valor de una propiedad.
 | `valorAnterior` |  |  |  |  |
 
 #### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 #### `abrir`
-Abre el diálogo.
+Abre el diálogo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -28,6 +28,6 @@ Abre el diálogo.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### `cerrar`
-Cierra el diálogo.
+Cierra el diálogo.  
 **Devuelve:** [`Componente`](jsdoc-componente)
 
