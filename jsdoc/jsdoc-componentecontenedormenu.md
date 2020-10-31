@@ -36,7 +36,7 @@ Crea, configura o elimina el elemento utilizado en el editor para poder seleccio
 ### `abrir`
 Abre el menú flotante o deslizable de acuerdo a su configuración.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` |  |  |  |  |
@@ -44,7 +44,7 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el menú. |  |  |
@@ -52,7 +52,7 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-##### Sobrecarga 3
+#### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | `number` | Posición lateral izquierda, en píxeles. |  |  |
@@ -67,7 +67,7 @@ Cierra el menú flotante o deslizable.
 ### `alternar`
 Abre o cierra el menú flotante o deslizable.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` |  |  |  |  |
@@ -75,7 +75,7 @@ Abre o cierra el menú flotante o deslizable.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el menú. |  |  |
@@ -83,7 +83,7 @@ Abre o cierra el menú flotante o deslizable.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-##### Sobrecarga 3
+#### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | `number` | Posición lateral izquierda, en píxeles. |  |  |

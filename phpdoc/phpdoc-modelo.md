@@ -192,7 +192,7 @@ campos con `@omitir`.
 ### `donde`
 Agrega una condición.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
@@ -200,7 +200,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
@@ -208,7 +208,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 3
+#### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
@@ -219,7 +219,7 @@ Agrega una condición.
 ### `dondeComparar`
 Agrega una condición.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
@@ -228,7 +228,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
@@ -237,7 +237,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 3
+#### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
@@ -249,7 +249,7 @@ Agrega una condición.
 ### `oDonde`
 Agrega una condición `OR`.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
@@ -257,7 +257,7 @@ Agrega una condición `OR`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
@@ -265,7 +265,7 @@ Agrega una condición `OR`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 3
+#### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
@@ -276,7 +276,7 @@ Agrega una condición `OR`.
 ### `oDondeComparar`
 Agrega una condición.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
@@ -285,7 +285,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
@@ -294,7 +294,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 3
+#### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
@@ -306,7 +306,7 @@ Agrega una condición.
 ### `dondeNo`
 Agrega una condición negativa (los valores deben ser distintos al filtro).  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
@@ -314,7 +314,7 @@ Agrega una condición negativa (los valores deben ser distintos al filtro).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
@@ -325,7 +325,7 @@ Agrega una condición negativa (los valores deben ser distintos al filtro).
 ### `oDondeNo`
 Agrega una condición negativa (los valores deben ser distintos al filtro) `OR`.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
@@ -333,7 +333,7 @@ Agrega una condición negativa (los valores deben ser distintos al filtro) `OR`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
@@ -433,7 +433,7 @@ Establece el o los campos por los cuales se agruparán los resultados.
 ### `teniendo`
 Establece la condición `HAVING`.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
@@ -441,7 +441,7 @@ Establece la condición `HAVING`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
@@ -449,7 +449,7 @@ Establece la condición `HAVING`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-##### Sobrecarga 3
+#### Sobrecarga 3
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
@@ -588,7 +588,7 @@ Ejecuta la consulta y devuelve un array de elementos.
 ### `obtenerListadoAsociativo`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$clave` | `string` | Campo a utilizar como clave del array. |  |  |
@@ -596,7 +596,7 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 
 **Devuelve:** `array`
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$clave` | `string` | Campo a utilizar como clave del array. |  |  |

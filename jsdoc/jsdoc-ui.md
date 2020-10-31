@@ -686,7 +686,7 @@ Elimina o destruye un diálogo construido con construirDialogo().
 ### `crearDesplegable`
 Crea un desplegable debajo de un componente.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `componente` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el desplegable. |  |  |
@@ -705,7 +705,7 @@ Crea un desplegable debajo de un componente.
 
 **Devuelve:** [`Desplegable`](jsdoc-desplegable)
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `desplegar` | `string` | Dirección hacia la cual se desplegará, relativo al componente (actualmente "abajo" es el único valor disponible). | Si | `"abajo"` |

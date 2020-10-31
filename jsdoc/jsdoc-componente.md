@@ -266,14 +266,14 @@ Devuelve la definición de una propiedad.
 ### `propiedad`
 Establece o devuelve el valor de una propiedad.  
 
-##### Sobrecarga 1
+#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` |  |  |  |  |
 | `b` |  |  |  |  |
 | `c` |  |  |  |  |
 
-##### Sobrecarga 2
+#### Sobrecarga 2
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` |  |  |  |  |
