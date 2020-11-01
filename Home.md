@@ -29,7 +29,7 @@
 - Aclaraciones generales; Estilo de código; Normalización de nombres
 - Cliente:
   - Vistas
-  - Todos los componentes
+  - [Todos los componentes](Listado-de-componentes)
   - Eventos
   - Controladores JS
   - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
