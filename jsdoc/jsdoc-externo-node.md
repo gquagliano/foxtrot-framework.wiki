@@ -33,14 +33,27 @@ Detiene momentáneamente o reestablece las operaciones de arrastre para el eleme
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `pausar` |  |  |  |  |
+| `pausar` | `boolean` | Pausar (`true`) o restaurar (`false`). | Si | `true` |
+
+**Devuelve:** `Node`
 
 ### `pausarArrastreArbol`
-Aplica pausarArrastre(estado) en el elemento y toda su ascendencia.  
+Aplica `pausarArrastre(estado)` en el elemento y toda su ascendencia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `estado` |  |  |  |  |
+| `estado` | `boolean` | Activar o adesactivar. |  |  |
+
+**Devuelve:** `Node`
+
+### `pausarArrastreArbolDesc`
+Aplica `pausarArrastre(estado)` en el elemento y toda su descendencia.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `estado` | `boolean` | Activar o adesactivar. |  |  |
+
+**Devuelve:** `Node`
 
 ### `obtenerId`
 Devuelve el ID del elemento, inicializandolo si es necesario.  
