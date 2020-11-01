@@ -72,6 +72,5 @@ Procesa los campos relacionales que no hayan sido asignados.
 
 ### `obtenerCampos` (estático)
 Devuelve el listado de campos con la configuración de cada uno.  
-**Devuelve:** `object[]`  
-*Objeto nombre->parametros.*
+**Devuelve:** `object[]` Objeto nombre->parametros.
 
