@@ -13,6 +13,7 @@
 - Funcionalidad futura - propuesta
 - [Gestor de aplicaciones](Gestor-de-aplicaciones)
 - [Editor de vistas](Editor-de-vistas)
+  - [Consejos de usabilidad del editor](Editor-de-vistas#consejos-de-usabilidad)
 - Continuar leyendo:
   - ¿Por qué PHP/JS?
   - Propósito y filosofía de Foxtrot
@@ -28,7 +29,7 @@
 - Aclaraciones generales; Estilo de código; Normalización de nombres
 - Cliente:
   - Vistas
-  - Todos los componentes
+  - [Todos los componentes](Listado-de-componentes)
   - Eventos
   - Controladores JS
   - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)

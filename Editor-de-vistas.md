@@ -16,16 +16,28 @@ La siguiente etapa consistirá en:
 - Definición de nuevas propiedades comunes a todos los componentes.
 - Completar el desarrollo de componentes concretos (ya están planteados los componentes básicos).
 
-### Consejos útiles
+### Consejos de usabilidad
 
-- Al arrastrar un componente sobre otro, tanto si se trata de uno nuevo o se está moviendo uno existente, esperando 1 segundo aparecerán áreas alrededor del componente para poder soltarlo antes/arriba o después/debajo del componente de destino.
+![](img/zonas.jpg)
 
-- Para seleccionar un componente sobre el cual no se puede hacer click, haciendo click secundario sobre uno de sus hijos se desplegará un menú contextual con opciones para seleccionar cualquier componente en su ascendencia.
+- Al arrastrar un componente sobre otro, tanto si se trata de uno nuevo o se está moviendo uno existente, esperando un segundo aparecerán zonas azules alrededor del componente de destino para poder soltarlo antes/arriba o después/debajo, y zonas amarillas alrededor del componente padre.  
+  
+    Un caso de uso frecuente de esta funcionalidad es cuando se trabaja con contenedores, filas y columnas. Por ejemplo: Cuando una fila contiene columnas, es posible agregar una columna entre medio de otras dos utilizando las zonas azules. Por otro lado, en este caso, la única forma de soltar un componente entre dos filas es haciendo uso de las zonas amarillas.
 
-- Pueden seleccionarse múltiples componetes manteniendo presionada la tecla Shift.
+![](img/menu.jpg)
+
+- Para seleccionar un componente sobre el cual no se puede hacer click, haciendo click secundario sobre uno de sus hijos se desplegará un menú contextual con opciones para seleccionar cualquier componente en su ascendencia.  
+  
+    Un caso de uso de esta funcionalidad es cuando una fila contiene columnas y es imposible hacer click en la fila porque las columnas ocupan toda su superficie. Haciendo click con el botón secundario sobre cualquier columna, es posible seleccionar la fila, el contenedor o cualquier componente de su ascendencia.
+
+![](img/asa.jpg)
+
+- Al seleccionar un componente, una pequeña pestaña (también la llamamos [*asa*](https://dle.rae.es/asa)) se muestra en su equina superior izquierda. Esta pestaña no solo muestra el ícono del componente para ayudar a identificarlo, también sirve para arrastrar y recibir componentes (soltar otros componentes dentro del seleccionado).
+
+- Pueden seleccionarse múltiples componetes manteniendo presionada la tecla *Shift*.
 
 - Cuando se seleccionen múltiples componentes, la barra de propiedades mostrará las propiedades combinadas de *todos* ellos, pero no mostrará ningún valor. Cualquier modificación en las propiedades, será aplicada por igual a todos los componentes seleccionados.
 
 - Para **copiar o cortar** los componentes seleccionados puede presionarse Ctrl+C / Ctrl+X. Asimismo, para **pegar** los componentes copiados, luego de seleccionar el destino o el cuerpo de la vista, se debe presionar Ctrl+V. **Es posible copiar y pegar entre distintas ventanas**.
 
-*Nota:* El editor solo está probado en la última versión de Opera.
+*Nota:* El editor solo está probado en la última versión de Opera (WebKit).
