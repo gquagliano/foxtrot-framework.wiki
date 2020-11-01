@@ -13,7 +13,7 @@
 - Funcionalidad futura - propuesta
 - [Gestor de aplicaciones](Gestor-de-aplicaciones)
 - [Editor de vistas](Editor-de-vistas)
-  - [Consejos de usabilidad del editor)(Editor-de-vistas#consejos-de-usabilidad)
+  - [Consejos de usabilidad del editor](Editor-de-vistas#consejos-de-usabilidad)
 - Continuar leyendo:
   - ¿Por qué PHP/JS?
   - Propósito y filosofía de Foxtrot
