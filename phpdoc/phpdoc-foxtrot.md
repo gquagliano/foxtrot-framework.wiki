@@ -154,6 +154,16 @@ Crea y deuvelve una instancia de un componente dado su nombre.
 
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
+### `obtenerInstanciaControlador` (estático)
+Crea y devuelve una instancia de un controlador dado su nombre.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$nombre` | `string` | Nombre del controlador a crear. |  |  |
+| `$publico` | `bool` | Determina si debe devolver la clase pública (`true`) o privada (`false`). | Si | `false` |
+
+**Devuelve:** [`\controlador`](phpdoc-controlador)
+
 ### `obtenerVista` (estático)
 Devuelve un objeto los parámetros y el cuerpo de una vista.  
 
