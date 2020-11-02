@@ -52,6 +52,10 @@
   - Estilo de código y lineamientos generales
   - Licencias
 
+**Ejemplos**
+
+- Envío de correo electrónico
+
 **Más información**
 
 contacto@foxtrot.ar
