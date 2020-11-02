@@ -55,9 +55,11 @@ El campo mostrará las etiquetas de acuerdo a la propiedad **Propiedad a mostrar
 
 Cuando sea necesario obtener un item específico (por ejemplo, cuando se establece el valor del campo), la invocación será la misma pero incluyendo la propiedad `valor` (en lugar de `buscar`) y se establecerá como valor del campo el primer elemento del resultado.
 
-## ![](img/iconos/campo.png) Campo (texto, texto multilínea, numérico, contraseña)
+## ![](img/iconos/campo.png) Campo (texto, texto multilínea, numérico, contraseña, editor con formato)
 
 Representa un campo de texto (una línea o multilínea), número o contraseña.
+
+Cuando la propiedad *Tipo* (`tipo`) se establezca a *Editor (TinyMce)* (`tinymce`), importará automáticamente el módulo [`tinymce`](Módulo-TinyMce) y configurará el editor en el campo.
 
 ## ![](img/iconos/codigo.png) Código (HTML)
 

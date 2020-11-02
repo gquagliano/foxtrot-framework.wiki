@@ -3,6 +3,8 @@ Existen diferentes utilidades que se pueden incluir del lado del cliente y/o del
 ### Módulos disponibles
 
 - [Recaptcha (`recaptcha`)](Módulo-Recaptcha)
+- [Email (`email`)](Módulo-email)
+- [TinyMce (`tinymce`)](Módulo-TinyMce)
 
 ### Obtener un módulo
 
