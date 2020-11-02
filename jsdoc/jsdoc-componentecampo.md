@@ -27,3 +27,11 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
+### `cargarTinymce`
+Carga y configura el editor de texto.  
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `removerTinymce`
+Remueve el editor de texto.  
+**Devuelve:** [`componente`](jsdoc-componente)
+

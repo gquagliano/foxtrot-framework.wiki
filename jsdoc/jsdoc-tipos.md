@@ -138,6 +138,9 @@ Intérprete de expresiones (Versión provisoria simplificada).
 ### [`moduloRecaptcha`](jsdoc-modulorecaptcha) \*
 Módulo concreto Recaptcha.
 
+### [`moduloTinymce`](jsdoc-modulotinymce) \*
+Módulo concreto Tinymce 5.5.1.
+
 ### [`servidor`](jsdoc-servidor) \*
 Gestor de comunicación cliente<->servidor.
 

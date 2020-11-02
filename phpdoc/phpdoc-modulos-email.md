@@ -17,6 +17,15 @@ Fuerza el uso de sendmail ($usarMail=true tiene prioridad). Mantener en false pa
 
 ### `enviar`
 Envía un mensaje de email.  
+`$parametros` admite las siguientes propiedades o elementos (opcionales):  
+- `remitente` Dirección del remitente.  
+- `nombreRemitente` Nombre del remitente.  
+- `responder` Dirección de respuesta.  
+- `retorno` Dirección de retorno.  
+- `plantilla` Plantilla (actualmente sin efecto).  
+- `depuracion` Habilita la salida de depuración por HTTP.  
+- `embeber` Listado de imagenes a embeber. Array de objetos [ruta,cid].  
+- `alternativo` Texto alternativo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
