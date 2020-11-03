@@ -87,3 +87,9 @@ La clase privada debe ubicarse en `nombre.pub.php`, denominarse igual que el mó
      */
     class nombre extends \modulo {
     }
+
+**Recursos y librerías:**
+
+Los archivos JS y CSS del módulo serán integrados en el núcleo del framework al construir, pero no aquellos en *subdirectorios*. Además, si se agrega un archivo `.ignorar` en un subdirectorio, el mismo será omitido tanto en la construcción como en la documentación.
+
+Entonces, si el módulo tiene estilos que se deben integrar con los estilos de Foxtrot, deben crearse en (por ejemplo) `modulos/nombre/estilos.css`, pero si tiene hojas de estilo que deben permanecer independientes, pueden crearse en `modulos/nombre/css/hoja.css`. Asimismo, si el módulo incluye una librería de terceros, se debe alojar en un subdirectorio, por ejemplo `modulos/nombre/tinymce/` con un archivo `modulos/nombre/tinymce/.ignorar` (en blanco) para evitar que vuelva a ser copiado cada vez que se construya la aplicación y, además, que interfiera con la documentación.

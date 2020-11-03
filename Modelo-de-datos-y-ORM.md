@@ -1,8 +1,8 @@
-**Listado de métodos y su documentación**  
-[Modelo](phpdoc-modelo)  
-[Entidad](phpdoc-entidad)
+**Listado de métodos y documentación**  
+- [Modelo](phpdoc-modelo)  
+- [Entidad](phpdoc-entidad)
 
-El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
+El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación (es decir, `aplicaciones/aplicacion/servidor/modelo`) bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
 
 Las clases de modelos se corresponden con las tablas y heredan métodos para filtrar, crear, actualizar y eliminar registros (entidades), a la vez que pueden definir métodos específicos.
 
@@ -12,11 +12,19 @@ Las clases de modelos se corresponden con las tablas y heredan métodos para fil
         protected $nombre='tabla_usuarios'; //(opcional)
     }
 
-La propiedad `tipoEntidad` relaciona el modelo con el tipo de entidades que representa. Puede asignarse la propiedad `$nombre` para cambiar el nombre de la tabla en la base de datos (por defecto, coincide con el nombre de la clase del modelo).
+La propiedad `$tipoEntidad` relaciona el modelo con el tipo de entidades que representa. Puede asignarse la propiedad `$nombre` para cambiar el nombre de la tabla en la base de datos (por defecto, coincide con el nombre de la clase del modelo).
 
-Las clases de entidades se corresponden con las filas y definen las propiedades y relaciones con otros modelos de datos. Estos parámetros se establecen mediante comentarios. Todas las tablas deben tener las columnas `id` como clave principal y autoicremental, y `e` (tipo `tinyint(1)`) a utilizarse como baja lógica (*`e`liminado*).
+Las clases de entidades se corresponden con las filas y definen las propiedades y relaciones con otros modelos de datos. Estos parámetros se establecen mediante comentarios. Todas las tablas deben tener las columnas `id` como clave principal y autoicremental, y `e` (tipo `tinyint(1)`) a utilizarse como baja lógica (*`e`liminado*). Utilizando el gestor de aplicaciones, serán creados automáticamente.
+
+Las clases pueden crearse en subdirectorios. En estos casos, el espacio de nombres también cambia para ambas clases. Un modelo denominado `productos/variantes` existirá en el directorio `servidor/modelo/productos` en el espacio `aplicaciones\aplicacion\modelo\productos` (donde `aplicacion` es el nombre de tu aplicación).
+
+*Nota:* Es importante recordar que mediante este mecanismo pueden existir dos modelos con el mismo nombre, pero las tablas en la base de datos tomarán el nombre de la clase sin prefijo u otra característica que las diferencie: `proveedores/productos` e `inventario/productos` ambas utilizarían la tabla `productos`. Si se diera esta situación, las clases *deben* implementar la propiedad `$nombre` para especificar nombres de tablas diferentes explícitamente.
+
+### Creando el modelo de datos desde el gestor
 
 La forma más fácil de crear clases del modelo de datos es utilizando la opción ![](img/gestor/modelo.png) *Nuevo modelo de datos* del [gestor de aplicaciones](Gestor-de-aplicaciones).
+
+Una vez que se hayan creado las entidades con sus propiedades, o tras modificar una entidad, la opción ![](img/gestor/sincronizar.png) *Sincronizar base de datos* creará o actualizará las tablas correspondientes.
 
     namespace aplicaciones\ejemplo\modelo;
     class usuario extends \entidad {

@@ -37,7 +37,7 @@ Ver [Primeros pasos](https://github.com/gquagliano/experimental-foxtrot-framewor
 
 #### ![](img/gestor/vista.png) Nueva vista
 
-Abre el editor con los parámetros correspondientes para crear una nueva vista.
+Abre el editor con los parámetros correspondientes para crear una nueva vista. El nombre puede presentar `/` para crear la vista en un subdirectorio.
 
 Al crear una vista, será necesario especificar las siguientes configuraciones:
 
@@ -60,11 +60,11 @@ Se puede acceder al editor mediante el comando ubicado a la derecha de cada vist
 
 #### ![](img/gestor/controlador.png) Nuevo controlador de servidor
 
-Crea un nuevo controlador de servidor (PHP).
+Crea un nuevo controlador de servidor (PHP). El nombre puede presentar `/` para crear el controlador en un subdirectorio.
 
 #### ![](img/gestor/modelo.png) Nuevo modelo de datos
 
-Crea las clases para un nuevo modelo de datos con su entidad.
+Crea las clases para un nuevo modelo de datos con su entidad. El nombre del modelo puede presentar `/` para crear las clases en un subdirectorio (el nombre de la entidad *no debe* tener `/`, residirá automáticamente en la misma ruta que el modelo).
 
 *Nota:* Luego de agregar las propiedades a la clase de la entidad, se puede crear la tabla correspondiente en la base de datos mediante el comando Sincronizar.
 
