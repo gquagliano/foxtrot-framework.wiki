@@ -64,7 +64,7 @@ Crea un nuevo controlador de servidor (PHP). El nombre puede presentar `/` para 
 
 #### ![](img/gestor/modelo.png) Nuevo modelo de datos
 
-Crea las clases para un nuevo modelo de datos con su entidad. El nombre puede presentar `/` para crear las clases en un subdirectorio.
+Crea las clases para un nuevo modelo de datos con su entidad. El nombre del modelo puede presentar `/` para crear las clases en un subdirectorio (el nombre de la entidad *no debe* tener `/`, residirá automáticamente en la misma ruta que el modelo).
 
 *Nota:* Luego de agregar las propiedades a la clase de la entidad, se puede crear la tabla correspondiente en la base de datos mediante el comando Sincronizar.
 
