@@ -24,7 +24,7 @@ Las clases pueden crearse en subdirectorios. En estos casos, el espacio de nombr
 
 La forma más fácil de crear clases del modelo de datos es utilizando la opción ![](img/gestor/modelo.png) *Nuevo modelo de datos* del [gestor de aplicaciones](Gestor-de-aplicaciones).
 
-Una vez que se hayan creado las entidades con sus propiedades, o tras modificar una entidad, la opción ![](img/gestor/sincronizar.png) *Sincronizar modelo de datos* creará o actualizará las tablas correspondientes.
+Una vez que se hayan creado las entidades con sus propiedades, o tras modificar una entidad, la opción ![](img/gestor/sincronizar.png) *Sincronizar base de datos* creará o actualizará las tablas correspondientes.
 
     namespace aplicaciones\ejemplo\modelo;
     class usuario extends \entidad {
