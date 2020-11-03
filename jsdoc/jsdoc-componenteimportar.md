@@ -30,6 +30,10 @@ Recepción de eventos externos.
 | `valor` | `*` |  |  |  |
 | `evento` | `Object` |  |  |  |
 
+### `actualizar`
+Actualiza el componente y la vista que contiene.  
+**Devuelve:** [`componenteImportar`](jsdoc-componenteimportar)
+
 ### `navegacion`
 Evento 'navegación'.  
 

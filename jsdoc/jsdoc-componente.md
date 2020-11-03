@@ -495,6 +495,15 @@ Devuelve el componente padre.
 Devuelve un array de componentes hijos.  
 **Devuelve:** [`Componente[]`](jsdoc-componente)
 
+### `mover`
+Mueve el componente a una nueva posición dentro del padre.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `orden` | `number` | Nueva posición, comenzando desde `0`. |  |  |
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `ocultarDescendencia`
 Establece toda la descendencia como oculta.  
 
