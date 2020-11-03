@@ -211,6 +211,8 @@ Permite añadir una pestaña al componente Pestañas.
 
 El texto del botón del encabezado se establece en la propiedad *Encabezado* (`encabezado`). Las pestañas pueden activarse desde el código mediante `activar()`, o bien con `activarPestana(pestana)` o `activarPestana(indice)` del componente Pestañas.
 
+No es posible reordenar las pestañas arrastrando y soltando las mismas. Para cambiar el orden de una pestaña, deben utilizarse, desde el editor, la propiedad *Mover* (`mover`) o, desde el código fuente, el método `pestana.moverPestana(orden)`. La pestaña será reubicada en la posición especificada dentro de los hijos del componente Pestañas, comenzando desde `0`.
+
 ## ![](img/iconos/pestanas.png) Pestañas (contenedor de pestañas)
 
 Permite crear un bloque de pestañas o *tabs*. Dentro del bloque, deben insertarse componentes Pestaña únicamente.
