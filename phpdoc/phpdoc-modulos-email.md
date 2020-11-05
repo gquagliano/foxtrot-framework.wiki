@@ -24,17 +24,17 @@ Envía un mensaje de email.
 | `$asunto` | `string` | Asunto. |  |  |
 | `$cuerpo` | `string` | Cuerpo. |  |  |
 | `$parametros` | `object`\|`array` | Parámetros adicionales. | Si | `null` |
-#### Propiedades de `$parametros`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+#### Propiedades o elementos de `$parametros`
+| Nombre | Tipo | Descripción |
 |--|--|--|--|--|
-| `$remitente` | `string` | Dirección del remitente. |  |  |
-| `$nombreRemitente` | `string` | Nombre del remitente. |  |  |
-| `$responder` | `string` | Dirección de respuesta. |  |  |
-| `$retorno` | `string` | Dirección de retorno. |  |  |
-| `$plantilla` | `string` | Plantilla (actualmente sin efecto). |  |  |
-| `$depuracion` | `bool` | Habilita la salida de depuración por HTTP. |  |  |
-| `$embeber` | `array` | Listado de imagenes a embeber. Array de objetos [ruta,cid]. |  |  |
-| `$alternativo` | `string` | Texto alternativo. |  |  |
+| `remitente` | `string` | Dirección del remitente. |
+| `nombreRemitente` | `string` | Nombre del remitente. |
+| `responder` | `string` | Dirección de respuesta. |
+| `retorno` | `string` | Dirección de retorno. |
+| `plantilla` | `string` | Plantilla (actualmente sin efecto). |
+| `depuracion` | `bool` | Habilita la salida de depuración por HTTP. |
+| `embeber` | `array` | Listado de imagenes a embeber. Array de objetos [ruta,cid]. |
+| `alternativo` | `string` | Texto alternativo. |
 
 
 **Devuelve:** `bool`
