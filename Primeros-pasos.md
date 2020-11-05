@@ -62,9 +62,9 @@ La vista de inicio será `inicio`. Puede crearse con el comando ![](img/gestor/v
 
 ### Configurar la aplicación de ejemplo
 
-1- Editar el archivo `desarrollo/aplicaciones/ejemplo/config.php` asignando los parámetros correctos de la base de datos, o removiéndolos si se desea tomarlos desde el archivo `config.php` global.
+1. Editar el archivo `desarrollo/aplicaciones/ejemplo/config.php` asignando los parámetros correctos de la base de datos, o removiéndolos si se desea tomarlos desde el archivo `config.php` global.
 
-2- Instalar la base de datos de la aplicación de ejemplo mediante el comando ![](img/gestor/sincronizar.png) *Sincronizar modelo* del gestor de aplicaciones.
+2. Instalar la base de datos de la aplicación de ejemplo mediante el comando ![](img/gestor/sincronizar.png) *Sincronizar modelo* del gestor de aplicaciones.
 
 ### Probar la aplicación
 
@@ -78,7 +78,7 @@ Ingresar a `http://localhost/experimental-foxtrot-framework-master/desarrollo/` 
 
 ### Compilación para Cordova
 
-1- Crear la aplicación mediante la [línea de comandos de Cordova](https://cordova.apache.org/docs/es/latest/guide/cli/).
+1. Crear la aplicación mediante la [línea de comandos de Cordova](https://cordova.apache.org/docs/es/latest/guide/cli/).
 
 *Ejemplo:*
 
@@ -86,7 +86,7 @@ Ingresar a `http://localhost/experimental-foxtrot-framework-master/desarrollo/` 
     cordova create aplicacion
     cordova platform add android
 
-2- Utilizar el comando ![](img/gestor/embebible.png) *Construir embebible* del gestor.
+2. Utilizar el comando ![](img/gestor/embebible.png) *Construir embebible* del gestor.
 
 Si se desea construir Cordova manualmente, una vez completada la operación, el contenido del directorio `embeber` debe copiarse tal cual al directorio `www` de la aplicación y debe editarse el `config.xml` para que la página de inicio sea `index-cordova.html`.
 
