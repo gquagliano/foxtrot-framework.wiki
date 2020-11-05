@@ -11,7 +11,7 @@ Constructor.
 | `$controlador` | `string` | Nombre del controlador. | Si | `null` |
 
 ### `establecerResponderCrudo` (estático)
-Activa o desactiva en envío de la respuesta sin procesar, en formato JSON. Cuando esta opción está desactivada, la respuesta se enviará de acuerdo al protocolo  
+Activa o desactiva en envío de la respuesta sin procesar, en formato JSON. Cuando esta opción está desactivada, la respuesta se enviará de acuerdo al protocolo
 de comunicación con el cliente de Foxtrot.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -20,6 +20,7 @@ de comunicación con el cliente de Foxtrot.
 
 ### `establecerAplicacion`
 Establece que la instancia del cliente es para comunicación, por defecto, con el controlador de aplicación.  
+
 **Devuelve:** [`\cliente`](phpdoc-cliente)
 
 ### `responder` (estático)
@@ -44,7 +45,7 @@ Invoca un método en el controlador JS de la aplicación (solo como respuesta a 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$metodo` | `string` | Nombre del método. |  |  |
-| `$args` |  |  | Si | `null` |
+| `$args` | `mixed` |  | Si | `null` |
 
 ### `irA` (estático)
 Realiza un redireccionamiento del lado del cliente (solo como respuesta a solicitudes desde el cliente de Foxtrot).  

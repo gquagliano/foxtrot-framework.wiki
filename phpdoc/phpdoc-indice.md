@@ -43,4 +43,4 @@
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 3 de Noviembre de 2020*
+*Autogenerado por el script de documentación de Foxtrot el 5 de Noviembre de 2020*

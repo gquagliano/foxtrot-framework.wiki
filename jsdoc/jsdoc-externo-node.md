@@ -15,7 +15,7 @@ Hace a los elementos arrastrables. Establecer opciones=false para deshabilitar.
 | `opciones` |  |  |  |  |
 
 ### `crearDestino`
-Hace que los elementos admitan que se suelte otro elemento dentro de sí. Establecer opciones=false para deshabilitar.  
+Hace que los elementos admitan que se suelte otro elemento dentro de sí. Establecer opciones=false para deshabilitar.   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -35,6 +35,7 @@ Detiene momentáneamente o reestablece las operaciones de arrastre para el eleme
 |--|--|--|--|--|
 | `pausar` | `boolean` | Pausar (`true`) o restaurar (`false`). | Si | `true` |
 
+
 **Devuelve:** `Node`
 
 ### `pausarArrastreArbol`
@@ -43,6 +44,7 @@ Aplica `pausarArrastre(estado)` en el elemento y toda su ascendencia.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `estado` | `boolean` | Activar o adesactivar. |  |  |
+
 
 **Devuelve:** `Node`
 
@@ -53,10 +55,12 @@ Aplica `pausarArrastre(estado)` en el elemento y toda su descendencia.
 |--|--|--|--|--|
 | `estado` | `boolean` | Activar o adesactivar. |  |  |
 
+
 **Devuelve:** `Node`
 
 ### `obtenerId`
 Devuelve el ID del elemento, inicializandolo si es necesario.  
+
 **Devuelve:** `number`
 
 ### `inicializarMetadatos`
@@ -116,6 +120,7 @@ Agrega los elementos especificados antes del primer hijo de esta instancia.
 |--|--|--|--|--|
 | `elemento` | `Node`\|`Element` | Elemento a anteponer. |  |  |
 
+
 **Devuelve:** `Node`
 
 ### `insertarAntes`
@@ -146,10 +151,11 @@ Agrega este elemento como primer hijo de los elementos especificados.
 |--|--|--|--|--|
 | `elemento` | `Node`\|`Element` | Elemento de destino. |  |  |
 
+
 **Devuelve:** `Node`
 
 ### `es`
-Determina si el elemento coincide con el filtro. Todas las propiedades deben coincidir, pero todos fitros con múltiples elementos  
+Determina si el elemento coincide con el filtro. Todas las propiedades deben coincidir, pero todos fitros con múltiples elementos
 se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es sensible al tipo).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -169,6 +175,7 @@ se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es s
 | `tipo` | `string`\|`RegExp` | Tipo de campo {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
 | `elemento` | `Node`\|`Element` | Instancia de un nodo o elemento. | Si |  |
 | `visible` | `boolean` | Visibilidad. Nótese que un elemento oculto mediande `visibility` u opacidad se considera visible ya que forma parte del DOM. | Si |  |
+
 
 **Devuelve:** `boolean`
 
@@ -255,10 +262,10 @@ Alias de estilos(estilo,valor).
 | `valor` |  |  |  |  |
 
 ### `ancho`
-Devuelve el ancho del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el ancho de la página. Si el elemento  
+Devuelve el ancho del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el ancho de la página. Si el elemento
 es window, devolverá el ancho de la ventana (viewport).  
 ### `alto`
-Devuelve el alto del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el alto de la página. Si el elemento  
+Devuelve el alto del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el alto de la página. Si el elemento
 es window, devolverá el alto de la ventana (viewport).  
 ### `obtener`
 Devuelve a sí mismo. El único propósito es que pueda llamarse obtener(x) en un elemento tal como si fuera NodeList, ahorrando verificar el tipo primero.  
@@ -283,10 +290,12 @@ Acceso a innerText.
 |--|--|--|--|--|
 | `texto` |  |  |  |  |
 
+
 **Devuelve:** `Node`|`Element`
 
 ### `obtenerTexto`
 Acceso a innerText.  
+
 **Devuelve:** `string`
 
 ### `clonar`

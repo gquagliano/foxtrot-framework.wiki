@@ -22,18 +22,22 @@ Actualiza el componente tras la modificación de una propiedad.
 
 ### `actualizarContenedor`
 Actualiza el contenedor de pestañas (componente Pestañas).  
+
 **Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 ### `activar`
 Activa, o trae al frente, la pestaña.  
+
 **Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 ### `desactivar`
 Desactiva la pestaña.  
+
 **Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 ### `esActiva`
 Devuelve si la pestaña es la pestaña activa o no.  
+
 **Devuelve:** `boolean`
 
 ### `eliminar`
@@ -42,6 +46,7 @@ Elimina el componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `descendencia` | `*` | Parámetro de uso interno. |  |  |
+
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 

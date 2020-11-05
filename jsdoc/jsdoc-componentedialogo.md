@@ -25,9 +25,11 @@ Abre el diálogo.
 |--|--|--|--|--|
 | `retorno` | `function` | Función de retorno al cerrar el diálogo. | Si |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrar`
 Cierra el diálogo.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 

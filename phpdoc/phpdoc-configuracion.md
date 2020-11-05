@@ -21,5 +21,6 @@ Devuelve el valor de un parámetro.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del parámetro. |  |  |
 
+
 **Devuelve:** `mixed`
 

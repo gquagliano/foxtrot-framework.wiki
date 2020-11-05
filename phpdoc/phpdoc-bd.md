@@ -1,6 +1,12 @@
 # `\bd`
 Interfaz de bases de datos MySQL.
 
+## Propiedades
+
+### `e` (protegido)
+**Tipo:** [`\mysqli`](phpdoc-mysqli)  
+
+
 ## Métodos
 
 ### `__construct`
@@ -38,6 +44,7 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 | `$prefijo` | `string` | Prefijo de las tablas (el prefijo `#__` en los nombres de tablas será reemplazado automáticamente por este valor). | Si | `null` |
 | `$puerto` | `int` | Puerto del servidor. | Si | `3306` |
 
+
 **Devuelve:** [`\bd`](phpdoc-bd)
 
 ### `conectar`
@@ -68,7 +75,7 @@ Bloquea las tablas.
 ### `desbloquear`
 Desbloquea las tablas.  
 ### `consulta`
-Ejecuta una consulta MySQL y devuelve una instancia de resultado. La cadena `#__` previo a un nombre de tabla se reemplazará  
+Ejecuta una consulta MySQL y devuelve una instancia de resultado. La cadena `#__` previo a un nombre de tabla se reemplazará
 por el prefijo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -78,7 +85,7 @@ por el prefijo.
 | `$tipos` |  |  | Si | `null` |
 
 ### `preparar`
-Comienza una consulta preparada. La cadena `#__` previo a un nombre de tabla se reemplazará  
+Comienza una consulta preparada. La cadena `#__` previo a un nombre de tabla se reemplazará
 por el prefijo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -104,7 +111,8 @@ Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL,
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` |  |  |  |  |
+| `$cadena` | `string` |  |  |  |
+
 
 **Devuelve:** `string`
 

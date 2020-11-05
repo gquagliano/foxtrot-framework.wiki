@@ -10,6 +10,7 @@ Establece las opciones predeterminadas.
 |--|--|--|--|--|
 | `opciones` | `*` | Opciones. Ver documentación de invocarMetodo(). |  |  |
 
+
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `establecerUrl`
@@ -19,10 +20,12 @@ Establece la URL para las próximas consultas.
 |--|--|--|--|--|
 | `url` | `string` |  |  |  |
 
+
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `abortarTodo`
 Aborta todas las solicitudes en curso.  
+
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `invocarMetodo`
@@ -52,6 +55,7 @@ Invoca un método en un controlador de servidor.
 | `progreso` | `function` | Función de notificación de progreso. Recibirá el progreso de 0 a 1 como argumento. | Si |  |
 | `tiempo` | `number` | Tiempo límite (si se omite, será el valor por defecto de ajax). | Si |  |
 
+
 **Devuelve:** [`Ajax`](jsdoc-ajax)
 
 ### `establecerOpcionesProximaConsulta`
@@ -60,6 +64,7 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` | `Object` |  |  |  |
+
 
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
@@ -71,6 +76,7 @@ Evalúa y ejecuta la respuesta recibida desde el servidor.
 | `resp` | `string` | Respuesta recibida. |  |  |
 | `opciones` | `Object` | Opciones establecidas al iniciar la solicitud. |  |  |
 
+
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `fabricar`
@@ -81,6 +87,7 @@ Genera una instancia de una clase que redirigirá todas las llamadas a métodos 
 | `controlador` | `string` | Nombre del controlador, o null. | Si | `null` |
 | `controladorOrigen` | `string`\|[`Controlador`](jsdoc-controlador) | Instancia o nombre del controlador que está fabricando la instancia. | Si |  |
 
+
 **Devuelve:** [`Proxy`](jsdoc-proxy)
 
 ### `establecerPredeterminados`
@@ -90,6 +97,7 @@ Establece las opciones predeterminadas.
 |--|--|--|--|--|
 | `opciones` | `*` | Opciones. Ver documentación de servidor.invocarMetodo(). |  |  |
 
+
 **Devuelve:** `*`
 
 ### `establecerOpcionesProximaConsulta`
@@ -98,6 +106,7 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` | `Object` |  |  |  |
+
 
 **Devuelve:** `*`
 

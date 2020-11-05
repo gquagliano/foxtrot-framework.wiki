@@ -17,6 +17,7 @@ Evento Intro.
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `propiedadModificada`
@@ -31,10 +32,12 @@ Actualiza el componente.
 
 ### `abrirCalendario`
 Despliega el calendario.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrarCalendario`
 Cierra el calendario.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `establecerValor`
@@ -44,10 +47,12 @@ Establece la fecha.
 |--|--|--|--|--|
 | `epoch` | `number`\|`null` | Fecha epoch. |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `validarValor`
 Valida y convierte el valor actual del campo.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `valor`
@@ -56,6 +61,7 @@ Devuelve o establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
+
 
 **Devuelve:** `*`|[`Componente`](jsdoc-componente)
 

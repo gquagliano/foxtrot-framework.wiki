@@ -13,7 +13,8 @@ Alias de htmlentites().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` |  |  |  |  |
+| `$cadena` | `string` |  |  |  |
+
 
 **Devuelve:** `string`
 
@@ -22,7 +23,8 @@ Alias de html_entity_decode().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$cadena` |  |  |  |  |
+| `$cadena` | `string` |  |  |  |
+
 
 **Devuelve:** `string`
 
@@ -32,6 +34,7 @@ Determina y devuelve el tipo MIME de un archivo.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$ruta` | `string` | Ruta local. |  |  |
+
 
 **Devuelve:** `string`
 
@@ -43,6 +46,7 @@ Alias de str_replace() donde $arr es un array asociativo.
 | `$arr` | `array` | Array [buscar=>reemplazar]. |  |  |
 | `$cadena` | `string` | Cadena de origen. |  |  |
 
+
 **Devuelve:** `string`
 
 ### `minutosAHoras`
@@ -51,6 +55,7 @@ Convierte el número de minutos en H:i.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$min` | `integer` | Minutos. Admite valores negativos. |  |  |
+
 
 **Devuelve:** `string`
 

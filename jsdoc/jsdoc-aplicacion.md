@@ -29,6 +29,7 @@ Evento 'Navegación' (método para sobreescribir).
 
 ### `volver`
 Evento 'Volver' (método para sobreescribir).  
+
 **Devuelve:** `boolean`
 
 ### `errorServidor`

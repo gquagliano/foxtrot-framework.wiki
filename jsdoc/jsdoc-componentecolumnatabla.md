@@ -10,6 +10,7 @@ Inicializa la instancia tras ser creada o restaurada.
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
 ### `editor`
 Evento `editor`.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `propiedadModificada`
@@ -24,6 +25,7 @@ Actualiza el componente tras la modificación de una propiedad.
 
 ### `generarTh`
 Genera y devuelve la celda <th> para el encabezado de la tabla.  
+
 **Devuelve:** `Node`
 
 ### `generarTd`
@@ -33,6 +35,7 @@ Genera y devuelve la celda <td> para el cuerpo de la tabla.
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
+
 
 **Devuelve:** `Node`
 

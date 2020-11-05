@@ -7,6 +7,7 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 ### `ejecutar`
 Ejecuta la solicitud.  
+
 **Devuelve:** [`\tipoSolicitud\tipos\componente`](phpdoc-tiposolicitud-tipos-componente)
 
 ### `es` (estático)
@@ -17,14 +18,17 @@ Determina si los parámetros dados a una solicitud de este tipo.
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
+
 **Devuelve:** `bool`
 
 ### `obtenerComponente`
 Devuelve el nombre del componente solicitado.  
+
 **Devuelve:** `string`
 
 ### `obtenerMetodo`
 Devuelve el nombre del método solicitado.  
+
 **Devuelve:** `string`
 
 ### `establecerComponente`
@@ -34,6 +38,7 @@ Establece el nombre del componente. Nota: Este valor no será sanitizado, no deb
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del componente. |  |  |
 
+
 **Devuelve:** [`\tipoSolicitud\tipos\componente`](phpdoc-tiposolicitud-tipos-componente)
 
 ### `establecerMetodo`
@@ -42,6 +47,7 @@ Establece el nombre del método. Nota: Este valor no será sanitizado, no debe p
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del método. |  |  |
+
 
 **Devuelve:** [`\tipoSolicitud\tipos\componente`](phpdoc-tiposolicitud-tipos-componente)
 

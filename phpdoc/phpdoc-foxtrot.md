@@ -11,6 +11,7 @@ Clase principal del sistema (prototipo).
   
 ### `esCli` (estático)
 Devuelve true si la solicitud proviene de la línea de comandos.  
+
 **Devuelve:** `bool`
 
 ### `esHttps` (estático)
@@ -33,22 +34,27 @@ Devuelve true si la solicitud proviene de la línea de comandos.
 
 ### `obtenerAplicacion` (estático)
 Devuelve la instancia de la clase de aplicación.  
+
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 ### `aplicacion` (estático)
 Alias de obtenerAplicacion().  
+
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 ### `obtenerAplicacionPublica` (estático)
 Devuelve la instancia de la clase pública de aplicación.  
+
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
 ### `obtenerJsonAplicacion` (estático)
 Devuelve el objeto de parámetros de la aplicación ("JSON").  
+
 **Devuelve:** `object`
 
 ### `obtenerNombreAplicacion` (estático)
 Devuelve el nombre de la aplicación.  
+
 **Devuelve:** `string`
 
 ### `definirConstantes` (protegido, estático)
@@ -72,6 +78,7 @@ Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido
 | `$enrutador` | `mixed` | Nombre del enrutador, array [base=>nombre] o función. |  |  |
 | `$uri` | `string` | URI actual. |  |  |
 | `$params` | `mixed` | Parámetros de la solicitud actual. |  |  |
+
 
 **Devuelve:** `string`
 
@@ -99,30 +106,34 @@ Limpia una URI.
 |--|--|--|--|--|
 | `$uri` | `string` | Ruta a procesar. |  |  |
 
+
 **Devuelve:** `string`
 
 ### `prepararNombreClase` (estático)
-Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio  
-de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo:  
-espacio/consulta-producto -> [nombre=>consultaProducto,espacio=>\espacio).  
+Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio
+de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo:
+`espacio/consulta-producto` -> `[nombre=>consultaProducto,espacio=>\espacio]`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a procesar. |  |  |
+
 
 **Devuelve:** `object`
 
 ### `prepararNombreMetodo` (estático)
-Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: consulta-producto -> consultaProducto).  
+Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: `consulta-producto` -> `consultaProducto`).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a procesar. |  |  |
+
 
 **Devuelve:** `string`
 
 ### `obtenerInstanciaBd` (estático)
 Devuelve la instancia de la clase \bd, creándola si es necesario.  
+
 **Devuelve:** [`\bd`](phpdoc-bd)
 
 ### `obtenerInstanciaModelo` (estático)
@@ -131,6 +142,7 @@ Crea y deuvelve una instancia de un modelo de datos.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del modelo a crear. |  |  |
+
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
@@ -142,6 +154,7 @@ Crea y deuvelve una instancia de un módulo dado su nombre.
 | `$nombre` | `string` | Nombre del módulo a crear. |  |  |
 | `$publico` | `bool` | Determina si debe devolver la clase pública (true) o la clase privada (false). | Si | `false` |
 
+
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
 ### `obtenerInstanciaComponente` (estático)
@@ -151,6 +164,7 @@ Crea y deuvelve una instancia de un componente dado su nombre.
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del componente a crear. |  |  |
 | `$publico` | `bool` | Determina si debe devolver la clase pública (true) o la clase privada (false). | Si | `false` |
+
 
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
@@ -162,6 +176,7 @@ Crea y devuelve una instancia de un controlador dado su nombre.
 | `$nombre` | `string` | Nombre del controlador a crear. |  |  |
 | `$publico` | `bool` | Determina si debe devolver la clase pública (`true`) o privada (`false`). | Si | `false` |
 
+
 **Devuelve:** [`\controlador`](phpdoc-controlador)
 
 ### `obtenerVista` (estático)
@@ -170,6 +185,7 @@ Devuelve un objeto los parámetros y el cuerpo de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la vista. |  |  |
+
 
 **Devuelve:** `object`
 

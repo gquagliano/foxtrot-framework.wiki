@@ -17,10 +17,12 @@ Regenera los botones del encabezado.
 |--|--|--|--|--|
 | `regenerar` | `boolean` | Regenerar botones. | Si | `true` |
 
+
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 ### `desactivarTodas`
 Desactiva todas las pestañas.  
+
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 ### `activarPestana`
@@ -30,6 +32,7 @@ Activa una pestaña dado su orden o instancia.
 |--|--|--|--|--|
 | `pestana` | `number`\|[`Componente`](jsdoc-componente) | Pestaña a activar. |  |  |
 
+
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 ### `pestanaActivada`
@@ -38,6 +41,7 @@ Ejecuta el evento pestanaActivada.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `pestana` | [`componentePestana`](jsdoc-componentepestana) | Pestaña activada. |  |  |
+
 
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 

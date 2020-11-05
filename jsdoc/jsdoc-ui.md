@@ -44,6 +44,7 @@ Procesa un objeto de estilos y establece los estilos contenidos en el mismo para
 | `selector` | `string` | Selector. |  |  |
 | `obj` | `Object[]` | Estilos (objeto compatible con la salida de obtenerEstilos()). |  |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `establecerEstilosSelector`
@@ -55,6 +56,7 @@ Establece los estilos para un selector.
 | `css` | `string`\|`Object[]` | Estilos. Puede ser código CSS o un objeto compatible con la salida de obtenerEstilos(). |  |  |
 | `tamano` | `string`\|`null` | Tamaño de pantalla. Si se omite, o si es null, se establecerán los estilos generales (sin media query). | Si |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `removerEstilos`
@@ -65,6 +67,7 @@ Elimina los estilos para el selector especificado.
 | `selector` | `string` | Selector. |  |  |
 | `tamano` | `string` | Tamaño. Si se omite, se eliminarán todos los estilos para todos los tamaños. | Si |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `renombrarEstilos`
@@ -74,6 +77,7 @@ Renombra los estilos para un selector dado (todos los tamaños).
 |--|--|--|--|--|
 | `selector` | `string` | Selector actual. |  |  |
 | `selectorNuevo` | `string` | Selector nuevo. |  |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -86,10 +90,12 @@ Registra e instancia la clase principal de la aplicación.
 
 ### `obtenerAplicacion`
 Devuelve la instancia de la clase principal de la aplicacion.  
+
 **Devuelve:** [`Aplicacion`](jsdoc-aplicacion)
 
 ### `aplicacion`
 Devuelve la instancia de la clase principal de la aplicacion (alias de ui.obtenerAplicacion()).  
+
 **Devuelve:** [`Aplicacion`](jsdoc-aplicacion)
 
 ### `generarId`
@@ -101,6 +107,7 @@ Genera y devuelve un selector CSS único.
 |--|--|--|--|--|
 | `tipo` | `string` | Tipo de componente. | Si |  |
 | `nombre` | `string` | Nombre del componente. | Si |  |
+
 
 **Devuelve:** `string`
 
@@ -130,6 +137,7 @@ Crea una instancia de un componente dado su nombre.
 | `comp` | `Object`\|`string` | Nombre del componente u objeto que representa el componente, si se está creando un componente previamente guardado (desde JSON). |  |  |
 | `vista` | `string` | Nombre de la vista. | Si |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `obtenerInstanciasComponentes`
@@ -146,6 +154,7 @@ Devuelve la instancia de un componente dado su ID, instancia, nombre o elemento 
 |--|--|--|--|--|
 | `param` | `*` | Valor a evaluar. |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `componente`
@@ -154,6 +163,7 @@ Devuelve la instancia de un componente dado su ID, instancia, nombre o elemento 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `param` | `*` | Valor a evaluar. |  |  |
+
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
@@ -170,6 +180,7 @@ Busca todos los componentes con nombre y devuelve un objeto con sus valores.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista. Si se omite, se devolverán todos los campos de la página. | Si |  |
+
 
 **Devuelve:** `Object`
 
@@ -188,6 +199,7 @@ Devuelve el HTML de la vista.
 |--|--|--|--|--|
 | `paginaCompleta` | `boolean` | Determina si debe devolver el HTML de la página completa o, por el contrario, solo del cuerpo. | Si | `true` |
 
+
 **Devuelve:** `string`
 
 ### `obtenerCss`
@@ -200,6 +212,7 @@ Genera y devuelve el objeto correspondiente a un componente en particular para s
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `*` | Instancia o cualquier valor que identifique al componente compatible con obtenerInstanciaComponente(). |  |  |
+
 
 **Devuelve:** `Object`
 
@@ -224,6 +237,7 @@ Inicializa la vista y sus componentes dado su json.
 |--|--|--|--|--|
 | `json` | `Object` | Objeto (JSON de la vista decodificado). |  |  |
 | `controlador` | [`controlador`](jsdoc-controlador) | Instancia del controlador de la vista. | Si |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -264,11 +278,12 @@ Devuelve la instancia de la vista (es decir, del componente, no del controlador)
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre de la vista embebible. Si se omite, devolverá la vista principal. | Si |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `actualizar`
-Desencadena la actualización de componentes en toda la vista. Este método no redibuja todos los componentes ni reasigna todas las propiedades de cada uno. Está diseñado  
-para poder solicitar a los componentes que se refresquen o vuelvan a cargar determinadas propiedades, como el origen de datos. Cada componente lo implementa, o no, de  
+Desencadena la actualización de componentes en toda la vista. Este método no redibuja todos los componentes ni reasigna todas las propiedades de cada uno. Está diseñado
+para poder solicitar a los componentes que se refresquen o vuelvan a cargar determinadas propiedades, como el origen de datos. Cada componente lo implementa, o no, de
 forma específica.  
 ### `obtenerVistaEmbebible`
 Recupera el código HTML y JSON de una vista embebible y envía un objeto {json,html} a la función especificada.  
@@ -278,6 +293,7 @@ Recupera el código HTML y JSON de una vista embebible y envía un objeto {json,
 | `nombre` | `string` | Nombre de la vista. |  |  |
 | `retorno` | `function` | Función de retoro. |  |  |
 | `precarga` | `boolean`\|`string` | Mostrar precarga. TRUE para la precarga normal, "barra" para utilizar la barra de progreso o FALSE para deshabilitar. | Si | `"barra"` |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -297,6 +313,7 @@ Devuelve la instancia del controlador.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del controlador de vista embebible. Si se omite, devolverá el controlador de la vista principal. | Si |  |
+
 
 **Devuelve:** [`Controlador`](jsdoc-controlador)
 
@@ -319,6 +336,7 @@ Devuelve la instancia del controlador para la vista dada. No creará el controla
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre de la vista. |  |  |
 
+
 **Devuelve:** [`controlador`](jsdoc-controlador)|`null`
 
 ### `registrarModulo`
@@ -329,6 +347,7 @@ Registra un módulo.
 | `nombre` | `string` | Nombre del módulo. |  |  |
 | `funcion` | `function` | Función. |  |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `obtenerInstanciaModulo`
@@ -337,6 +356,7 @@ Crea y devuelve una nueva instancia del módulo especificado.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del módulo. |  |  |
+
 
 **Devuelve:** [`Modulo`](jsdoc-modulo)
 
@@ -375,20 +395,8 @@ Evalúa una expresión utilizando el intérprete configurado con diferentes obje
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `cadena` |  |  |  |  |
-| `variables` |  |  |  |  |
-| `funciones` |  |  |  |  |
-#### Propiedades de `cadena Cadena a evaluar`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `` | `string` |  |  |  |
-#### Propiedades de `variables] Variables adicionales`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `` | `Object` |  | Si |  |
-#### Propiedades de `funciones] Funciones adicionales`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `` | `Object` |  | Si |  |
+| `variables` | `Object` | Variables adicionales. | Si |  |
+| `funciones` | `Object` | Funciones adicionales. | Si |  |
 
 ### `registrarEnrutador`
 Registra un enrutador.  
@@ -417,6 +425,7 @@ Navega a la vista o URL especificada.
 | `ruta` | `string` | URL o nombre de vista de destino. |  |  |
 | `nuevaVentana` | `boolean` | Abrir en una nueva ventana. | Si | `false` |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `noIrA`
@@ -427,10 +436,12 @@ Cambia la URL hacia la vista o URL especificada, sin navegar hacia ella.
 | `ruta` | `string` | URL o nombre de vista de destino. |  |  |
 | `nuevaVentana` | `boolean` | Abrir en una nueva ventana. | Si | `false` |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `volver`
 Vuelve a la URL anterior. Este método no invoca el evento 'volver'.  
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `cambiarUrl`
@@ -440,6 +451,7 @@ Cambia la URL sin navegar hacia la misma.
 |--|--|--|--|--|
 | `url` | `string` | URL de destino. |  |  |
 | `estado` | `Object` | Estado. | Si | `null` |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -452,6 +464,7 @@ Abre una ventana emergente con la vista o URL especificada.
 
 ### `establecerEventos`
 Establece los eventos globales de la interfaz.  
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `evento`
@@ -462,6 +475,7 @@ Invoca el método correspondiente al evento en todos los controladores.
 | `nombre` | `string` | Nombre del evento. |  |  |
 | `params` | `*` | Parámetros a pasar al método. | Si |  |
 
+
 **Devuelve:** `boolean`
 
 ### `eventoComponentes`
@@ -469,10 +483,11 @@ Invoca el método correspondiente al evento en todos los componentes.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `origen` | `Object` | Repositorio de componentes. Especificar NULL para ejecutar en todos los componentes del sistema. |  |  |
+| `origen` | `Object` | Repositorio de componentes. Especificar `null` para ejecutar en todos los componentes del sistema. |  |  |
 | `nombre` | `string` | Nombre del evento. |  |  |
-| `soloImplementados` | `boolean` | Si es true, solo invocará aquellos métodos implementados en el componente concreto (no invocará métodos heredados). | Si | `false` |
+| `soloImplementados` | `boolean` | Si es `true`, solo invocará aquellos métodos implementados en el componente concreto (no invocará métodos heredados). | Si | `false` |
 | `params` | `*` | Parámetros a pasar al método. | Si |  |
+
 
 **Devuelve:** `boolean`
 
@@ -480,10 +495,12 @@ Invoca el método correspondiente al evento en todos los componentes.
   
 ### `salir`
 Si es Cordova o cliente de escritorio, cierra la aplicación.  
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `obtenerParametros`
 Devuelve los parámetros de la URL.  
+
 **Devuelve:** `Object`
 
 ### `obtenerParametro`
@@ -492,6 +509,7 @@ Devuelve el valor de un parámetro de la URL, o null si no existe.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` |  |  |  |
+
 
 **Devuelve:** `string`|`null`
 
@@ -522,10 +540,12 @@ Inicializa la vista y ejecuta su controlador.
 | `destino` | `Node`\|`Element` | Elemento de destino, en caso de tratarse de una vista secundaria. | Si |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `ejecutar`
 Inicia la ejecución del sistema.  
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `construirMenu`
@@ -544,6 +564,7 @@ Construye un menú.
 | `separador` | `boolean` | Determina si el item es seguido de un separador. | Si | `false` |
 | `submenu` | `Object[]` | Items del submenú (admiten las mismas propiedades que items). | Si |  |
 
+
 **Devuelve:** `Object`
 
 ### `actualizarMenu`
@@ -553,10 +574,12 @@ Actualiza el estado de los items del menú.
 |--|--|--|--|--|
 | `menu` | `Object` | Menú generado con ui.construirMenu(). |  |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `obtenerMenuAbierto`
 Devuelve los menú actualmente abiertos.  
+
 **Devuelve:** `Object[]`
 
 ### `abrirMenu`
@@ -568,6 +591,7 @@ Abre un menú.
 | `posicion` | `Node`\|`Element`\|`Object` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
 | `clase` | `string` | Clase CSS. | Si |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `animarAparecer`
@@ -577,6 +601,7 @@ Hace aparecer el elemento en forma animada utilizando animaciones CSS.
 |--|--|--|--|--|
 | `elem` | `Node`\|`Element` | Elemento. |  |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -588,6 +613,7 @@ Hace desaparecer y oculta el elemento en forma animada utilizando animaciones CS
 | `elem` | `Node`\|`Element` | Elemento. |  |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `desaparecer`
@@ -596,6 +622,7 @@ Oculta el elemento mediante el mismo mecanismo que animarDesaparecer(), pero de 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elem` | `Node`\|`Element` | Elemento. |  |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -606,6 +633,7 @@ Detiene la animación en curso.
 |--|--|--|--|--|
 | `elem` | `Node`\|`Element` | Elemento. |  |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `mostrarPrecarga`
@@ -615,6 +643,7 @@ Muestra una animación de precarga.
 |--|--|--|--|--|
 | `tipo` | `string` | Tipo de precarga. "barra" mostrará una barra de progreso superior que no bloquee la vista; cualquier otro valor mostrará la precarga normal a pantalla completa. | Si |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `ocultarPrecarga`
@@ -623,6 +652,7 @@ Oculta la animación de precarga.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `tipo` | `string` | Tipo de precarga. "barra" mostrará una barra de progreso superior que no bloquee la vista; cualquier otro valor mostrará la precarga normal a pantalla completa. | Si |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -647,6 +677,7 @@ Construye un cuadro de diálogo.
 | `modal` | `boolean` | Si es true, deshabilitará las posibilidades de cancelar el diálogo. | Si | `false` |
 | `sobreponer` | `boolean` | Si es true, se forzará que quede por encima de todo, incluso de la precarga. | Si | `false` |
 
+
 **Devuelve:** [`Dialogo`](jsdoc-dialogo)
 
 ### `abrirDialogo`
@@ -658,10 +689,12 @@ Abre un diálogo construido con construirDialogo().
 
 ### `obtenerDialogoAbierto`
 Devuelve el diálogo actualmente abierto.  
+
 **Devuelve:** [`Dialogo`](jsdoc-dialogo)|`null`
 
 ### `obtenerDialogosAbiertos`
 Devuelve todos los diálogos abiertos.  
+
 **Devuelve:** [`Dialogo[]`](jsdoc-dialogo)
 
 ### `cerrarDialogo`
@@ -673,6 +706,7 @@ Cierra un diálogo construido con construirDialogo().
 | `opcion` | `number` | Número de opción que cierra el diálogo, o NULL. | Si | `null` |
 | `omitirAnimacion` | `boolean` | Si es true, ierra el diálogo inmediatamente. | Si | `false` |
 | `eliminar` | `boolean` | Eliminar el diálogo luego de cerrar. Si se omite, se tomará de la configuración del diálogo. | Si |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -702,6 +736,7 @@ Crea un desplegable debajo de un componente.
 | `retornoCierre` | `function` | Función de retorno al cerrarse el desplegable en forma automática. | Si |  |
 | `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
 | `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
+
 
 **Devuelve:** [`Desplegable`](jsdoc-desplegable)
 
@@ -733,6 +768,7 @@ Crea un desplegable debajo de un componente.
 | `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
 | `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
 
+
 **Devuelve:** [`Desplegable`](jsdoc-desplegable)
 
 ### `abrirDesplegable`
@@ -741,6 +777,7 @@ Posiciona y muestra un desplegable.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `desplegable` | [`Desplegable`](jsdoc-desplegable) | Objeto generado con ui.crearDesplegable(). |  |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -751,6 +788,7 @@ Cierra un desplegable.
 |--|--|--|--|--|
 | `desplegable` | [`Desplegable`](jsdoc-desplegable) | Objeto generado con ui.crearDesplegable(). |  |  |
 | `animar` | `boolean` | Cerrar con animación. | Si | `true` |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -777,14 +815,17 @@ Muestra un diálogo de confirmación.
 
 ### `mostrarSombra`
 Muestra la sombra debajo de los diálogos.  
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `ocultarSombra`
 Oculta la sombra debajo de los diálogos.  
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `obtenerElementoSombra`
 Devuelve el emlemento de la sombra.  
+
 **Devuelve:** `Node`
 
 ### `construirMenu`
@@ -803,6 +844,7 @@ Construye un menú.
 | `separador` | `boolean` | Determina si el item es seguido de un separador. | Si | `false` |
 | `submenu` | `Object[]` | Items del submenú (admiten las mismas propiedades que items). | Si |  |
 
+
 **Devuelve:** `Object`
 
 ### `actualizarMenu`
@@ -812,10 +854,12 @@ Actualiza el estado de los items del menú.
 |--|--|--|--|--|
 | `menu` | `Object` | Menú generado con ui.construirMenu(). |  |  |
 
+
 **Devuelve:** [`ui`](jsdoc-ui)
 
 ### `obtenerMenuAbierto`
 Devuelve los menú actualmente abiertos.  
+
 **Devuelve:** `Object[]`
 
 ### `abrirMenu`
@@ -826,6 +870,7 @@ Abre un menú.
 | `obj` | `Object[]`\|`Object` | Array de items de menú, un menú generado con ui.construirMenu() o cualquier elemento del DOM compatible. |  |  |
 | `posicion` | `Node`\|`Element`\|`Object` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
 | `clase` | `string` | Clase CSS. | Si |  |
+
 
 **Devuelve:** [`ui`](jsdoc-ui)
 

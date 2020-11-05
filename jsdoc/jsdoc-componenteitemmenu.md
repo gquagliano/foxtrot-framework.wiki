@@ -27,6 +27,7 @@ Modifica el texto de la etiqueta del menú.
 |--|--|--|--|--|
 | `valor` | `string` | Valor a establecer (puede contener HTML.) |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `eliminar`
@@ -36,9 +37,11 @@ Elimina el componente (método para sobreescribir).
 |--|--|--|--|--|
 | `descendencia` | `boolean` | Si está definido y es true, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. Parámetro de uso interno; omitir al solicitar eliminar este componente. | Si |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrarContenedor`
 Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 

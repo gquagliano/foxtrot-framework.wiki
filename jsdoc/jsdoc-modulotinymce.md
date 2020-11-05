@@ -11,5 +11,6 @@ Crea un editor Tinymce.
 |--|--|--|--|--|
 | `opciones` | `Object` | Opciones de configuración de Tinymce. |  |  |
 
+
 **Devuelve:** [`Modulo`](jsdoc-modulo)
 

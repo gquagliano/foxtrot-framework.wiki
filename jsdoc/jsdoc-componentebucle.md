@@ -18,14 +18,17 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 | `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `actualizar`
 Actualiza el componente.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `mostrarMensajeSinDatos`
 Genera el mensaje de bloque sin datos.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `generarItem`
@@ -37,10 +40,12 @@ Genera y devuelve un nuevo item.
 | `obj` | `Object` | Objeto a representar (datos del item). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `generarItems`
 Genera los items del componente.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `valor`
@@ -50,14 +55,17 @@ Devuelve o establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer | Si |  |
 
+
 **Devuelve:** `*`
 
 ### `obtenerDatosActualizados`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)  
+
 **Devuelve:** `Object[]`
 
 ### `obtenerValores`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.  
+
 **Devuelve:** `Object`
 
 ### `agregarElemento`
@@ -67,6 +75,7 @@ Agrega un nuevo elemento.
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
 
+
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `removerElemento`
@@ -75,6 +84,7 @@ Remueve un elemento dado su índice.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `indice` | `number` | Número de fila (basado en 0). |  |  |
+
 
 **Devuelve:** [`componente`](jsdoc-componente)
 

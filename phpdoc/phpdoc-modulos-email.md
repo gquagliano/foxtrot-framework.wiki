@@ -17,15 +17,6 @@ Fuerza el uso de sendmail ($usarMail=true tiene prioridad). Mantener en false pa
 
 ### `enviar`
 Envía un mensaje de email.  
-`$parametros` admite las siguientes propiedades o elementos (opcionales):  
-- `remitente` Dirección del remitente.  
-- `nombreRemitente` Nombre del remitente.  
-- `responder` Dirección de respuesta.  
-- `retorno` Dirección de retorno.  
-- `plantilla` Plantilla (actualmente sin efecto).  
-- `depuracion` Habilita la salida de depuración por HTTP.  
-- `embeber` Listado de imagenes a embeber. Array de objetos [ruta,cid].  
-- `alternativo` Texto alternativo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -33,6 +24,18 @@ Envía un mensaje de email.
 | `$asunto` | `string` | Asunto. |  |  |
 | `$cuerpo` | `string` | Cuerpo. |  |  |
 | `$parametros` | `object`\|`array` | Parámetros adicionales. | Si | `null` |
+#### Propiedades de `$parametros`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$remitente` | `string` | Dirección del remitente. |  |  |
+| `$nombreRemitente` | `string` | Nombre del remitente. |  |  |
+| `$responder` | `string` | Dirección de respuesta. |  |  |
+| `$retorno` | `string` | Dirección de retorno. |  |  |
+| `$plantilla` | `string` | Plantilla (actualmente sin efecto). |  |  |
+| `$depuracion` | `bool` | Habilita la salida de depuración por HTTP. |  |  |
+| `$embeber` | `array` | Listado de imagenes a embeber. Array de objetos [ruta,cid]. |  |  |
+| `$alternativo` | `string` | Texto alternativo. |  |  |
+
 
 **Devuelve:** `bool`
 
@@ -41,7 +44,8 @@ Genera y devuelve el texto alternativo a partir del código HTML.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$html` |  |  |  |  |
+| `$html` | `string` |  |  |  |
+
 
 **Devuelve:** `string`
 

@@ -3,6 +3,12 @@ Enrutador de solicitudes predeterminado para aplicaciones de una sola página.
 
 Extiende: [`\enrutador`](phpdoc-enrutador)
 
+## Propiedades
+
+### `tipo` (protegido)
+**Tipo:** [`\tipoSolicitud\tipos\vista`](phpdoc-tiposolicitud-tipos-vista)  
+
+
 ## Métodos
 
 ### `establecerVistaInicio`
@@ -12,9 +18,11 @@ Establece el nombre de la vista de inicio. Este método puede ser invocado en el
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
 
+
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 ### `analizar`
 Analiza la URL provista, estableciendo las propiedades del entutador.  
+
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 

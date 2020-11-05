@@ -10,10 +10,12 @@ Inicializa la instancia tras ser creada o restaurada.
 Crea el elemento del DOM para esta instancia.  
 ### `editor`
 Evento `editor`.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `establecerEventos`
 Establece los eventos predeterminados.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `buscarGrupo`
@@ -23,10 +25,12 @@ Busca y devuelve todos los componentes del grupo.
 |--|--|--|--|--|
 | `desactivar` | `boolean` | Desactiva todos los componentes excepto esta instancia. | Si | `false` |
 
+
 **Devuelve:** `Object`
 
 ### `desactivarGrupo`
 Desactiva los demás componentes del grupo.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `propiedadModificada`
@@ -46,6 +50,7 @@ Establece o devuelve el valor del componente en forma individual, ignorando la p
 |--|--|--|--|--|
 | `valor` | `boolean` | Valor a establecer. | Si |  |
 
+
 **Devuelve:** `boolean`|[`componente`](jsdoc-componente)
 
 ### `valor`
@@ -54,6 +59,7 @@ Establece o devuelve el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `boolean` | Valor a establecer. | Si |  |
+
 
 **Devuelve:** `boolean`|[`componente`](jsdoc-componente)
 

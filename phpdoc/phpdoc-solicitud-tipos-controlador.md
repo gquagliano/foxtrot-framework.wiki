@@ -7,6 +7,7 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 ### `ejecutar`
 Ejecuta la solicitud.  
+
 **Devuelve:** [`\tipoSolicitud\tipos\controlador`](phpdoc-tiposolicitud-tipos-controlador)
 
 ### `es` (estático)
@@ -17,14 +18,17 @@ Determina si los parámetros dados a una solicitud de este tipo.
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
+
 **Devuelve:** `bool`
 
 ### `obtenerControlador`
 Devuelve el nombre del controlador solicitado.  
+
 **Devuelve:** `string`
 
 ### `obtenerMetodo`
 Devuelve el nombre del método solicitado.  
+
 **Devuelve:** `string`
 
 ### `establecerControlador`
@@ -34,6 +38,7 @@ Establece el controlador. Nota: Este valor no será sanitizado, no debe pasarse 
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del controlador. |  |  |
 
+
 **Devuelve:** [`\tipoSolicitud\tipos\controlador`](phpdoc-tiposolicitud-tipos-controlador)
 
 ### `establecerMetodo`
@@ -42,6 +47,7 @@ Establece el método. Nota: Este valor no será sanitizado, no debe pasarse un v
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del método. |  |  |
+
 
 **Devuelve:** [`\tipoSolicitud\tipos\controlador`](phpdoc-tiposolicitud-tipos-controlador)
 

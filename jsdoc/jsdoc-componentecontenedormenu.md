@@ -27,10 +27,12 @@ Evento 'Seleccionado'.
 |--|--|--|--|--|
 | `estado` | `boolean` |  |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `gestionarAncla`
 Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `abrir`
@@ -42,6 +44,7 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 | `a` |  |  |  |  |
 | `b` |  |  |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### Sobrecarga 2
@@ -49,6 +52,7 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 |--|--|--|--|--|
 | `a` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el menú. |  |  |
 | `b` |  |  |  |  |
+
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
@@ -58,10 +62,12 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 | `a` | `number` | Posición lateral izquierda, en píxeles. |  |  |
 | `b` | `number` | Posición lateral superior, en píxeles. |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrar`
 Cierra el menú flotante o deslizable.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `alternar`
@@ -73,6 +79,7 @@ Abre o cierra el menú flotante o deslizable.
 | `a` |  |  |  |  |
 | `b` |  |  |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### Sobrecarga 2
@@ -81,6 +88,7 @@ Abre o cierra el menú flotante o deslizable.
 | `a` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el menú. |  |  |
 | `b` |  |  |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 #### Sobrecarga 3
@@ -88,6 +96,7 @@ Abre o cierra el menú flotante o deslizable.
 |--|--|--|--|--|
 | `a` | `number` | Posición lateral izquierda, en píxeles. |  |  |
 | `b` | `number` | Posición lateral superior, en píxeles. |  |  |
+
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 

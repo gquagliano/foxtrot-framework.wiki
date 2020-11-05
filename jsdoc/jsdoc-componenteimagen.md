@@ -8,6 +8,7 @@ Extiende: [`componente`](jsdoc-componente)
 Inicializa la instancia tras ser creada o restaurada.  
 ### `recuperarPropiedades`
 Recupera desde el DOM los valores de las propiedades.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `crear`
@@ -28,9 +29,11 @@ Devuelve un objeto con todos los parámetros de configuración.
 Actualiza el componente.  
 ### `editor`
 Evento `editor`.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `editorDesactivado`
 Evento `editorDesactivado`.  
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 

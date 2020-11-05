@@ -5,6 +5,7 @@ Objeto base para los módulos.
 
 ### `obtenerServidor`
 Devuelve la instancia del gestor de la interfaz con el servidor.  
+
 **Devuelve:** [`Servidor`](jsdoc-servidor)
 
 ### `fabricarModulo`
@@ -14,13 +15,16 @@ Fabrica una instancia de un módulo concreto dada su función.
 |--|--|--|--|--|
 | `fn` |  |  |  |  |
 
+
 **Devuelve:** [`modulo`](jsdoc-modulo)
 
 ### `inicializar`
 Inicializa la instancia tras ser creada (método para sobreescribir).  
+
 **Devuelve:** [`modulo`](jsdoc-modulo)
 
 ### `inicializarModulo`
 Inicializa la instancia tras ser creada.  
+
 **Devuelve:** [`modulo`](jsdoc-modulo)
 

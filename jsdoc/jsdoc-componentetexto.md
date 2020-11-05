@@ -25,6 +25,7 @@ Reemplaza el contenido del componente.
 |--|--|--|--|--|
 | `html` | `string` | Contenido. |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `establecerTexto`
@@ -33,6 +34,7 @@ Reemplaza el contenido del componente como texto plano (sin HTML).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `texto` | `string` | Contenido. |  |  |
+
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 

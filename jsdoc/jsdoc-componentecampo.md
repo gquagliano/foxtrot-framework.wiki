@@ -15,6 +15,7 @@ Evento Intro.
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
+
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `propiedadModificada`
@@ -29,9 +30,11 @@ Actualiza el componente.
 
 ### `cargarTinymce`
 Carga y configura el editor de texto.  
+
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `removerTinymce`
 Remueve el editor de texto.  
+
 **Devuelve:** [`componente`](jsdoc-componente)
 
