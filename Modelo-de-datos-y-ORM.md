@@ -16,9 +16,9 @@ La propiedad `$tipoEntidad` relaciona el modelo con el tipo de entidades que rep
 
 Las clases de entidades se corresponden con las filas y definen las propiedades y relaciones con otros modelos de datos. Estos parámetros se establecen mediante comentarios. Todas las tablas deben tener las columnas `id` como clave principal y autoicremental, y `e` (tipo `tinyint(1)`) a utilizarse como baja lógica (*`e`liminado*). Utilizando el gestor de aplicaciones, serán creados automáticamente.
 
-Las clases pueden crearse en subdirectorios. En estos casos, el espacio de nombres también cambia para ambas clases. Un modelo denominado `productos/variantes` existirá en el directorio `servidor/modelo/productos` en el espacio `aplicaciones\aplicacion\modelo\productos` (donde `aplicacion` es el nombre de tu aplicación).
+**Las clases pueden crearse en subdirectorios.** En estos casos, el espacio de nombres también cambiará para ambas clases: Un modelo denominado `productos/variantes` existirá en el directorio `servidor/modelo/productos` en el espacio `aplicaciones\aplicacion\modelo\productos` (donde `aplicacion` es el nombre de tu aplicación).
 
-*Nota:* Es importante recordar que mediante este mecanismo pueden existir dos modelos con el mismo nombre, pero las tablas en la base de datos tomarán el nombre de la clase sin prefijo u otra característica que las diferencie: `proveedores/productos` e `inventario/productos` ambas utilizarían la tabla `productos`. Si se diera esta situación, las clases *deben* implementar la propiedad `$nombre` para especificar nombres de tablas diferentes explícitamente.
+*Nota:* Es importante recordar que mediante este mecanismo pueden existir dos modelos con el mismo nombre (en distintos espacios), pero las tablas en la base de datos tomarán el nombre de la clase sin prefijo u otra característica que las diferencie: `proveedores/productos` e `inventario/productos` ambas utilizarían la tabla `productos`. Si se diera esta situación, las clases *deben* implementar la propiedad `$nombre` para especificar nombres de tablas diferentes explícitamente.
 
 ### Creando el modelo de datos desde el gestor
 
