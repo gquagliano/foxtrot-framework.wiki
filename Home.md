@@ -28,12 +28,12 @@
 **Documentación**
 
 - Aclaraciones generales; Estilo de código; Normalización de nombres
+- [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
 - Cliente:
   - [Vistas](Vistas)
   - [Todos los componentes](Listado-de-componentes)
   - Eventos
   - [Controladores JS](Controladores-JS)
-  - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
   - Expresiones
   - Visión general del API JS de Foxtrot; funciones más comunes
   - [JSDOC](jsdoc-indice)
