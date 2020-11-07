@@ -11,17 +11,17 @@ El gestor de aplicaciones permite:
 
 Para acceder al mismo se debe ingresar a la URL:
 
-`http://localhost/experimental-foxtrot-framework/gestor/` (reemplazando `http://localhost/experimental-foxtrot-framework/desarrollo/` por la URL del servidor de desarrollo).
+`http://localhost/experimental-foxtrot-framework-master/gestor/` (reemplazando `http://localhost/experimental-foxtrot-framework-master/desarrollo/` por la URL del servidor de desarrollo).
 
-*Nota:* Debe haberse construido el framework antes de poder acceder al gestor.
+*Nota:* Debe [construirse el framework](Primeros-pasos) antes de poder acceder al gestor.
 
-*Nota:* El gestor y el editor están diseñados para uso en escritorio exclusivamente, y están probados en la última versión de Opera (WebKit).
-
-### ¡Muy importante!
-
-Actualmente, el gestor está en desarrollo y está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. **Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario**. Por el mismo motivo, por el momento no presenta demasiadas validaciones ni control de errores, y debe usarse con precaución.
+> ### ¡Muy importante!
+>
+> Actualmente, el gestor está en desarrollo y está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. **Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario**. Por el mismo motivo, por el momento no presenta demasiadas validaciones ni control de errores, y debe usarse con precaución.
 
 En el futuro, el gestor de aplicaciones debe evolucionar y llegar a contar con autenticación de usuarios y mecanismos de seguridad para trabajo en equipo en servidores de desarrollo, ya sea en la nube o en intranet.
+
+*Nota:* El gestor y el editor están diseñados para uso en escritorio exclusivamente, y están probados en la última versión de Opera (WebKit).
 
 ## Comandos del gestor
 
