@@ -1,4 +1,4 @@
-## API Cliente / JS
+### API Cliente / JS
 
 El cliente de Foxtrot tiene las siguientes particularidades:
 
@@ -18,27 +18,13 @@ El cliente de Foxtrot tiene las siguientes particularidades:
 
 Cada vista cuenta con dos controladores: Uno de servidor (PHP) y otro de cliente (JS). Podría decirse que es un modelo MVCC.
 
-Es posible invocar métodos desde uno a otro en forma transparente para el desarrollador. El servidor solo puede hacerlo como respuesta a una solicitud y es asincrónico. Por ejemplo: (`ctl` es el nombre del controlador para la vista actual)
+Es posible invocar métodos desde uno a otro en forma transparente para el desarrollador. El servidor solo puede hacerlo como respuesta a una solicitud y es asincrónico.
 
-**JS:**
-
-    ctl.servidor.foo(function(respuesta) {           //Invocará ctl::foo(1,2,3) en PHP y devolverá el retorno de la misma al callback
-        ...
-    },1,2,3);
-
-    ctl.servidor.bar(1,2,3);                         //Invocará ctl::bar(1,2,3) en PHP
-
-**PHP:**
-
-    function foo($a,$b,$c) {                         //El retorno de la función volverá automáticamente al callback JS
-        return 'Hola';
-    }
-
-    $ctl->cliente::bar(1,2,3);                       //Invocará ctl.bar(1,2,3) en JS
+**Ver: [Comunicación cliente<->servidor](Comunicación-cliente-servidor).**
 
 ### Intérprete lógico-matemático (JS)
 
-**Debido a que detectamos la necesidad de algunos ajustes, el intérprete actualmente no está disponible y fue reemplazado por un formato más simple que admite los siguientes formatos:**
+***Nota:* Debido a que detectamos la necesidad de algunos ajustes, el intérprete actualmente no está disponible y fue reemplazado por un formato más simple que admite los siguientes formatos:**
 
 - *Admite una sola sentencia por expresión, sin posibilidad de paréntesis, excepto para invocar una función.*
 - `?:` Operador ternario.
@@ -52,14 +38,14 @@ Es posible invocar métodos desde uno a otro en forma transparente para el desar
 
 ~~Sintaxis:~~
 
-~~- `+ - * / % ^` Operaciones aritméticas.~~
-~~- `== != < > <= >=` Igualdad/desigualdad.~~
-~~- `! y o ox` Operaciones lógicas (en español).~~
-~~- `?:` Operador ternario. *Nota:* Cada operación ternaria debe *siempre* presentarse en una única sentencia (entre paréntesis o como un argumento), o puede derivar en resultados inesperados.~~
-~~- `foo[bar] foo.bar` Acceso a elementos de arreglos y propiedades de objetos.~~
-~~- `foo(a,b,c)` Llamado a funciones.~~
-~~- `v verdadero f falso n nulo` Constantes lógicas y otras (en español).~~
-~~- Variables (sin prefijo).~~
+~~- `+ - * / % ^` Operaciones aritméticas.~~  
+~~- `== != < > <= >=` Igualdad/desigualdad.~~  
+~~- `! y o ox` Operaciones lógicas (en español).~~  
+~~- `?:` Operador ternario. *Nota:* Cada operación ternaria debe *siempre* presentarse en una única sentencia (entre paréntesis o como un argumento), o puede derivar en resultados inesperados.~~  
+~~- `foo[bar] foo.bar` Acceso a elementos de arreglos y propiedades de objetos.~~  
+~~- `foo(a,b,c)` Llamado a funciones.~~  
+~~- `v verdadero f falso n nulo` Constantes lógicas y otras (en español).~~  
+~~- Variables (sin prefijo).~~  
 
 Ejemplo:
 
@@ -75,7 +61,7 @@ Se implementa de forma que tenga acceso en forma predefinida a las propiedades d
 
 El intérprete deberá portarse a PHP si se ofrece la posibilidad de pre-procesar algunos componentes del lado del servidor.
 
-##### Expresiones en propiedades de componentes
+#### Expresiones en propiedades de componentes
 
 Es posible incluir expresiones en los valores de las propiedades de los componentes, pero *solo en aquellas que no son adaptativas*, como manejadores de eventos, clase CSS, valores de campos, etc. Las expresiones en propiedades adaptativas, como, por ejemplo, el color de texto, no serán interpretadas.
 
@@ -131,7 +117,7 @@ El gestor de aplicaciones puede realizar estos pasos automáticamente.
 
 Se encuentra en desarrollo un cliente para Windows basado en CEFSharp (Chromium). Su funcionamiento e implementación será igual a Cordova (no así a nivel API).
 
-## API Servidor / PHP
+### API Servidor / PHP
 
 El servidor de Foxtrot tiene las siguientes particularidades:
 
