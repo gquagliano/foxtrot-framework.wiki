@@ -37,7 +37,7 @@ Durante el diseño de la vista, pueden establecerse los manejadores de eventos c
 - `aplicacion:metodo`  Invoca el método `metodo` en el controlador JS de la aplicación.
 - `metodo` Invoca el método `metodo` en el controlador JS de la vista.
 
-Las expresiones presentes en la cadena serán ejecutadas previo a la evaluación anterior (ver descripción del intérprete en la [Descripción y documentación del API](../api.md)). El valor puede contener una o múltiples expresiones, cada una encerrada entre `{` y `}`.
+Las expresiones presentes en la cadena serán ejecutadas previo a la evaluación anterior (ver descripción del intérprete en la [Descripción general del API](Descripción-general-del-API-de-Foxtrot#intérprete-lógico-matemático-js)). El valor puede contener una o múltiples expresiones, cada una encerrada entre `{` y `}`.
 
 Cuando la cadena contenga una única expresión y la misma resuelva a una función, dicha función será invocada.
 
