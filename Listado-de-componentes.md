@@ -14,13 +14,15 @@ Permite realizar la carga de un archivo o múltiples archivos. El componente sub
 
 `nombre` Nombre original del archivo.
 
-`archivo` Nombre del archivo almacenado en el directorio de temporales `_temporalesPrivados`.
+`archivo` Nombre del archivo almacenado en el directorio de temporales privados (constante `_temporalesPrivados`=.
 
 La propiedad *Multimedia* (`multimedia`) permite configurar el campo para que intente obtener audio, fotos o videos desde el dispositivo del cliente. Normalmente esto sólo funcionará en dispositivos móviles, permitiéndo seleccionar un archivo con normalidad cuando no sea soportado.
 
 El evento *Modificación* (`modificacion`) será invocado cuando el usuario seleccione o deseleccione un archivo. Luego, el evento *Listo* (`listo`) será invocado cuando la subida haya finalizado.
 
 El campo mostrará una barra de progreso durante la subida del archivo y, además, puede utilizarse el método `subiendo()` para consultar si la carga está en curso o no. El método `obtenerBase64()` puede utilizarse para generar una vista previa de los archivos seleccionados.
+
+En el controlador PHP, se debe utilizar la clase [`\almacenamiento`](phpdoc-almacenamiento) para mover el archivo subido a su ubicación definitiva.
 
 ## ![](img/iconos/boton.png) Botón (botón o enlace)
 
@@ -93,7 +95,7 @@ Cabe aclarar que el efecto es solo visual. Al obtener los valores de la vista o 
 
 Permite insertar un bloque, el cual puede ser un contenedor (`container` o `container-fluid`) o bien mantenerse como un simple `<div>` mediante su propiedad *Tipo* (`tipo`).
 
-## ![](img/iconos/contenedor-menu.png) Contenedor de menú: Barra de navegación
+## ![](img/iconos/contenedor-menu.png) Contenedor de menú (barra de navegación y menú adaptativo)
 
 Genera un menú de navegación, el cual puede utilizarse como barra de navegación (fija o flotante) o como menú lateral (deslizable). Admite como hijos componentes Item de menú (*no componentes Menú*).
 
@@ -149,7 +151,7 @@ Cuando el usuario haga click en una fila y no se haya establecido un manejador p
 
 ## ![](img/iconos/form.png) Formulario
 
-Este componente es solo una representación lógica de un formulario, sin otra funcionalidad que la de un contenedor.
+Este componente es solo una representación lógica de un formulario, sin otra funcionalidad que la de un contenedor. Al igual que cualquier otro contenedor, también permite agrupar campos haciendo uso de su método `obtenerValores()`.
 
 ## ![](img/iconos/hora.png) Hora (campo de selección de hora)
 
@@ -161,7 +163,7 @@ Este componente es solo una representación lógica de un formulario, sin otra f
 
 ## ![](img/iconos/imagen.png) Imagen
 
-Permite insertar una imagen cuyo origen es adaptativo, es decir, la URL de la imagen puede variar según el tamaño de pantalla. Admite expresiones en la propiedad Origen.
+Permite insertar una imagen cuyo origen es adaptativo, es decir, la URL de la imagen puede variar según el tamaño de pantalla. Admite expresiones en la propiedad Origen. Desde el editor es posible cargar un archivo que quede embebido en la vista (*data*) mediante la propiedad *Embeber archivo*.
 
 ## ![](img/iconos/importar.png) Importar (estructura de control)
 
@@ -191,11 +193,11 @@ Nota: Los menús quedarán siembre visibles dentro el editor, a fin de poder vis
 
 *Pendiente.*
 
-## ![](img/iconos/opcion.png) Campo de opción
+## ![](img/iconos/alternar.png) Campo de opción
 
 Este componente permite generar diferentes tipos de campos de opción:
 
-- Campo de *alternar*, que permite cambiar entre *encendido* y *apagado*.
+- Campo de *alternar* (*switch*), que permite cambiar entre *encendido* y *apagado*.
 - Checkbox.
 - Botón de opción (*radio*).
 
