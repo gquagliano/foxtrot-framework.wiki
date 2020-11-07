@@ -31,9 +31,9 @@ Durante el diseño de la vista, pueden establecerse los manejadores de eventos c
 - `ir:nombreDeVista` Navega a una vista, dado su nombre.
 - `abrir:URL` Abre una ventana emergente con una URL arbitraria.
 - `abrir:nombreDeVista` Abre una ventana emergente con una vista, dado su nombre.
-- `servidor:metodo` Invoca el método `metodo` en el controlador del lado del servidor (clase pública del mismo nombre que el controlador de la vista, ver [Controladores de servidor](cliente-php.md)).
+- `servidor:metodo` Invoca el método `metodo` en el controlador del lado del servidor (clase pública del mismo nombre que el controlador de la vista, ver [Comunicación cliente<->servidor](Comunicación-cliente-servidor)).
 - `servidor-apl:metodo`  Invoca el método `metodo` en el controlador de la aplicación del lado del servidor.
-- `nombreDeComponente:valor` Envía el valor `valor` al componente de nombre `nombreDeComponente`. Cada componente interpreta este suceso en forma específica, pero su función principal es la de implementar la navegación a vistas secundarias con el componente Importar (ver [Componentes](../componentes.md)).
+- `nombreDeComponente:valor` Envía el valor `valor` al componente de nombre `nombreDeComponente`. Cada componente interpreta este suceso en forma específica, pero su función principal es la de implementar la navegación a vistas secundarias con el componente Importar (ver [Componentes](Listado-de-componentes)).
 - `aplicacion:metodo`  Invoca el método `metodo` en el controlador JS de la aplicación.
 - `metodo` Invoca el método `metodo` en el controlador JS de la vista.
 
