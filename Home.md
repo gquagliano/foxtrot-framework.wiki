@@ -23,12 +23,12 @@
 - [Guía de instalación e inicio rápido](Primeros-pasos)
 - [Estructura del sistema](Estructura-del-framework-y-las-aplicaciones)
 - [Visión general de las aplicaciones - ciclo de vida de una solicitud](Definición-y-ciclo-de-vida-de-la-aplicación)
+- [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
 - [Visión general de la estructura de los componentes](Visión-general-de-la-estructura-de-los-componentes)
 
 **Documentación**
 
 - Aclaraciones generales; Estilo de código; Normalización de nombres
-- [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
 - Cliente:
   - [Vistas](Vistas)
   - [Todos los componentes](Listado-de-componentes)
