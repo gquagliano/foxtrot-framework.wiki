@@ -1,6 +1,6 @@
 ### Bienvenido a la documentación de Foxtrot
 
-(En redacción; parte de lo faltante puede encontrarse en https://github.com/gquagliano/experimental-foxtrot-framework/tree/master/docs)
+*En redacción.*
 
 ![](img/editor.jpg)
 
@@ -8,8 +8,8 @@
 
 - [Video de introducción](https://youtu.be/j0hDNhlKW3Q)
 - [¿Qué es? ¿Por qué?](Introducción)
-- Funcionalidad destacada - Visión general
-- Estado del proyecto
+- [Funcionalidad destacada - Visión general del API](Descripción-general-del-API-de-Foxtrot)
+- [Estado del proyecto](Estado-del-proyecto)
 - Funcionalidad futura - propuesta
 - [Gestor de aplicaciones](Gestor-de-aplicaciones)
 - [Editor de vistas](Editor-de-vistas)
@@ -21,17 +21,18 @@
 **Primeros pasos**
 
 - [Guía de instalación e inicio rápido](Primeros-pasos)
-- Estructura del sistema
-- Visión general de las aplicaciones - ciclo de vida de una solicitud
+- [Estructura del sistema](Estructura-del-framework-y-las-aplicaciones)
+- [Visión general de las aplicaciones - ciclo de vida de una solicitud](Definición-y-ciclo-de-vida-de-la-aplicación)
+- [Visión general de la estructura de los componentes](Visión-general-de-la-estructura-de-los-componentes)
 
 **Documentación**
 
 - Aclaraciones generales; Estilo de código; Normalización de nombres
 - Cliente:
-  - Vistas
+  - [Vistas](Vistas)
   - [Todos los componentes](Listado-de-componentes)
   - Eventos
-  - Controladores JS
+  - [Controladores JS](Controladores-JS)
   - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
   - Expresiones
   - Visión general del API JS de Foxtrot; funciones más comunes
