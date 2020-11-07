@@ -35,4 +35,4 @@ Mientras que `inicializar` es solo un evento, no necesita invocar un método del
 
 *Eventos (cliente):*
 
-Ver [Controladores de cliente (JS)](cliente-js.md).
+Ver: [Controladores de cliente (JS)](Controladores-JS).
