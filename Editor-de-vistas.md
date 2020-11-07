@@ -34,6 +34,10 @@ La siguiente etapa consistirá en:
 
 - Al seleccionar un componente, una pequeña pestaña (también la llamamos [*asa*](https://dle.rae.es/asa)) se muestra en su equina superior izquierda. Esta pestaña no solo muestra el ícono del componente para ayudar a identificarlo, también sirve para arrastrar y recibir componentes (soltar otros componentes dentro del seleccionado).
 
+![](img/texto.jpg)
+
+- Haciendo doble click sobre un componente que tenga texto editable (*Texto*, *Botón*, *Alternar*) se iniciará la edición de texto. Presionando la tecla *Escape* finalizará la edición. El borde color verde indica que la edición de texto está activa en el componente.
+
 - Pueden seleccionarse múltiples componetes manteniendo presionada la tecla *Shift*.
 
 - Cuando se seleccionen múltiples componentes, la barra de propiedades mostrará las propiedades combinadas de *todos* ellos, pero no mostrará ningún valor. Cualquier modificación en las propiedades, será aplicada por igual a todos los componentes seleccionados.
