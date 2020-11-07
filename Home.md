@@ -55,6 +55,7 @@
 **Ejemplos**
 
 - Envío de correo electrónico
+- Subida de archivos con el componente *Archivo*
 
 **Más información**
 
