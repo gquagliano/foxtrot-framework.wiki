@@ -10,7 +10,11 @@ Configurar el framework es muy sencillo.
 
     *Nota:* Esto solo es necesario ya que se está trabajando con el repositorio fuente de Foxtrot. Eventualmente, se realizarán lanzamientos de producción, con el núcleo del framework ya construído, y este paso será necesario solo para aquellos que deseen realizar modificaciones sobre el mismo.
 
-4. Opcionalmente, configurar las credenciales predeterminadas de la base de datos, servidor SMTP y otras características en `desarrollo/config.php` (el asistente realizará la configuración mínima automáticamente) .
+4. Opcionalmente, configurar las credenciales predeterminadas de la base de datos, servidor SMTP y otras características en `desarrollo/config.php` (el asistente realizará la configuración mínima automáticamente).
+
+> #### ¡Muy importante!  
+>
+> El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
 
 #### Requerimientos
 
@@ -26,9 +30,6 @@ Notas:
 - Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` (JDK) deben estar establecidas.
 - Utilizando FCGI, es probable que las variables de entorno deban establecerse en la configuración de Apache mediante `FcgidInitialEnv`.
 - Luego de intentar la construcción o ejecución de la aplicación, el archivo `desarrollo/exec.log` puede servir para depurar problemas.
-
-#### ¡Muy importante!  
-El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
 
 ### Acceso a la documentación
 
