@@ -1,12 +1,96 @@
 # `componente`
 Objeto base para los componentes.
 
+## Propiedades
+
+### `id`
+**Tipo:** `string`  
+ID del componente (interno).
+
+### `selector`
+**Tipo:** `string`  
+Selector CSS del componente.
+
+### `componente`
+**Tipo:** `string`  
+Tipo de componente.
+
+### `nombre`
+**Tipo:** `string`  
+Nombre del componente.
+
+### `elemento`
+**Tipo:** `Element`|`Node`  
+Elemento del componente.
+
+### `contenedor`
+**Tipo:** `Element`|`Node`  
+Elemento contenedor de la descendencia del componente (puede diferir de `elemento`).
+
+### `contenidoEditable`
+**Tipo:** `boolean`  
+Indica si presenta contenido editable mediante el editor de texto (doble click).
+
+### `elementoEditable`
+**Tipo:** `boolean`  
+Si `contenidoEditable` es `true`, este es el elemento que admite edición de texto.
+
+### `elementoEventos`
+**Tipo:** `Element`|`Node`  
+Elemento al cual se asignan los manejadores de eventos por defecto.
+
+### `arrastrable`
+**Tipo:** `boolean`  
+Indica si el componente se puede arrastrar y soltar.
+
+### `fueInicializado`
+**Tipo:** `boolean`  
+Indica si la instancia ya fue inicializada.
+
+### `nombreVista`
+**Tipo:** `string`  
+Nombre de la vista a la cual pertenece la instancia.
+
+### `datos`
+**Tipo:** `Object`  
+Origen de datos asignado.
+
+### `oculto`
+**Tipo:** `boolean`  
+Indica si el componente está oculto, lo cual significa que el mismo no se publica en `componentes`, aunque tenga un nombre asignado (es independiente de la visiblidad del elemento del DOM).
+
+### `campo`
+**Tipo:** `Element`|`Node`  
+Elemento campo, si el componente presenta algún tipo de campo de ingreso (`input`, `textarea`, etc.)
+
+### `clasePadre`
+**Tipo:** [`componente`](jsdoc-componente)  
+Clase `componente` (equivalente a `parent` en OOP).
+
+### `valoresPropiedades`
+**Tipo:** `Object`  
+Almacen de valores de parámetros.
+
+### `propiedadesComunes`
+**Tipo:** [`Obejct`](jsdoc-obejct)  
+Propiedades comunes a todos los componentes.
+
+### `propiedadesConcretas`
+**Tipo:** `Object`  
+Propiedades del componente concreto (a sobreescribir por el componente concreto).
+
 ## Métodos
 
 ### `obtenerId`
 Devuelve el ID de la instancia.  
+
+**Devuelve:** `string`
+
 ### `obtenerNombreVista`
 Devuelve el nombre de la vista a la cual pertenece.  
+
+**Devuelve:** `string`
+
 ### `establecerNombreVista`
 Asigna el nombre de la vista a la cual pertenece el componente.  
 
@@ -18,9 +102,15 @@ Asigna el nombre de la vista a la cual pertenece el componente.
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `obtenerVista`
-Devuelve la instancia de la vista (componente) a la cual pertenece.  
+Devuelve la instancia de la vista (componente `Vista`) a la cual pertenece.  
+
+**Devuelve:** [`componenteVista`](jsdoc-componentevista)
+
 ### `obtenerNombre`
 Devuelve el nombre de la instancia.  
+
+**Devuelve:** `string`
+
 ### `esComponenteOculto`
 Devuelve si el componente está oculto o no.  
 ### `establecerComponenteOculto`
@@ -75,17 +165,6 @@ Devuelve el componente padre.
 **Devuelve:** `Object`|`null`
 
 ### `establecerDatos`
-Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva (método para sobreescribir).  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `obj` | `Object` | Objeto a asignar. |  |  |
-| `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
-
-
-**Devuelve:** [`Componente`](jsdoc-componente)
-
-### `establecerDatosComponente`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -94,7 +173,7 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
 
 
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `obtenerDatos`
 Devuelve el origen de datos actual.  
@@ -131,13 +210,14 @@ Genera y devuelve un nuevo componente con las mismas propiedades y una copia del
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `inicializar`
-Inicializa la instancia (método para sobreescribir).  
-### `inicializarComponente`
-Inicializa la instancia (método común para todos los componentes).  
+Inicializa la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `omitirEventos` | `boolean` | Si es true, se omitirá la asignación de los eventos predefinidos. | Si | `false` |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `procesarPropiedades`
 Verifica y procesa las propiedades al inicializarse la instancia.  
@@ -145,11 +225,11 @@ Verifica y procesa las propiedades al inicializarse la instancia.
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `crear`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
+Crea el elemento del DOM para esta instancia.  
 ### `crearComponente`
 Crea el elemento del DOM para esta instancia.  
 ### `eliminar`
-Elimina el componente (método para sobreescribir).  
+Elimina el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -169,25 +249,22 @@ Elimina el componente.
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `restaurar`
-Inicializa la instancia en base a su ID y sus parámetros (método para sobreescribir).  
-### `restaurarComponente`
 Inicializa la instancia en base a su ID y sus parámetros.  
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `establecerId`
-Establece el ID de la instancia. Si se omite id, intentará configurar el DOM de la instancia con un id previamente asignado (método para sobreescribir).  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `id` |  |  |  |  |
-
-### `establecerIdComponente`
 Establece el ID de la instancia. Si se omite id, intentará configurar el DOM de la instancia con un id previamente asignado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `id` |  |  |  |  |
 
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `establecerNombre`
-Establece el nombre de la instancia (método para sobreescribir).  
+Establece el nombre de la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -197,19 +274,13 @@ Establece el nombre de la instancia (método para sobreescribir).
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `establecerNombreComponente`
-Establece el nombre de la instancia.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `nombre` |  |  |  |  |
-
 ### `actualizar`
 Actualiza el componente y sus hijos en forma recursiva (método para sobreescribir.) Este método no redibuja el componente ni reasigna todas sus propiedades. Está diseñado
 para poder solicitar al componente que se refresque o vuelva a cargar determinadas propiedades, como el origen de datos. Cada componente concreto lo implementa, o no, de
 forma específica.  
-### `actualizarComponente`
-Actualiza el componente y sus hijos en forma recursiva.  
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `obtenerEstilos`
 Devuelve los estilos del componente.  
 
@@ -236,24 +307,17 @@ Determina si la propiedad tiene un valor asignado, no vacío y distinto de null,
 **Devuelve:** `boolean`|`null`
 
 ### `propiedadModificada`
-Actualiza el componente tras la modificación de una propiedad (método para sobreescribir).  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `propiedad` |  |  |  |  |
-| `valor` |  |  |  |  |
-| `tamano` |  |  |  |  |
-| `valorAnterior` |  |  |  |  |
-
-### `propiedadModificadaComponente`
 Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` |  |  |  |  |
+| `propiedad` | `string` | Nombre de la propiedad. |  |  |
 | `valor` |  |  |  |  |
-| `tamano` |  |  |  |  |
-| `valorAnterior` |  |  |  |  |
+| `tamano` | `string` | Tamaño de pantalla. | Si | `"g"` |
+| `valorAnterior` | `*` | Valor anterior. | Si |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `propiedadAdaptada`
 Devuelve el valor efectivo de la propiedad, que puede ser heredado desde un tamaño de pantalla menor al solicitado.  
@@ -313,7 +377,7 @@ Reestablece la configuración a partir de un objeto previamente generado con obt
 | `obj` |  |  |  |  |
 
 ### `valor`
-Devuelve o establece el valor del componente (método para sobreescribir).  
+Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -323,9 +387,12 @@ Devuelve o establece el valor del componente (método para sobreescribir).
 **Devuelve:** `*`|`undefined`
 
 ### `establecerEventos`
-Establece los eventos predeterminados (método para sobreescribir).  
-### `establecerEventosComponente`
 Establece los eventos predeterminados.  
+### `establecerEventos`
+Establece los eventos predeterminados.  
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `procesarCadenaEvento`
 Procesa una cadena que representa el manejador de un evento, almacenada en las propiedades del componente.  
 
@@ -355,7 +422,7 @@ Procesa un evento.
 **Devuelve:** [`ajax`](jsdoc-ajax)|`*`|`undefined`
 
 ### `eventoExterno`
-Recepción de eventos externos (método para sobreescribir).  
+Recepción de eventos externos. Los eventos externos son desencadenados por aquellos navegadores con el formato `nombre:...` donde `nombre` es el nombre del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -366,107 +433,72 @@ Recepción de eventos externos (método para sobreescribir).
 **Devuelve:** `*`
 
 ### `click`
-Evento Click (método para sobreescribir).  
+Evento Click. Devolver `true` suprimirá el evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+| `evento` | [`MouseEvent`](jsdoc-mouseevent) | Parámetros del evento. |  |  |
 
-### `clickComponente`
-Evento Click.  
 
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+**Devuelve:** `boolean`
 
 ### `menuContextual`
-Evento Menú contextual (método para sobreescribir).  
+Evento Menú contextual. Devolver `true` suprimirá el evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+| `evento` | [`MouseEvent`](jsdoc-mouseevent) | Parámetros del evento. |  |  |
 
-### `menuContextualComponente`
-Evento Menú contextual.  
 
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+**Devuelve:** `boolean`
 
 ### `intro`
-Evento intro (método para sobreescribir).  
+Evento intro. Devolver `true` suprimirá el evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+| `evento` | [`KeyboardEvent`](jsdoc-keyboardevent) | Parámetros del evento. |  |  |
 
-### `introComponente`
-Evento intro.  
 
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+**Devuelve:** `boolean`
 
 ### `modificacion`
-Evento Modificacion (método para sobreescribir).  
+Evento keydown. Devolver `true` suprimirá el evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+| `evento` | [`KeyboardEvent`](jsdoc-keyboardevent) | Parámetros del evento. |  |  |
 
-### `modificacionComponente`
-Evento keydown.  
 
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `evento` | `Object` | Parámetros del evento. |  |  |
+**Devuelve:** `boolean`
 
 ### `inicializado`
-Evento 'Inicializado' (método para sobreescribir).  
-### `insertado`
-Evento 'Insertado'. El evento Insertado es invocado cuando el component es insertado en el DOM, ya sea tras ser creado o al
-ser movido, únicamente en modo de edición.  
-### `listo`
-Evento Listo (método para sobreescribir).  
+Evento 'Inicializado'.  
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `listoComponente`
+### `insertado`
+Evento 'Insertado'. El evento Insertado es invocado cuando el component es insertado en el DOM, ya sea tras ser creado o al
+ser movido, únicamente en modo de edición.  
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `listo`
 Evento Listo.  
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `editor`
-Evento `editor` (método para sobreescribir).  
-
-**Devuelve:** [`componente`](jsdoc-componente)
-
-### `editorComponente`
 Evento `editor`.  
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `editorDesactivado`
-Evento `editorDesactivado` (método para sobreescribir).  
-
-**Devuelve:** [`componente`](jsdoc-componente)
-
-### `editorDesactivadoComponente`
 Evento `editorDesactivado`.  
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `seleccionado`
-Evento 'Seleccionado' (método para sobreescribir).  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `estado` | `boolean` |  |  |  |
-
-
-**Devuelve:** [`componente`](jsdoc-componente)
-
-### `seleccionadoComponente`
 Evento 'Seleccionado'.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -477,16 +509,19 @@ Evento 'Seleccionado'.
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `navegacion`
-Evento 'Navegación' (método para sobreescribir).  
+Evento 'Navegación'. Devolver `true` suspenderá la navegación.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
-### `volver`
-Evento 'Volver' (método para sobreescribir).  
 
-**Devuelve:** `boolean`
+**Devuelve:** `undefined`|`boolean`
+
+### `volver`
+Evento 'Volver'. Devolver `true` suspenderá la navegación.  
+
+**Devuelve:** `undefined`|`boolean`
 
 ### `enviarFormulario`
 Intenta enviar el formulario (componente Formulario) al que pertenece el componente.  

@@ -100,3 +100,10 @@ Abre o cierra el menú flotante o deslizable.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
+### `navegacion`
+Evento `navegación`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
+

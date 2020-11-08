@@ -142,6 +142,7 @@ Crea y deuvelve una instancia de un modelo de datos.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del modelo a crear. |  |  |
+| `$bd` | [`\bd`](phpdoc-bd) | Instancia de la base de datos. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)

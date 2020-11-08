@@ -1,6 +1,12 @@
 # `enrutador`
 Objeto base para los enrutadores.
 
+## Propiedades
+
+### `clasePadre`
+**Tipo:** [`enrutador`](jsdoc-enrutador)  
+Clase `enrutador` (equivalente a `parent` en OOP).
+
 ## Métodos
 
 ### `fabricarEnrutador`

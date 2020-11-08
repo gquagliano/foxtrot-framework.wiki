@@ -3,6 +3,10 @@ Objeto base para los controladores.
 
 ## Propiedades
 
+### `nombre`
+**Tipo:** `string`  
+Nombre del controlador.
+
 ### `servidor`
 **Tipo:** [`servidor`](jsdoc-servidor)  
 Acceso al controlador de servidor.
@@ -15,6 +19,10 @@ Componente vista.
 **Tipo:** `string`  
 Nombre del controlador de servidor. Por defecto, coincide con el nombre propio.
 
+### `componentes`
+**Tipo:** `Object`  
+Componentes por nombre.
+
 ### `instanciasComponentes`
 **Tipo:** [`componente[]`](jsdoc-componente)  
 Listado de todos los componentes.
@@ -23,6 +31,10 @@ Listado de todos los componentes.
 **Tipo:** `Object`  
 Valores a informar por `obtenerValores()`. Estos valores serán recuperados automáticamente por `ui.obtenerValores()`, por lo que,
 entre otros casos, serán enviados automáticamente al servidor en eventos con prefijo `enviar:`.
+
+### `clasePadre`
+**Tipo:** [`aplicacion`](jsdoc-aplicacion)  
+Clase `componente` (equivalente a `parent` en OOP).
 
 ## Métodos
 

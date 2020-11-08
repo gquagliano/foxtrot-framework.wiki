@@ -1,6 +1,20 @@
 # `modulo`
 Objeto base para los módulos.
 
+## Propiedades
+
+### `servidor`
+**Tipo:** [`servidor`](jsdoc-servidor)  
+Acceso al controlador de servidor.
+
+### `nombre`
+**Tipo:** `string`  
+Nombre del módulo.
+
+### `clasePadre`
+**Tipo:** [`aplicacion`](jsdoc-aplicacion)  
+Clase `componente` (equivalente a `parent` en OOP).
+
 ## Métodos
 
 ### `obtenerServidor`

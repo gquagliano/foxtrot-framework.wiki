@@ -1,6 +1,16 @@
 # `aplicacion`
 Objeto base para las aplicaciones.
 
+## Propiedades
+
+### `servidor`
+**Tipo:** [`servidor`](jsdoc-servidor)  
+Acceso al controlador de servidor.
+
+### `clasePadre`
+**Tipo:** [`aplicacion`](jsdoc-aplicacion)  
+Clase `aplicacion` (equivalente a `parent` en OOP).
+
 ## Métodos
 
 ### `obtenerServidor`
