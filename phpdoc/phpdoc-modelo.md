@@ -40,6 +40,10 @@ Crea y devuelve una instancia de la entidad de este modelo.
 **Devuelve:** `string`  
 Devuelve el nombre de la tabla.
 
+### `obtenerAlias()`
+**Devuelve:** `string`  
+Devuelve el alias.
+
 ### `obtenerNombre()`
 **Devuelve:** `string`  
 Devuelve el nombre del modelo.
@@ -597,6 +601,10 @@ Prepara la consulta.
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
 Reutiliza la consulta preparada en la próxima consulta, reemplazando los parámetros, en lugar de crear una nueva.
 
+### `ejecutarBloqueo()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Ejecuta el bloqueo de tablas, si corresponde.
+
 ### `ejecutarConsulta([$operacion])`
 Ejecuta la consulta, sin devolver ningún elemento.  
 
@@ -711,16 +719,20 @@ Finaliza la transacción.
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
 Descarta y revierte la transacción.
 
-### `bloquear($modo,$modelos)`
-Bloquea las tablas dadas las instancias de los modelos.  
+### `bloquear($modo)`
+Bloqueará todas las tablas involucradas en la próxima consulta. Las tablas se mantendrán bloqueadas hasta que se invoque `desbloquear()`. *Nota:* Si
+se desea ejecutar un bloqueo inmediatamente, debe realizarse con `\bd::bloquear()`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$modo` | `string` | Modo (`lectura` o `escritura`). |  |  |
-| `...$modelos` | `string` | Nombres *de los modelos* a bloquear. |  |  |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `noBloquear()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Desactivará el bloqueo de tablas en la próxima consulta.
 
 ### `desbloquear()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  

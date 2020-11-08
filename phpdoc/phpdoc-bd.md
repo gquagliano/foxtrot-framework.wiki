@@ -78,13 +78,23 @@ Finaliza la transacción.
 ### `descartarTransaccion()`  
 Descarta la transacción, revirtiendo sus efectos.
 
-### `bloquear($modo,$tablas)`
+### `bloquear`
 Bloquea las tablas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$modo` | `string` | Modo: 'lectura' o 'escritura'. |  |  |
-| `$tablas` | `string[]` | Tablas a bloquear. |  |  |
+| `$tablas` | `array` | Tablas a bloquear. Cada elemento puede ser una cadena (nombre de la tabla) o un arreglo [tabla,alias]. |  |  |
+| `$alias` | `null` | No aplica. | Si | `null` |
+
+
+
+#### Sobrecarga 2
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$modo` | `string` | Modo: 'lectura' o 'escritura'. |  |  |
+| `$tablas` | `string` | Nombre de la tabla a bloquear (solo una). |  |  |
+| `$alias` | `string` | Alias (solo uno). | Si | `null` |
 
 
 
