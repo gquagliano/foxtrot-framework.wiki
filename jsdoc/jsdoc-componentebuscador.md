@@ -4,13 +4,13 @@ Componente concreto Campo de búsqueda.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar`
+### `inicializar()`
 Inicializa la instancia tras ser creada o restaurada.  
-### `crear`
+### `crear()`
 Crea el elemento del DOM para esta instancia.  
-### `establecerEventos`
+### `establecerEventos()`
 Establece los eventos predeterminados.  
-### `buscar`
+### `buscar(texto[,valor])`
 Inicia una nueva búsqueda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -21,7 +21,7 @@ Inicia una nueva búsqueda.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `abortarBusqueda`
+### `abortarBusqueda([revertir])`
 Aborta la búsqueda actual.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -31,17 +31,17 @@ Aborta la búsqueda actual.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `cerrarResultados`
+### `cerrarResultados()`
 Cierra el desplegable de resultados.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `mostrarResultados`
+### `mostrarResultados()`
 Muestra el desplegable de resultados.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `establecerValor`
+### `establecerValor(indice)`
 Establece el valor entre los resultados de la búsqueda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -51,14 +51,14 @@ Establece el valor entre los resultados de la búsqueda.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `moverSeleccion`
+### `moverSeleccion(ev)`
 Mueve la selección arriba/abajo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` | `Event` |  |  |  |
 
-### `procesarIntro`
+### `procesarIntro(ev)`
 Procesa la tecla Intro (distinto al evento Intro).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -68,14 +68,14 @@ Procesa la tecla Intro (distinto al evento Intro).
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `modificacion`
+### `modificacion(ev)`
 Evento Modificacion.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
-### `propiedadModificada`
+### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -85,12 +85,12 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `listo`
+### `listo()`
 Evento Listo.  
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `valor`
+### `valor([valor])`
 Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -100,7 +100,7 @@ Devuelve o establece el valor del componente.
 
 **Devuelve:** `*`|`undefined`
 
-### `obtenerItem`
+### `obtenerItem()`
 Devuelve el objeto correspondiente al item seleccionado.  
 
 **Devuelve:** `Object`

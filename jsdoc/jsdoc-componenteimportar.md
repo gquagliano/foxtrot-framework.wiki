@@ -4,28 +4,28 @@ Componente concreto Importar.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `controlador`
+### `controlador()`
 Devuelve la instancia del controlador de la vista que contiene.  
 
 **Devuelve:** [`controlador`](jsdoc-controlador)|`null`
 
-### `vista`
+### `vista()`
 Devuelve la instancia de la vista que contiene.  
 
 **Devuelve:** [`componente`](jsdoc-componente)|`null`
 
-### `obtenerNombreVista`
+### `obtenerNombreVista()`
 Devuelve el nombre de la vista que contiene.  
 
 **Devuelve:** `string`
 
-### `inicializar`
+### `inicializar()`
 Inicializa la instancia tras ser creada o restaurada.  
-### `crear`
+### `crear()`
 Crea el elemento del DOM para esta instancia.  
-### `listo`
+### `listo()`
 Evento Listo.  
-### `eventoExterno`
+### `eventoExterno(valor,evento)`
 Recepción de eventos externos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -33,19 +33,19 @@ Recepción de eventos externos.
 | `valor` | `*` |  |  |  |
 | `evento` | `Object` |  |  |  |
 
-### `actualizar`
+### `actualizar()`
 Actualiza el componente y la vista que contiene.  
 
 **Devuelve:** [`componenteImportar`](jsdoc-componenteimportar)
 
-### `navegacion`
+### `navegacion(nombreNuevaVista)`
 Evento 'navegación'.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreNuevaVista` | `string` |  |  |  |
 
-### `cargarVista`
+### `cargarVista(nombre)`
 Inicia la carga de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -55,7 +55,7 @@ Inicia la carga de una vista.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `cerrarVistaActual`
+### `cerrarVistaActual(retorno)`
 Cierra la vista actual.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -65,14 +65,14 @@ Cierra la vista actual.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `valor`
+### `valor([valor])`
 Devuelve o establece los valores de la vista que contiene.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `Object` | Valores a establecer. | Si |  |
 
-### `obtenerValores`
+### `obtenerValores()`
 Devuelve los valores de la vista que contiene.  
 
 **Devuelve:** `Object`

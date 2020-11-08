@@ -3,7 +3,7 @@ Gestor de comunicación cliente<->servidor.
 
 ## Métodos
 
-### `establecerPredeterminados`
+### `establecerPredeterminados(opciones)`
 Establece las opciones predeterminadas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -13,7 +13,7 @@ Establece las opciones predeterminadas.
 
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
-### `establecerUrl`
+### `establecerUrl(url)`
 Establece la URL para las próximas consultas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -23,12 +23,12 @@ Establece la URL para las próximas consultas.
 
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
-### `abortarTodo`
+### `abortarTodo()`
 Aborta todas las solicitudes en curso.  
 
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
-### `invocarMetodo`
+### `invocarMetodo([opciones])`
 Invoca un método en un controlador de servidor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -58,7 +58,7 @@ Invoca un método en un controlador de servidor.
 
 **Devuelve:** [`Ajax`](jsdoc-ajax)
 
-### `establecerOpcionesProximaConsulta`
+### `establecerOpcionesProximaConsulta(opciones)`
 Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -68,7 +68,7 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
-### `evaluarRespuesta`
+### `evaluarRespuesta(resp,opciones)`
 Evalúa y ejecuta la respuesta recibida desde el servidor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -79,7 +79,7 @@ Evalúa y ejecuta la respuesta recibida desde el servidor.
 
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
-### `fabricar`
+### `fabricar([controlador,controladorOrigen])`
 Genera una instancia de una clase que redirigirá todas las llamadas a métodos al controlador de servidor especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -90,7 +90,7 @@ Genera una instancia de una clase que redirigirá todas las llamadas a métodos 
 
 **Devuelve:** [`Proxy`](jsdoc-proxy)
 
-### `establecerPredeterminados`
+### `establecerPredeterminados(opciones)`
 Establece las opciones predeterminadas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -100,7 +100,7 @@ Establece las opciones predeterminadas.
 
 **Devuelve:** `*`
 
-### `establecerOpcionesProximaConsulta`
+### `establecerOpcionesProximaConsulta(opciones)`
 Establece opciones a ser utilizadas únicamente en la consulta inmediatamente siguiente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

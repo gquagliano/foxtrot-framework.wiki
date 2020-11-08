@@ -3,18 +3,18 @@ Gestor de la configuración del sistema.
 
 ## Métodos
 
-### `cargar` (estático)
+### `cargar()` (estático)
   
-### `cargarConfigAplicacion` (estático)
+### `cargarConfigAplicacion()` (estático)
   
-### `establecer` (estático)
+### `establecer($obj)` (estático)
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$obj` |  |  |  |  |
 
-### `obtener` (estático)
+### `obtener($nombre)` (estático)
 Devuelve el valor de un parámetro.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

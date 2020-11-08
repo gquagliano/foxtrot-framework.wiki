@@ -5,12 +5,12 @@ Extiende: [`\enrutadorAplicacion`](phpdoc-enrutadoraplicacion)
 
 ## Métodos
 
-### `__construct`
+### `__construct($dominios)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$dominios` |  |  |  |  |
 
-### `determinarAplicacion`
+### `determinarAplicacion()`
   

@@ -4,11 +4,11 @@ Componente concreto Tabla de datos.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar`
+### `inicializar()`
 Inicializa la instancia tras ser creada o restaurada.  
-### `crear`
+### `crear()`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-### `propiedadModificada`
+### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -18,7 +18,7 @@ Actualiza el componente tras la modificación de una propiedad.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `establecerDatos`
+### `establecerDatos(obj[,actualizar])`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -29,32 +29,32 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `actualizar`
+### `actualizar()`
 Actualiza el componente.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `mostrarMensajeSinDatos`
+### `mostrarMensajeSinDatos()`
 Genera la fila con el mensaje de tabla sin datos.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `buscarFilas`
+### `buscarFilas()`
 Devuelve los componentes fila que no sean autogenerados.  
 
 **Devuelve:** [`Componente[]`](jsdoc-componente)
 
-### `generarEncabezados`
+### `generarEncabezados()`
 Genera el encabezado de la tabla  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `generarFilas`
+### `generarFilas()`
 Genera las filas de la tabla  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `valor`
+### `valor([valor])`
 Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -64,17 +64,17 @@ Devuelve o establece el valor del componente.
 
 **Devuelve:** `*`
 
-### `obtenerDatosActualizados`
+### `obtenerDatosActualizados()`
 Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)  
 
 **Devuelve:** `Object[]`
 
-### `obtenerValores`
+### `obtenerValores()`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.  
 
 **Devuelve:** `Object`
 
-### `agregarFila`
+### `agregarFila(obj)`
 Agrega una nueva fila.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -84,7 +84,7 @@ Agrega una nueva fila.
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `removerFila`
+### `removerFila(indice)`
 Remueve una fila dado su índice.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

@@ -2,6 +2,8 @@
 Intérprete de expresiones (Versión provisoria simplificada).
 
 ## Parámetros del constructor
+### `expresion(expr)`
+Intérprete de expresiones (Versión provisoria simplificada).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -10,62 +12,62 @@ Intérprete de expresiones (Versión provisoria simplificada).
 
 ## Métodos
 
-### `establecerVariables`
+### `establecerVariables(obj)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
 
-### `establecerFunciones`
+### `establecerFunciones(obj)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
 
-### `obtenerVariables`
+### `obtenerVariables()`
   
-### `obtenerFunciones`
+### `obtenerFunciones()`
   
-### `establecerExpresion`
+### `establecerExpresion(expr)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `expr` |  |  |  |  |
 
-### `ejecutar`
+### `ejecutar()`
   
-### `esExpresion`
+### `esExpresion(obj)`
 Determina si un objeto es una expresión o no.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
 
-### `contieneExpresion`
+### `contieneExpresion(obj)`
 Determina si una cadena probablemente contiene expresiones o no.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
 
-### `establecerVariablesGlobales`
+### `establecerVariablesGlobales(obj)`
 Establece las variables que estarán siempre disponibles al utilizar expresion.evaluar().  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto cuyas propiedades se corresponden con los nombres de variables. |  |  |
 
-### `establecerFuncionesGlobales`
+### `establecerFuncionesGlobales(obj)`
 Establece las funciones que estarán siempre disponibles al utilizar expresion.evaluar().  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto cuyas propiedades se corresponden con los nombres de funciones. |  |  |
 
-### `evaluar`
+### `evaluar(cadena)`
 Busca y ejecuta todas las expresiones presentes en una cadena. Las llaves pueden escaparse con \{ \} para evitar que una expresión sea evaluada.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

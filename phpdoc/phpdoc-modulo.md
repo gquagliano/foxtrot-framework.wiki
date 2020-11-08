@@ -3,7 +3,7 @@ Clase base de los módulos.
 
 ## Métodos
 
-### `__construct`
+### `__construct()`
   
-### `obtenerCliente`
+### `obtenerCliente()`
   

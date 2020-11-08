@@ -4,9 +4,9 @@ Componente concreto Botón.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `crear`
+### `crear()`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-### `propiedadModificada`
+### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

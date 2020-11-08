@@ -15,7 +15,7 @@ Fuerza el uso de sendmail ($usarMail=true tiene prioridad). Mantener en false pa
 
 ## Métodos
 
-### `enviar`
+### `enviar($destinatarios,$asunto,$cuerpo[,$parametros])`
 Envía un mensaje de email.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -39,7 +39,7 @@ Envía un mensaje de email.
 
 **Devuelve:** `bool`
 
-### `generarAlternativo` (protegido)
+### `generarAlternativo($html)` (protegido)
 Genera y devuelve el texto alternativo a partir del código HTML.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

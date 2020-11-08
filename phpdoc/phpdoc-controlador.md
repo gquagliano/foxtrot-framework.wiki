@@ -3,13 +3,13 @@ Clase base de los controladores.
 
 ## Métodos
 
-### `__construct`
+### `__construct()`
   
-### `obtenerNombre`
+### `obtenerNombre()`
   
-### `obtenerCliente`
+### `obtenerCliente()`
   
-### `html`
+### `html($html)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

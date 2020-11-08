@@ -3,7 +3,7 @@ Clase base de los tipos de solicitudes.
 
 ## Métodos
 
-### `__construct`
+### `__construct($enrutador,$url,$parametros)`
 Constructor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -12,17 +12,17 @@ Constructor.
 | `$url` |  |  |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
-### `obtenerTipo`
+### `obtenerTipo()`
 Devuelve el nombre del tipo de solicitud.  
 
 **Devuelve:** `string`
 
-### `ejecutar`
+### `ejecutar()`
 Ejecuta la solicitud.  
 
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
-### `ejecutarMetodo` (protegido)
+### `ejecutarMetodo($obj[,$metodo,$params])` (protegido)
 Intenta ejecutar el método en el objeto especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -34,12 +34,12 @@ Intenta ejecutar el método en el objeto especificado.
 
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
-### `error` (protegido)
+### `error()` (protegido)
 Establece que la solicitud es errónea.  
 
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
-### `es` (estático)
+### `es($url,$parametros)` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

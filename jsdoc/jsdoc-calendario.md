@@ -2,6 +2,8 @@
 Constructor de calendarios HTML.
 
 ## Parámetros del constructor
+### `calendario(opciones)`
+Constructor de calendarios HTML.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -15,7 +17,7 @@ Constructor de calendarios HTML.
 
 ## Métodos
 
-### `establecerOpciones`
+### `establecerOpciones(opciones)`
 Establece las opciones de configuración del calendario. No actualizará ni reconstuirá el calendario si el mismo ya fue construído.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -30,7 +32,7 @@ Establece las opciones de configuración del calendario. No actualizará ni reco
 
 **Devuelve:** [`Calendario`](jsdoc-calendario)
 
-### `construir`
+### `construir(destino)`
 Construye el calendario dentro del elemento especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -40,12 +42,12 @@ Construye el calendario dentro del elemento especificado.
 
 **Devuelve:** [`Calendario`](jsdoc-calendario)
 
-### `construirCuerpo`
+### `construirCuerpo()`
 Construye o reconstruye el cuerpo del calendario.  
 
 **Devuelve:** [`Calendario`](jsdoc-calendario)
 
-### `valor`
+### `valor([valor])`
 Establece o devuelve la fecha actual en tiempo epoch.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -55,7 +57,7 @@ Establece o devuelve la fecha actual en tiempo epoch.
 
 **Devuelve:** `number`|`Object`
 
-### `destruir`
+### `destruir()`
 Remueve y destruye el DOM del calendario.  
 
 **Devuelve:** [`Calendario`](jsdoc-calendario)

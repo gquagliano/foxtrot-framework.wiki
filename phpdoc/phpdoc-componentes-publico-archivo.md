@@ -5,5 +5,5 @@ Extiende: [`\componente`](phpdoc-componente)
 
 ## Métodos
 
-### `recibirArchivos`
+### `recibirArchivos()`
   

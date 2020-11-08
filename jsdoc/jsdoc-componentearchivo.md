@@ -4,13 +4,13 @@ Componente concreto Campo de carga de archivo.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar`
+### `inicializar()`
 Inicializa la instancia tras ser creada o restaurada.  
-### `crear`
+### `crear()`
 Crea el elemento del DOM para esta instancia.  
-### `establecerEventos`
+### `establecerEventos()`
 Establece los eventos predeterminados.  
-### `abortar`
+### `abortar([limpiar])`
 Aborta la carga en curso.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -20,28 +20,28 @@ Aborta la carga en curso.
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `subirArchivos`
+### `subirArchivos()`
 Envía los archivos seleccionados al servidor.  
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `procesarArchivos`
+### `procesarArchivos()`
 Genera el valor de archivos.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `subiendo`
+### `subiendo()`
 Devuelve true si la carga de archivos se encuentra en curso.  
 
 **Devuelve:** `boolean`
 
-### `obtenerArchivos`
+### `obtenerArchivos()`
 Devuelve el listado de archivos con todas sus propiedades, incluyendo la instancia nativa de File y el contenido del archivo en base 64 (luego de,
 haber invocado obtenerBase64()), a diferencia de valor() que devuelve un listado de objetos resumidos para la carga en el servidor.  
 
 **Devuelve:** `Object[]`
 
-### `obtenerBase64`
+### `obtenerBase64(funcion)`
 Devuelve a la función de retorno un array de objetos {nombre,datos}, donde nombre es el nombre local del archivo y datos es el contenido codificado en Base64.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -51,7 +51,7 @@ Devuelve a la función de retorno un array de objetos {nombre,datos}, donde nomb
 
 **Devuelve:** `Object[]`
 
-### `propiedadModificada`
+### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -61,7 +61,7 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `valor`
+### `valor([valor])`
 Devuelve o establece el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

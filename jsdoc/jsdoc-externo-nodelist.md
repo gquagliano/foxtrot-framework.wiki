@@ -3,7 +3,7 @@ Métodos y propiedades añadidos al prototipo de `NodeList`.
 
 ## Métodos
 
-### `filtrar`
+### `filtrar(filtro,negado)`
 Filtra los elementos y devuelve un nuevo listado como array (¡no NodeList!).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -14,14 +14,14 @@ Filtra los elementos y devuelve un nuevo listado como array (¡no NodeList!).
 
 **Devuelve:** `Node[]`|`Element[]`
 
-### `obtener`
+### `obtener(i)`
 Devuelve un elemento dado su índice, o null.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `i` |  |  |  |  |
 
-### `metadato`
+### `metadato(clave,valor)`
 Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadatos común a todos los elementos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -29,7 +29,7 @@ Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadato
 | `clave` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `dato`
+### `dato(clave,valor)`
 Establece o devuelve datos (dataset) del elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -37,63 +37,63 @@ Establece o devuelve datos (dataset) del elemento.
 | `clave` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `valor`
+### `valor(valor)`
 Devuelve o establece el valor del campo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` |  |  |  |  |
 
-### `anexar`
+### `anexar(elemento)`
 Agrega los elementos especificados a los elementos de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `anteponer`
+### `anteponer(elemento)`
 Agrega los elementos especificados antes del primer hijo de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `insertarAntes`
+### `insertarAntes(elemento)`
 Agrega los elementos especificados a antes de los elementos de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `insertarDespues`
+### `insertarDespues(elemento)`
 Agrega los elementos especificados después de los elementos de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `agregarClase`
+### `agregarClase(clase)`
 Agrega una clase css a los elementos. Soporta múltiples clases separadas por espacios.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
-### `removerClase`
+### `removerClase(clase)`
 Remueve una clase css de los elementos. Soporta RegExp o múltiples clases separadas por espacios.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
-### `alternarClase`
+### `alternarClase(clase)`
 Alterna una clase css en los elementos. Soporta RegExp o múltiples clases separadas por espacios.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
-### `atributo`
+### `atributo(nombre,valor)`
 Establece o devuelve el valor de un atributo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -101,14 +101,14 @@ Establece o devuelve el valor de un atributo.
 | `nombre` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `removerAtributo`
+### `removerAtributo(nombre)`
 Remueve un atributo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
 
-### `propiedad`
+### `propiedad(nombre,valor)`
 Devuelve o asigna una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -116,7 +116,7 @@ Devuelve o asigna una propiedad.
 | `nombre` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `estilos`
+### `estilos(estilo,valor)`
 Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Estilo puede ser un objeto para establecer múltiples estilos a la vez.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -124,7 +124,7 @@ Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Est
 | `estilo` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `estilo`
+### `estilo(estilo,valor)`
 Alias de estilos(estilo,valor).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -132,25 +132,25 @@ Alias de estilos(estilo,valor).
 | `estilo` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `establecerHtml`
+### `establecerHtml(html)`
 Acceso a innerHTML.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `html` |  |  |  |  |
 
-### `establecerTexto`
+### `establecerTexto(texto)`
 Acceso a innerText.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `texto` |  |  |  |  |
 
-### `remover`
+### `remover()`
 Elimina el elemento.  
-### `desacoplar`
+### `desacoplar()`
 Desacopla el elemento del DOM (sin eliminarlo).  
-### `evento`
+### `evento(nombre,funcion,captura)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -159,14 +159,14 @@ Desacopla el elemento del DOM (sin eliminarlo).
 | `funcion` | `*` |  |  |  |
 | `captura` | `*` |  |  |  |
 
-### `ejecutarEvento`
+### `ejecutarEvento(nombre)`
 Ejecuta todos los manejadores asignados a un evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del evento. |  |  |
 
-### `eventoFiltrado`
+### `eventoFiltrado(nombre,filtro,funcion,estricto)`
 Establece una función que será invocada cuando el evento suceda en los hijos que coincidan con el filtro. Si estricto es true, sólo se invocará cuando el 
 elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos (por defecto es false).  
 
@@ -177,12 +177,12 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 | `funcion` |  |  |  |  |
 | `estricto` |  |  |  |  |
 
-### `removerEventos`
+### `removerEventos()`
 Remueve todos los manejadores de eventos asignados.  
 
 **Devuelve:** [`EventTarget`](jsdoc-eventtarget)
 
-### `removerEvento`
+### `removerEvento(nombre,funcion,captura)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

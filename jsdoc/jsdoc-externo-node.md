@@ -3,32 +3,32 @@ Métodos y propiedades añadidos al prototipo de `Node`.
 
 ## Métodos
 
-### `removerArrastre`
+### `removerArrastre()`
   
-### `removerDestino`
+### `removerDestino()`
   
-### `arrastrable`
+### `arrastrable(opciones)`
 Hace a los elementos arrastrables. Establecer opciones=false para deshabilitar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` |  |  |  |  |
 
-### `crearDestino`
+### `crearDestino(opciones)`
 Hace que los elementos admitan que se suelte otro elemento dentro de sí. Establecer opciones=false para deshabilitar.   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` |  |  |  |  |
 
-### `crearDestinoArchivo`
+### `crearDestinoArchivo(opciones)`
 Hace que los elementos acepten arrastrar y soltar archivos desde el escritorio del cliente sobre ellos. Establecer opciones=false para deshabilitar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` |  |  |  |  |
 
-### `pausarArrastre`
+### `pausarArrastre([pausar])`
 Detiene momentáneamente o reestablece las operaciones de arrastre para el elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -38,7 +38,7 @@ Detiene momentáneamente o reestablece las operaciones de arrastre para el eleme
 
 **Devuelve:** `Node`
 
-### `pausarArrastreArbol`
+### `pausarArrastreArbol(estado)`
 Aplica `pausarArrastre(estado)` en el elemento y toda su ascendencia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -48,7 +48,7 @@ Aplica `pausarArrastre(estado)` en el elemento y toda su ascendencia.
 
 **Devuelve:** `Node`
 
-### `pausarArrastreArbolDesc`
+### `pausarArrastreArbolDesc(estado)`
 Aplica `pausarArrastre(estado)` en el elemento y toda su descendencia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -58,14 +58,14 @@ Aplica `pausarArrastre(estado)` en el elemento y toda su descendencia.
 
 **Devuelve:** `Node`
 
-### `obtenerId`
+### `obtenerId()`
 Devuelve el ID del elemento, inicializandolo si es necesario.  
 
 **Devuelve:** `number`
 
-### `inicializarMetadatos`
+### `inicializarMetadatos()`
 Inicializa los metadatos de un elemento del DOM. Trabaja con una instancia de Element (no objetoDom).  
-### `metadato`
+### `metadato(clave,valor)`
 Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadatos común a todos los elementos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -73,9 +73,9 @@ Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadato
 | `clave` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `metadatos`
+### `metadatos()`
 Devuelve todos los metadatos del elemento.  
-### `dato`
+### `dato(clave,valor)`
 Establece o devuelve datos (dataset) del elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -83,37 +83,37 @@ Establece o devuelve datos (dataset) del elemento.
 | `clave` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `datos`
+### `datos()`
 Devuelve todos los datos (dataset) del elemento.  
-### `buscar`
+### `buscar(sel)`
 Acceso directo a querySelectorAll(sel).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `sel` |  |  |  |  |
 
-### `hijos`
+### `hijos([filtro])`
 Devuelve los hijos directos del elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `filtro` | `Object` | Filtra los elementos resultantes. | Si |  |
 
-### `valor`
+### `valor(valor)`
 Devuelve o establece el valor del campo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` |  |  |  |  |
 
-### `anexar`
+### `anexar(elemento)`
 Agrega los elementos especificados a los elementos de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `anteponer`
+### `anteponer(elemento)`
 Agrega los elementos especificados antes del primer hijo de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -123,28 +123,28 @@ Agrega los elementos especificados antes del primer hijo de esta instancia.
 
 **Devuelve:** `Node`
 
-### `insertarAntes`
+### `insertarAntes(elemento)`
 Agrega los elementos especificados a antes de los elementos de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `insertarDespues`
+### `insertarDespues(elemento)`
 Agrega los elementos especificados después de los elementos de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `anexarA`
+### `anexarA(elemento)`
 Agrega este elemento a los elementos especificados.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
-### `anteponerA`
+### `anteponerA(elemento)`
 Agrega este elemento como primer hijo de los elementos especificados.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -154,7 +154,7 @@ Agrega este elemento como primer hijo de los elementos especificados.
 
 **Devuelve:** `Node`
 
-### `es`
+### `es(filtro)`
 Determina si el elemento coincide con el filtro. Todas las propiedades deben coincidir, pero todos fitros con múltiples elementos
 se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es sensible al tipo).  
 
@@ -179,44 +179,44 @@ se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es s
 
 **Devuelve:** `boolean`
 
-### `esCampo`
+### `esCampo()`
 Determina si el nodo es un campo de formulario.  
-### `padre`
+### `padre(filtro)`
 Busca en la ascendencia el elemento que coincida con el filtro, o devuelve el padre directo si filtro no está definido.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `filtro` |  |  |  |  |
 
-### `padres`
+### `padres(filtro)`
 Busca en la ascendencia todos los elementos que coincidan con el filtro.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `filtro` |  |  |  |  |
 
-### `agregarClase`
+### `agregarClase(clase)`
 Agrega una clase css a los elementos. Soporta múltiples clases separadas por espacios.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
-### `removerClase`
+### `removerClase(clase)`
 Remueve una clase css de los elementos. Soporta RegExp o múltiples clases separadas por espacios.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
-### `alternarClase`
+### `alternarClase(clase)`
 Alterna una clase css en los elementos. Soporta RegExp o múltiples clases separadas por espacios.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
-### `atributo`
+### `atributo(nombre,valor)`
 Establece o devuelve el valor de un atributo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -224,14 +224,14 @@ Establece o devuelve el valor de un atributo.
 | `nombre` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `removerAtributo`
+### `removerAtributo(nombre)`
 Remueve un atributo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
 
-### `propiedad`
+### `propiedad(nombre,valor)`
 Devuelve o asigna una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -239,13 +239,13 @@ Devuelve o asigna una propiedad.
 | `nombre` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `posicion`
+### `posicion()`
 Devuelve un objeto {x,y} con la posición relativa del elemento.  
-### `posicionEstilos`
+### `posicionEstilos()`
 Devuelve un objeto {x,y} con la posición del elemento según está establecido en sus estilos.  
-### `posicionAbsoluta`
+### `posicionAbsoluta()`
 Devuelve un objeto {x,y} con la posición absoluta del elemento.  
-### `estilos`
+### `estilos(estilo,valor)`
 Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Estilo puede ser un objeto para establecer múltiples estilos a la vez.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -253,7 +253,7 @@ Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Est
 | `estilo` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `estilo`
+### `estilo(estilo,valor)`
 Alias de estilos(estilo,valor).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -261,29 +261,29 @@ Alias de estilos(estilo,valor).
 | `estilo` |  |  |  |  |
 | `valor` |  |  |  |  |
 
-### `ancho`
+### `ancho()`
 Devuelve el ancho del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el ancho de la página. Si el elemento
 es window, devolverá el ancho de la ventana (viewport).  
-### `alto`
+### `alto()`
 Devuelve el alto del elemento, incluyendo bordes (pero no márgenes). Si el elemento es document, devolverá el alto de la página. Si el elemento
 es window, devolverá el alto de la ventana (viewport).  
-### `obtener`
+### `obtener(i)`
 Devuelve a sí mismo. El único propósito es que pueda llamarse obtener(x) en un elemento tal como si fuera NodeList, ahorrando verificar el tipo primero.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `i` |  |  |  |  |
 
-### `obtenerHtml`
+### `obtenerHtml()`
 Acceso a innerHTML.  
-### `establecerHtml`
+### `establecerHtml(html)`
 Acceso a innerHTML.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `html` |  |  |  |  |
 
-### `establecerTexto`
+### `establecerTexto(texto)`
 Acceso a innerText.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -293,30 +293,30 @@ Acceso a innerText.
 
 **Devuelve:** `Node`|`Element`
 
-### `obtenerTexto`
+### `obtenerTexto()`
 Acceso a innerText.  
 
 **Devuelve:** `string`
 
-### `clonar`
+### `clonar(conEventosDatos)`
 Clona el elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `conEventosDatos` |  |  |  |  |
 
-### `remover`
+### `remover()`
 Elimina el elemento.  
-### `desacoplar`
+### `desacoplar()`
 Desacopla el elemento del DOM (sin eliminarlo).  
-### `editable`
+### `editable(estado)`
 Establece la propiedad contentEditable.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `estado` |  |  |  |  |
 
-### `iniciarEdicion`
+### `iniciarEdicion()`
 Activa el modo de edición.  
-### `finalizarEdicion`
+### `finalizarEdicion()`
 Desactiva el modo de edición.  

@@ -4,11 +4,11 @@ Componente concreto Etiqueta.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `crear`
+### `crear()`
 Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-### `actualizar`
+### `actualizar()`
 Actualiza el componente.  
-### `establecerHtml`
+### `establecerHtml(html)`
 Reemplaza el contenido del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -18,7 +18,7 @@ Reemplaza el contenido del componente.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `establecerTexto`
+### `establecerTexto(texto)`
 Reemplaza el contenido del componente como texto plano (sin HTML).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

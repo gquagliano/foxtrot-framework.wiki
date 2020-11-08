@@ -4,7 +4,7 @@ Enrutador concreto predeterminado.
 Extiende: [`enrutador`](jsdoc-enrutador)
 ## Métodos
 
-### `obtenerUrlVista`
+### `obtenerUrlVista(ruta)`
 Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

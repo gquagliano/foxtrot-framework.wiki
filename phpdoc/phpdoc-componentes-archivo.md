@@ -5,7 +5,7 @@ Extiende: [`\componente`](phpdoc-componente)
 
 ## Métodos
 
-### `almacenarArchivo`
+### `almacenarArchivo($archivo,$destino[,$nombre,$codificar])`
 Almacena un archivo recibido en su ubicación final. Devuelve la ruta final.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -18,7 +18,7 @@ Almacena un archivo recibido en su ubicación final. Devuelve la ruta final.
 
 **Devuelve:** `string`
 
-### `recibirArchivos`
+### `recibirArchivos($archivos,$ext[,$destino,$retornoError,$codificar])`
 Procesa los archivos recibidos desde el cliente, almacenándolos localmente. Devuelve un objeto con las propiedades 'nombre' y 'archivo', con el nombre original y el
 nombre local respectivamente.  
 

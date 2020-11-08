@@ -4,7 +4,7 @@ Módulo concreto Tinymce 5.5.1.
 Extiende: [`modulo`](jsdoc-modulo)
 ## Métodos
 
-### `crear`
+### `crear(opciones)`
 Crea un editor Tinymce.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

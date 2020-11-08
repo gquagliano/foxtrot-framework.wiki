@@ -4,21 +4,21 @@ Componente concreto Opción.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar`
+### `inicializar()`
 Inicializa la instancia tras ser creada o restaurada.  
-### `crear`
+### `crear()`
 Crea el elemento del DOM para esta instancia.  
-### `editor`
+### `editor()`
 Evento `editor`.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `establecerEventos`
+### `establecerEventos()`
 Establece los eventos predeterminados.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `buscarGrupo`
+### `buscarGrupo([desactivar])`
 Busca y devuelve todos los componentes del grupo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -28,12 +28,12 @@ Busca y devuelve todos los componentes del grupo.
 
 **Devuelve:** `Object`
 
-### `desactivarGrupo`
+### `desactivarGrupo()`
 Desactiva los demás componentes del grupo.  
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `propiedadModificada`
+### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -43,7 +43,7 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `valorIndividual`
+### `valorIndividual([valor])`
 Establece o devuelve el valor del componente en forma individual, ignorando la propiedad Grupo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -53,7 +53,7 @@ Establece o devuelve el valor del componente en forma individual, ignorando la p
 
 **Devuelve:** `boolean`|[`componente`](jsdoc-componente)
 
-### `valor`
+### `valor([valor])`
 Establece o devuelve el valor del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

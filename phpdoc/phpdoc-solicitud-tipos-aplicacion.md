@@ -5,12 +5,12 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 ## Métodos
 
-### `ejecutar`
+### `ejecutar()`
 Ejecuta la solicitud.  
 
 **Devuelve:** [`\tipoSolicitud\tipos\aplicacion`](phpdoc-tiposolicitud-tipos-aplicacion)
 
-### `es` (estático)
+### `es($url,$parametros)` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -21,12 +21,12 @@ Determina si los parámetros dados a una solicitud de este tipo.
 
 **Devuelve:** `bool`
 
-### `obtenerMetodo`
+### `obtenerMetodo()`
 Devuelve el nombre del método solicitado.  
 
 **Devuelve:** `string`
 
-### `establecerMetodo`
+### `establecerMetodo($nombre)`
 Establece el nombre del método. Nota: Este valor no será sanitizado, no debe pasarse un valor obtenido desde el cliente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

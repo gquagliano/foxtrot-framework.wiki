@@ -3,74 +3,74 @@ Clase principal del sistema (prototipo).
 
 ## Métodos
 
-### `__destruct`
+### `__destruct()`
   
-### `destructor` (estático)
+### `destructor()` (estático)
   
-### `obtenerUrl` (estático)
+### `obtenerUrl()` (estático)
   
-### `esCli` (estático)
+### `esCli()` (estático)
 Devuelve true si la solicitud proviene de la línea de comandos.  
 
 **Devuelve:** `bool`
 
-### `esHttps` (estático)
+### `esHttps()` (estático)
   
-### `establecerEnrutador` (estático)
-  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$obj` |  |  |  |  |
-
-### `obtenerEnrutador` (estático)
-  
-### `establecerEnrutadorAplicacion` (estático)
+### `establecerEnrutador($obj)` (estático)
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$obj` |  |  |  |  |
 
-### `obtenerAplicacion` (estático)
+### `obtenerEnrutador()` (estático)
+  
+### `establecerEnrutadorAplicacion($obj)` (estático)
+  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$obj` |  |  |  |  |
+
+### `obtenerAplicacion()` (estático)
 Devuelve la instancia de la clase de aplicación.  
 
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
-### `aplicacion` (estático)
+### `aplicacion()` (estático)
 Alias de obtenerAplicacion().  
 
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
-### `obtenerAplicacionPublica` (estático)
+### `obtenerAplicacionPublica()` (estático)
 Devuelve la instancia de la clase pública de aplicación.  
 
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)
 
-### `obtenerJsonAplicacion` (estático)
+### `obtenerJsonAplicacion()` (estático)
 Devuelve el objeto de parámetros de la aplicación ("JSON").  
 
 **Devuelve:** `object`
 
-### `obtenerNombreAplicacion` (estático)
+### `obtenerNombreAplicacion()` (estático)
 Devuelve el nombre de la aplicación.  
 
 **Devuelve:** `string`
 
-### `definirConstantes` (protegido, estático)
+### `definirConstantes()` (protegido, estático)
   
-### `definirConstantesAplicacion` (protegido, estático)
+### `definirConstantesAplicacion()` (protegido, estático)
   
-### `incluirArchivos` (protegido, estático)
+### `incluirArchivos()` (protegido, estático)
   
-### `cargarAplicacion` (estático)
+### `cargarAplicacion([$aplicacion])` (estático)
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$aplicacion` |  |  | Si | `null` |
 
-### `fabricarEnrutador` (estático)
+### `fabricarEnrutador($enrutador,$uri,$params)` (estático)
 Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido removida la base (prefijo).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -82,24 +82,24 @@ Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido
 
 **Devuelve:** `string`
 
-### `inicializarEnrutador` (protegido, estático)
+### `inicializarEnrutador()` (protegido, estático)
 Prepara de enrutador para la ejecución.  
-### `inicializar` (estático)
+### `inicializar([$aplicacion])` (estático)
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$aplicacion` |  |  | Si | `null` |
 
-### `inicializarCli` (estático)
+### `inicializarCli()` (estático)
 Inicializa el framework desde la línea de comandos.  
-### `error` (estático)
+### `error()` (estático)
   
-### `ejecutar` (estático)
+### `ejecutar()` (estático)
   
-### `detener` (estático)
+### `detener()` (estático)
   
-### `prepararUri` (estático)
+### `prepararUri($uri)` (estático)
 Limpia una URI.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -109,7 +109,7 @@ Limpia una URI.
 
 **Devuelve:** `string`
 
-### `prepararNombreClase` (estático)
+### `prepararNombreClase($nombre)` (estático)
 Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio
 de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo:
 `espacio/consulta-producto` -> `[nombre=>consultaProducto,espacio=>\espacio]`.  
@@ -121,7 +121,7 @@ de nombres relativo respectivamente. Removerá caracteres inválidos y convertir
 
 **Devuelve:** `object`
 
-### `prepararNombreMetodo` (estático)
+### `prepararNombreMetodo($nombre)` (estático)
 Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: `consulta-producto` -> `consultaProducto`).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -131,12 +131,12 @@ Valida y corrije un nombre de método. Removerá caracteres inválidos y convert
 
 **Devuelve:** `string`
 
-### `obtenerInstanciaBd` (estático)
+### `obtenerInstanciaBd()` (estático)
 Devuelve la instancia de la clase \bd, creándola si es necesario.  
 
 **Devuelve:** [`\bd`](phpdoc-bd)
 
-### `obtenerInstanciaModelo` (estático)
+### `obtenerInstanciaModelo($nombre[,$bd])` (estático)
 Crea y deuvelve una instancia de un modelo de datos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -147,7 +147,7 @@ Crea y deuvelve una instancia de un modelo de datos.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerInstanciaModulo` (estático)
+### `obtenerInstanciaModulo($nombre[,$publico])` (estático)
 Crea y deuvelve una instancia de un módulo dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -158,7 +158,7 @@ Crea y deuvelve una instancia de un módulo dado su nombre.
 
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
-### `obtenerInstanciaComponente` (estático)
+### `obtenerInstanciaComponente($nombre[,$publico])` (estático)
 Crea y deuvelve una instancia de un componente dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -169,7 +169,7 @@ Crea y deuvelve una instancia de un componente dado su nombre.
 
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
-### `obtenerInstanciaControlador` (estático)
+### `obtenerInstanciaControlador($nombre[,$publico])` (estático)
 Crea y devuelve una instancia de un controlador dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -180,7 +180,7 @@ Crea y devuelve una instancia de un controlador dado su nombre.
 
 **Devuelve:** [`\controlador`](phpdoc-controlador)
 
-### `obtenerVista` (estático)
+### `obtenerVista($nombre)` (estático)
 Devuelve un objeto los parámetros y el cuerpo de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -190,7 +190,7 @@ Devuelve un objeto los parámetros y el cuerpo de una vista.
 
 **Devuelve:** `object`
 
-### `devolverVista` (estático)
+### `devolverVista($nombre)` (estático)
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

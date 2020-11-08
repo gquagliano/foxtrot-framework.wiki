@@ -17,14 +17,14 @@ Nombre de la tabla.
 
 ## Métodos
 
-### `__construct`
+### `__construct([$bd])`
 Constructor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$bd` | [`\bd`](phpdoc-bd) | Instancia de la interfaz de base de datos (por defecto, utilizará la conexión abierta, no iniciará una nueva conexión). | Si | `null` |
 
-### `fabricarEntidad`
+### `fabricarEntidad([$fila])`
 Crea y devuelve una instancia de la entidad de este modelo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -34,22 +34,22 @@ Crea y devuelve una instancia de la entidad de este modelo.
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
 
-### `obtenerNombreTabla`
+### `obtenerNombreTabla()`
 Devuelve el nombre de la tabla.  
 
 **Devuelve:** `string`
 
-### `obtenerNombre`
+### `obtenerNombre()`
 Devuelve el nombre del modelo.  
 
 **Devuelve:** `string`
 
-### `singular`
+### `singular()`
 Devuelve el nombre de las entidades.  
 
 **Devuelve:** `string`
 
-### `fabricarModelo` (estático)
+### `fabricarModelo($modelo[,$bd])` (estático)
 Crea y devuelve una instancia del modelo especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -60,39 +60,39 @@ Crea y devuelve una instancia del modelo especificado.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `cargarEstructura` (protegido)
+### `cargarEstructura()` (protegido)
 Carga la configuración desde los metadatos de la clase de la entidad.  
-### `obtenerCampos`
+### `obtenerCampos()`
 Devuelve los campos de las entidades de este modelo.  
 
 **Devuelve:** `object`
 
-### `reiniciar`
+### `reiniciar()`
 Reinicia el repositorio.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerUltimaConsulta`
+### `obtenerUltimaConsulta()`
 Devuelve la información de la última consulta realizada.  
 
 **Devuelve:** `object`
 
-### `mostrarSql` (protegido)
+### `mostrarSql()` (protegido)
 Devuelve la última consulta SQL ejecutada en formato para exportar.  
 
 **Devuelve:** `string`
 
-### `obtenerId`
+### `obtenerId()`
 Devuelve el ID de la entidad. Tras la inserción de una fila, será el último ID insertado.  
 
 **Devuelve:** `int`|`null`
 
-### `id`
+### `id()`
 Alias de `obtenerId()`.  
 
 **Devuelve:** `int`|`null`
 
-### `seleccionar`
+### `seleccionar($campos)`
 Establece los campos a seleccionar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -102,7 +102,7 @@ Establece los campos a seleccionar.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `establecerAlias`
+### `establecerAlias($alias)`
 Establece el alias para la próxima consulta.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -112,7 +112,7 @@ Establece el alias para la próxima consulta.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionar`
+### `relacionar($campo,$tipo,$modelo,$alias,$condicion[,$parametros])`
 Establece una relación con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -127,7 +127,7 @@ Establece una relación con otro modelo, dado su nombre, clase o instancia. Pued
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionarUnoAUno`
+### `relacionarUnoAUno($campo,$modelo,$alias,$condicion[,$parametros])`
 Establece una relación 1:1 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -141,7 +141,7 @@ Establece una relación 1:1 con otro modelo, dado su nombre, clase o instancia. 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionarUnoAUnoNulo`
+### `relacionarUnoAUnoNulo($campo,$modelo,$alias,$condicion[,$parametros])`
 Establece una relación 1:0 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -155,7 +155,7 @@ Establece una relación 1:0 con otro modelo, dado su nombre, clase o instancia. 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionarUnoAMuchos`
+### `relacionarUnoAMuchos($campo,$modelo,$alias,$condicion[,$parametros])`
 Establece una relación 1:N con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -169,7 +169,7 @@ Establece una relación 1:N con otro modelo, dado su nombre, clase o instancia. 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `omitirRelaciones`
+### `omitirRelaciones($campos)`
 Omite los campos relacionales.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -179,27 +179,27 @@ Omite los campos relacionales.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `omitirRelacionesUnoAMuchos`
+### `omitirRelacionesUnoAMuchos()`
 Omite solo las relaciones 1:N.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `incluirOcultos`
+### `incluirOcultos()`
 Incluye los valores de campos ocultos en la próxima consulta.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `excluirOcultos`
+### `excluirOcultos()`
 Excluye los valores de campos ocultos en la próxima consulta.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `seleccionarEliminados`
+### `seleccionarEliminados()`
 Permite que se seleccionen registros eliminados en la próxima consulta.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `procesarRelaciones`
+### `procesarRelaciones($item[,$procesarOmitidos,$procesar1n])`
 Procesa los campos relacionados sobre la instancia especificada luego de haber realizado una consulta con las relaciones desactivadas, o cuando la entidad tenga
 campos con `@omitir`.  
 
@@ -215,7 +215,6 @@ campos con `@omitir`.
 ### `donde`
 Agrega una condición.  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
@@ -245,7 +244,6 @@ Agrega una condición.
 ### `dondeComparar`
 Agrega una condición.  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
@@ -278,7 +276,6 @@ Agrega una condición.
 ### `oDonde`
 Agrega una condición `OR`.  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
@@ -308,7 +305,6 @@ Agrega una condición `OR`.
 ### `oDondeComparar`
 Agrega una condición.  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Nombre del campo a filtrar. |  |  |
@@ -341,7 +337,6 @@ Agrega una condición.
 ### `dondeNo`
 Agrega una condición negativa (los valores deben ser distintos al filtro).  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
@@ -362,7 +357,6 @@ Agrega una condición negativa (los valores deben ser distintos al filtro).
 ### `oDondeNo`
 Agrega una condición negativa (los valores deben ser distintos al filtro) `OR`.  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
@@ -380,7 +374,7 @@ Agrega una condición negativa (los valores deben ser distintos al filtro) `OR`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `dondeEn`
+### `dondeEn($campo,$valores)`
 Agrega una condición `IN()`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -391,7 +385,7 @@ Agrega una condición `IN()`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `dondeNoEn`
+### `dondeNoEn($campo,$valores)`
 Agrega una condición `NOT IN()` (negado).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -402,7 +396,7 @@ Agrega una condición `NOT IN()` (negado).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDondeEn`
+### `oDondeEn($campo,$valores)`
 Agrega una condición `OR IN()`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -413,7 +407,7 @@ Agrega una condición `OR IN()`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDondeNoEn`
+### `oDondeNoEn($campo,$valores)`
 Agrega una condición `OR NOT IN()` (negado).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -424,7 +418,7 @@ Agrega una condición `OR NOT IN()` (negado).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `dondeComo`
+### `dondeComo($campo,$valor)`
 Agrega una condición `LIKE`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -435,7 +429,7 @@ Agrega una condición `LIKE`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `dondeNoComo`
+### `dondeNoComo($campo,$valor)`
 Agrega una condición `NOT LIKE` (negado).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -446,7 +440,7 @@ Agrega una condición `NOT LIKE` (negado).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDondeComo`
+### `oDondeComo($campo,$valor)`
 Agrega una condición `OR LIKE`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -457,7 +451,7 @@ Agrega una condición `OR LIKE`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDondeNoComo`
+### `oDondeNoComo($campo,$valor)`
 Agrega una condición `OR NOT LIKE` (negado).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -468,7 +462,7 @@ Agrega una condición `OR NOT LIKE` (negado).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `agrupadoPor`
+### `agrupadoPor($campos)`
 Establece el o los campos por los cuales se agruparán los resultados.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -481,7 +475,6 @@ Establece el o los campos por los cuales se agruparán los resultados.
 ### `teniendo`
 Establece la condición `HAVING`.  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `string` | Condición como cadena SQL. Pueden insertarse parámetros con el formato `@nombre`. |  |  |
@@ -508,7 +501,7 @@ Establece la condición `HAVING`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `generarCondicion` (protegido)
+### `generarCondicion($condicion,$parametros[,$union,$operador])` (protegido)
 Genera un objeto representando intermanente una condición a partir de cualquera de los tres formatos que admiten `donde()` y `teniendo()`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -521,7 +514,7 @@ Genera un objeto representando intermanente una condición a partir de cualquera
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `limite`
+### `limite($limite,$cantidad)`
 Establece el límite.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -532,7 +525,7 @@ Establece el límite.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `paginacion`
+### `paginacion($cantidad[,$pagina])`
 Establece la paginación.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -543,7 +536,7 @@ Establece la paginación.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `ordenadoPor`
+### `ordenadoPor($campo[,$orden])`
 Establece el ordenamiento. Puede invocarse múltiples veces para establecer múltiples columnas de ordenamiento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -554,7 +547,7 @@ Establece el ordenamiento. Puede invocarse múltiples veces para establecer múl
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `establecerValores`
+### `establecerValores($objeto)`
 Establece los valores a guardar. En una segunda llamada a este método con un objeto o array, se asignarán los valores a la entidad establecida previamente. Especificar
 una entidad siempre sobreescribirá la entidad previamente asignada.  
 
@@ -565,7 +558,7 @@ una entidad siempre sobreescribirá la entidad previamente asignada.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `establecerValor`
+### `establecerValor($propiedad,$valor)`
 Establece un valor a guardar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -576,7 +569,7 @@ Establece un valor a guardar.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `establecerValoresPublicos`
+### `establecerValoresPublicos($valores)`
 Crea una nueva entidad, asignando los valores provistos mediante `entidad::establecerValoresPublicos()`, y la asigna a los valores para la próxima consulta.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -586,12 +579,12 @@ Crea una nueva entidad, asignando los valores provistos mediante `entidad::estab
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerEntidad`
+### `obtenerEntidad()`
 Devuelve los valores establecidos para guardar, que pueden haber sido actualizados tras la última consulta (por ejemplo, los IDs tras una inserción.)  
 
 **Devuelve:** `mixed`
 
-### `prepararConsulta`
+### `prepararConsulta([$operacion])`
 Prepara la consulta.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -601,12 +594,12 @@ Prepara la consulta.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `reutilizarConsulta`
+### `reutilizarConsulta()`
 Reutiliza la consulta preparada en la próxima consulta, reemplazando los parámetros, en lugar de crear una nueva.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `ejecutarConsulta`
+### `ejecutarConsulta([$operacion])`
 Ejecuta la consulta, sin devolver ningún elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -616,22 +609,22 @@ Ejecuta la consulta, sin devolver ningún elemento.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `ejecutarConsultasRelacionadas`
+### `ejecutarConsultasRelacionadas()`
 Ejecuta las consultas de inserción o actualización en los campos relacionales.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `ejecutarConsultasRelacionadasUnoAMuchos`
+### `ejecutarConsultasRelacionadasUnoAMuchos()`
 Ejecuta las consultas de inserción o actualización en los campos relacionales 1:N.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerUno`
+### `obtenerUno()`
 Ejecuta la consulta devolviendo un único elemento.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerItem`
+### `obtenerItem($id)`
 Devuelve un registro dado su ID.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -641,7 +634,7 @@ Devuelve un registro dado su ID.
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
 
-### `obtenerListado`
+### `obtenerListado([$objetoEstandar,$campos])`
 Ejecuta la consulta y devuelve un array de elementos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -655,7 +648,6 @@ Ejecuta la consulta y devuelve un array de elementos.
 ### `obtenerListadoAsociativo`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].  
 
-#### Sobrecarga 1
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$clave` | `string` | Campo a utilizar como clave del array. |  |  |
@@ -673,17 +665,17 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 
 **Devuelve:** `array`
 
-### `obtenerCantidad`
+### `obtenerCantidad()`
 Devuelve la cantidad de elementos encontrados o afectados por la última consulta.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `estimarCantidad`
+### `estimarCantidad()`
 Calcula la cantidad de elementos totales que arrojaría la consulta (puede ser aproximado) sin considerar el límite.  
 
 **Devuelve:** `int`
 
-### `eliminar`
+### `eliminar([$e])`
 Elimina los elementos que coincidan con la consulta.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -693,48 +685,48 @@ Elimina los elementos que coincidan con la consulta.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `restaurar`
+### `restaurar()`
 Restaura los elementos que coincidan con la consulta.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `guardar`
+### `guardar()`
 Guarda el elemento establecido con `establecerValores()`. El mismo será insertado si no cuenta con campo `id`, o actualizado en caso contrario.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `insertar`
+### `insertar()`
 Inserta el elemento establecido con establecerValores().  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `crear`
+### `crear()`
 Alias de `insertar()`.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `actualizar`
+### `actualizar()`
 Actualiza los elementos que coincidan con la consulta utilizando los campos del el elemento establecido con `establecerValores()`. Si no se ha establecido una
 condición, utilizará la propiedad `id`.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `comenzarTransaccion`
+### `comenzarTransaccion()`
 Comienza una transacción.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `finalizarTransaccion`
+### `finalizarTransaccion()`
 Finaliza la transacción.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `descartarTransaccion`
+### `descartarTransaccion()`
 Descarta y revierte la transacción.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `bloquear`
+### `bloquear($modo,$modelos)`
 Bloquea las tablas dadas las instancias de los modelos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -745,17 +737,17 @@ Bloquea las tablas dadas las instancias de los modelos.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `desbloquear`
+### `desbloquear()`
 Desbloquea las tablas.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerError`
+### `obtenerError()`
 Devuelve el último mensaje de error.  
 
 **Devuelve:** `string`
 
-### `prepararRelaciones`
+### `prepararRelaciones(&$alias,$recursivo,&$cadenaRelaciones)`
 Genera las relaciones automáticas a partir de los campos relacionales.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -767,7 +759,7 @@ Genera las relaciones automáticas a partir de los campos relacionales.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `construirCamposYRelaciones`
+### `construirCamposYRelaciones(&$campos,&$relaciones)`
 Genera el listado de porciones SQL para selección de campos y tablas relacionadas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -778,7 +770,7 @@ Genera el listado de porciones SQL para selección de campos y tablas relacionad
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `construirConsulta` (protegido)
+### `construirConsulta([$operacion])` (protegido)
 Construye la consulta SQL.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -788,14 +780,14 @@ Construye la consulta SQL.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `construirConsultaInsercion` (protegido)
+### `construirConsultaInsercion()` (protegido)
 Construye la consulta SQL para insertar una fila.  
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `asignarCamposRelacionales` (protegido)
+### `asignarCamposRelacionales()` (protegido)
 Asigna los valores de las propiedades relacionales a partir de las relaciones 1:1 o 1:0 en `consultaValores`.  
-### `construirCamposInsercionActualizacion` (protegido)
+### `construirCamposInsercionActualizacion(&$parametros,&$tipos[,$alias])` (protegido)
 Construye la porción SQL que contiene los campos a insertar o actualizar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -807,7 +799,7 @@ Construye la porción SQL que contiene los campos a insertar o actualizar.
 
 **Devuelve:** `string`
 
-### `determinarTipo` (protegido)
+### `determinarTipo($valor)` (protegido)
 Determina (o estima) y establece el tipo de un valor dado, devolviendo `i`, `d`, `s` o `b`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -817,12 +809,12 @@ Determina (o estima) y establece el tipo de un valor dado, devolviendo `i`, `d`,
 
 **Devuelve:** `string`
 
-### `instalar`
+### `instalar()`
 Instalación de la base de datos. Devuelve el SQL de las consultas ejecutadas (método para sobreescribir).  
 
 **Devuelve:** `string`
 
-### `prepararCadenaBusquedaFonetica`
+### `prepararCadenaBusquedaFonetica($cadena)`
 Procesa una cadena para realizar una búsqueda fonética o almacenar en el caché de búsqueda fonética.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -832,7 +824,7 @@ Procesa una cadena para realizar una búsqueda fonética o almacenar en el cach�
 
 **Devuelve:** `array`
 
-### `generarConsultaBusquedaFonetica`
+### `generarConsultaBusquedaFonetica($campo,$cadena)`
 Devuelve la porción de código SQL para realizar una búsqueda fonética. Devuelve un objeto [sql,parametros].  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

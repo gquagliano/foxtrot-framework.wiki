@@ -3,22 +3,22 @@ Métodos útiles para realizar consultas HTTP.
 
 ## Métodos
 
-### `obtenerInstanciaCurl` (estático)
+### `obtenerInstanciaCurl()` (estático)
 Devuelve la última instancia de CURL.  
 
 **Devuelve:** `resource`
 
-### `obtenerCodigoHttp` (estático)
+### `obtenerCodigoHttp()` (estático)
 Devuelve el código HTTP de retorno de la última solicitud.  
 
 **Devuelve:** `int`
 
-### `obtenerError` (estático)
+### `obtenerError()` (estático)
 Devuelve el error de la última solicitud.  
 
 **Devuelve:** `string`
 
-### `solicitud` (protegido, estático)
+### `solicitud($tipo,$url,$campos[,$encabezados,$opciones,$mantener])` (protegido, estático)
 Realiza una solicitud HTTP y devuelve el cuerpo de la respuesta  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -33,7 +33,7 @@ Realiza una solicitud HTTP y devuelve el cuerpo de la respuesta
 
 **Devuelve:** `string`|`bool`
 
-### `post` (estático)
+### `post($url,$campos[,$encabezados])` (estático)
 Realiza una solicitud HTTP GET y devuelve el cuerpo de la respuesta  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -45,7 +45,7 @@ Realiza una solicitud HTTP GET y devuelve el cuerpo de la respuesta
 
 **Devuelve:** `string`|`bool`
 
-### `get` (estático)
+### `get($url,$campos[,$encabezados])` (estático)
 Realiza una solicitud HTTP POST y devuelve el cuerpo de la respuesta  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
