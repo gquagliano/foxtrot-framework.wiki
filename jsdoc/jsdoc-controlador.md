@@ -39,19 +39,16 @@ Clase `componente` (equivalente a `parent` en OOP).
 ## Métodos
 
 ### `obtenerNombre()`
-Devuelve el nombre de la instancia.  
-
-**Devuelve:** `string`
+**Devuelve:** `string`  
+Devuelve el nombre de la instancia.
 
 ### `obtenerServidor()`
-Devuelve la instancia del gestor de la interfaz con el servidor.  
-
-**Devuelve:** [`servidor`](jsdoc-servidor)
+**Devuelve:** [`servidor`](jsdoc-servidor)  
+Devuelve la instancia del gestor de la interfaz con el servidor.
 
 ### `obtenerNombreVista()`
-Devuelve el nombre de la vista que está controlando actualmente.  
-
-**Devuelve:** `string`
+**Devuelve:** `string`  
+Devuelve el nombre de la vista que está controlando actualmente.
 
 ### `establecerVista(vista)`
 Establece la instancia de la vista que está controlando actualmente.  
@@ -60,6 +57,8 @@ Establece la instancia de la vista que está controlando actualmente.
 |--|--|--|--|--|
 | `vista` | [`Componente`](jsdoc-componente) |  |  |  |
 
+
+
 ### `obtenerVista(vista)`
 Devuelve la instancia de la vista que está controlando actualmente.  
 
@@ -67,10 +66,11 @@ Devuelve la instancia de la vista que está controlando actualmente.
 |--|--|--|--|--|
 | `vista` | [`Componente`](jsdoc-componente) |  |  |  |
 
-### `obtenerComponentes()`
-Devuelve el listado de componentes.  
 
-**Devuelve:** [`componente[]`](jsdoc-componente)
+
+### `obtenerComponentes()`
+**Devuelve:** [`componente[]`](jsdoc-componente)  
+Devuelve el listado de componentes.
 
 ### `agregarComponente(componente[,nombre])`
 Agrega la instancia del componente al repositorio.  
@@ -100,12 +100,16 @@ Establece el nombre de la instancia (método para sobreescribir).
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
 
+
+
 ### `establecerNombreControlador(nombre)`
 Establece el nombre de la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
+
+
 
 ### `fabricarControlador(nombre,fn)`
 Fabrica una instancia de un controlador concreto dada su función.  
@@ -115,16 +119,20 @@ Fabrica una instancia de un controlador concreto dada su función.
 | `nombre` |  |  |  |  |
 | `fn` |  |  |  |  |
 
-### `inicializar()`
-Inicializa la instancia (método para sobreescribir).  
-### `inicializarControlador()`
-Inicializa la instancia.  
-### `obtenerPropiedades()`
-Devuelve los parámetros del controlador para su almacenamiento.  
-### `obtenerValores()`
-Devuelve los valores del controlador (propiedades asignadas en this.valores).  
 
-**Devuelve:** `Object`
+
+### `inicializar()`  
+Inicializa la instancia (método para sobreescribir).
+
+### `inicializarControlador()`  
+Inicializa la instancia.
+
+### `obtenerPropiedades()`  
+Devuelve los parámetros del controlador para su almacenamiento.
+
+### `obtenerValores()`
+**Devuelve:** `Object`  
+Devuelve los valores del controlador (propiedades asignadas en this.valores).
 
 ### `establecerValores(obj)`
 Establece los valores del controlador.  
@@ -136,10 +144,12 @@ Establece los valores del controlador.
 
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
-### `inicializado()`
-Evento 'Inicializado' (método para sobreescribir).  
-### `listo()`
-Evento 'Listo' (método para sobreescribir).  
+### `inicializado()`  
+Evento 'Inicializado' (método para sobreescribir).
+
+### `listo()`  
+Evento 'Listo' (método para sobreescribir).
+
 ### `navegacion(nombreVista)`
 Evento 'Navegación' (método para sobreescribir).  
 
@@ -147,10 +157,12 @@ Evento 'Navegación' (método para sobreescribir).
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
+
+
 ### `volver()`
-Evento 'Volver' (método para sobreescribir).  
+**Devuelve:** `boolean`  
+Evento 'Volver' (método para sobreescribir).
 
-**Devuelve:** `boolean`
+### `errorServidor()`  
+Evento 'Error Servidor' (método para sobreescribir).
 
-### `errorServidor()`
-Evento 'Error Servidor' (método para sobreescribir).  

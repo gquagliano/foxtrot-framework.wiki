@@ -10,9 +10,13 @@ Utilidades para consultas AJAX
 | `param` |  |  |  |  |
 
 
+
+
 ## Métodos
 
-### `obtenerXhr()`
-  
-### `abortar()`
-  
+### `obtenerXhr()`  
+
+
+### `abortar()`  
+
+

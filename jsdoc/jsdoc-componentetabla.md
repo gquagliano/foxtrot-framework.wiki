@@ -4,10 +4,12 @@ Componente concreto Tabla de datos.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente tras la modificación de una propiedad.  
 
@@ -17,6 +19,8 @@ Actualiza el componente tras la modificación de una propiedad.
 | `valor` |  |  |  |  |
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
+
+
 
 ### `establecerDatos(obj[,actualizar])`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
@@ -30,29 +34,24 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `actualizar()`
-Actualiza el componente.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Actualiza el componente.
 
 ### `mostrarMensajeSinDatos()`
-Genera la fila con el mensaje de tabla sin datos.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Genera la fila con el mensaje de tabla sin datos.
 
 ### `buscarFilas()`
-Devuelve los componentes fila que no sean autogenerados.  
-
-**Devuelve:** [`Componente[]`](jsdoc-componente)
+**Devuelve:** [`Componente[]`](jsdoc-componente)  
+Devuelve los componentes fila que no sean autogenerados.
 
 ### `generarEncabezados()`
-Genera el encabezado de la tabla  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Genera el encabezado de la tabla
 
 ### `generarFilas()`
-Genera las filas de la tabla  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Genera las filas de la tabla
 
 ### `valor([valor])`
 Devuelve o establece el valor del componente.  
@@ -65,14 +64,12 @@ Devuelve o establece el valor del componente.
 **Devuelve:** `*`
 
 ### `obtenerDatosActualizados()`
-Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)  
-
-**Devuelve:** `Object[]`
+**Devuelve:** `Object[]`  
+Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
 
 ### `obtenerValores()`
-Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.  
-
-**Devuelve:** `Object`
+**Devuelve:** `Object`  
+Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
 
 ### `agregarFila(obj)`
 Agrega una nueva fila.  

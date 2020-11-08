@@ -18,9 +18,8 @@ Clase `componente` (equivalente a `parent` en OOP).
 ## Métodos
 
 ### `obtenerServidor()`
-Devuelve la instancia del gestor de la interfaz con el servidor.  
-
-**Devuelve:** [`Servidor`](jsdoc-servidor)
+**Devuelve:** [`Servidor`](jsdoc-servidor)  
+Devuelve la instancia del gestor de la interfaz con el servidor.
 
 ### `fabricarModulo(fn)`
 Fabrica una instancia de un módulo concreto dada su función.  
@@ -33,12 +32,10 @@ Fabrica una instancia de un módulo concreto dada su función.
 **Devuelve:** [`modulo`](jsdoc-modulo)
 
 ### `inicializar()`
-Inicializa la instancia tras ser creada (método para sobreescribir).  
-
-**Devuelve:** [`modulo`](jsdoc-modulo)
+**Devuelve:** [`modulo`](jsdoc-modulo)  
+Inicializa la instancia tras ser creada (método para sobreescribir).
 
 ### `inicializarModulo()`
-Inicializa la instancia tras ser creada.  
-
-**Devuelve:** [`modulo`](jsdoc-modulo)
+**Devuelve:** [`modulo`](jsdoc-modulo)  
+Inicializa la instancia tras ser creada.
 

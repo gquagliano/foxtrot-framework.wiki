@@ -3,8 +3,9 @@ Clase base de los enrutadores.
 
 ## Métodos
 
-### `__construct()`
-Constructor.  
+### `__construct()`  
+Constructor.
+
 ### `establecerSolicitud($uri,$params)`
 Establece la solicitud a analizar.  
 
@@ -27,9 +28,8 @@ Determina la URL de una vista.
 **Devuelve:** `string`
 
 ### `obtenerUrlRecursosAplicacion()`
-Devuelve la URL de recursos de la aplicación.  
-
-**Devuelve:** `string`
+**Devuelve:** `string`  
+Devuelve la URL de recursos de la aplicación.
 
 ### `obtenerUrlEstilosVista($nombre)`
 Determina la URL del archivo CSS de una vista.  
@@ -52,39 +52,32 @@ Determina la URL del controlador de una vista.
 **Devuelve:** `string`
 
 ### `obtenerNombreVistaPrincipal()`
-Devuelve el nombre de la vista principal.  
-
-**Devuelve:** `string`
+**Devuelve:** `string`  
+Devuelve el nombre de la vista principal.
 
 ### `analizar()`
-Analiza la URL provista, estableciendo las propiedades del entutador.  
-
-**Devuelve:** [`\enrutador`](phpdoc-enrutador)
+**Devuelve:** [`\enrutador`](phpdoc-enrutador)  
+Analiza la URL provista, estableciendo las propiedades del entutador.
 
 ### `solicitudValida()` (protegido)
-Determina si el último análisis resultó en una solicitud válida.  
-
-**Devuelve:** `bool`
+**Devuelve:** `bool`  
+Determina si el último análisis resultó en una solicitud válida.
 
 ### `obtenerUri()`
-Devuelve la URI actual.  
-
-**Devuelve:** `string`
+**Devuelve:** `string`  
+Devuelve la URI actual.
 
 ### `obtenerParametros()`
-Devuelve los parámetros actuales.  
-
-**Devuelve:** `object`
+**Devuelve:** `object`  
+Devuelve los parámetros actuales.
 
 ### `obtenerError()`
-Devuelve si el análisis resultó o no en un error.  
-
-**Devuelve:** `bool`
+**Devuelve:** `bool`  
+Devuelve si el análisis resultó o no en un error.
 
 ### `obtenerRecurso()`
-Devuelve el recurso establecido.  
-
-**Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
+**Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)  
+Devuelve el recurso establecido.
 
 ### `establecerRecurso($recurso)`
 Establece el recurso que responderá a la solicitud.  
@@ -108,9 +101,8 @@ sanitizado, no debe pasarse un valor obtenido desde el cliente.
 **Devuelve:** [`\tipoSolicitud`](phpdoc-tiposolicitud)
 
 ### `obtenerRedireccionamiento()`
-Devuelve un objeto con el redireccionamiento a realizar, o null.  
-
-**Devuelve:** `object`
+**Devuelve:** `object`  
+Devuelve un objeto con el redireccionamiento a realizar, o null.
 
 ### `establecerRedireccionamiento($destino[,$codigo])`
 Establece un redireccionamiento. Únicamente válido durante la etapa de análisis.  
@@ -124,7 +116,6 @@ Establece un redireccionamiento. Únicamente válido durante la etapa de anális
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 ### `establecerError()`
-Establece que la solicitud es errónea. Únicamente válido durante la etapa de análisis.  
-
-**Devuelve:** [`\enrutador`](phpdoc-enrutador)
+**Devuelve:** [`\enrutador`](phpdoc-enrutador)  
+Establece que la solicitud es errónea. Únicamente válido durante la etapa de análisis.
 

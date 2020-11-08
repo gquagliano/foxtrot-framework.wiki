@@ -4,12 +4,15 @@ Componente concreto Contenedor de menú.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-### `editor()`
-Evento 'Editor'.  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
+### `editor()`  
+Evento 'Editor'.
+
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente. propiedad puede estar definido tras la modificación de una propiedad.  
 
@@ -19,6 +22,8 @@ Actualiza el componente. propiedad puede estar definido tras la modificación de
 | `valor` |  |  |  |  |
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
+
+
 
 ### `seleccionado(estado)`
 Evento 'Seleccionado'.  
@@ -31,9 +36,8 @@ Evento 'Seleccionado'.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `gestionarAncla()`
-Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.
 
 ### `abrir`
 Abre el menú flotante o deslizable de acuerdo a su configuración.  
@@ -65,9 +69,8 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrar()`
-Cierra el menú flotante o deslizable.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Cierra el menú flotante o deslizable.
 
 ### `alternar`
 Abre o cierra el menú flotante o deslizable.  
@@ -104,4 +107,6 @@ Evento `navegación`.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
+
+
 

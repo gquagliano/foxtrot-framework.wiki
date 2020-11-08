@@ -4,12 +4,15 @@ Componente concreto Pestaña.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-### `insertado()`
-Evento 'Insertado' (componente creado o movido en modo de edición).  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
+### `insertado()`  
+Evento 'Insertado' (componente creado o movido en modo de edición).
+
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente tras la modificación de una propiedad.  
 
@@ -20,25 +23,23 @@ Actualiza el componente tras la modificación de una propiedad.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `actualizarContenedor()`
-Actualiza el contenedor de pestañas (componente Pestañas).  
 
-**Devuelve:** [`componentePestana`](jsdoc-componentepestana)
+
+### `actualizarContenedor()`
+**Devuelve:** [`componentePestana`](jsdoc-componentepestana)  
+Actualiza el contenedor de pestañas (componente Pestañas).
 
 ### `activar()`
-Activa, o trae al frente, la pestaña.  
-
-**Devuelve:** [`componentePestana`](jsdoc-componentepestana)
+**Devuelve:** [`componentePestana`](jsdoc-componentepestana)  
+Activa, o trae al frente, la pestaña.
 
 ### `desactivar()`
-Desactiva la pestaña.  
-
-**Devuelve:** [`componentePestana`](jsdoc-componentepestana)
+**Devuelve:** [`componentePestana`](jsdoc-componentepestana)  
+Desactiva la pestaña.
 
 ### `esActiva()`
-Devuelve si la pestaña es la pestaña activa o no.  
-
-**Devuelve:** `boolean`
+**Devuelve:** `boolean`  
+Devuelve si la pestaña es la pestaña activa o no.
 
 ### `eliminar(descendencia)`
 Elimina el componente.  

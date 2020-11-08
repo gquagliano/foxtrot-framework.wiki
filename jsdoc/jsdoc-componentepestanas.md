@@ -4,12 +4,15 @@ Componente concreto Bloque de pestañas.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-### `listo()`
-Evento 'Listo'.  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
+### `listo()`  
+Evento 'Listo'.
+
 ### `actualizarEncabezados([regenerar])`
 Regenera los botones del encabezado.  
 
@@ -21,9 +24,8 @@ Regenera los botones del encabezado.
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 ### `desactivarTodas()`
-Desactiva todas las pestañas.  
-
-**Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
+**Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)  
+Desactiva todas las pestañas.
 
 ### `activarPestana(pestana)`
 Activa una pestaña dado su orden o instancia.  

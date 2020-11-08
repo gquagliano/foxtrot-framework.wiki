@@ -24,9 +24,8 @@ Establece la URL para las próximas consultas.
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `abortarTodo()`
-Aborta todas las solicitudes en curso.  
-
-**Devuelve:** [`servidor`](jsdoc-servidor)
+**Devuelve:** [`servidor`](jsdoc-servidor)  
+Aborta todas las solicitudes en curso.
 
 ### `invocarMetodo([opciones])`
 Invoca un método en un controlador de servidor.  

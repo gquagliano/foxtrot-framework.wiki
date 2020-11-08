@@ -22,16 +22,23 @@ Constructor. Los parámetros omitidos o nulos serán recuperados desde \configur
 | `$prefijo` | `string` | Prefijo de las tablas (el prefijo `#__` en los nombres de tablas será reemplazado automáticamente por este valor). | Si | `null` |
 | `$puerto` | `int` | Puerto del servidor. | Si | `3306` |
 
-### `__destruct()`
-  
-### `obtenerId()`
-Devuelve el último ID insertado.  
-### `obtenerNumeroFilas()`
-Devuelve el número de filas afectadas por la última consulta, ya sea una selección (cantidad de filas seleccionadas) como una actualización (cantidad de filas afectadas.)  
-### `obtenerError()`
-Devuelve la descripción del último error.  
-### `obtenerNumeroError()`
-Devuelve el número o código del último error.  
+
+
+### `__destruct()`  
+
+
+### `obtenerId()`  
+Devuelve el último ID insertado.
+
+### `obtenerNumeroFilas()`  
+Devuelve el número de filas afectadas por la última consulta, ya sea una selección (cantidad de filas seleccionadas) como una actualización (cantidad de filas afectadas.)
+
+### `obtenerError()`  
+Devuelve la descripción del último error.
+
+### `obtenerNumeroError()`  
+Devuelve el número o código del último error.
+
 ### `establecerCredenciales([$servidor,$usuario,$contrasena,$nombre,$prefijo,$puerto])`
 Establece las credenciales. Los parámetros omitidos o nulos serán recuperados desde \configuracion. No afectará la conexión actualmente establecida.  
 
@@ -47,10 +54,12 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 
 **Devuelve:** [`\bd`](phpdoc-bd)
 
-### `conectar()`
-Abre la conexión a la base de datos.  
-### `desconectar()`
-Cierra la conexión a la base de datos.  
+### `conectar()`  
+Abre la conexión a la base de datos.
+
+### `desconectar()`  
+Cierra la conexión a la base de datos.
+
 ### `reemplazarPrefijo($q)`
 Reemplaza el prefijo `#__` antes de los nombres de tabla por el prefijo real de las mismas.  
 
@@ -58,12 +67,17 @@ Reemplaza el prefijo `#__` antes de los nombres de tabla por el prefijo real de 
 |--|--|--|--|--|
 | `$q` |  |  |  |  |
 
-### `comenzarTransaccion()`
-Abre una transacción.  
-### `finalizarTransaccion()`
-Finaliza la transacción.  
-### `descartarTransaccion()`
-Descarta la transacción, revirtiendo sus efectos.  
+
+
+### `comenzarTransaccion()`  
+Abre una transacción.
+
+### `finalizarTransaccion()`  
+Finaliza la transacción.
+
+### `descartarTransaccion()`  
+Descarta la transacción, revirtiendo sus efectos.
+
 ### `bloquear($modo,$tablas)`
 Bloquea las tablas.  
 
@@ -72,8 +86,11 @@ Bloquea las tablas.
 | `$modo` | `string` | Modo: 'lectura' o 'escritura'. |  |  |
 | `$tablas` | `string[]` | Tablas a bloquear. |  |  |
 
-### `desbloquear()`
-Desbloquea las tablas.  
+
+
+### `desbloquear()`  
+Desbloquea las tablas.
+
 ### `consulta($q[,$parametros,$tipos])`
 Ejecuta una consulta MySQL y devuelve una instancia de resultado. La cadena `#__` previo a un nombre de tabla se reemplazará
 por el prefijo.  
@@ -83,6 +100,8 @@ por el prefijo.
 | `$q` |  |  |  |  |
 | `$parametros` |  |  | Si | `null` |
 | `$tipos` |  |  | Si | `null` |
+
+
 
 ### `preparar($q[,$parametros,$tipos])`
 Comienza una consulta preparada. La cadena `#__` previo a un nombre de tabla se reemplazará
@@ -94,8 +113,11 @@ por el prefijo.
 | `$parametros` |  |  | Si | `null` |
 | `$tipos` |  |  | Si | `null` |
 
-### `ejecutar()`
-Ejecuta una sentencia preparada y devuelve una instancia de resultado.  
+
+
+### `ejecutar()`  
+Ejecuta una sentencia preparada y devuelve una instancia de resultado.
+
 ### `asignar($parametros[,$tipos])`
 Asigna nuevos parámetros a una sentencia preparada.  
 
@@ -104,8 +126,11 @@ Asigna nuevos parámetros a una sentencia preparada.
 | `$parametros` |  |  |  |  |
 | `$tipos` |  |  | Si | `null` |
 
-### `liberar()`
-Destruye la sentencia preparada.  
+
+
+### `liberar()`  
+Destruye la sentencia preparada.
+
 ### `escape($cadena)`
 Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL, tomando en cuenta el conjunto de caracteres actual de la conexión.  
 

@@ -10,5 +10,8 @@ Gestión de elementos editables (contenteditable).
 |--|--|--|--|--|
 | `elem` |  |  |  |  |
 
-### `ocultarBarra()`
-  
+
+
+### `ocultarBarra()`  
+
+

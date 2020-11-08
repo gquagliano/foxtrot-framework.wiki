@@ -21,6 +21,8 @@ Devuelve un elemento dado su índice, o null.
 |--|--|--|--|--|
 | `i` |  |  |  |  |
 
+
+
 ### `metadato(clave,valor)`
 Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadatos común a todos los elementos.  
 
@@ -28,6 +30,8 @@ Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadato
 |--|--|--|--|--|
 | `clave` |  |  |  |  |
 | `valor` |  |  |  |  |
+
+
 
 ### `dato(clave,valor)`
 Establece o devuelve datos (dataset) del elemento.  
@@ -37,12 +41,16 @@ Establece o devuelve datos (dataset) del elemento.
 | `clave` |  |  |  |  |
 | `valor` |  |  |  |  |
 
+
+
 ### `valor(valor)`
 Devuelve o establece el valor del campo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` |  |  |  |  |
+
+
 
 ### `anexar(elemento)`
 Agrega los elementos especificados a los elementos de esta instancia.  
@@ -51,12 +59,16 @@ Agrega los elementos especificados a los elementos de esta instancia.
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
+
+
 ### `anteponer(elemento)`
 Agrega los elementos especificados antes del primer hijo de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
+
+
 
 ### `insertarAntes(elemento)`
 Agrega los elementos especificados a antes de los elementos de esta instancia.  
@@ -65,12 +77,16 @@ Agrega los elementos especificados a antes de los elementos de esta instancia.
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
 
+
+
 ### `insertarDespues(elemento)`
 Agrega los elementos especificados después de los elementos de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `elemento` |  |  |  |  |
+
+
 
 ### `agregarClase(clase)`
 Agrega una clase css a los elementos. Soporta múltiples clases separadas por espacios.  
@@ -79,6 +95,8 @@ Agrega una clase css a los elementos. Soporta múltiples clases separadas por es
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
+
+
 ### `removerClase(clase)`
 Remueve una clase css de los elementos. Soporta RegExp o múltiples clases separadas por espacios.  
 
@@ -86,12 +104,16 @@ Remueve una clase css de los elementos. Soporta RegExp o múltiples clases separ
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
 
+
+
 ### `alternarClase(clase)`
 Alterna una clase css en los elementos. Soporta RegExp o múltiples clases separadas por espacios.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `clase` |  |  |  |  |
+
+
 
 ### `atributo(nombre,valor)`
 Establece o devuelve el valor de un atributo.  
@@ -101,12 +123,16 @@ Establece o devuelve el valor de un atributo.
 | `nombre` |  |  |  |  |
 | `valor` |  |  |  |  |
 
+
+
 ### `removerAtributo(nombre)`
 Remueve un atributo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
+
+
 
 ### `propiedad(nombre,valor)`
 Devuelve o asigna una propiedad.  
@@ -116,6 +142,8 @@ Devuelve o asigna una propiedad.
 | `nombre` |  |  |  |  |
 | `valor` |  |  |  |  |
 
+
+
 ### `estilos(estilo,valor)`
 Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Estilo puede ser un objeto para establecer múltiples estilos a la vez.  
 
@@ -123,6 +151,8 @@ Devuelve el valor del estilo, si valor no está definido, o asigna el mismo. Est
 |--|--|--|--|--|
 | `estilo` |  |  |  |  |
 | `valor` |  |  |  |  |
+
+
 
 ### `estilo(estilo,valor)`
 Alias de estilos(estilo,valor).  
@@ -132,12 +162,16 @@ Alias de estilos(estilo,valor).
 | `estilo` |  |  |  |  |
 | `valor` |  |  |  |  |
 
+
+
 ### `establecerHtml(html)`
 Acceso a innerHTML.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `html` |  |  |  |  |
+
+
 
 ### `establecerTexto(texto)`
 Acceso a innerText.  
@@ -146,10 +180,14 @@ Acceso a innerText.
 |--|--|--|--|--|
 | `texto` |  |  |  |  |
 
-### `remover()`
-Elimina el elemento.  
-### `desacoplar()`
-Desacopla el elemento del DOM (sin eliminarlo).  
+
+
+### `remover()`  
+Elimina el elemento.
+
+### `desacoplar()`  
+Desacopla el elemento del DOM (sin eliminarlo).
+
 ### `evento(nombre,funcion,captura)`
   
 
@@ -159,12 +197,16 @@ Desacopla el elemento del DOM (sin eliminarlo).
 | `funcion` | `*` |  |  |  |
 | `captura` | `*` |  |  |  |
 
+
+
 ### `ejecutarEvento(nombre)`
 Ejecuta todos los manejadores asignados a un evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del evento. |  |  |
+
+
 
 ### `eventoFiltrado(nombre,filtro,funcion,estricto)`
 Establece una función que será invocada cuando el evento suceda en los hijos que coincidan con el filtro. Si estricto es true, sólo se invocará cuando el 
@@ -177,10 +219,11 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 | `funcion` |  |  |  |  |
 | `estricto` |  |  |  |  |
 
-### `removerEventos()`
-Remueve todos los manejadores de eventos asignados.  
 
-**Devuelve:** [`EventTarget`](jsdoc-eventtarget)
+
+### `removerEventos()`
+**Devuelve:** [`EventTarget`](jsdoc-eventtarget)  
+Remueve todos los manejadores de eventos asignados.
 
 ### `removerEvento(nombre,funcion,captura)`
   
@@ -190,4 +233,6 @@ Remueve todos los manejadores de eventos asignados.
 | `nombre` | `*` |  |  |  |
 | `funcion` | `*` |  |  |  |
 | `captura` | `*` |  |  |  |
+
+
 

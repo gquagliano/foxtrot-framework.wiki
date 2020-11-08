@@ -4,12 +4,15 @@ Componente concreto Campo de búsqueda.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia.  
-### `establecerEventos()`
-Establece los eventos predeterminados.  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia.
+
+### `establecerEventos()`  
+Establece los eventos predeterminados.
+
 ### `buscar(texto[,valor])`
 Inicia una nueva búsqueda.  
 
@@ -32,14 +35,12 @@ Aborta la búsqueda actual.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrarResultados()`
-Cierra el desplegable de resultados.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Cierra el desplegable de resultados.
 
 ### `mostrarResultados()`
-Muestra el desplegable de resultados.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Muestra el desplegable de resultados.
 
 ### `establecerValor(indice)`
 Establece el valor entre los resultados de la búsqueda.  
@@ -58,6 +59,8 @@ Mueve la selección arriba/abajo.
 |--|--|--|--|--|
 | `ev` | `Event` |  |  |  |
 
+
+
 ### `procesarIntro(ev)`
 Procesa la tecla Intro (distinto al evento Intro).  
 
@@ -75,6 +78,8 @@ Evento Modificacion.
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
 
+
+
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
 
@@ -85,10 +90,11 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `listo()`
-Evento Listo.  
 
-**Devuelve:** [`componente`](jsdoc-componente)
+
+### `listo()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Evento Listo.
 
 ### `valor([valor])`
 Devuelve o establece el valor del componente.  
@@ -101,7 +107,6 @@ Devuelve o establece el valor del componente.
 **Devuelve:** `*`|`undefined`
 
 ### `obtenerItem()`
-Devuelve el objeto correspondiente al item seleccionado.  
-
-**Devuelve:** `Object`
+**Devuelve:** `Object`  
+Devuelve el objeto correspondiente al item seleccionado.
 

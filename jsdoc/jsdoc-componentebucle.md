@@ -4,12 +4,15 @@ Componente concreto Bucle.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
-### `listo()`
-Evento Listo.  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
+### `listo()`  
+Evento Listo.
+
 ### `establecerDatos(obj[,actualizar])`
 Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
 
@@ -22,14 +25,12 @@ Establece el origen de datos. El mismo será aplicado a toda la descendencia en 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `actualizar()`
-Actualiza el componente.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Actualiza el componente.
 
 ### `mostrarMensajeSinDatos()`
-Genera el mensaje de bloque sin datos.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Genera el mensaje de bloque sin datos.
 
 ### `generarItem(hijo,obj,indice)`
 Genera y devuelve un nuevo item.  
@@ -44,9 +45,8 @@ Genera y devuelve un nuevo item.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `generarItems()`
-Genera los items del componente.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Genera los items del componente.
 
 ### `valor([valor])`
 Devuelve o establece el valor del componente.  
@@ -59,14 +59,12 @@ Devuelve o establece el valor del componente.
 **Devuelve:** `*`
 
 ### `obtenerDatosActualizados()`
-Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)  
-
-**Devuelve:** `Object[]`
+**Devuelve:** `Object[]`  
+Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
 
 ### `obtenerValores()`
-Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.  
-
-**Devuelve:** `Object`
+**Devuelve:** `Object`  
+Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
 
 ### `agregarElemento(obj)`
 Agrega un nuevo elemento.  

@@ -4,10 +4,12 @@ Componente concreto Campo.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
 ### `intro(ev)`
 Evento Intro.  
 
@@ -28,13 +30,13 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `cargarTinymce()`
-Carga y configura el editor de texto.  
 
-**Devuelve:** [`componente`](jsdoc-componente)
+
+### `cargarTinymce()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Carga y configura el editor de texto.
 
 ### `removerTinymce()`
-Remueve el editor de texto.  
-
-**Devuelve:** [`componente`](jsdoc-componente)
+**Devuelve:** [`componente`](jsdoc-componente)  
+Remueve el editor de texto.
 

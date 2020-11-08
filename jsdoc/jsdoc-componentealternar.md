@@ -4,19 +4,19 @@ Componente concreto Opción.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia.  
-### `editor()`
-Evento `editor`.  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
 
-**Devuelve:** [`Componente`](jsdoc-componente)
+### `crear()`  
+Crea el elemento del DOM para esta instancia.
+
+### `editor()`
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Evento `editor`.
 
 ### `establecerEventos()`
-Establece los eventos predeterminados.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Establece los eventos predeterminados.
 
 ### `buscarGrupo([desactivar])`
 Busca y devuelve todos los componentes del grupo.  
@@ -29,9 +29,8 @@ Busca y devuelve todos los componentes del grupo.
 **Devuelve:** `Object`
 
 ### `desactivarGrupo()`
-Desactiva los demás componentes del grupo.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Desactiva los demás componentes del grupo.
 
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
@@ -42,6 +41,8 @@ Actualiza el componente.
 | `valor` |  |  |  |  |
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
+
+
 
 ### `valorIndividual([valor])`
 Establece o devuelve el valor del componente en forma individual, ignorando la propiedad Grupo.  

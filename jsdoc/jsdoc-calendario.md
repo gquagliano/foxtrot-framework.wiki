@@ -15,6 +15,8 @@ Constructor de calendarios HTML.
 | `retorno` | `function` | Función a invocar cuando cambie el valor seleccionado. Recibirá como parámetros el nuevo valor y la instancia del calendario. | Si |  |
 
 
+
+
 ## Métodos
 
 ### `establecerOpciones(opciones)`
@@ -43,9 +45,8 @@ Construye el calendario dentro del elemento especificado.
 **Devuelve:** [`Calendario`](jsdoc-calendario)
 
 ### `construirCuerpo()`
-Construye o reconstruye el cuerpo del calendario.  
-
-**Devuelve:** [`Calendario`](jsdoc-calendario)
+**Devuelve:** [`Calendario`](jsdoc-calendario)  
+Construye o reconstruye el cuerpo del calendario.
 
 ### `valor([valor])`
 Establece o devuelve la fecha actual en tiempo epoch.  
@@ -58,7 +59,6 @@ Establece o devuelve la fecha actual en tiempo epoch.
 **Devuelve:** `number`|`Object`
 
 ### `destruir()`
-Remueve y destruye el DOM del calendario.  
-
-**Devuelve:** [`Calendario`](jsdoc-calendario)
+**Devuelve:** [`Calendario`](jsdoc-calendario)  
+Remueve y destruye el DOM del calendario.
 

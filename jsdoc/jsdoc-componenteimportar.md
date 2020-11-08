@@ -5,26 +5,26 @@ Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
 ### `controlador()`
-Devuelve la instancia del controlador de la vista que contiene.  
-
-**Devuelve:** [`controlador`](jsdoc-controlador)|`null`
+**Devuelve:** [`controlador`](jsdoc-controlador)|`null`  
+Devuelve la instancia del controlador de la vista que contiene.
 
 ### `vista()`
-Devuelve la instancia de la vista que contiene.  
-
-**Devuelve:** [`componente`](jsdoc-componente)|`null`
+**Devuelve:** [`componente`](jsdoc-componente)|`null`  
+Devuelve la instancia de la vista que contiene.
 
 ### `obtenerNombreVista()`
-Devuelve el nombre de la vista que contiene.  
+**Devuelve:** `string`  
+Devuelve el nombre de la vista que contiene.
 
-**Devuelve:** `string`
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia.  
-### `listo()`
-Evento Listo.  
+### `crear()`  
+Crea el elemento del DOM para esta instancia.
+
+### `listo()`  
+Evento Listo.
+
 ### `eventoExterno(valor,evento)`
 Recepción de eventos externos.  
 
@@ -33,10 +33,11 @@ Recepción de eventos externos.
 | `valor` | `*` |  |  |  |
 | `evento` | `Object` |  |  |  |
 
-### `actualizar()`
-Actualiza el componente y la vista que contiene.  
 
-**Devuelve:** [`componenteImportar`](jsdoc-componenteimportar)
+
+### `actualizar()`
+**Devuelve:** [`componenteImportar`](jsdoc-componenteimportar)  
+Actualiza el componente y la vista que contiene.
 
 ### `navegacion(nombreNuevaVista)`
 Evento 'navegación'.  
@@ -44,6 +45,8 @@ Evento 'navegación'.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombreNuevaVista` | `string` |  |  |  |
+
+
 
 ### `cargarVista(nombre)`
 Inicia la carga de una vista.  
@@ -72,8 +75,9 @@ Devuelve o establece los valores de la vista que contiene.
 |--|--|--|--|--|
 | `valor` | `Object` | Valores a establecer. | Si |  |
 
-### `obtenerValores()`
-Devuelve los valores de la vista que contiene.  
 
-**Devuelve:** `Object`
+
+### `obtenerValores()`
+**Devuelve:** `Object`  
+Devuelve los valores de la vista que contiene.
 

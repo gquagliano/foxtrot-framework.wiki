@@ -4,17 +4,19 @@ Componente concreto Item de menú.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`
-Inicializa la instancia tras ser creada o restaurada.  
-### `crear()`
-Crea el elemento del DOM para esta instancia (método para sobreescribir).  
+### `inicializar()`  
+Inicializa la instancia tras ser creada o restaurada.
+
+### `crear()`  
+Crea el elemento del DOM para esta instancia (método para sobreescribir).
+
 ### `obtenerSubmenu()`
-Devuelve el componente submenú.  
+**Devuelve:** [`componente`](jsdoc-componente)  
+Devuelve el componente submenú.
 
-**Devuelve:** [`componente`](jsdoc-componente)
+### `establecerEventos()`  
+Establece los eventos.
 
-### `establecerEventos()`
-Establece los eventos.  
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
 
@@ -24,6 +26,8 @@ Actualiza el componente.
 | `valor` |  |  |  |  |
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
+
+
 
 ### `establecerEtiqueta(valor)`
 Modifica el texto de la etiqueta del menú.  
@@ -46,7 +50,6 @@ Elimina el componente (método para sobreescribir).
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrarContenedor()`
-Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.  
-
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`Componente`](jsdoc-componente)  
+Determina si el item pertenece a un menú que, a su vez, se encuentre en un contenedor de menú y, en caso afirmativo, cierra el contenedor.
 

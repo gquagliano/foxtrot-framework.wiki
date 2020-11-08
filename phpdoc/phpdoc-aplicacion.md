@@ -5,5 +5,6 @@ Extiende: [`\controlador`](phpdoc-controlador)
 
 ## Métodos
 
-### `__construct()`
-  
+### `__construct()`  
+
+

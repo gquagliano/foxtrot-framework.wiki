@@ -10,6 +10,8 @@ Intérprete de expresiones (Versión provisoria simplificada).
 | `expr` |  |  |  |  |
 
 
+
+
 ## Métodos
 
 ### `establecerVariables(obj)`
@@ -19,6 +21,8 @@ Intérprete de expresiones (Versión provisoria simplificada).
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
 
+
+
 ### `establecerFunciones(obj)`
   
 
@@ -26,10 +30,14 @@ Intérprete de expresiones (Versión provisoria simplificada).
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
 
-### `obtenerVariables()`
-  
-### `obtenerFunciones()`
-  
+
+
+### `obtenerVariables()`  
+
+
+### `obtenerFunciones()`  
+
+
 ### `establecerExpresion(expr)`
   
 
@@ -37,14 +45,19 @@ Intérprete de expresiones (Versión provisoria simplificada).
 |--|--|--|--|--|
 | `expr` |  |  |  |  |
 
-### `ejecutar()`
-  
+
+
+### `ejecutar()`  
+
+
 ### `esExpresion(obj)`
 Determina si un objeto es una expresión o no.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
+
+
 
 ### `contieneExpresion(obj)`
 Determina si una cadena probablemente contiene expresiones o no.  
@@ -53,6 +66,8 @@ Determina si una cadena probablemente contiene expresiones o no.
 |--|--|--|--|--|
 | `obj` |  |  |  |  |
 
+
+
 ### `establecerVariablesGlobales(obj)`
 Establece las variables que estarán siempre disponibles al utilizar expresion.evaluar().  
 
@@ -60,12 +75,16 @@ Establece las variables que estarán siempre disponibles al utilizar expresion.e
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto cuyas propiedades se corresponden con los nombres de variables. |  |  |
 
+
+
 ### `establecerFuncionesGlobales(obj)`
 Establece las funciones que estarán siempre disponibles al utilizar expresion.evaluar().  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto cuyas propiedades se corresponden con los nombres de funciones. |  |  |
+
+
 
 ### `evaluar(cadena)`
 Busca y ejecuta todas las expresiones presentes en una cadena. Las llaves pueden escaparse con \{ \} para evitar que una expresión sea evaluada.  

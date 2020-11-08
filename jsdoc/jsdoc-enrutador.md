@@ -17,10 +17,14 @@ Fabrica una instancia de un controlador concreto dada su función.
 | `nombre` |  |  |  |  |
 | `fn` |  |  |  |  |
 
-### `inicializar()`
-Inicializa la instancia (método para sobreescribir).  
-### `inicializarControlador()`
-Inicializa la instancia.  
+
+
+### `inicializar()`  
+Inicializa la instancia (método para sobreescribir).
+
+### `inicializarControlador()`  
+Inicializa la instancia.
+
 ### `obtenerUrlVista(ruta)`
 Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).  
 
@@ -28,10 +32,14 @@ Devuelve la URL de una vista dado su nombre o ruta (método para sobreescribir).
 |--|--|--|--|--|
 | `ruta` | `string` | Cadena a evaluar. |  |  |
 
+
+
 ### `obtenerNombreVista(url)`
 Devuelve el nombre de una vista dada su URL (método para sobreescribir).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `url` | `string` | URL a evaluar. |  |  |
+
+
 

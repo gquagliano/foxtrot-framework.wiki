@@ -3,10 +3,12 @@ Métodos y propiedades añadidos al prototipo de `Object`.
 
 ## Métodos
 
-### `esComponente()`
-Determina si un objeto es instancia de un componente.  
-### `esControlador()`
-Determina si un objeto es instancia de un controlador.  
+### `esComponente()`  
+Determina si un objeto es instancia de un componente.
+
+### `esControlador()`  
+Determina si un objeto es instancia de un controlador.
+
 ### `porCada(fn)`
 Implementación de forEach en objetos.  
 
@@ -14,21 +16,26 @@ Implementación de forEach en objetos.
 |--|--|--|--|--|
 | `fn` |  |  |  |  |
 
+
+
 ### `intercambiar()`
-Genera y devuelve un nuevo objeto intercambiando las claves por los valores.  
+**Devuelve:** `Object`  
+Genera y devuelve un nuevo objeto intercambiando las claves por los valores.
 
-**Devuelve:** `Object`
+### `aArray()`  
+Devuelve un array con los valores del objeto (descartando las propiedades).
 
-### `aArray()`
-Devuelve un array con los valores del objeto (descartando las propiedades).  
-### `vacio()`
-Determina si el objeto es un objeto vacío.  
+### `vacio()`  
+Determina si el objeto es un objeto vacío.
+
 ### `clonar(asignar)`
 Clona el objeto. El parámetro asignar permite asignar o reemplazar propiedades en la nueva instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `asignar` |  |  |  |  |
+
+
 
 ### `copiarDe(obj,reemplazar)`
 Copia las propiedades desde el objeto asignado.  
@@ -38,12 +45,15 @@ Copia las propiedades desde el objeto asignado.
 | `obj` |  |  |  |  |
 | `reemplazar` |  |  |  |  |
 
-### `prototipo()`
-Devuelve el prototipo del objeto (atajo).  
-### `cttr()`
-Devuelve el prototipo del objeto (atajo).  
-### `esModulo()`
-Determina si un objeto es instancia de un módulo.  
 
-**Devuelve:** `boolean`
+
+### `prototipo()`  
+Devuelve el prototipo del objeto (atajo).
+
+### `cttr()`  
+Devuelve el prototipo del objeto (atajo).
+
+### `esModulo()`
+**Devuelve:** `boolean`  
+Determina si un objeto es instancia de un módulo.
 

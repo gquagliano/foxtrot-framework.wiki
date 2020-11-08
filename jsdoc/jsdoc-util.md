@@ -95,9 +95,8 @@ Busca una propiedad anidada dada su ruta separada por puntos.
 **Devuelve:** `*`|`undefined`
 
 ### `cadenaAzar()`
-Genera y devuelve una cadena de caracteres al azar.  
-
-**Devuelve:** `string`
+**Devuelve:** `string`  
+Genera y devuelve una cadena de caracteres al azar.
 
 ### `trim(cadena,caracteres)`
 Trim con expresión regular.  
@@ -128,6 +127,8 @@ Convierte un archivo a una cadena (Data URL).
 | `archivo` | [`File`](jsdoc-file) | Archivo. |  |  |
 | `retorno` | `function` | Función de retorno. |  |  |
 
+
+
 ### `azar(min,max)`
 Devuelve un entero aleatoreo en el rango dado.  
 
@@ -156,12 +157,16 @@ Dado un color en hexagesimal en formato `#RRGGBB`, `#RRGGBBAA`, `#RGB` o `#RGBA`
 |--|--|--|--|--|
 | `hex` |  |  |  |  |
 
+
+
 ### `hexARgb(hex)`
 Dado un color en hexagesimal en formato `#RRGGBB`, `#RRGGBBAA`, `#RGB` o `#RGBA`, devuelve un objeto con sus componentes RGB y Alpha.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `hex` |  |  |  |  |
+
+
 
 ### `rgbaAString(color)`
 Convierte y devuelve la representación CSS del color.  
@@ -170,6 +175,8 @@ Convierte y devuelve la representación CSS del color.
 |--|--|--|--|--|
 | `color` |  |  |  |  |
 
+
+
 ### `separarUnaVez(cadena,delimitador)`
 Separa la cadena por el delimitador solo una vez, aunque el delimitador vuelva a aparecer posteriormente.  
 
@@ -177,6 +184,8 @@ Separa la cadena por el delimitador solo una vez, aunque el delimitador vuelva a
 |--|--|--|--|--|
 | `cadena` |  |  |  |  |
 | `delimitador` |  |  |  |  |
+
+
 
 ### `separarGrupos(delimitadorComienzo,delimitadorFinal,cadena,escape)`
 Divide una cadena por dos delimitadores (comienzo y fin) siempre y cuando estén emparejados y no estén escapados (no tiene en cuenta la presencia de comillas).  
@@ -188,12 +197,16 @@ Divide una cadena por dos delimitadores (comienzo y fin) siempre y cuando estén
 | `cadena` |  |  |  |  |
 | `escape` |  |  |  |  |
 
+
+
 ### `procesarValores(data)`
 Procesa una cadena o un array de cadenas y los convierte a sus tipos correspondientes.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `data` |  |  |  |  |
+
+
 
 ### `validarEmail(v)`
 Valida una dirección de email.  
@@ -202,12 +215,16 @@ Valida una dirección de email.
 |--|--|--|--|--|
 | `v` |  |  |  |  |
 
+
+
 ### `nl2br(t)`
 Convierte los saltos de línea en `<br>`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `t` |  |  |  |  |
+
+
 
 ### `periodo(v,format)`
 Genera la descripción de un período de tiempo.  
@@ -217,6 +234,8 @@ Genera la descripción de un período de tiempo.
 | `v` |  |  |  |  |
 | `format` |  |  |  |  |
 
+
+
 ### `tamanoArchivo(bytes,si)`
 Convierte bytes a formato legible.  
 
@@ -224,6 +243,8 @@ Convierte bytes a formato legible.
 |--|--|--|--|--|
 | `bytes` |  |  |  |  |
 | `si` |  |  |  |  |
+
+
 
 ### `completarIzquierda(str,len,pad)`
   
@@ -234,6 +255,8 @@ Convierte bytes a formato legible.
 | `len` |  |  |  |  |
 | `pad` |  |  |  |  |
 
+
+
 ### `completarDerecha(str,len,pad)`
   
 
@@ -243,6 +266,8 @@ Convierte bytes a formato legible.
 | `len` |  |  |  |  |
 | `pad` |  |  |  |  |
 
+
+
 ### `minutosAHoras(q,str)`
 Convierte una cantidad de minutos (entero) a `horas:minutos`.  
 
@@ -251,12 +276,16 @@ Convierte una cantidad de minutos (entero) a `horas:minutos`.
 | `q` |  |  |  |  |
 | `str` |  |  |  |  |
 
+
+
 ### `horasAMinutos(q)`
 Convierte una hora (string con formato `horas:minutos`) a un entero representando la cantidad de minutos correspondiente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `q` |  |  |  |  |
+
+
 
 ### `horasAMinutosUtc(q)`
   
@@ -265,12 +294,16 @@ Convierte una hora (string con formato `horas:minutos`) a un entero representand
 |--|--|--|--|--|
 | `q` |  |  |  |  |
 
+
+
 ### `horasASegundos(q)`
 Convierte una hora (string con formato `horas:minutos`) a un entero representando la cantidad de segundos correspondientes.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `q` |  |  |  |  |
+
+
 
 ### `horasASegundosUtc(q)`
 Convierte una hora (string con formato `horas:minutos`) a un entero representando la cantidad de segundos correspondientes. Convierte
@@ -280,12 +313,16 @@ la salida a UTC según la zona horaria actual.
 |--|--|--|--|--|
 | `q` |  |  |  |  |
 
+
+
 ### `segundosAHoras(v)`
   
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `v` |  |  |  |  |
+
+
 
 ### `segundosAHorasUtc(v)`
   
@@ -294,6 +331,8 @@ la salida a UTC según la zona horaria actual.
 |--|--|--|--|--|
 | `v` |  |  |  |  |
 
+
+
 ### `epochAMinutos(q)`
 Obtiene la cantidad de minutos desde las 0:00 de la fecha epoch especificada.  
 
@@ -301,12 +340,16 @@ Obtiene la cantidad de minutos desde las 0:00 de la fecha epoch especificada.
 |--|--|--|--|--|
 | `q` |  |  |  |  |
 
+
+
 ### `epochAFecha(v)`
 Convierte una fecha epoch (UTC) a un objeto Date.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `v` |  |  |  |  |
+
+
 
 ### `diasEntre(a,b)`
 Devuelve la cantidad de días transcurridos entre dos fechas.  
@@ -316,8 +359,11 @@ Devuelve la cantidad de días transcurridos entre dos fechas.
 | `a` |  |  |  |  |
 | `b` |  |  |  |  |
 
-### `obtenerSegundosZonaHoraria()`
-Devuelve la diferencia UTC en segundos.  
+
+
+### `obtenerSegundosZonaHoraria()`  
+Devuelve la diferencia UTC en segundos.
+
 ### `fecha(d,f)`
 Convierte una fecha a string. La salida será UTC.  
 
@@ -325,6 +371,8 @@ Convierte una fecha a string. La salida será UTC.
 |--|--|--|--|--|
 | `d` |  |  |  |  |
 | `f` |  |  |  |  |
+
+
 
 ### `fechaHora(v,f)`
 Convierte una fecha a cadena, incluyendo horas y minutos. La salida será UTC. Esta función es alias de `this.dateToString(v,f)` con distinto valor predeterminado para `f`.  
@@ -334,6 +382,8 @@ Convierte una fecha a cadena, incluyendo horas y minutos. La salida será UTC. E
 | `v` |  |  |  |  |
 | `f` |  |  |  |  |
 
+
+
 ### `fechaLocal(d,f)`
 Convierte una fecha a cadena. La salida se convertirá a hora local.  
 
@@ -341,6 +391,8 @@ Convierte una fecha a cadena. La salida se convertirá a hora local.
 |--|--|--|--|--|
 | `d` |  |  |  |  |
 | `f` |  |  |  |  |
+
+
 
 ### `fechaHoraLocal(v,f)`
 Convierte una fecha a string, incluyendo horas y minutos. La salida se convertirá a hora local. Esta función es alias de `this.dateToStringLocal(v,f)` con distinto valor predeterminado para `f`.  
@@ -350,12 +402,16 @@ Convierte una fecha a string, incluyendo horas y minutos. La salida se convertir
 | `v` |  |  |  |  |
 | `f` |  |  |  |  |
 
+
+
 ### `cadenaAFecha(v)`
 Convierte un string representando una fecha en formato `d/m/Y H:i:s` o `Y-m-d H:i:s` a un objeto `Date`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `v` |  |  |  |  |
+
+
 
 ### `cadenaAEpoch(v)`
 Convierte un string representando una fecha en formato `d/m/Y H:i:s` (se asume UTC) a tiempo epoch.  
@@ -364,12 +420,16 @@ Convierte un string representando una fecha en formato `d/m/Y H:i:s` (se asume U
 |--|--|--|--|--|
 | `v` |  |  |  |  |
 
+
+
 ### `convertirAFecha(v)`
 Convierte una fecha a un objeto `Date`, autodetectando su formato.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `v` |  |  |  |  |
+
+
 
 ### `convertirAEpoch(v)`
 Convierte una fecha a tiempo epoch, autodetectando su formato.  
@@ -378,6 +438,8 @@ Convierte una fecha a tiempo epoch, autodetectando su formato.
 |--|--|--|--|--|
 | `v` |  |  |  |  |
 
+
+
 ### `fechaAEpoch(d)`
 Convierte un objeto Date a tiempo epoch (UTC).  
 
@@ -385,16 +447,22 @@ Convierte un objeto Date a tiempo epoch (UTC).
 |--|--|--|--|--|
 | `d` |  |  |  |  |
 
-### `epoch()`
-Devuelve el tiempo epoch actual (UTC).  
-### `epochLocal()`
-Devuelve el tiempo epoch actual (zona local).  
+
+
+### `epoch()`  
+Devuelve el tiempo epoch actual (UTC).
+
+### `epochLocal()`  
+Devuelve el tiempo epoch actual (zona local).
+
 ### `epochAUtc(v)`
 Convierte un epoch local a UTC.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `v` |  |  |  |  |
+
+
 
 ### `epochALocal(v)`
 Convierte un epoch UTC a local.  
@@ -403,12 +471,16 @@ Convierte un epoch UTC a local.
 |--|--|--|--|--|
 | `v` |  |  |  |  |
 
+
+
 ### `medianoche(d)`
 Devuelve un objeto `Date` a las 0:00 (local) del día de la fecha especificada.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `d` |  |  |  |  |
+
+
 
 ### `formatoNumero(v,decimalPlaces)`
 Trunca y formatea a string un número a la cantidad de decimales.  
@@ -418,6 +490,8 @@ Trunca y formatea a string un número a la cantidad de decimales.
 | `v` |  |  |  |  |
 | `decimalPlaces` |  |  |  |  |
 
+
+
 ### `redondear(v,decimalPlaces)`
 Trunca un número a la cantidad de decimales manteniendo el tipo.  
 
@@ -425,6 +499,8 @@ Trunca un número a la cantidad de decimales manteniendo el tipo.
 |--|--|--|--|--|
 | `v` |  |  |  |  |
 | `decimalPlaces` |  |  |  |  |
+
+
 
 ### `recorrerSinRecursion(arr,prop,fn,afterFn,par)`
 Recorre un array de objetos multidimensional sin recursión (utilizando una pila) para mayor eficiencia.  
@@ -437,6 +513,8 @@ Recorre un array de objetos multidimensional sin recursión (utilizando una pila
 | `afterFn` |  |  |  |  |
 | `par` |  |  |  |  |
 
+
+
 ### `buscar(arr,prop,val,returnIndex)`
 Permite buscar un elemento de un array de objetos comparando por una propiedad determinada.  
 
@@ -446,4 +524,6 @@ Permite buscar un elemento de un array de objetos comparando por una propiedad d
 | `prop` |  |  |  |  |
 | `val` |  |  |  |  |
 | `returnIndex` |  |  |  |  |
+
+
 
