@@ -20,7 +20,7 @@ Actualiza el componente tras modificarse el valor de una propiedad.
 
 
 ### `crear()`  
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia.
 
 ### `abrir([retorno])`
 Abre el diálogo.  

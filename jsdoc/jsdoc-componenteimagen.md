@@ -12,7 +12,7 @@ Inicializa la instancia tras ser creada o restaurada.
 Recupera desde el DOM los valores de las propiedades.
 
 ### `crear()`  
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia.
 
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  

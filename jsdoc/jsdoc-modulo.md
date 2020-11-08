@@ -33,7 +33,7 @@ Fabrica una instancia de un módulo concreto dada su función.
 
 ### `inicializar()`
 **Devuelve:** [`modulo`](jsdoc-modulo)  
-Inicializa la instancia tras ser creada (método para sobreescribir).
+Inicializa la instancia tras ser creada.
 
 ### `inicializarModulo()`
 **Devuelve:** [`modulo`](jsdoc-modulo)  

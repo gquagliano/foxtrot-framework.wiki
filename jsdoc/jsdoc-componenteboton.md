@@ -5,7 +5,7 @@ Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
 ### `crear()`  
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia.
 
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  

@@ -94,7 +94,7 @@ Elimina las referencias a la instancia del componente.
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
 ### `establecerNombre(nombre)`
-Establece el nombre de la instancia (método para sobreescribir).  
+Establece el nombre de la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -122,7 +122,7 @@ Fabrica una instancia de un controlador concreto dada su función.
 
 
 ### `inicializar()`  
-Inicializa la instancia (método para sobreescribir).
+Inicializa la instancia.
 
 ### `inicializarControlador()`  
 Inicializa la instancia.
@@ -145,13 +145,13 @@ Establece los valores del controlador.
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
 ### `inicializado()`  
-Evento 'Inicializado' (método para sobreescribir).
+Evento 'Inicializado'.
 
 ### `listo()`  
-Evento 'Listo' (método para sobreescribir).
+Evento 'Listo'.
 
 ### `navegacion(nombreVista)`
-Evento 'Navegación' (método para sobreescribir).  
+Evento 'Navegación'.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -161,8 +161,8 @@ Evento 'Navegación' (método para sobreescribir).
 
 ### `volver()`
 **Devuelve:** `boolean`  
-Evento 'Volver' (método para sobreescribir).
+Evento 'Volver'.
 
 ### `errorServidor()`  
-Evento 'Error Servidor' (método para sobreescribir).
+Evento 'Error Servidor'.
 

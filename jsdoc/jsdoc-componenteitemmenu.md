@@ -8,7 +8,7 @@ Extiende: [`componente`](jsdoc-componente)
 Inicializa la instancia tras ser creada o restaurada.
 
 ### `crear()`  
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia.
 
 ### `obtenerSubmenu()`
 **Devuelve:** [`componente`](jsdoc-componente)  
@@ -40,7 +40,7 @@ Modifica el texto de la etiqueta del menú.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `eliminar([descendencia])`
-Elimina el componente (método para sobreescribir).  
+Elimina el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

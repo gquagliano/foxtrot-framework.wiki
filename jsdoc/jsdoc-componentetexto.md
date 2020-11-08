@@ -8,10 +8,10 @@ Extiende: [`componente`](jsdoc-componente)
 Inicializa la instancia.
 
 ### `crear()`  
-Crea el elemento del DOM para esta instancia (método para sobreescribir).
+Crea el elemento del DOM para esta instancia.
 
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
-Actualiza el componente tras la modificación de una propiedad (método para sobreescribir).  
+Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

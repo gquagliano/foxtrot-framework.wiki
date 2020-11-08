@@ -26,19 +26,19 @@ Fabrica una instancia de una aplicación concreta dada su función.
 
 
 ### `inicializar()`  
-Inicializa la instancia (método para sobreescribir).
+Inicializa la instancia.
 
 ### `inicializarAplicacion()`  
 Inicializa la instancia.
 
 ### `inicializado()`  
-Evento 'Inicializado' (método para sobreescribir).
+Evento 'Inicializado'.
 
 ### `listo()`  
-Evento 'Listo' (método para sobreescribir).
+Evento 'Listo'.
 
 ### `navegacion(nombreVista)`
-Evento 'Navegación' (método para sobreescribir).  
+Evento 'Navegación'.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -48,8 +48,8 @@ Evento 'Navegación' (método para sobreescribir).
 
 ### `volver()`
 **Devuelve:** `boolean`  
-Evento 'Volver' (método para sobreescribir).
+Evento 'Volver'.
 
 ### `errorServidor()`  
-Evento 'Error Servidor' (método para sobreescribir).
+Evento 'Error Servidor'.
 
