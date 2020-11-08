@@ -48,16 +48,26 @@ Devuelve el nombre del modelo.
 **Devuelve:** `string`  
 Devuelve el nombre de las entidades.
 
-### `fabricarModelo($modelo[,$bd])` (estático)
+### `fabricarModelo($modelo[,$bd,$replicarConfiguracion])`
 Crea y devuelve una instancia del modelo especificado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$modelo` | `string` | Nombre del modelo. |  |  |
 | `$bd` | [`\bd`](phpdoc-bd) | Instancia de la interfaz de base de datos (por defecto, utilizará la conexión abierta, no iniciará una nueva conexión). | Si | `null` |
+| `$replicarConfiguracion` | `bool` | Crea el modelo con la misma configuración que esta instancia con respecto al procesamiento de relaciones, campos ocultos, etc. | Si | `true` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `configurar($arr)`
+Método de uso interno.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$arr` |  |  |  |  |
+
+
 
 ### `cargarEstructura()` (protegido)  
 Carga la configuración desde los metadatos de la clase de la entidad.
