@@ -717,7 +717,7 @@ Bloquea las tablas dadas las instancias de los modelos.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$modo` | `string` | Modo (`lectura` o `escritura`). |  |  |
-| `...$modelos` | `string` | Nombre de *las tablas* a bloquear. |  |  |
+| `...$modelos` | `string` | Nombres *de los modelos* a bloquear. |  |  |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
