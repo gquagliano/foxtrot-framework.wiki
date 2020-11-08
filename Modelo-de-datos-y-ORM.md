@@ -92,13 +92,13 @@ Los caracteres especiales en valores de campos de texto son convertidos automát
 
 `@predeterminado` Valor predeterminado. Si se omite, será `NULL`, o `0` para los campos booleanos.
 
-`@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` previo a ejecutar la consulta. Nótese la diferencia con `@omitir` (omite *las relaciones*) y `@privado` (lo omite únicamente *de cara al cliente*).
+`@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` previo a ejecutar la consulta. Nótese la diferencia con `@omitir` (omite *las relaciones*) y `@privado` (lo omite únicamente *de cara al cliente*).  `$entidad->obtenerObjeto()` también excluirá los campos con `@oculto`. Ejemplo de caso de uso: Campo de hash de contraseña (solo lo necesitamos durante el inicio de sesión, en cualquier otra consulta es innecesario seleccionarlo).
 
-`@privado` Excluirá el campo al extraer los valores con `$entidad->obtenerObjeto()`. Nótese la diferencia con `@oculto` (`obtenerObjeto()` también excluirá los campos con `@oculto`).
+`@privado` Excluirá el campo al extraer los valores con `$entidad->obtenerObjeto()`. Nótese la diferencia con `@oculto` (`@privado` lo omite *solo al extraer los valores*, pero no al efectuar la consulta).
 
 `@publico` Solo los campos que cuenten con esta etiqueta podrán ser asignados mediante `establecerValoresPublicos()`. Nótese que `id` y `e` nunca pueden ser públicos, como así tampoco cualquier otra propiedad de la entidad que no sea un campo. Esto implica, por ejemplo, que al realizar un formulario de actualización, `id` debe establecerse explícitamente (`$entidad->id=123;` o mediante `establecerValores()`) antes de guardar.
 
-`@busqueda campo[,campo,...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`; tampoco es necesario especificar `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
+`@busqueda campo[,campo2,campo3...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice` ni `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
 
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
 
@@ -142,6 +142,8 @@ Durante las operaciones de inserción y actualización, serán procesados los ca
         ->guardar(); //Creará la foto y luego el usuario
 
 **Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.).
+
+**Nota:** Si existe, el método `prepararValores()` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.).
 
 **Nota:** Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
 
