@@ -83,7 +83,7 @@ Cada celda define también el encabezado de la columna, el cual será generado a
 
 Oculta o muestra el contenido del componente de acuerdo a la propiedad *Condición* (`condicion`).
 
-Es posible utilizar como condición cualquier [manejador de evento](api/cliente-js.md), o una expresión la cual será evaluada cuando cambie el orgen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado.
+Es posible utilizar como condición cualquier [manejador de evento](Controladores-JS#manejadores-de-eventos), o una expresión la cual será evaluada cuando cambie el orgen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado.
 
 El valor que se establezca al componente, ya sea mediante `establecerValores()` en la ascendencia o en la vista, o mediante `valor()`, se utilizará como origen de datos.
 
@@ -121,7 +121,7 @@ Representa un elemento que sirve como espaciador, salto de línea o relleno.
 
 ## ![](img/iconos/etiqueta.png) Etiqueta (estructura de control)
 
-Este componente permite insertar valores del origen de datos. Presenta dos posibles comportamientos: Puede especificarse una propiedad (o una ruta con formato `foo.bar`) en la propiedad Propiedad, o bien una expresión en la propiedad Contenido. Todas las propiedades del origen de datos estarán disponibles en las expresiones, además de los valores estándar ([más información sobre las expresiones](api.md)).
+Este componente permite insertar valores del origen de datos. Presenta dos posibles comportamientos: Puede especificarse una propiedad (o una ruta con formato `foo.bar`) en la propiedad Propiedad, o bien una expresión en la propiedad Contenido. Todas las propiedades del origen de datos estarán disponibles en las expresiones, además de los valores estándar ([más información sobre las expresiones](Descripción-general-del-API-de-Foxtrot#intérprete-lógico-matemático-js)).
 
 ## ![](img/iconos/fecha.png) Fecha (campo de selección de fecha)
 
@@ -171,7 +171,7 @@ Permite importar una vista embebible dentro otra vista. Casos de uso son separar
 
 Es posible configurar el componente para que importe automáticamente la vista correspondiente a la URL actual activando la propiedad Escuchar navegación.
 
-Este componente recibe eventos externos con el nombre de la vista a cargar. Es decir, un manejador de evento `nombre:vista`, donde `nombre` es el nombre del componente Importar, desencadenará la carga de la vista `vista` (Ver [Cliente JS](api/cliente-js.md) para información sobre estos).
+Este componente recibe eventos externos con el nombre de la vista a cargar. Es decir, un manejador de evento `nombre:vista`, donde `nombre` es el nombre del componente Importar, desencadenará la carga de la vista `vista`.
 
 *Cada vez que se cambie la vista, se creará una nueva instancia del controlador*.
 
@@ -213,7 +213,7 @@ Permite añadir una pestaña al componente Pestañas.
 
 El texto del botón del encabezado se establece en la propiedad *Encabezado* (`encabezado`). Las pestañas pueden activarse desde el código mediante `activar()`, o bien con `activarPestana(pestana)` o `activarPestana(indice)` del componente Pestañas.
 
-No es posible reordenar las pestañas arrastrando y soltando las mismas. Para cambiar el orden de una pestaña, deben utilizarse, desde el editor, la propiedad *Mover* (`mover`) o, desde el código fuente, el método `pestana.mover(orden)`. La pestaña será reubicada en la posición especificada dentro de los hijos del componente Pestañas, comenzando desde `0`.
+No es posible reordenar las pestañas arrastrando y soltando las mismas. Para cambiar el orden de las pestañas, deben utilizarse, desde el editor, la propiedad *Mover* o, desde el código fuente, el método `pestana.mover(orden)`. La pestaña será reubicada en la posición especificada entre los hijos del componente Pestañas, comenzando desde `0`.
 
 ## ![](img/iconos/pestanas.png) Pestañas (contenedor de pestañas)
 
