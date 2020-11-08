@@ -86,15 +86,17 @@ Los caracteres especiales en valores de campos de texto son convertidos automát
 
 `@relacion` Tipo de relación: `1:1` (uno a uno), `1:0` (uno a uno, o nulo), `1:n` (uno a muchos). Es importante considerar durante el diseño de una entidad que las relaciones uno a muchos se procesan iterando sobre todo el resultado y relacionando fila por fila, luego de realizar la consulta principal, por lo que debe utilizarse con precaución en grandes conjuntos de resultados.
 
-`@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Únicamente será cargada la relación con el método `$modelo->procesarRelaciones($entidad)`.
+`@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Si una propiedad tiene esta campo, únicamente será asignada la relación con el método `$modelo->procesarRelaciones($entidad)`.
 
 `@columna` Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@columna` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
 
 `@predeterminado` Valor predeterminado. Si se omite, será `NULL`, o `0` para los campos booleanos.
 
-`@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` antes de ejecutar una consulta. Nótese la diferencia con `@omitir`.
+`@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` previo a ejecutar la consulta. Nótese la diferencia con `@omitir` (omite *las relaciones*) y `@privado` (lo omite únicamente *de cara al cliente*).
 
-`@publico` Solo los campos que cuenten con esta etiqueta podrán ser asignados mediante `establecerValoresPublicos()`. Nótese que `id` y `e` nunca pueden ser públicos, como así tampoco cualquier otra propiedad de la entidad que no sea un campo. Esto implica que, por ejemplo, al realizar un formulario de actualización, `id` debe establecerse explícitamente (`$entidad->id=123;` o mediante `establecerValores()`) antes de guardar.
+`@privado` Excluirá el campo al extraer los valores con `$entidad->obtenerObjeto()`. Nótese la diferencia con `@oculto` (`obtenerObjeto()` también excluirá los campos con `@oculto`).
+
+`@publico` Solo los campos que cuenten con esta etiqueta podrán ser asignados mediante `establecerValoresPublicos()`. Nótese que `id` y `e` nunca pueden ser públicos, como así tampoco cualquier otra propiedad de la entidad que no sea un campo. Esto implica, por ejemplo, que al realizar un formulario de actualización, `id` debe establecerse explícitamente (`$entidad->id=123;` o mediante `establecerValores()`) antes de guardar.
 
 `@busqueda campo[,campo,...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice`; tampoco es necesario especificar `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
 
