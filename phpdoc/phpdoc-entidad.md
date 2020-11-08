@@ -52,6 +52,11 @@ debe utilizarse este método en lugar de establecerValores().
 Método para sobreescribir a ser invocado tras asignarse las propiedades de la instancia, a fin de realizar cualquier postproceso que requiera
 la entidad concreta.
 
+### `prepararValores()`
+**Devuelve:** [`\entidad`](phpdoc-entidad)  
+Método para sobreescribir a ser invocado previo a almacenarse los valores de la instancia, a fin de realizar cualquier preproceso que requiera
+la entidad concreta.
+
 ### `fabricarModelo([$bd])`
 Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entidades.  
 

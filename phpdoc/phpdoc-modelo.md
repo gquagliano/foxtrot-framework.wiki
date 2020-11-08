@@ -549,7 +549,7 @@ Establece el ordenamiento. Puede invocarse múltiples veces para establecer múl
 
 ### `establecerValores($objeto)`
 Establece los valores a guardar. En una segunda llamada a este método con un objeto o array, se asignarán los valores a la entidad establecida previamente. Especificar
-una entidad siempre sobreescribirá la entidad previamente asignada.  
+una entidad siempre reemplazará la entidad previamente asignada (en caso contrario, solo se actualizarán las propiedades incluidas en el objeto o array).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
