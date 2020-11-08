@@ -48,3 +48,24 @@ Genera y devuelve una cadena alfanumerica al azar.
 
 **Devuelve:** `string`
 
+### `formatoNumero($valor[,$decimales])` (estático)
+Aplica un formato estándar a un valor numérico.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$valor` | `int`\|`float` | Valor a formatear. |  |  |
+| `$decimales` | `int` | Cantidad de decimales. | Si | `2` |
+
+
+**Devuelve:** `string`
+
+### `minutosAHoras($min)` (estático)
+Convierte el número de minutos en H:i.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$min` | `integer` | Minutos. Admite valores negativos. |  |  |
+
+
+**Devuelve:** `string`
+

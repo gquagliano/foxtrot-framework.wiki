@@ -138,3 +138,14 @@ Envía un archivo desde el almacenamiento local al cliente. Devuelve null en cas
 
 **Devuelve:** `mixed`
 
+### `mime($ruta[,$incluirCharset])` (estático)
+Determina y devuelve el tipo MIME de un archivo a partir de su extensión.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$ruta` | `string` | Ruta local. |  |  |
+| `$incluirCharset` | `bool` | Incluye el juego de caracteres en la salida, si corresponde (tipos de texto plano). | Si | `false` |
+
+
+**Devuelve:** `string`
+
