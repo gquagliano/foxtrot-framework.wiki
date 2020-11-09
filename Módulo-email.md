@@ -1,4 +1,4 @@
-[Documentación general de los módulos](Módulos).
+🡐 [Volver a la documentación general de los módulos](Módulos)
 
 Abstrae el envío de correo electrónico implementando [PHPMailer](https://github.com/PHPMailer/PHPMailer).
 
