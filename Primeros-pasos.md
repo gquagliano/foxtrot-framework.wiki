@@ -6,7 +6,9 @@ Configurar el framework es muy sencillo.
 
 2. Clonar el repositorio, o descargarlo y extraerlo, dentro del directiorio de archivos del servidor.
 
-3. Construir el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework-master/construir/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor). Ante cambios en el código fuente del núcleo del framework, debe repetirse este proceso.
+3. Construir el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework-master/construir/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor).
+
+    Luego de actualizar tu repositorio local (`git pull`), o tras realizar cambios en el código fuente del núcleo del framework (directorio `/fuente/`), debe repetirse este proceso.
 
     *Nota:* Esto solo es necesario ya que se está trabajando con el repositorio fuente de Foxtrot. Eventualmente, se realizarán lanzamientos de producción, con el núcleo del framework ya construído, y este paso será necesario solo para aquellos que deseen realizar modificaciones sobre el mismo.
 
@@ -24,7 +26,7 @@ Para la construcción del framework y el gestor de aplicaciones:
 - Para poder realizar la compilación (cuando **no** se usen los modos de depuración), Java (JRE) debe estar disponible en el Path y debe establecerse la variable de entorno `JAVA_HOME`.
 - Tanto para poder realizar la compilación como para construir Cordova automáticamente desde el gestor, debe estar habilitada la función `shell_exec()`. Además, se recomiendan valores elevados de `max_execution_time` y `max_input_time` (`0` no es ideal) o bien permitir al gestor establecer estos valores habilitando `set_time_limit()` e `ini_set()`.
 
-Notas:
+*Notas:*
 - Utilizando FCGI, los tiempos de ejecución de este pueden ser limitantes (ej. `FcgidIOTimeout`).
 - Usualmente en instalaciones locales predeterminadas con FCGI, suele sobreescribirse el PATH desde la configuración de Apache.
 - Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` (JDK) deben estar establecidas.
@@ -55,7 +57,7 @@ Ver [Gestor de aplicaciones](Gestor-de-aplicaciones) y [Editor de vistas](Editor
 
 Acceder al gestor de aplicaciones y utilizar el comando ![](img/gestor/aplicacion.png) *Nueva aplicación*.
 
-**¿`localhost` ya está en uso?** En un entorno de desarrollo, usualmente no tendremos un dominio distinto para cada aplicación. Lo ideal es crear dominios locales modificando el [archivo hosts](https://es.wikipedia.org/wiki/Archivo_hosts).
+**¿`localhost` ya está en uso?** En un entorno de desarrollo, usualmente no tendremos un dominio distinto para cada aplicación. Lo ideal es crear dominios locales modificando el [archivo hosts](https://es.wikipedia.org/wiki/Archivo_hosts), o bien modificar el archivo `config.php` para que `localhost` apute a la aplicación en la que estamos trabajando.
 
 #### Vista de inicio
 
