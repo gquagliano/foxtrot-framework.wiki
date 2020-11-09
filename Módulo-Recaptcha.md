@@ -13,10 +13,16 @@ Se deben agregar los parámetros `recaptchaPrivado` y `recaptchaPublico` en la c
 
 `recaptchaInvisible(retorno[,accion])` Genera un nuevo token y lo devuelve como único parámetro a la función `retorno`.
 
+[Ver documentación](jsdoc-modulorecaptcha)
+
 ### Métodos servidor (Públicos)
 
 `obtenerConfiguracion()` Devuelve la configuración pública.
 
+[Ver documentación](phpdoc-modulos-publico-recaptcha)
+
 ### Métodos servidor (Privados)
 
 `verificar(token)` Verifica el token provisto.
+
+[Ver documentación](phpdoc-modulos-recaptcha)
