@@ -3,17 +3,33 @@ Clase base de los repositorios del modelo de datos.
 
 ## Propiedades
 
-### `tipoModelo`
+### `tipoModelo` (protegido)
 **Tipo:** `string`  
 Tipo del modelo de datos (asignar `modelo::class`).
 
-### `id`
+### `omitirFechas` (protegido)
+**Tipo:** `bool`  
+Establecer a `true` para omitir la creación y el mantenimiento de los campos de fecha.
+
+### `id` (protegido)
 **Tipo:** `int`  
 ID.
 
-### `e`
+### `e` (protegido)
 **Tipo:** `int`  
 Baja lógica (`1` = Registro *e*liminado).
+
+### `fecha_alta` (protegido)
+**Tipo:** `int`  
+Fecha de alta, en tiempo Epoch.
+
+### `fecha_actualizacion` (protegido)
+**Tipo:** `int`  
+Fecha de alta, en tiempo Epoch.
+
+### `fecha_baja` (protegido)
+**Tipo:** `int`  
+Fecha de alta, en tiempo Epoch.
 
 ## Métodos
 
@@ -50,12 +66,14 @@ debe utilizarse este método en lugar de establecerValores().
 ### `procesarValores()`
 **Devuelve:** [`\entidad`](phpdoc-entidad)  
 Método para sobreescribir a ser invocado tras asignarse las propiedades de la instancia, a fin de realizar cualquier postproceso que requiera
-la entidad concreta.
+la entidad concreta.  
+En caso de sobreescribir el método, generalmente *debe* invocarse `parent::procesarValores()`.
 
 ### `prepararValores()`
 **Devuelve:** [`\entidad`](phpdoc-entidad)  
 Método para sobreescribir a ser invocado previo a almacenarse los valores de la instancia, a fin de realizar cualquier preproceso que requiera
-la entidad concreta.
+la entidad concreta.  
+En caso de sobreescribir el método, generalmente *debe* invocarse `parent::prepararValores()`.
 
 ### `fabricarModelo([$bd])`
 Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entidades.  
