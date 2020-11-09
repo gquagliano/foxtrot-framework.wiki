@@ -72,11 +72,25 @@ La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la 
 
 Los caracteres especiales en valores de campos de texto son convertidos automáticamente en entidades HTML para ayudar a prevenir inyección de código. Este comportamiento se puede deshabilitar en una propiedad en particular (ver a continuación).
 
+**Fechas de alta/baja/modificación:**
+
+La clase de la entidad generará y mantendrá automáticamente los campos:
+
+- `fecha_alta` Fecha de alta.
+- `fecha_actualizacion` Fecha de actualización o modificación (incluso cuando la modificación sea establecer `e` a `1`).
+- `fecha_baja` Fecha de baja (lógica) o eliminación.
+
+Los valores de estos campos serán en tiempo Epoch.
+
+Puede omitirse este comportamiento definiendo en la entidad concreta:
+
+    public static $omitirFechas=true;
+
 **Etiquetas:**
 
 `@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero(longitud) sin signo`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero`.
 
-*Nota:* En los enteros, `(longitud)` es la longitud **en bytes**, de 1 (`TINYINT`) a 8 (`BIGINT`). Por defecto, es 6 bytes (`INT(6)`).
+*Nota:* En los enteros, `(longitud)` es la longitud **en bytes**, de 1 (`TINYINT`) a 8 (`BIGINT`). Por defecto, es 3 bytes (`MEDIUMINT`).
 
 *Nota:* En las cadenas, a partir de MySQL 5.0, la longitud está dada en *caracteres*.
 
@@ -141,9 +155,9 @@ Durante las operaciones de inserción y actualización, serán procesados los ca
         ->establecerValores($usuario)
         ->guardar(); //Creará la foto y luego el usuario
 
-**Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.).
+**Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.). Debe invocarse `parent::procesarValores()` desde este método.
 
-**Nota:** Si existe, el método `prepararValores()` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.).
+**Nota:** Si existe, el método `prepararValores()` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.). Debe invocarse `parent::prepararValores()` desde este método.
 
 **Nota:** Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
 
