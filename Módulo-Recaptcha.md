@@ -1,4 +1,4 @@
-[Documentación general de los módulos](Módulos).
+🡐 [Volver a la documentación general de los módulos](Módulos)
 
 Permite implementar [Recaptcha V3](https://developers.google.com/recaptcha/docs/v3) en cualquier vista, en forma automatizada.
 
