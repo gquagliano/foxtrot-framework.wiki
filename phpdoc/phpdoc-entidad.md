@@ -69,11 +69,17 @@ Método para sobreescribir a ser invocado tras asignarse las propiedades de la i
 la entidad concreta.  
 En caso de sobreescribir el método, generalmente *debe* invocarse `parent::procesarValores()`.
 
-### `prepararValores()`
-**Devuelve:** [`\entidad`](phpdoc-entidad)  
+### `prepararValores($operacion)`
 Método para sobreescribir a ser invocado previo a almacenarse los valores de la instancia, a fin de realizar cualquier preproceso que requiera
 la entidad concreta.  
-En caso de sobreescribir el método, generalmente *debe* invocarse `parent::prepararValores()`.
+En caso de sobreescribir el método, generalmente *debe* invocarse `parent::prepararValores($operacion)`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$operacion` | `string` | Operación en curso: `insertar` o `actualizar` |  |  |
+
+
+**Devuelve:** [`\entidad`](phpdoc-entidad)
 
 ### `fabricarModelo([$bd])`
 Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entidades.  

@@ -782,11 +782,12 @@ Construye la consulta SQL para insertar una fila.
 ### `asignarCamposRelacionales()` (protegido)  
 Asigna los valores de las propiedades relacionales a partir de las relaciones 1:1 o 1:0 en `consultaValores`.
 
-### `construirCamposInsercionActualizacion(&$parametros,&$tipos[,$alias])` (protegido)
+### `construirCamposInsercionActualizacion($operacion,&$parametros,&$tipos[,$alias])` (protegido)
 Construye la porción SQL que contiene los campos a insertar o actualizar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
+| `$operacion` |  |  |  |  |
 | `&$parametros` |  |  |  |  |
 | `&$tipos` |  |  |  |  |
 | `$alias` |  |  | Si | `true` |
