@@ -39,7 +39,7 @@ Evento 'Seleccionado'.
 **Devuelve:** [`Componente`](jsdoc-componente)  
 Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.
 
-### `abrir`
+### `abrir(a,b)`
 Abre el menú flotante o deslizable de acuerdo a su configuración.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -72,7 +72,7 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 **Devuelve:** [`Componente`](jsdoc-componente)  
 Cierra el menú flotante o deslizable.
 
-### `alternar`
+### `alternar(a,b)`
 Abre o cierra el menú flotante o deslizable.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

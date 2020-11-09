@@ -7,27 +7,27 @@ Clase base de los repositorios del modelo de datos.
 **Tipo:** `string`  
 Tipo del modelo de datos (asignar `modelo::class`).
 
-### `omitirFechas` (protegido)
+### `omitirFechas` (estático)
 **Tipo:** `bool`  
 Establecer a `true` para omitir la creación y el mantenimiento de los campos de fecha.
 
-### `id` (protegido)
+### `id`
 **Tipo:** `int`  
 ID.
 
-### `e` (protegido)
+### `e`
 **Tipo:** `int`  
 Baja lógica (`1` = Registro *e*liminado).
 
-### `fecha_alta` (protegido)
+### `fecha_alta`
 **Tipo:** `int`  
 Fecha de alta, en tiempo Epoch.
 
-### `fecha_actualizacion` (protegido)
+### `fecha_actualizacion`
 **Tipo:** `int`  
 Fecha de alta, en tiempo Epoch.
 
-### `fecha_baja` (protegido)
+### `fecha_baja`
 **Tipo:** `int`  
 Fecha de alta, en tiempo Epoch.
 

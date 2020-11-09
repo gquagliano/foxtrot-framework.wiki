@@ -78,7 +78,7 @@ Finaliza la transacción.
 ### `descartarTransaccion()`  
 Descarta la transacción, revirtiendo sus efectos.
 
-### `bloquear`
+### `bloquear($modo,$tablas[,$alias])`
 Bloquea las tablas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

@@ -38,7 +38,7 @@ Abre un libro.
 **Devuelve:** `array`  
 Devuelve el listado de hojas del libro.
 
-### `establecerHoja`
+### `establecerHoja($hoja)`
 Establece la hoja activa.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -60,7 +60,7 @@ Establece la hoja activa.
 **Devuelve:** `array`  
 Devuelve el contenido de la hoja completa, como array.
 
-### `escribirFila`
+### `escribirFila($numero,$datos[,$columna])`
 Escribe una fila, tomando cada elemento de un array como una celda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -92,7 +92,7 @@ Escribe una fila, tomando cada elemento de un array como una celda.
 
 **Devuelve:** `array`
 
-### `escribirCelda`
+### `escribirCelda($a,$b[,$c])`
 Escribe una celda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -114,7 +114,7 @@ Escribe una celda.
 
 **Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
 
-### `leerCelda`
+### `leerCelda($a[,$b])`
 Lee una celda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

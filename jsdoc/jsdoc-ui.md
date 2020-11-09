@@ -786,7 +786,7 @@ Elimina o destruye un diálogo construido con construirDialogo().
 
 
 
-### `crearDesplegable`
+### `crearDesplegable(componente,b,c)`
 Crea un desplegable debajo de un componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

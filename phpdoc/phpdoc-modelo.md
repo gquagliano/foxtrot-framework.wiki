@@ -216,7 +216,7 @@ campos con `@omitir`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `donde`
+### `donde($condicion[,$parametros])`
 Agrega una condición.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -245,7 +245,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `dondeComparar`
+### `dondeComparar($condicion,$operador[,$valor])`
 Agrega una condición.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -277,7 +277,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDonde`
+### `oDonde($condicion[,$parametros])`
 Agrega una condición `OR`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -306,7 +306,7 @@ Agrega una condición `OR`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDondeComparar`
+### `oDondeComparar($condicion,$operador[,$valor])`
 Agrega una condición.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -338,7 +338,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `dondeNo`
+### `dondeNo($condicion[,$valor])`
 Agrega una condición negativa (los valores deben ser distintos al filtro).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -358,7 +358,7 @@ Agrega una condición negativa (los valores deben ser distintos al filtro).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDondeNo`
+### `oDondeNo($condicion[,$valor])`
 Agrega una condición negativa (los valores deben ser distintos al filtro) `OR`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -476,7 +476,7 @@ Establece el o los campos por los cuales se agruparán los resultados.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `teniendo`
+### `teniendo($condicion[,$parametros])`
 Establece la condición `HAVING`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -648,7 +648,7 @@ Ejecuta la consulta y devuelve un array de elementos.
 
 **Devuelve:** `array`
 
-### `obtenerListadoAsociativo`
+### `obtenerListadoAsociativo($clave[,$valor])`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

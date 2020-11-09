@@ -5,7 +5,7 @@ Extiende: [`\enrutador`](phpdoc-enrutador)
 
 ## Propiedades
 
-### `tipo` (protegido)
+### `tipo`
 **Tipo:** [`\tipoSolicitud\tipos\vista`](phpdoc-tiposolicitud-tipos-vista)  
 
 

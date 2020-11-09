@@ -351,7 +351,7 @@ Devuelve la definición de una propiedad.
 
 
 
-### `propiedad`
+### `propiedad(a,b,c)`
 Establece o devuelve el valor de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
