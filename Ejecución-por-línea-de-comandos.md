@@ -12,6 +12,6 @@ La aplicación a ejecutar se determina a partir del parámetro `-apl`, que es ob
 - `-metodo` Nombre del método cuando se especifique `-controlador`, `-modulo` o `-componente`.
 - `-foxtrot` Operación del núcleo (por el momento, no hay operaciones que puedan servir de utilidad desde la línea de comandos).
 
-En el código de tu controlador, todos los parámetros estarán disponibles en `\solicitud::obtenerParametros()`. Nótese que este objeto presenta los nombres de los parámetros *sin guiones*: `-nombre-param` se convierte en ^nombreParam`.
+En el código de tu controlador, todos los parámetros estarán disponibles en `\solicitud::obtenerParametros()`. Nótese que este objeto presenta los nombres de los parámetros *sin guiones*: `-nombre-param` se convierte en `nombreParam`. Aquellos parámetros sin valor tendrán asignado `true`. Por ejemplo: `php cli.php -apl=aplicacion -metodo-apl=prueba -otro-parametro` resultará en `apl=>'aplicacion'`, `metodoApl=>'prueba'` y `otroParametro=>true`.
 
 En todos los casos, las clases accesibles son *únicamente las públicas* (`.pub.php`).
