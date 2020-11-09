@@ -1,4 +1,4 @@
-[Documentación general de los módulos](Módulos).
+🡐 [Volver a la documentación general de los módulos](Módulos)
 
 Importa y carga un editor de texto con formato (WYSIWYG) implementando [TinyMCE](https://www.tiny.cloud/docs/).
 
