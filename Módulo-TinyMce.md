@@ -16,6 +16,8 @@ Ninguna.
 
 `crear(opciones)` Crea el editor. `opciones` es la configuración del editor TinyMCE ([documentación](https://www.tiny.cloud/docs/configure/)).
 
+[Ver documentación](jsdoc-modulotinymce)
+
 ### Métodos servidor (Públicos)
 
 Ninguno.
