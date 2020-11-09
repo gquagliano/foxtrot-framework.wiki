@@ -5,6 +5,7 @@ Existen diferentes utilidades que se pueden incluir del lado del cliente y/o del
 - [Recaptcha (`recaptcha`)](Módulo-Recaptcha)
 - [Email (`email`)](Módulo-email)
 - [TinyMce (`tinymce`)](Módulo-TinyMce)
+- [PhpSpreadsheet (`phpspreadsheet`)](Módulo-phpspreadsheet)
 
 ### Obtener un módulo
 
