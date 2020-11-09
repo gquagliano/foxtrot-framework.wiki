@@ -157,7 +157,7 @@ Durante las operaciones de inserción y actualización, serán procesados los ca
 
 **Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.). Debe invocarse `parent::procesarValores()` desde este método.
 
-**Nota:** Si existe, el método `prepararValores()` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.). Debe invocarse `parent::prepararValores()` desde este método.
+**Nota:** Si existe, el método `prepararValores($operacion)` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.). Debe invocarse `parent::prepararValores($operacion)` desde este método.
 
 **Nota:** Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
 
