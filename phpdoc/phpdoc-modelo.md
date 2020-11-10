@@ -64,15 +64,6 @@ Crea y devuelve una instancia del modelo especificado.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `configurar($arr)`
-Método de uso interno.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$arr` |  |  |  |  |
-
-
-
 ### `cargarEstructura()` (protegido)  
 Carga la configuración desde los metadatos de la clase de la entidad.
 
@@ -190,6 +181,16 @@ Omite los campos relacionales.
 ### `omitirRelacionesUnoAMuchos()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
 Omite solo las relaciones 1:N.
+
+### `preservarRelacionados()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Al actualizar una fila, preservará las filas relacionadas en campos 1:N que no se incluyan en el listado. Esto significa que, con cada consulta, solo se actualizarán y
+se agregarán las nuevas relaciones, pero nunca se eliminarán. Por defecto, esto está desactivado.
+
+### `limpiarRelacionados()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Al actualizar una fila, se eliminarán las filas relacionadas en campos 1:N que no existan en el listado. Esto significa que, con cada consulta, solo se preservarán
+las relaciones que estén explícitamente asignadas a la entidad. Este es el comportamiento por defecto.
 
 ### `incluirOcultos()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
