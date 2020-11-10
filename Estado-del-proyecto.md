@@ -18,23 +18,21 @@
 
 En líneas generales,
 
-- (En curso) Implementar más componentes.
-- (En curso) Completar la documentación; revisar y completar JSDOC y PHPDOC; ~~mover la documentación a Wiki~~.
-- (En curso, son los nuevos módulos) Sumar librerías y clases útiles para generación de PDF, lectura y generación de archivos Excel, generación de archivos HTML desde plantillas, etc.
-- Nueva implementación del intérprete de expresiones.
+- (En curso) Implementar todos los componentes.
+- (En curso) Revisar y completar JSDOC y PHPDOC; ~~mover la documentación al Wiki~~.
+- (En curso, son los nuevos [módulos](Módulos)) Sumar librerías y clases útiles para generación de PDF, ~~lectura y generación de archivos Excel~~, generación de archivos HTML desde plantillas, etc.
+- Nueva implementación del intérprete de expresiones; sumar versión PHP.
 - Completar funcionalidad útil del editor, como deshacer, rehacer y la barra de formato de texto.
 - Revisar TODOs en el código.
-- Completar la funcionalidad del gestor de aplicaciones: ~~Renombrar, duplicar, eliminar vistas~~; gestionar controladores (actualmente se pueden crear desde el gestor); gestionar el modelo de datos (actualmente se pueden crear y sincronizar desde el gestor).
+- Completar la funcionalidad del gestor de aplicaciones: ~~Renombrar, duplicar, eliminar vistas~~; gestionar controladores (actualmente solo se pueden crear desde el gestor); gestionar el modelo de datos (actualmente solo se pueden crear y sincronizar desde el gestor).
 - Testing.
-- ~~Se deben normalizar los nombres de clases (CSS), algunos tienen prefijo `foxtrot-`, otros no.~~ Todo lo que es estilos internos, temporales o funcionales del editor y del framework debe quedar con prefijo `foxtrot-` (ejemplo `.foxtrot-arrastrable-destino`); las clases útiles y estilos de componentes, sin (ejemplo `.contenedor`).
-- ~~Crear el gestor de aplicaciones completo con ingregración en la interfaz web de los scripts y asistentes.~~
+- ~~Se deben normalizar los nombres de clases (CSS), algunos tienen prefijo `foxtrot-`, otros no.~~ Todo lo que es estilos internos, temporales o funcionales del editor y del framework debe quedar con prefijo `foxtrot-` (ejemplo `.foxtrot-arrastrable-destino`); las clases útiles y estilos de componentes, sin prefijo (ejemplo `.contenedor`).
+- Preprocesamiento de los componentes y expresiones (construcción *opcional* del contenido de la vista en PHP).
 
-Luego seguirá:
-
-- Preprocesamiento de los componentes y expresiones (en PHP).
-- Profundizar el desarrollo del editor.
+Luego seguirá:  
+- Profundizar el desarrollo del editor; mejorar usabilidad; implementar seguridad para trabajo en equipo.
 - Plantear las ideas propuestas como funcionalidad futura.
 
 ### Errores conocidos
 
-- ~~No es posible arrastrar campos de contraseña.~~
+Se comenzarán a trabajar en [Issues](https://github.com/gquagliano/experimental-foxtrot-framework/issues).
