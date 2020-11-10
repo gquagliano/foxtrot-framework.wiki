@@ -32,6 +32,16 @@ Actualiza el componente.
 
 
 
+### `valor([valor])`
+Devuelve o establece el valor del campo.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
+
+
+**Devuelve:** `*`|`undefined`
+
 ### `cargarTinymce()`
 **Devuelve:** [`componente`](jsdoc-componente)  
 Carga y configura el editor de texto.

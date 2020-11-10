@@ -397,7 +397,7 @@ Devuelve o establece el valor del componente.
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
 
-**Devuelve:** `*`|`undefined`
+**Devuelve:** [`componente`](jsdoc-componente)|`*`
 
 ### `establecerEventos()`  
 Establece los eventos predeterminados.
