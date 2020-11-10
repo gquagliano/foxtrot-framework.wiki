@@ -593,17 +593,18 @@ Establece toda la descendencia como oculta.
 **Devuelve:** `Object`  
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
 
-### `establecerValores(valores)`
+### `establecerValores(valores[,inclusoOcultos])`
 Establece los valores de todos los componentes cuyos nombres coincidan con las propiedades del objeto.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valores` | `Object` | Pares nombre/valor a asignar. |  |  |
+| `inclusoOcultos` | `boolean` | Asignar componentes ocultos también. | Si | `false` |
 
 
-**Devuelve:** [`\Componente`](jsdoc-componente)
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `limpiarValores()`
-**Devuelve:** [`\Componente`](jsdoc-componente)  
+**Devuelve:** [`componente`](jsdoc-componente)  
 Limpia los valores de todos los componentes con nombre que desciendan de este componente.
 
