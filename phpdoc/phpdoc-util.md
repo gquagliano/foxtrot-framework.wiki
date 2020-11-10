@@ -69,3 +69,14 @@ Convierte el número de minutos en H:i.
 
 **Devuelve:** `string`
 
+### `extraerPropiedad($listado,$propiedad)` (estático)
+Dado un listado de objetos (incluso entidades) o arrays asociativos, devuelve un listado conteniendo los valores de la propiedad especificada de cada uno.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$listado` | `array`\|`object` | Listado a procesar. |  |  |
+| `$propiedad` | `string` | Nombre de la propiedad (o clave, si `$listado` contiene arrays asociativos). |  |  |
+
+
+**Devuelve:** `array`
+
