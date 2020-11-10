@@ -94,6 +94,17 @@ Busca una propiedad anidada dada su ruta separada por puntos.
 
 **Devuelve:** `*`|`undefined`
 
+### `asignarPropiedad(objeto,ruta,valor)`
+Asigna el valor a una propiedad anidada dada su ruta separada por puntos.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `objeto` | `Object` | Objeto. |  |  |
+| `ruta` | `string` | Ruta a evaluar. |  |  |
+| `valor` | `*` | Valor a asignar. |  |  |
+
+
+
 ### `cadenaAzar()`
 **Devuelve:** `string`  
 Genera y devuelve una cadena de caracteres al azar.
