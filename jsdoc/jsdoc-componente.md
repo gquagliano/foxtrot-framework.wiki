@@ -390,14 +390,14 @@ Reestablece la configuración a partir de un objeto previamente generado con obt
 
 
 ### `valor([valor])`
-Devuelve o establece el valor del componente.  
+Devuelve o establece el valor del componente. Si el componente no es un campo, devolverá `null`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
 
-**Devuelve:** [`componente`](jsdoc-componente)|`*`
+**Devuelve:** [`componente`](jsdoc-componente)|`null`|`*`
 
 ### `establecerEventos()`  
 Establece los eventos predeterminados.
