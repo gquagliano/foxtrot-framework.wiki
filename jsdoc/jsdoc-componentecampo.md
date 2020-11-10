@@ -50,3 +50,7 @@ Carga y configura el editor de texto.
 **Devuelve:** [`componente`](jsdoc-componente)  
 Remueve el editor de texto.
 
+### `obtenerTinymce()`
+**Devuelve:** `Object`|`null`  
+Devuelve la instancia de TinyMCE.
+
