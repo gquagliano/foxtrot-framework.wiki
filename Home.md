@@ -21,17 +21,17 @@
 **Primeros pasos**
 
 - [Guía de instalación e inicio rápido](Primeros-pasos)
+- [Visión general del funcionamiento de las vistas y los componentes](Visión-general-del-funcionamiento-de-las-vistas-y-los-componentes)
+- [Todos los componentes](Listado-de-componentes)
 - [Estructura del sistema](Estructura-del-framework-y-las-aplicaciones)
 - [Visión general de las aplicaciones - ciclo de vida de una solicitud](Definición-y-ciclo-de-vida-de-la-aplicación)
 - [Comunicación cliente<->servidor](Comunicación-cliente-servidor)
-- [Visión general de la estructura de los componentes](Visión-general-de-la-estructura-de-los-componentes)
 
 **Documentación**
 
 - Aclaraciones generales; Estilo de código; Normalización de nombres
 - Cliente:
   - [Vistas](Vistas)
-  - [Todos los componentes](Listado-de-componentes)
   - Eventos
   - [Controladores JS](Controladores-JS)
   - Expresiones
@@ -48,7 +48,7 @@
   - [Ejecución por línea de comandos](Ejecución-por-línea-de-comandos)
 - [Módulos (cliente y servidor)](Módulos)
 - Contribuyendo o extendiendo Foxtrot:
-  - Estructura de los componentes
+  - [Visión general de la estructura de los componentes](Visión-general-de-la-estructura-de-los-componentes)
   - Funcionamiento interno de la comunicación cliente<->servidor
   - Estilo de código y lineamientos generales
   - Licencias
