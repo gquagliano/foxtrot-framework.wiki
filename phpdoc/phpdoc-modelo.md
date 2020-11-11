@@ -586,7 +586,17 @@ Crea una nueva entidad, asignando los valores provistos mediante `entidad::estab
 
 ### `obtenerEntidad()`
 **Devuelve:** `mixed`  
-Devuelve los valores establecidos para guardar, que pueden haber sido actualizados tras la última consulta (por ejemplo, los IDs tras una inserción.)
+Devuelve la entidad con la que se está trabajando.
+
+### `establecerEntidad($entidad)`
+Establece la entidad. Equivalente a `establecerValores($entidad)`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$entidad` | [`\entidad`](phpdoc-entidad) | Entidad. |  |  |
+
+
+**Devuelve:** `mixed`
 
 ### `prepararConsulta([$operacion])`
 Prepara la consulta.  
@@ -676,6 +686,16 @@ Devuelve la cantidad de elementos encontrados o afectados por la última consult
 ### `estimarCantidad()`
 **Devuelve:** `int`  
 Calcula la cantidad de elementos totales que arrojaría la consulta (puede ser aproximado) sin considerar el límite.
+
+### `clonar($clonarRelaciones)`
+Crea una copia de la entidad asignada.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `...$clonarRelaciones` | `string[]` | Nombres de los campos relacionales cuyas entidades relacionales también se deben clonar. Nótese que esto afectará solo un nivel (no recursivo). |  |  |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `eliminar([$e])`
 Elimina los elementos que coincidan con la consulta.  
