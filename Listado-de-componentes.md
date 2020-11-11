@@ -45,6 +45,8 @@ El valor que se establezca al componente, ya sea mediante `establecerValores()` 
 
 **Nota:** El componente generará los ítems *dentro del componente padre* (no dentro de sí mismo), por lo que usualmente el bucle deberá ubicarse dentro de un contenedor, una fila, etc.
 
+*Este componente toma el valor asignado como origen de datos.*
+
 ## ![](img/iconos/buscador.png) Buscador (campo de búsqueda)
 
 Al modificar el valor del campo, invocará el evento **Buscar**, el cual puede ser del lado del servidor o del cliente.
@@ -81,7 +83,7 @@ Cada celda define también el encabezado de la columna, el cual será generado a
 
 ## ![](img/iconos/condicional.png) Condicional (estructura de control)
 
-Oculta o muestra el contenido del componente de acuerdo a la propiedad *Condición* (`condicion`).
+Oculta o muestra el contenido del componente de acuerdo a la propiedad *Condición* (`condicion`). Cuando no se asigne una condición, utilizará el valor asignado mediante `valor()`. Nótese que si el componente tiene nombre, recibirá el valor correspondiente, si existe, al establecer los datos del formulario.
 
 Es posible utilizar como condición cualquier [manejador de evento](Controladores-JS#manejadores-de-eventos), o una expresión la cual será evaluada cuando cambie el orgen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado.
 
@@ -90,6 +92,8 @@ El valor que se establezca al componente, ya sea mediante `establecerValores()` 
 Cabe aclarar que el efecto es solo visual. Al obtener los valores de la vista o del formulario, no afectará la visibilidad* de los campos que contenga.
 
 *\* Nota:* En este caso, *visibilidad* no se refiere al estilo, o si el usuario puede *ver* el campo o no, sino a si su valor estaría disponible dentro del listado de componentes.
+
+*Este componente toma el valor asignado como origen de datos.*
 
 ## ![](img/iconos/contenedor.png) Contenedor
 
@@ -122,6 +126,8 @@ Representa un elemento que sirve como espaciador, salto de línea o relleno.
 ## ![](img/iconos/etiqueta.png) Etiqueta (estructura de control)
 
 Este componente permite insertar valores del origen de datos. Presenta dos posibles comportamientos: Puede especificarse una propiedad (o una ruta con formato `foo.bar`) en la propiedad Propiedad, o bien una expresión en la propiedad Contenido. Todas las propiedades del origen de datos estarán disponibles en las expresiones, además de los valores estándar ([más información sobre las expresiones](Descripción-general-del-API-de-Foxtrot#intérprete-lógico-matemático-js)).
+
+*Este componente toma el valor asignado como origen de datos.*
 
 ## ![](img/iconos/fecha.png) Fecha (campo de selección de fecha)
 
@@ -237,6 +243,8 @@ Cada fila, al igual que toda su descendencia, tendrá asignado como origen de da
     };
 
 *Nota:* Los encabezados se definen en las columnas.
+
+*Este componente toma el valor asignado como origen de datos.*
 
 ## ![](img/iconos/texto.png) Texto
 
