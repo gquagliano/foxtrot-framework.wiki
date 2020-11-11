@@ -55,6 +55,8 @@
 
 **Ejemplos**
 
+- Formularios y ABMC
+- ABMC básico mediante el asistente
 - Envío de correo electrónico
 - Subida de archivos con el componente *Archivo*
 
