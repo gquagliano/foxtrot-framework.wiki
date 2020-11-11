@@ -81,7 +81,7 @@ Cada celda define también el encabezado de la columna, el cual será generado a
 
 ## ![](img/iconos/condicional.png) Condicional (estructura de control)
 
-Oculta o muestra el contenido del componente de acuerdo a la propiedad *Condición* (`condicion`).
+Oculta o muestra el contenido del componente de acuerdo a la propiedad *Condición* (`condicion`). Cuando no se asigne una condición, utilizará el valor asignado mediante `valor()`. Nótese que si el componente tiene nombre, recibirá el valor correspondiente, si existe, al establecer los datos del formulario.
 
 Es posible utilizar como condición cualquier [manejador de evento](Controladores-JS#manejadores-de-eventos), o una expresión la cual será evaluada cuando cambie el orgen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado.
 
