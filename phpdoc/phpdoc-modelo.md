@@ -111,59 +111,63 @@ Establece el alias para la próxima consulta.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionar($campo,$tipo,$modelo,$alias,$condicion[,$parametros])`
+### `relacionar($campo,$tipo,$modelo,$alias,$condicion[,$parametros,$relacionarSiempre])`
 Establece una relación con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$campo` | `string` | Campo a relacionar. Si no es necesario que la entidad se asigne a un campo, especificar `null`. |  |  |
 | `$tipo` | `string` | Tipo de relación (`1:0`, `1:1`, `1:N`) |  |  |
 | `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
 | `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
 | `$condicion` | `string` | Condición, como SQL. |  |  |
 | `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+| `$relacionarSiempre` | `bool` | Siempre realizar la relación, aunque se haya solicitado omitirlas. Este parámetro en general debe ser `true` para relaciones agregadas manualmente, desde el código fuente, y será siempre `false` para las relaciones automáticas (estas últimas siempre respetarán las instrucciones de omitir o procesar relaciones). | Si | `true` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionarUnoAUno($campo,$modelo,$alias,$condicion[,$parametros])`
+### `relacionarUnoAUno($campo,$modelo,$alias,$condicion[,$parametros,$relacionarSiempre])`
 Establece una relación 1:1 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$campo` | `string` | Campo a relacionar. Si no es necesario que la entidad se asigne a un campo, especificar `null`. |  |  |
 | `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
 | `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
 | `$condicion` | `string` | Condición, como SQL. |  |  |
 | `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+| `$relacionarSiempre` | `bool` | Siempre realizar la relación, aunque se haya solicitado omitirlas. Este parámetro en general debe ser `true` para relaciones agregadas manualmente, desde el código fuente, y será siempre `false` para las relaciones automáticas (estas últimas siempre respetarán las instrucciones de omitir o procesar relaciones). | Si | `true` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionarUnoAUnoNulo($campo,$modelo,$alias,$condicion[,$parametros])`
+### `relacionarUnoAUnoNulo($campo,$modelo,$alias,$condicion[,$parametros,$relacionarSiempre])`
 Establece una relación 1:0 con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$campo` | `string` | Campo a relacionar. Si no es necesario que la entidad se asigne a un campo, especificar `null`. |  |  |
 | `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
 | `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
 | `$condicion` | `string` | Condición, como SQL. |  |  |
 | `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+| `$relacionarSiempre` | `bool` | Siempre realizar la relación, aunque se haya solicitado omitirlas. Este parámetro en general debe ser `true` para relaciones agregadas manualmente, desde el código fuente, y será siempre `false` para las relaciones automáticas (estas últimas siempre respetarán las instrucciones de omitir o procesar relaciones). | Si | `true` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `relacionarUnoAMuchos($campo,$modelo,$alias,$condicion[,$parametros])`
+### `relacionarUnoAMuchos($campo,$modelo,$alias,$condicion[,$parametros,$relacionarSiempre])`
 Establece una relación 1:N con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$campo` | `string` | Campo a relacionar. |  |  |
+| `$campo` | `string` | Campo a relacionar. Si no es necesario que la entidad se asigne a un campo, especificar `null`. |  |  |
 | `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
 | `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
 | `$condicion` | `string` | Condición, como SQL. |  |  |
 | `$parametros` | `array` | Listado de parámetros [nombre=>valor] utilizados en la condición. | Si | `null` |
+| `$relacionarSiempre` | `bool` | Siempre realizar la relación, aunque se haya solicitado omitirlas. Este parámetro en general debe ser `true` para relaciones agregadas manualmente, desde el código fuente, y será siempre `false` para las relaciones automáticas (estas últimas siempre respetarán las instrucciones de omitir o procesar relaciones). | Si | `true` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)

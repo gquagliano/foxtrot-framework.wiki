@@ -7,10 +7,6 @@ Extiende: [`componente`](jsdoc-componente)
 ### `inicializar()`  
 Inicializa la instancia tras ser creada o restaurada.
 
-### `recuperarPropiedades()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Recupera desde el DOM los valores de las propiedades.
-
 ### `crear()`  
 Crea el elemento del DOM para esta instancia.
 

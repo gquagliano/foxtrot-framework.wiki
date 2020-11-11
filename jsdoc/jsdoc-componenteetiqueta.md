@@ -30,3 +30,13 @@ Reemplaza el contenido del componente como texto plano (sin HTML).
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
+### `valor([valor])`
+Establece el valor del componente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `valor` | `*` | Valor a establecer. | Si |  |
+
+
+**Devuelve:** `null`|[`componente`](jsdoc-componente)
+

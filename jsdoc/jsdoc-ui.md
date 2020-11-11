@@ -320,10 +320,14 @@ Devuelve la instancia de la vista (es decir, del componente, no del controlador)
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `actualizar()`  
+### `actualizar()`
+**Devuelve:** [`ui`](jsdoc-ui)  
 Desencadena la actualización de componentes en toda la vista. Este método no redibuja todos los componentes ni reasigna todas las propiedades de cada uno. Está diseñado
 para poder solicitar a los componentes que se refresquen o vuelvan a cargar determinadas propiedades, como el origen de datos. Cada componente lo implementa, o no, de
 forma específica.
+
+### `recargar()`  
+Recarga la página.
 
 ### `obtenerVistaEmbebible(nombre,retorno[,precarga])`
 Recupera el código HTML y JSON de una vista embebible y envía un objeto {json,html} a la función especificada.  
