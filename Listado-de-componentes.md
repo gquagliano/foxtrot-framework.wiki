@@ -45,6 +45,8 @@ El valor que se establezca al componente, ya sea mediante `establecerValores()` 
 
 **Nota:** El componente generará los ítems *dentro del componente padre* (no dentro de sí mismo), por lo que usualmente el bucle deberá ubicarse dentro de un contenedor, una fila, etc.
 
+*Este componente toma el valor asignado como origen de datos.*
+
 ## ![](img/iconos/buscador.png) Buscador (campo de búsqueda)
 
 Al modificar el valor del campo, invocará el evento **Buscar**, el cual puede ser del lado del servidor o del cliente.
@@ -91,6 +93,8 @@ Cabe aclarar que el efecto es solo visual. Al obtener los valores de la vista o 
 
 *\* Nota:* En este caso, *visibilidad* no se refiere al estilo, o si el usuario puede *ver* el campo o no, sino a si su valor estaría disponible dentro del listado de componentes.
 
+*Este componente toma el valor asignado como origen de datos.*
+
 ## ![](img/iconos/contenedor.png) Contenedor
 
 Permite insertar un bloque, el cual puede ser un contenedor (`container` o `container-fluid`) o bien mantenerse como un simple `<div>` mediante su propiedad *Tipo* (`tipo`).
@@ -122,6 +126,8 @@ Representa un elemento que sirve como espaciador, salto de línea o relleno.
 ## ![](img/iconos/etiqueta.png) Etiqueta (estructura de control)
 
 Este componente permite insertar valores del origen de datos. Presenta dos posibles comportamientos: Puede especificarse una propiedad (o una ruta con formato `foo.bar`) en la propiedad Propiedad, o bien una expresión en la propiedad Contenido. Todas las propiedades del origen de datos estarán disponibles en las expresiones, además de los valores estándar ([más información sobre las expresiones](Descripción-general-del-API-de-Foxtrot#intérprete-lógico-matemático-js)).
+
+*Este componente toma el valor asignado como origen de datos.*
 
 ## ![](img/iconos/fecha.png) Fecha (campo de selección de fecha)
 
@@ -237,6 +243,8 @@ Cada fila, al igual que toda su descendencia, tendrá asignado como origen de da
     };
 
 *Nota:* Los encabezados se definen en las columnas.
+
+*Este componente toma el valor asignado como origen de datos.*
 
 ## ![](img/iconos/texto.png) Texto
 
