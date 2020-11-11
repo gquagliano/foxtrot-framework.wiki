@@ -476,7 +476,7 @@ Establece el o los campos por los cuales se agruparán los resultados.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` |  |  |  |  |
+| `...$campos` | `string` | Nombres de los campos. Si el nombre no incluye un alias, se asume de la tabla de esta instancia. |  |  |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
