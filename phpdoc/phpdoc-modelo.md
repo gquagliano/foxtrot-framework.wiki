@@ -221,6 +221,14 @@ campos con `@omitir`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
+### `abrirGrupo()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Inicia un grupo de condiciones (agrupará todas las condiciones que se agreguen a continuación hasta que sea invocado `cerrarGrupo()`).
+
+### `cerrarGrupo()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Cierra un grupo de condiciones abierto previamente con `abrirGrupo()`.
+
 ### `donde($condicion[,$parametros])`
 Agrega una condición.  
 
