@@ -128,6 +128,8 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 `@busqueda campo[,campo2,campo3...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice` ni `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
 
+*Nota:* Para que el valor del campo de búsqueda se cree o actualice, todas las propiedades deben estar establecidas *a la vez*.
+
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
 
 `@html` Admite código HTML (deshabilita la conversión de los caracteres `&"'<>`).
