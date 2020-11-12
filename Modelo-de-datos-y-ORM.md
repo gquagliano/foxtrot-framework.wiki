@@ -20,6 +20,20 @@ Las clases de entidades se corresponden con las filas y definen las propiedades 
 
 *Nota:* Es importante recordar que mediante este mecanismo pueden existir dos modelos con el mismo nombre (en distintos espacios), pero las tablas en la base de datos tomarán el nombre de la clase sin prefijo u otra característica que las diferencie: `proveedores/productos` e `inventario/productos` ambas utilizarían la tabla `productos`. Si se diera esta situación, las clases *deben* implementar la propiedad `$nombre` para especificar nombres de tablas diferentes explícitamente.
 
+#### Gestión de modelos relacionados
+
+Durante las operaciones de selección, serán asignadas las entidades (`1:1` o `1:0`) o los listados de entidades (`1:n`) en las propiedades correspondientes, a menos que se deshabilite explícitamente el procesamiento de relaciones, ya sea por consulta (métodos `$modelo->omitirRelaciones()`, etc.) o por propiedad (etiqueta `@omitir`).
+
+Durante las operaciones de inserción y actualización, serán procesados los campos relacionales en forma recursiva, creando o actualizando las entidades asignadas en ellos, según corresponda. Este comportamiento se puede deshabilitar invocando `omitirRelaciones()`, en cuyo caso solo se almacenará el ID de la entidad asignada, pero el modelo foráneo no se verá afectado. 
+
+Al actualizar una entidad con campos `1:n`, quedará relacionada *solo* a aquellas entidades que estén asignadas en dichos campos, insertando o *eliminando*, según corresponda, en la tabla foránea.
+
+> **Importante:** Cuando en un campo `1:n` quede asignado un array vacío, se asumirá que no tiene ninguna relación, **eliminándose toda relación preexistente**. Si este no es el efecto deseado, el campo debe permanecer `null`, o bien debe deshabilitarse este comportamiento mediante `$modelo->preservarRelacionados()` antes de guardar.
+>
+> En caso de relaciones `1:1` o `1:0`, si no se asigna una entidad ni `null` simplemente quedará en `0` el campo correspondiente (`@columna`), pero no afectará el modelo foráneo.
+
+**Nota:** Las relaciones `1:n` no se realizan con `JOIN`, sino que son procesadas luego de la consulta principal. Esto significa que en grandes conjuntos de datos puede tener un severo efecto en el rendimiento del programa. Se recomienda mantener deshabilitadas las relaciones `1:n` mediante alguno de los mecanismos mencionados (según sea más conveniente para cada caso) y procesarlas explícitamente solo cuando sea necesario.
+
 ### Creando el modelo de datos desde el gestor
 
 La forma más fácil de crear clases del modelo de datos es utilizando la opción ![](img/gestor/modelo.png) *Nuevo modelo de datos* del [gestor de aplicaciones](Gestor-de-aplicaciones).
@@ -70,9 +84,9 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
 
 La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la entidad. La clase puede tener otras propiedades que no se correspondan con campos, simplemente evitando el uso de las etiquetas reservadas en su documentación.
 
-Los caracteres especiales en valores de campos de texto son convertidos automáticamente en entidades HTML para ayudar a prevenir inyección de código. Este comportamiento se puede deshabilitar en una propiedad en particular (ver a continuación).
+Los caracteres especiales en valores de campos de texto son convertidos automáticamente en entidades HTML para ayudar a prevenir inyección de código. Este comportamiento se puede deshabilitar en una propiedad en particular (etiqueta `@html`).
 
-**Fechas de alta/baja/modificación:**
+#### Fechas de alta/baja/modificación:
 
 La clase de la entidad generará y mantendrá automáticamente los campos:
 
@@ -86,7 +100,7 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
     public static $omitirFechas=true;
 
-**Etiquetas:**
+#### Etiquetas:
 
 `@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero(longitud) sin signo`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero`.
 
@@ -100,7 +114,7 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 `@relacion` Tipo de relación: `1:1` (uno a uno), `1:0` (uno a uno, o nulo), `1:n` (uno a muchos). Es importante considerar durante el diseño de una entidad que las relaciones uno a muchos se procesan iterando sobre todo el resultado y relacionando fila por fila, luego de realizar la consulta principal, por lo que debe utilizarse con precaución en grandes conjuntos de resultados.
 
-`@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Si una propiedad tiene esta campo, únicamente será asignada la relación con el método `$modelo->procesarRelaciones($entidad)`.
+`@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Si una propiedad tiene esta etiqueta para que se omita por defecto pero, en un caso en particular, se desea obtener la entidad relacionada, se debe utilizar el método `$modelo->procesarRelaciones()`.
 
 `@columna` Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@columna` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
 
@@ -145,7 +159,9 @@ Es posible filtrar consultas por coincidencia exacta con objetos, o bien utiliza
         ])
         ->obtenerUno();
 
-Durante las operaciones de inserción y actualización, serán procesados los campos relacionales en forma recursiva, creando o actualizando las mismas según corresponda. Este comportamiento se puede deshabilitar invocando `omitirRelaciones()`, en cuyo caso solo se tomará el ID de la entidad asignada al campo. Los campos nulos serán excluidos de las operaciones (en otras palabras, se debe dejar una propiedad sin asignar o asignar `null` para evitar que se modifique). Puede utilizarse `$obj->campo=new \nulo;` si desea realmente insertarse un valor `NULL`.
+Los campos nulos serán excluidos de las operaciones (en otras palabras, se debe dejar una propiedad sin asignar o asignar `null` para evitar que se modifique). Puede utilizarse `$obj->campo=new \nulo;` si desea realmente insertarse un valor `NULL`.
+
+Ejemplo con modelos relacionados:
 
     $usuario=new usuario;
     $usuario->usuario=$nombreDeUsuario,
