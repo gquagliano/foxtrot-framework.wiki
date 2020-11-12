@@ -32,6 +32,8 @@ Al actualizar una entidad con campos `1:n`, quedará relacionada *solo* a aquell
 >
 > En caso de relaciones `1:1` o `1:0`, si no se asigna una entidad ni `null` simplemente quedará en `0` el campo correspondiente (`@columna`), pero no afectará el modelo foráneo.
 
+**Nota:** Las relaciones `1:n` no se realizan con `JOIN`, sino que son procesadas luego de la consulta principal. Esto significa que en grandes conjuntos de datos puede tener un severo efecto en el rendimiento del programa. Se recomienda mantener deshabilitadas las relaciones `1:n` mediante alguno de los mecanismos mencionados (según sea más conveniente para cada caso) y procesarlas explícitamente solo cuando sea necesario.
+
 ### Creando el modelo de datos desde el gestor
 
 La forma más fácil de crear clases del modelo de datos es utilizando la opción ![](img/gestor/modelo.png) *Nuevo modelo de datos* del [gestor de aplicaciones](Gestor-de-aplicaciones).
