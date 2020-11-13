@@ -1,6 +1,11 @@
-🡐 [Volver a la documentación general de los módulos](Módulos)
+🡐 [Volver a la descripción general de los módulos](Módulos)
 
-Permite implementar [Recaptcha V3](https://developers.google.com/recaptcha/docs/v3) en cualquier vista, en forma automatizada.
+**Documentación:**  
+- [Módulo Recaptcha](phpdoc-modulos-recaptcha)
+
+***
+
+Permite implementar [Recaptcha V3 invisible](https://developers.google.com/recaptcha/docs/v3) en cualquier vista, en forma automatizada.
 
 **Nombre:** `recaptcha`
 
