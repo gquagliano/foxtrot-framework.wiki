@@ -1,3 +1,8 @@
+**Documentación:** 
+- [Enrutador de aplicación](phpdoc-enrutadoraplicacion)
+
+***
+
 Una instalación de Foxtrot puede servir una o múltiples aplicaciones.
 
 La aplicación a ejecutar en cada solicitud es determinada por la clase `enrutadorAplicacionPredeterminado` o cualquier clase que extienda `enrutadorAplicacion`. Una instancia de esta clase se establece en el archivo `config.php` mediante el método `foxtrot::establecerEnrutadorAplicacion()`.
