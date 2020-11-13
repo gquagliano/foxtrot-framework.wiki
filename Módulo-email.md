@@ -1,4 +1,9 @@
-🡐 [Volver a la documentación general de los módulos](Módulos)
+🡐 [Volver a la descripción general de los módulos](Módulos)
+
+**Documentación:**  
+- [Módulo email](phpdoc-modulos-email)
+
+***
 
 Abstrae el envío de correo electrónico implementando [PHPMailer](https://github.com/PHPMailer/PHPMailer).
 
