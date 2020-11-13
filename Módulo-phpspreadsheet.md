@@ -1,6 +1,7 @@
 🡐 [Volver a la descripción general de los módulos](Módulos)
 
-**[Documentación](phpdoc-modulos-phpspreadsheet)**
+**Documentación:**  
+- [Módulo phpspreadsheet](phpdoc-modulos-phpspreadsheet)
 
 ***
 
