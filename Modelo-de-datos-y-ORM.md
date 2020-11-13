@@ -1,4 +1,4 @@
-**Listado de métodos y documentación**  
+**Documentación:**  
 - [Modelo](phpdoc-modelo)  
 - [Entidad](phpdoc-entidad)
 
