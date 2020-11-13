@@ -1,4 +1,46 @@
+**Documentación:**  
+- [UI (JS)](jsdoc-ui) 
+- [Foxtrot (PHP](phpdoc-foxtrot)
+- [Enrutador de aplicación](phpdoc-enrutadoraplicacion)
+- [Enrutador de solicitudes](phpdoc-enrutador)
+- [Configuracion](phpdoc-configuracion)
+- [Aplicación (JS)](jsdoc-aplicacion)
+- [Aplicación (PHP)](phpdoc-aplicacion)
+- [Controlador (JS)](jsdoc-controlador)
+- [Controlador (PHP)](phpdoc-controlador)
+
+***
+
 ## Definición y configuración de una aplicación
+
+La forma más fácil de crear una aplicación es mediante el [gestor](Gestor-de-aplicaciones), comando *![](img/gestor/aplicacion.png) Nueva aplicación*.
+
+Cada aplicación debe residir en un subdirectorio de `/desarrollo/aplicaciones/` con la siguiente estructura (donde `nombre` es el nombre de la aplicación):  
+- `nombre/servidor/controladores/` Controladores de servidor
+- `nombre/servidor/modelo/` Modelo de datos
+- `nombre/cliente/controladores/` Controladores de cliente
+- `nombre/cliente/vistas/` Vistas
+- `nombre/recursos/` Recursos (CSS, imágenes)
+
+Como mínimo, se requieren los archivos:  
+- `nombre/servidor/aplicacion.php` Controlador principal de servidor
+- `nombre/cliente/aplicacion.js` Controlador principal de cliente
+- `nombre/aplicacion.json` Metadatos y configuración (manejado por el gestor)
+- `nombre/recursos/css/estilos.css` Estilos globales
+
+Archivos opcionales:  
+- `nombre/config.php` Configuración de la aplicación (solo las propiedades que se establezcan aquí sobreescribirán la configuración global)
+- `nombre/servidor/aplicacion.pub.php` Controlador principal de servidor, métodos públicos (accesibles por HTTP)
+
+Es necesario definir una forma de determinar cuál es la aplicación en ejecución. De forma predeterminada, Foxtrot hace esto a partir del dominio. En el archivo `config.php` global, puede encontrarse lo siguiente:
+
+    $dominios=[
+	'localhost'=>'nombre'
+    ];
+
+    foxtrot::establecerEnrutadorAplicacion(new enrutadorAplicacionPredeterminado($dominios));
+
+En `$dominios` puede establecerse un listado `'dominio'=>'nombre-de-la-aplicacion'`. El dominio es una expresión regular *sin delimitadores*. Puede crearse otro tipo de enrutador de aplicación extendiendo [`\enrutadorAplicacion`](phpdoc-enrutadoraplicacion) y estableciendo una instancia del mismo en `foxtrot::establecerEnrutadorAplicacion()`.
 
 ## Ciclo de vida de la aplicación
 
