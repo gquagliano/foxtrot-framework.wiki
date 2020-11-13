@@ -1,5 +1,5 @@
 **Documentación:**  
-- [Componente (JS)](sdoc-componente) Métodos y propiedades comunes a todos los componentes
+- [Componente (JS)](jsdoc-componente) Métodos y propiedades comunes a todos los componentes
 - [Componente (PHP)](phpdoc-componente) Métodos y propiedades comunes a todos los componentes con controlador de servidor.
 
 *Referencias:* Al mencionar propiedades, se utiliza el formato: *Etiqueta* (`nombre`), donde *Etiqueta* es cómo se describe la propiedad en el editor y `nombre` es el nombre real de la propiedad, a utilizar en caso de asignar o leer la misma desde JS (`componente.propiedad()`).
