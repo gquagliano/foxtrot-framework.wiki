@@ -27,6 +27,8 @@ La siguiente etapa consistirá en:
 ![](img/menu.jpg)
 
 - Para seleccionar un componente sobre el cual no se puede hacer click, haciendo click secundario sobre uno de sus hijos se desplegará un menú contextual con opciones para seleccionar cualquier componente en su ascendencia.  
+
+    También es posible seleccionar el padre del componente mediante *Control + click*: Cada vez que se haga click manteniendo presionado *Control*, se seleccionará el elemento superior al actual.
   
     Un caso de uso de esta funcionalidad es cuando una fila contiene columnas y es imposible hacer click en la fila porque las columnas ocupan toda su superficie. Haciendo click con el botón secundario sobre cualquier columna, es posible seleccionar la fila, el contenedor o cualquier componente de su ascendencia.
 
