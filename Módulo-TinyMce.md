@@ -1,4 +1,9 @@
-🡐 [Volver a la documentación general de los módulos](Módulos)
+🡐 [Volver a la descripción general de los módulos](Módulos)
+
+**Documentación:**  
+- [Módulo Tinymce](jsdoc-modulotinymce)
+
+***
 
 Importa y carga un editor de texto con formato (WYSIWYG) implementando [TinyMCE](https://www.tiny.cloud/docs/).
 
