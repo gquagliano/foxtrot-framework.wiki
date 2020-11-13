@@ -1,4 +1,8 @@
-🡐 [Volver a la documentación general de los módulos](Módulos)
+🡐 [Volver a la descripción general de los módulos](Módulos)
+
+**[Documentación](phpdoc-modulos-phpspreadsheet)**
+
+***
 
 Abstrae la implementación de [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet).
 
