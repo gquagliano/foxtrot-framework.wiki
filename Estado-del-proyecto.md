@@ -36,3 +36,8 @@ Luego seguirá:
 ### Errores conocidos
 
 Se comenzarán a trabajar en [Issues](https://github.com/gquagliano/experimental-foxtrot-framework/issues).
+
+### Funcionalidad futura
+
+- *Preintérprete de vistas:* Procesamiento de los componentes del lado del servidor, que sea opcional en cada componente.
+- *Automatización:* Posibilidad de construir controladores vinculados al origen de datos automáticamente mediante programación visual o un lenguaje imperativo simple, incluyendo validaciones y llamados a funciones PHP/JS para procesos específicos más complejos.
