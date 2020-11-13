@@ -1,3 +1,9 @@
+**Documentación:**  
+- [Vista](jsdoc-componentevista) 
+- [Componente](jsdoc-componente)
+
+***
+
 ### Eventos de usuario (Componentes)
 
 Los componentes producen diferentes eventos según la interacción del usuario (distintos a los eventos nativos del DOM). Existen eventos comunes a todos los componentes y eventos específicos de cada componente concreto.
