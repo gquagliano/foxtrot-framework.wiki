@@ -1,3 +1,9 @@
+**Documentación:**  
+- [UI (JS)](jsdoc-ui) Clase de gestión global de la interfaz
+- [Foxtrot (PHP](phpdoc-foxtrot) Clase principal del framework
+
+***
+
 ## Estructura general del proyecto
 
 `/fuente/` Código fuente del framework. Debería existir solo en instalaciones de desarrollo del núcleo del framework.
