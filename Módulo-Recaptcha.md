@@ -1,7 +1,9 @@
 🡐 [Volver a la descripción general de los módulos](Módulos)
 
 **Documentación:**  
-- [Módulo Recaptcha](phpdoc-modulos-recaptcha)
+- [Módulo Recaptcha (PHP)](phpdoc-modulos-recaptcha)
+- [Módulo Recaptcha (JS)](phpdoc-modulos-recaptcha)
+- [Controlador de servidor, métodos públicos](phpdoc-modulos-publico-recaptcha)
 
 ***
 
