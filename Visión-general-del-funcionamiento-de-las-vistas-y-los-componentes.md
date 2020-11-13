@@ -1,5 +1,14 @@
 *(En redacción)*
 
+**Documentación:**  
+- [UI](jsdoc-ui)
+- [Vista](jsdoc-componentevista)
+- [Componente](jsdoc-componente) métodos y propiedades comunes a todos los componentes
+- [Controlador](jsdoc-controlador)
+- [Aplicación](jsdoc-aplicacion)
+
+***
+
 ## Valores y datos de componentes
 
 Los componentes que tengan nombre (propiedad *Nombre* `nombre`) recibirán automáticamente el valor de la propiedad correspondiente cuando se establezcan los valores con `ui.establecerValores(objeto)` o `componente.establecerValores(objeto)` en su ascendencia (cualquier contenedor, formulario, etc.).
