@@ -3,7 +3,7 @@
 **Documentación:**  
 - [UI](jsdoc-ui)
 - [Vista](jsdoc-componentevista)
-- [Componente](jsdoc-componente) métodos y propiedades comunes a todos los componentes
+- [Componente](jsdoc-componente) Métodos y propiedades comunes a todos los componentes
 - [Controlador](jsdoc-controlador)
 - [Aplicación](jsdoc-aplicacion)
 
