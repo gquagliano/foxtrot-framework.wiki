@@ -1,3 +1,23 @@
+**Documentación:**  
+- [Enrutador](phpdoc-enrutador)
+    - [Api](phpdoc-enrutadorapi)
+    - [Predetermiando](phpdoc-enrutadorpredetermiando)
+    - [Una pagina](phpdoc-enrutadorunapagina)
+- [Enrutador de aplicación](phpdoc-enrutadoraplicacion)
+    - [Predeterminado](phpdoc-enrutadoraplicacionpredeterminado)
+- [Tipo de solicitud](phpdoc-tiposolicitud)
+    - [Método de aplicacion](phpdoc-solicitud-tipos-aplicacion)
+    - [Método de componente](phpdoc-solicitud-tipos-componente)
+    - [Método de controlador](phpdoc-solicitud-tipos-controlador)
+    - [Método de controlador mediante URL (sin parámetros)](phpdoc-solicitud-tipos-controladorapi)
+    - [Método interno de Foxtrot](phpdoc-solicitud-tipos-foxtrot)
+    - [Método de modulo](phpdoc-solicitud-tipos-modulo)
+    - [Página](phpdoc-solicitud-tipos-pagina)
+    - [Recurso](phpdoc-solicitud-tipos-recurso)
+    - [Vista](phpdoc-solicitud-tipos-vista)
+
+***
+
 Foxtrot determina el significado de cada solicitud HTTP mediante la clase `enrutador`. Existen dos clases concretas que realizan el enrutamiento predeterminado:
 
 - `enrutadorPredetermiando` Procesa todas las solicitudes al API de Foxtrot y además las solicitudes de vistas y recursos

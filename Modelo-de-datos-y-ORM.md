@@ -1,6 +1,8 @@
-**Listado de métodos y documentación**  
+**Documentación:**  
 - [Modelo](phpdoc-modelo)  
 - [Entidad](phpdoc-entidad)
+
+***
 
 El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación (es decir, `aplicaciones/aplicacion/servidor/modelo`) bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
 

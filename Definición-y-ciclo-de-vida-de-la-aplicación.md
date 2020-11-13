@@ -1,4 +1,23 @@
+**Documentación:**  
+- [UI (JS)](jsdoc-ui) 
+- [Foxtrot (PHP](phpdoc-foxtrot)
+- [Enrutador de aplicación](phpdoc-enrutadoraplicacion)
+- [Enrutador de solicitudes](phpdoc-enrutador)
+- [Configuracion](phpdoc-configuracion)
+- [Aplicación (JS)](jsdoc-aplicacion)
+- [Aplicación (PHP)](phpdoc-aplicacion)
+- [Controlador (JS)](jsdoc-controlador)
+- [Controlador (PHP)](phpdoc-controlador)
+
+***
+
 ## Definición y configuración de una aplicación
+
+La forma más fácil de crear una aplicación es mediante el [gestor](Gestor-de-aplicaciones), comando *![](img/gestor/aplicacion.png) Nueva aplicación*.
+
+Ver:  
+- [Estructura de directorios y archivos](Estructura-del-framework-y-las-aplicaciones#estructura-de-una-aplicación)
+- [Enrutamiento de aplicaciones](Enrutamiento-de-aplicaciones)
 
 ## Ciclo de vida de la aplicación
 

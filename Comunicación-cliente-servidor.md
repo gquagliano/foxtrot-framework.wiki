@@ -1,3 +1,11 @@
+**Documentación:**  
+- [Controlador (PHP)](phpdoc-controlador)
+- [Controlador (JS)](jsdoc-controlador)
+- [Cliente](phpdoc-cliente) Comunicación servidor->cliente
+- [Servidor](jsdoc-servidor) Comunicación cliente->servidor
+
+***
+
 La comunicación cliente-servidor es posible únicamente entre JS y las clases PHP *públicas*. Estas últimas son aquellas que residen en archivos `.pub.php` dentro de espacios de nombre `...\publico`. Esto es válido para el controlador de la aplicación, controladores, componentes y módulos.
 
 Esto es así porque una clase puede presentar métodos públicos que no necesariamente deban ser públicos *de cara al cliente*. Por eso, cada clase se divide en la clase privada (donde los métodos `public` no son accesibles por HTTP) y la clase pública, `.pub.php`, donde *todos* los métodos `public` son accesibles por HTTP.

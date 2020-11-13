@@ -57,6 +57,7 @@
 
 - Formularios y ABMC
 - ABMC básico mediante el asistente
+- Sesión de usuario - *Login*
 - Envío de correo electrónico
 - Subida de archivos con el componente *Archivo*
 

@@ -1,3 +1,9 @@
+**Documentación:**  
+- [Componente (JS)](jsdoc-componente) Métodos y propiedades comunes a todos los componentes
+- [Componente (PHP)](phpdoc-componente) Métodos y propiedades comunes a todos los componentes con controlador de servidor.
+
+***
+
 *Referencias:* Al mencionar propiedades, se utiliza el formato: *Etiqueta* (`nombre`), donde *Etiqueta* es cómo se describe la propiedad en el editor y `nombre` es el nombre real de la propiedad, a utilizar en caso de asignar o leer la misma desde JS (`componente.propiedad()`).
 
 ## ![](img/iconos/agenda.png) Agenda
@@ -22,7 +28,17 @@ El evento *Modificación* (`modificacion`) será invocado cuando el usuario sele
 
 El campo mostrará una barra de progreso durante la subida del archivo y, además, puede utilizarse el método `subiendo()` para consultar si la carga está en curso o no. El método `obtenerBase64()` puede utilizarse para generar una vista previa de los archivos seleccionados.
 
-En el controlador PHP, se debe utilizar la clase [`\almacenamiento`](phpdoc-almacenamiento) para mover el archivo subido a su ubicación definitiva.
+Al recibir el valor del campo en el controlador PHP, o al consultar el mismo mediante `valor()` (JS), tendremos un objeto con las propiedades:  
+- `nombre` Nombre original del archivo
+- `tamano` Tamaño en bytes
+- `tipo` Tipo MIME
+- `archivo` Nombre del archivo temporal en el servidor
+- `nativo` Instancia de `File` (solo JS)
+- `datos` Cuerpo del archivo en Base 64, disponible únicamente *luego* de haber invocado `obtenerBase64()` (solo JS)
+
+En el controlador PHP, se debe utilizar la clase [`\almacenamiento`](phpdoc-almacenamiento) para mover el archivo subido (propiedad `archivo` del valor del campo) a su ubicación definitiva.
+
+[Documentación del controlador de servidor](phpdoc-componentes-archivo).
 
 ## ![](img/iconos/boton.png) Botón (botón o enlace)
 
