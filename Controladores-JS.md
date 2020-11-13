@@ -1,3 +1,9 @@
+**Documentación:**  
+- [Controlador](jsdoc-controlador)
+- [UI](jsdoc-ui) 
+
+***
+
 ### Eventos
 
 #### Manejadores de eventos
