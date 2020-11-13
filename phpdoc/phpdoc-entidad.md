@@ -105,7 +105,33 @@ Devuelve un objeto estándar con los valores de la instancia.
 **Devuelve:** [`\entidad`](phpdoc-entidad)  
 Procesa los campos relacionales que no hayan sido asignados.
 
+### `procesarAscendencia([$nombreCampo])`
+Procesa una cadena de relaciones recursivamente desde la instancia actual en forma ascendente. Este método sirve para relaciones recursivas, o no recursivas pero donde todos los modelos
+compartan el mismo nombre de campo para la relación padre-hijo.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$nombreCampo` |  |  | Si | `'superior'` |
+
+
+**Devuelve:** [`\entidad`](phpdoc-entidad)
+
+### `obtenerRuta([$campo,$asignar,$comoCadena,$titulo,$union])`
+Devuelve la ruta ascendente de relaciones hacia la instancia actual. Este método sirve para relaciones recursivas, o no recursivas pero donde todos los modelos
+compartan el mismo nombre de campo para la relación padre-hijo.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campo` | `string` | Nombre del campo relacional. | Si | `'superior'` |
+| `$asignar` | `string` | Nombre de la propiedad donde asignar el resultado. | Si | `null` |
+| `$comoCadena` | `bool` | Si es `true` devolverá una cadena; en caso contrario, un array de entidades. | Si | `false` |
+| `$titulo` | `callable`\|`string` | Si `$comoCadena` es `true`, propiedad a utilizar como título de cada parte de la ruta o función que devuelva el mismo dados la entidad y el nivel como parámetros. | Si | `'titulo'` |
+| `$union` | `string` | Si `$comoCadena` es `true`, especifica el caracter a utilizar como separador de títulos. | Si | `' › '` |
+
+
+**Devuelve:** `string`|`array`
+
 ### `obtenerCampos()` (estático)
-**Devuelve:** `object[]` Objeto nombre->parametros.  
+**Devuelve:** `object` Objeto nombre->parametros.  
 Devuelve el listado de campos con la configuración de cada uno.
 
