@@ -111,10 +111,23 @@ compartan el mismo nombre de campo para la relación padre-hijo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombreCampo` |  |  | Si | `'superior'` |
+| `$nombreCampo` | `string` | Nombre del campo relacional. | Si | `'superior'` |
 
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
+
+### `procesarDescendencia($nombreCampo[,$orden,$destino])`
+Procesa una cadena de relaciones recursivamente desde la instancia actual en forma descendente. Este método sirve para relaciones recursivas, o no recursivas pero donde todos los modelos
+compartan el mismo nombre de campo para la relación padre-hijo.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$nombreCampo` | `string` | Nombre del campo relacional. |  |  |
+| `$orden` | `string` | Ordenamiento del listado. | Si | `'`id` asc'` |
+| `$destino` | `string` | Nombre de una propiedad donde almacenar el resultado. No es necesario que sea un campo. | Si | `null` |
+
+
+**Devuelve:** `array`
 
 ### `obtenerRuta([$campo,$asignar,$comoCadena,$titulo,$union])`
 Devuelve la ruta ascendente de relaciones hacia la instancia actual. Este método sirve para relaciones recursivas, o no recursivas pero donde todos los modelos
