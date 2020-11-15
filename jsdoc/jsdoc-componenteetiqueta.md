@@ -30,6 +30,17 @@ Reemplaza el contenido del componente como texto plano (sin HTML).
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
+### `establecerDatos(obj[,actualizar])`
+Establece el origen de datos.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `obj` | `Object` | Objeto a asignar. |  |  |
+| `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
+
+
+**Devuelve:** [`Componente`](jsdoc-componente)
+
 ### `valor([valor])`
 Establece el valor del componente.  
 

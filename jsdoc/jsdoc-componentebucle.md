@@ -14,7 +14,7 @@ Crea el elemento del DOM para esta instancia.
 Evento Listo.
 
 ### `establecerDatos(obj[,actualizar])`
-Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
+Establece el origen de datos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

@@ -162,13 +162,15 @@ Determina si el componente debe poder arrastrarse para reposicionarse o no.
 **Devuelve:** `Object`|`null`  
 Devuelve el componente padre.
 
-### `establecerDatos(obj[,actualizar])`
-Establece el origen de datos. El mismo será aplicado a toda la descendencia en forma recursiva.  
+### `establecerDatos(obj[,actualizar,dispersar,ignorarPropiedad])`
+Establece el origen de datos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a asignar. |  |  |
 | `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
+| `dispersar` | `boolean` | Si es `true`, los datos serán aplicados a toda la descendencia en forma recursiva. | Si | `true` |
+| `ignorarPropiedad` | `boolean` | Si es `true` no tendrá en cuenta el valor de la propiedad *Propiedad* (`propiedad`) del componente. | Si | `false` |
 
 
 **Devuelve:** [`componente`](jsdoc-componente)
