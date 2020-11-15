@@ -12,7 +12,23 @@
 
 ## ![](img/iconos/arbol.png) Árbol
 
-*Pendiente.*
+Genera una lista con formato de árbol o lista jerárquica (también conocido como *tree view*) a partir del origen de datos. El origen de datos debe ser un listado o *array* de objetos, donde cada objeto presente una propiedad que contenga, a su vez, el listado de objetos hijos. El nombre de esta propiedad se establece en la propiedad *Propiedad* (`propiedad`).
+
+El componente generará un `<ul>` anidado. El tema *Sistema* incluye estilos mejorados para este componente.
+
+Nótese que los eventos, como *Click* (`click`), se ejecutarán *sobre el componente*, no sobre el ítem de la lista. Por ello, *el objeto del evento* incluye una propiadad `ruta` con la ruta del item donde se produjo el evento. Existen diferentes métodos para obtener elementos del DOM u objetos del origen de datos a partir de la ruta ([ver documentación](jsdoc-componentearbol)).
+
+    //Se ha asignado en el componente árbol Click = click
+    this.click=function(componente,evento) {
+        //Se ejecuta cuando el usuario hace click sobre el componente
+        //componente = componenteArbol
+        //evento.ruta = 1.2.3
+        ui.alerta(evento.ruta);
+    };
+
+Esto solo es válido para los manejadores de eventos asignados directamente al componente. Los eventos en los hijos funcionan igual que en las estructuras de control ([Ver más](Controladores-JS)). En este último caso, el origen de datos del componente presenta los métodos adicionales `obtenerNivel()` y `obtenerRuta()`.
+
+En todos los casos, la **ruta** es una concatenación de los índices hasta el item, separados por punto (ejemplo `0.1.0`).
 
 ## ![](img/iconos/archivo.png) Archivo (campo de carga de archivo)
 
