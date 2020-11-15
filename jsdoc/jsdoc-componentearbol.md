@@ -24,6 +24,20 @@ Establece el origen de datos.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
+### `obtenerItemsAbiertos()`
+**Devuelve:** `string[]`  
+Devuelve un listado de las rutas de los items abiertos.
+
+### `abrirItems(rutas)`
+Abre los ítems especificados dadas sus rutas.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `rutas` | `string[]` |  |  |  |
+
+
+**Devuelve:** [`componenteArbol`](jsdoc-componentearbol)
+
 ### `actualizar()`
 **Devuelve:** [`Componente`](jsdoc-componente)  
 Actualiza el componente.
@@ -57,7 +71,7 @@ Genera los items del componente.
 | `nivel` | `number` | Nivel actual. | Si |  |
 | `ruta` | `string[]` | Ruta actual. | Si |  |
 | `propiedad` | `string` | Nombre de la propiedad que contiene la descendencia. Por defecto, utilizará el valor de *Propiedad* (`propiedad`). | Si |  |
-| `expandido` | `boolean` | Crear expandido. Por defecto, utilizará el valor de *Expandido* (`expandido`). | Si |  |
+| `expandido` | `boolean` | Crear expandido. Por defecto, utilizará el valor de *Estado inicial* (`estadoInicial`). | Si |  |
 
 
 **Devuelve:** [`Componente`](jsdoc-componente)
