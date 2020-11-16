@@ -27,7 +27,7 @@ Componentes por nombre.
 **Tipo:** [`componente[]`](jsdoc-componente)  
 Listado de todos los componentes.
 
-### `datos`
+### `valores`
 **Tipo:** `Object`  
 Valores a informar por `obtenerValores()`. Estos valores serán recuperados automáticamente por `ui.obtenerValores()`, por lo que,
 entre otros casos, serán enviados automáticamente al servidor en eventos con prefijo `enviar:`.
