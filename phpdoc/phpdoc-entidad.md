@@ -54,11 +54,11 @@ Asigna los elementos o propiedades en las propiedades de esta instancia.
 
 ### `establecerValoresPublicos($valores)`
 Asigna los elementos o propiedades provistos en las propiedades de esta instancia que cuenten con la etiqueta @publico. Cuando se reciban datos desde el cliente,
-debe utilizarse este método en lugar de establecerValores().  
+debe utilizarse este método en lugar de `establecerValores()`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$valores` | `object`\|`array` | Valores a asignar en las propiedades de la instancia. |  |  |
+| `$valores` | `object`\|`array` | Valores a asignar en las propiedades de esta instancia. |  |  |
 
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
@@ -106,7 +106,8 @@ Devuelve un objeto estándar con los valores de la instancia.
 Procesa los campos relacionales que no hayan sido asignados.
 
 ### `procesarAscendencia([$nombreCampo])`
-Procesa una cadena de relaciones recursivamente desde la instancia actual en forma ascendente. Este método sirve para relaciones recursivas, o no recursivas pero donde todos los modelos
+Procesa una cadena de relaciones recursivamente desde la instancia actual en forma ascendente. Este método sirve para procesar explícitamente relaciones
+recursivas, las cuales son omitidas por el modelo ante el riesgo de una relación cíclica infinita, o relaciones no recursivas pero donde todos los modelos
 compartan el mismo nombre de campo para la relación padre-hijo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -117,7 +118,8 @@ compartan el mismo nombre de campo para la relación padre-hijo.
 **Devuelve:** [`\entidad`](phpdoc-entidad)
 
 ### `procesarDescendencia($nombreCampo[,$orden,$destino])`
-Procesa una cadena de relaciones recursivamente desde la instancia actual en forma descendente. Este método sirve para relaciones recursivas, o no recursivas pero donde todos los modelos
+Procesa una cadena de relaciones recursivamente desde la instancia actual en forma descendente. Este método sirve para procesar explícitamente relaciones
+recursivas, las cuales son omitidas por el modelo ante el riesgo de una relación cíclica infinita, o relaciones no recursivas pero donde todos los modelos
 compartan el mismo nombre de campo para la relación padre-hijo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -130,8 +132,9 @@ compartan el mismo nombre de campo para la relación padre-hijo.
 **Devuelve:** `array`
 
 ### `obtenerRuta([$campo,$asignar,$comoCadena,$titulo,$union])`
-Devuelve la ruta ascendente de relaciones hacia la instancia actual. Este método sirve para relaciones recursivas, o no recursivas pero donde todos los modelos
-compartan el mismo nombre de campo para la relación padre-hijo.  
+Devuelve la ruta ascendente de relaciones hacia la instancia actual.Este método sirve para procesar explícitamente relaciones recursivas, las cuales son
+omitidas por el modelo ante el riesgo de una relación cíclica infinita, o relaciones no recursivas pero donde todos los modelos compartan el mismo nombre de
+campo para la relación padre-hijo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
