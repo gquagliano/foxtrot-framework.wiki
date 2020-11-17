@@ -139,7 +139,7 @@ Alterna el estado de un nivel dada su ruta.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ruta` | `string` | Ruta como índices separados por punto, comenzando desde `0` (por ejemplo `0.1.0`). Si se omite, se expandirá el árbol completo. Para alternar todo el primer nivel, especificar `-1`. | Si |  |
+| `ruta` | `string` | Ruta como índices separados por punto, comenzando desde `0` (por ejemplo `0.1.0`). Si se omite, se expandirá/contraerá el árbol completo. Para alternar todo el primer nivel, especificar `-1`. | Si |  |
 
 
 **Devuelve:** [`componenteArbol`](jsdoc-componentearbol)
@@ -159,7 +159,7 @@ Devuelve un objeto correspondiente a un nivel e índice.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ruta` | `string` | Ruta como índices separados por punto, comenzando desde `0` (por ejemplo `0.1.0`). Si se omite, se expandirá el árbol completo. Para expandir solo el primer nivel, especificar `0`. | Si |  |
+| `ruta` | `string` | Ruta como índices separados por punto, comenzando desde `0` (por ejemplo `0.1.0`). | Si |  |
 
 
 **Devuelve:** `object`|`null`
@@ -169,7 +169,7 @@ Devuelve el elemento (`<li>`) correspondiente a un nivel.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ruta` | `string` | Ruta como índices separados por punto, comenzando desde `0` (por ejemplo `0.1.0`). Si se omite, se expandirá el árbol completo. Para expandir solo el primer nivel, especificar `0`. | Si |  |
+| `ruta` | `string` | Ruta como índices separados por punto, comenzando desde `0` (por ejemplo `0.1.0`). | Si |  |
 
 
 **Devuelve:** `Node`
