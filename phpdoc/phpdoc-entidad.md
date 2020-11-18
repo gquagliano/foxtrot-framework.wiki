@@ -101,9 +101,15 @@ Devuelve un objeto estándar con los valores de la instancia.
 
 **Devuelve:** `object`
 
-### `procesarRelaciones()`
-**Devuelve:** [`\entidad`](phpdoc-entidad)  
-Procesa los campos relacionales que no hayan sido asignados.
+### `procesarRelaciones($campos)`
+Procesa los campos relacionales que no hayan sido asignados.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `...$campos` | `array` | Nombres de los campos a procesar. Si se omite, se procesarán todos aquellos campos relacionales sin asignar. |  |  |
+
+
+**Devuelve:** [`\entidad`](phpdoc-entidad)
 
 ### `procesarAscendencia([$nombreCampo])`
 Procesa una cadena de relaciones recursivamente desde la instancia actual en forma ascendente. Este método sirve para procesar explícitamente relaciones

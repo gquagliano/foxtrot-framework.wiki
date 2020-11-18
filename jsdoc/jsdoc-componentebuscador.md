@@ -13,6 +13,17 @@ Crea el elemento del DOM para esta instancia.
 ### `establecerEventos()`  
 Establece los eventos predeterminados.
 
+### `establecerResultados(resultados[,buscandoUnico])`
+Establece el listado de resultados.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `resultados` | `object[]` | Listado. |  |  |
+| `buscandoUnico` | `boolean` | Indica si se está buscando un valor único (para mostrar el valor del campo) o, si es `false`, un listado. | Si | `false` |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `buscar(texto[,valor])`
 Inicia una nueva búsqueda.  
 
@@ -22,7 +33,7 @@ Inicia una nueva búsqueda.
 | `valor` | `string` | Busca un elemento específico. | Si |  |
 
 
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `abortarBusqueda([revertir])`
 Aborta la búsqueda actual.  
@@ -104,7 +115,7 @@ Devuelve o establece el valor del componente.
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
 
-**Devuelve:** `*`|`undefined`
+**Devuelve:** `*`|[`componente`](jsdoc-componente)
 
 ### `obtenerItem()`
 **Devuelve:** `Object`  

@@ -681,23 +681,23 @@ Ejecuta la consulta y devuelve un array de elementos.
 
 **Devuelve:** `array`
 
-### `obtenerListadoAsociativo($clave[,$valor])`
+### `obtenerListadoAsociativo([$clave,$valor])`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$clave` | `string` | Campo a utilizar como clave del array. |  |  |
+| `$clave` | `string` | Campo a utilizar como clave del array. | Si | `'id'` |
 | `$valor` | `string` | Campo a utilizar como valor del array. Si se omite, se asignará la entidad completa. | Si | `null` |
 
 
 **Devuelve:** `array`
 
-#### Sobrecarga 2: `obtenerListadoAsociativo($clave[,$valor])`
+#### Sobrecarga 2: `obtenerListadoAsociativo([$clave,$valor])`
 Ejecuta la consulta y devuelve un array asociativo [clave=>valor].  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$clave` | `string` | Campo a utilizar como clave del array. |  |  |
+| `$clave` | `string` | Campo a utilizar como clave del array. | Si | `'id'` |
 | `$valor` | `callable` | Función que devuelve el valor dada la entidad. Si se omite, se asignará la entidad completa. | Si | `null` |
 
 
