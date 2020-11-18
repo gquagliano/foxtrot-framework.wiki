@@ -11,10 +11,26 @@ El editor también permite configurar visualmente estructuras de control (bucles
 El editor se acerca a su versión final. En líneas generales, falta (entre otros detalles y TODOs):
 - Barra de formatos (negrita, cursiva, etc.) al editar textos.
 - Determinar si un elemento puede ser hijo o no de otro al arrastrar y soltar (actualmente cualquier componente puede soltarse dentro de cualquier componente).
-
-La siguiente etapa consistirá en:
-- Definición de nuevas propiedades comunes a todos los componentes.
 - Completar el desarrollo de componentes concretos (ya están planteados los componentes básicos).
+- Definición de nuevas propiedades comunes a todos los componentes. Sería ideal contar con todas las propiedades CSS.
+
+### Estructura adaptativa
+
+Es posible cambiar el tamaño de pantalla mediante el desplegable de la esquina superior derecha. Esto no solo afecta la visualización, sino que *muchas propiedades se establecen por tamaño de pantalla*.
+
+Los estilos se heredan *del tamaño más pequeño al más grande*. Es decir que si establecemos una propiedad en tamaño Medio, se mantendrá igual en Grande y Extra grande. Algunas propiedades no son adaptativas, como, por ejemplo, los eventos, el nombre del componente o la clase CSS.
+
+*Los tamaños Extra pequeño y Global son equivalentes*. Están diferenciados para poder previsualizar la vista en dichos tamaños de pantalla, pero comparten los valores de las propiedades. Esto significa que toda propiedad establecida en cualquiera de los dos tamaños se mantendrá en todos los tamaños, hasta que se sobreescriba en alguno intermedio.
+
+Por ejemplo, podemos crear una fila con columnas y establecer en Extra pequeño su Tamaño (`tamano`) en `12` (100%) y en Medio, en `6` (50% cada una). Esto producirá que ocupen el 100% del ancho en tamaño Extra pequeño y Pequeño, y el 50% desde tamaño Medio en adelante, *incluso en Global* (aunque en el cuadro de propiedades se muestre el valor global `12`, el valor definitivo se hereda desde Medio).
+
+Además se recomienda, cuando sea posible, aprovechar las [utilidades de Bootstrap](https://getbootstrap.com/docs/4.5/layout/overview/). Por ejemplo, si a la primer columa quisiéramos agregarle un márgen debajo sólo cuando se visualice al 100%, podríamos establecer la clase CSS `mb-3 mb-md-0`.
+
+### Expresiones
+
+La mayoría de las propiedades admite expresiones, que son bloques de código delimitados entre `{` y `}`, los cuales son evaluados al momento de leer la propiedad, ya sea por el framework o manualmente mediante `componente.propiedad()`.
+
+[Más información](Descripción-general-del-API-de-Foxtrot#intérprete-lógico-matemático-js).
 
 ### Consejos de usabilidad
 
