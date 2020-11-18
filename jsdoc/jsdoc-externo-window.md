@@ -22,7 +22,7 @@ Inicializa los metadatos de un elemento del DOM. Trabaja con una instancia de El
 
 
 
-### `metadato()`
+### `metadato(clave,valor)`
 Establece o devuelve matadatos del elemento. Trabaja con un almacén de metadatos común a todos los elementos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -41,7 +41,7 @@ Devuelve todos los metadatos del elemento.
 
 
 
-### `propiedad()`
+### `propiedad(nombre,valor)`
 Devuelve o asigna una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

@@ -71,12 +71,12 @@ Procesa la tecla Intro (distinto al evento Intro).
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `modificacion(ev)`
+### `modificacion(evento)`
 Evento Modificacion.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `ev` |  |  |  |  |
+| `evento` | `Object` | Parámetros del evento. |  |  |
 
 
 

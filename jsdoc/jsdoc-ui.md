@@ -205,12 +205,12 @@ Busca todos los componentes con nombre y devuelve un objeto con sus valores.
 
 **Devuelve:** `Object`
 
-### `establecerValores(objeto[,nombreVista])`
+### `establecerValores(valores[,nombreVista])`
 Establece los valores de todos los componentes cuyos nombres coincidan con las propiedades del objeto.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `objeto` |  |  |  |  |
+| `valores` | `Object` | Pares nombre/valor a asignar. |  |  |
 | `nombreVista` | `string` | Nombre de la vista. Si se omite, se aplicará sobre todos los campos de la página. | Si |  |
 
 
@@ -451,12 +451,11 @@ Inlcuye un archivo CSS.
 ### `esMovil()`  
 Determina si se está ejecutando en un dispositivo móvil.
 
-### `evaluarExpresion(cadena[,variables,funciones])`
+### `evaluarExpresion([variables,funciones])`
 Evalúa una expresión utilizando el intérprete configurado con diferentes objetos predefinidos relacionados a la interfaz y la aplicación.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `cadena` |  |  |  |  |
 | `variables` | `Object` | Variables adicionales. | Si |  |
 | `funciones` | `Object` | Funciones adicionales. | Si |  |
 
@@ -790,14 +789,13 @@ Elimina o destruye un diálogo construido con construirDialogo().
 
 
 
-### `crearDesplegable(componente,b,c)`
+### `crearDesplegable(componente[,opciones])`
 Crea un desplegable debajo de un componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `componente` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el desplegable. |  |  |
-| `b` |  |  |  |  |
-| `c` |  |  |  |  |
+| `opciones` | `Object` | Configuración del desplegable. | Si |  |
 #### Propiedades de `opciones`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -812,26 +810,17 @@ Crea un desplegable debajo de un componente.
 
 **Devuelve:** [`Desplegable`](jsdoc-desplegable)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `crearDesplegable(componente,elemento[,opciones])`
+Crea un desplegable debajo de un componente.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `desplegar` | `string` | Dirección hacia la cual se desplegará, relativo al componente (actualmente "abajo" es el único valor disponible). | Si | `"abajo"` |
-| `reposicionar` | `boolean` | Reposicionar el desplegable si no hay espacio suficiente hasta el borde de la ventana. Si es false, será redimensionado. | Si | `true` |
-| `adaptativo` | `boolean` | Si es true, tendrá una presentación diferente en pantallas pequeñas para mejor usabilidad. | Si | `true` |
-| `clase` | `string` | Clase CSS. | Si |  |
-| `retornoCierre` | `function` | Función de retorno al cerrarse el desplegable en forma automática. | Si |  |
-| `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
-| `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
+| `componente` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el desplegable. |  |  |
+| `elemento` | `Element`\|`Node` | Elemento a desplegar. Puede omitirse para crear un desplegable vacío. |  |  |
+| `opciones` | `Object` | Configuración del desplegable. | Si |  |
 #### Propiedades de `opciones`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `desplegar` | `string` | Dirección hacia la cual se desplegará, relativo al componente (actualmente "abajo" es el único valor disponible). | Si | `"abajo"` |
-| `reposicionar` | `boolean` | Reposicionar el desplegable si no hay espacio suficiente hasta el borde de la ventana. Si es false, será redimensionado. | Si | `true` |
-| `adaptativo` | `boolean` | Si es true, tendrá una presentación diferente en pantallas pequeñas para mejor usabilidad. | Si | `true` |
-| `clase` | `string` | Clase CSS. | Si |  |
-| `retornoCierre` | `function` | Función de retorno al cerrarse el desplegable en forma automática. | Si |  |
-| `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
-| `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
 | `desplegar` | `string` | Dirección hacia la cual se desplegará, relativo al componente (actualmente "abajo" es el único valor disponible). | Si | `"abajo"` |
 | `reposicionar` | `boolean` | Reposicionar el desplegable si no hay espacio suficiente hasta el borde de la ventana. Si es false, será redimensionado. | Si | `true` |
 | `adaptativo` | `boolean` | Si es true, tendrá una presentación diferente en pantallas pequeñas para mejor usabilidad. | Si | `true` |

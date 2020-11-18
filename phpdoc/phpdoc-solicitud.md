@@ -14,7 +14,7 @@ Obtiene todos los parámetros disponibles en la solicitud.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `&$destino` |  |  |  |  |
+| `&$destino` | `object` |  |  |  |
 | `$nombres` | `array` |  |  |  |
 | `$tipo` | `int` |  |  |  |
 

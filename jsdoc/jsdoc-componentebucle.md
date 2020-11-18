@@ -32,12 +32,12 @@ Actualiza el componente.
 **Devuelve:** [`Componente`](jsdoc-componente)  
 Genera el mensaje de bloque sin datos.
 
-### `generarItem(hijo,obj,indice)`
+### `generarItem(elemento,obj,indice)`
 Genera y devuelve un nuevo item.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `hijo` |  |  |  |  |
+| `elemento` | [`Componente`](jsdoc-componente) | Elemento a clonar. |  |  |
 | `obj` | `Object` | Objeto a representar (datos del item). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 

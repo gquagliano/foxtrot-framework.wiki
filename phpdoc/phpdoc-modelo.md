@@ -240,20 +240,22 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `donde($condicion)`
+Agrega una condición.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
-| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 3
+#### Sobrecarga 3: `donde($condicion)`
+Agrega una condición.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
@@ -270,22 +272,24 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `dondeComparar($condicion,$operador)`
+Agrega una condición.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
 | `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
-| `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 3
+#### Sobrecarga 3: `dondeComparar($condicion,$operador)`
+Agrega una condición.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
 | `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
-| `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
@@ -301,20 +305,22 @@ Agrega una condición `OR`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `oDonde($condicion)`
+Agrega una condición `OR`.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
-| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 3
+#### Sobrecarga 3: `oDonde($condicion)`
+Agrega una condición `OR`.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
@@ -331,62 +337,64 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `oDondeComparar($condicion,$operador)`
+Agrega una condición.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
 | `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
-| `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 3
+#### Sobrecarga 3: `oDondeComparar($condicion,$operador)`
+Agrega una condición.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
 | `$operador` | `string` | Operador, como cadena (`<`,`<=`,`<>`,`>`,`>=`,`like`). |  |  |
-| `$valor` | `mixed` | Valor a evaluar. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `dondeNo($condicion[,$valor])`
+### `dondeNo($condicion)`
 Agrega una condición negativa (los valores deben ser distintos al filtro).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
-| `$valor` |  |  | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `dondeNo($condicion)`
+Agrega una condición negativa (los valores deben ser distintos a los de la entidad).  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$valor` |  |  | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `oDondeNo($condicion[,$valor])`
+### `oDondeNo($condicion)`
 Agrega una condición negativa (los valores deben ser distintos al filtro) `OR`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array u objeto campo=>valor a utilizar como filtro. |  |  |
-| `$valor` |  |  | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `oDondeNo($condicion)`
+Agrega una condición negativa (los valores deben ser distintos a los de la entidad) `OR`.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$valor` |  |  | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
@@ -500,20 +508,22 @@ Establece la condición `HAVING`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `teniendo($condicion)`
+Establece la condición `HAVING`.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Array campo=>valor a utilizar como filtro. |  |  |
-| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 3
+#### Sobrecarga 3: `teniendo($condicion)`
+Establece la condición `HAVING`.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | `object` | Instancia de la entidad cuyos campos se utilizarán como filtro. |  |  |
-| `$parametros` | `object` | Array parámetro/valor. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
@@ -666,7 +676,7 @@ Ejecuta la consulta y devuelve un array de elementos.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$objetoEstandar` | `boolean` | Si es `true`, devolverá un listado de objetos anónimos (`stdClass`) en lugar de instancias de la entidad. | Si | `false` |
-| `...$campos` |  |  |  |  |
+| `...$campos` | `string` | Campos a asignar a la entidad. Si se omite, se asignarán todos los campos disponibles en la consulta. Esto es útil cuando se desee obtener un listado con menos campos que los que se han seleccionado con `seleccionar()`. |  |  |
 
 
 **Devuelve:** `array`
@@ -682,7 +692,9 @@ Ejecuta la consulta y devuelve un array asociativo [clave=>valor].
 
 **Devuelve:** `array`
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `obtenerListadoAsociativo($clave[,$valor])`
+Ejecuta la consulta y devuelve un array asociativo [clave=>valor].  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$clave` | `string` | Campo a utilizar como clave del array. |  |  |

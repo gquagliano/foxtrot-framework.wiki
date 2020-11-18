@@ -46,12 +46,12 @@ Actualiza el componente.
 **Devuelve:** [`Componente`](jsdoc-componente)  
 Genera el mensaje de bloque sin datos.
 
-### `generarItem(hijo,elementoPadre,obj,nivel,ruta,indice)`
+### `generarItem(elemento,elementoPadre,obj,nivel,ruta,indice)`
 Genera y devuelve un nuevo item.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `hijo` |  |  |  |  |
+| `elemento` | [`Componente`](jsdoc-componente) | Elemento a clonar. |  |  |
 | `elementoPadre` | `Node`\|`Element` | Elemento de destino donde insertar el componente. |  |  |
 | `obj` | `Object` | Objeto a representar (datos del item). |  |  |
 | `nivel` | `number` | Nivel actual dentro del árbol. |  |  |
@@ -61,13 +61,13 @@ Genera y devuelve un nuevo item.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `generarItems([listado,elementoPadre,nivel,ruta,propiedad,expandido])`
+### `generarItems([listado,padre,nivel,ruta,propiedad,expandido])`
 Genera los items del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `listado` | `object[]` | Listado de items a utilizar. Por defecto, utilizará el origen de datos y avanzará recursivamente a por la propiedad establecida. | Si |  |
-| `elementoPadre` |  |  |  |  |
+| `padre` | `Node`\|`Element` | Elemento padre. Por defecto, utilizará el elemento del componente. En el nivel `0`, el `<ul>` generado será asignado a `this.listado`. | Si |  |
 | `nivel` | `number` | Nivel actual. | Si |  |
 | `ruta` | `string[]` | Ruta actual. | Si |  |
 | `propiedad` | `string` | Nombre de la propiedad que contiene la descendencia. Por defecto, utilizará el valor de *Propiedad* (`propiedad`). | Si |  |

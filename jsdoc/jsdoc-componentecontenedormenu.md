@@ -50,16 +50,19 @@ Abre el menú flotante o deslizable de acuerdo a su configuración.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `abrir(a)`
+Abre el menú flotante o deslizable de acuerdo a su configuración.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el menú. |  |  |
-| `b` |  |  |  |  |
 
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### Sobrecarga 3
+#### Sobrecarga 3: `abrir(a,b)`
+Abre el menú flotante o deslizable de acuerdo a su configuración.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | `number` | Posición lateral izquierda, en píxeles. |  |  |
@@ -83,16 +86,19 @@ Abre o cierra el menú flotante o deslizable.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `alternar(a)`
+Abre o cierra el menú flotante o deslizable.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el menú. |  |  |
-| `b` |  |  |  |  |
 
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-#### Sobrecarga 3
+#### Sobrecarga 3: `alternar(a,b)`
+Abre o cierra el menú flotante o deslizable.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `a` | `number` | Posición lateral izquierda, en píxeles. |  |  |

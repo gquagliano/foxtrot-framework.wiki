@@ -12,7 +12,7 @@ Intenta ejecutar el método en el objeto especificado.
 |--|--|--|--|--|
 | `$obj` | `object` | Instancia. |  |  |
 | `$metodo` | `string` | Nombre del método. Si es nulo, utilizará el parámetro __m o -metodo (CLI) de la solicitud. | Si | `null` |
-| `$params` |  |  | Si | `null` |
+| `$params` | `array` | Parámetros. Si es nulo, utilizará los parámetros de la instancia. | Si | `null` |
 
 
 **Devuelve:** [`\solicitud\tipos\controladorApi`](phpdoc-solicitud-tipos-controladorapi)

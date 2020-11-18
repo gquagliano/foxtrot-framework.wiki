@@ -70,8 +70,8 @@ Redirige los llamados a métodos no definidos hacia el cliente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` |  |  |  |  |
-| `$args` | `array` | - Argumentos. |  |  |
+| `$nombre` | `string` | Nombre del método. |  |  |
+| `$args` | `array` | Argumentos. |  |  |
 
 
 

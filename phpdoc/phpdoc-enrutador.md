@@ -31,22 +31,22 @@ Determina la URL de una vista.
 **Devuelve:** `string`  
 Devuelve la URL de recursos de la aplicación.
 
-### `obtenerUrlEstilosVista($nombre)`
+### `obtenerUrlEstilosVista($vista)`
 Determina la URL del archivo CSS de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` |  |  |  |  |
+| `$vista` | `string` | Nombre de la vista. |  |  |
 
 
 **Devuelve:** `string`
 
-### `obtenerUrlControlador($nombre)`
+### `obtenerUrlControlador($vista)`
 Determina la URL del controlador de una vista.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$nombre` |  |  |  |  |
+| `$vista` | `string` | Nombre de la vista. |  |  |
 
 
 **Devuelve:** `string`

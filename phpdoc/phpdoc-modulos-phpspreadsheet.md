@@ -48,7 +48,9 @@ Establece la hoja activa.
 
 **Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `establecerHoja($hoja)`
+Establece la hoja activa.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$hoja` | `int` | Número de hoja, comenzando desde `0`. |  |  |
@@ -72,7 +74,9 @@ Escribe una fila, tomando cada elemento de un array como una celda.
 
 **Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `escribirFila($numero,$datos[,$columna])`
+Escribe una fila, tomando cada elemento de un array como una celda.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$numero` | `int` | Número de fila, comenzando desde `1`. |  |  |
@@ -82,12 +86,14 @@ Escribe una fila, tomando cada elemento de un array como una celda.
 
 **Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
 
-### `leerFila($numero)`
+### `leerFila($numero,$datos,$columna)`
 Escribe una fila, tomando cada elemento de un array como una celda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$numero` | `int` | Número de fila, comenzando desde `1`. |  |  |
+| `$datos` | `array` | Datos a escribir. |  |  |
+| `$columna` | `string` | Columna inicial. |  |  |
 
 
 **Devuelve:** `array`
@@ -104,7 +110,9 @@ Escribe una celda.
 
 **Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `escribirCelda($a,$b[,$c])`
+Escribe una celda.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$a` | `string` | Número de columna, comenzando desde `1`. |  |  |
@@ -125,7 +133,9 @@ Lee una celda.
 
 **Devuelve:** `string`
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `leerCelda($a[,$b])`
+Lee una celda.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$a` | `int` | Índice de la columna, comenzando desde `1`. |  |  |
@@ -155,12 +165,12 @@ Devuelve la coordenada de la celda dado sus números de fila y columna.
 
 **Devuelve:** `string`
 
-### `obtenerColumna($indice)`
+### `obtenerColumna($columna)`
 Devuelve el nombre de la columna dado su índice.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$indice` |  |  |  |  |
+| `$columna` | `int` | Índice de la columna, comenzando desde `1`. |  |  |
 
 
 **Devuelve:** `string`

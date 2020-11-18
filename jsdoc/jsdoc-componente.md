@@ -310,13 +310,13 @@ Determina si la propiedad tiene un valor asignado, no vacío y distinto de null,
 
 **Devuelve:** `boolean`|`null`
 
-### `propiedadModificada(propiedad,valor[,tamano,valorAnterior])`
+### `propiedadModificada(propiedad[,valor,tamano,valorAnterior])`
 Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `propiedad` | `string` | Nombre de la propiedad. |  |  |
-| `valor` |  |  |  |  |
+| `valor` | `*` | Valor asignado. | Si |  |
 | `tamano` | `string` | Tamaño de pantalla. | Si | `"g"` |
 | `valorAnterior` | `*` | Valor anterior. | Si |  |
 
@@ -353,23 +353,47 @@ Devuelve la definición de una propiedad.
 
 
 
-### `propiedad(a,b,c)`
+### `propiedad(tamano,nombre[,valor])`
 Establece o devuelve el valor de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `a` |  |  |  |  |
-| `b` |  |  |  |  |
-| `c` |  |  |  |  |
+| `tamano` | `string` | Tamaño de pantalla (xl, lg, md, sm, xs). Especificar xs, g o NULL trabajará con el valor global. |  |  |
+| `nombre` | `string` | Nombre de la propiedad. |  |  |
+| `valor` | `*` | Valor a asignar. Si se omite, devolverá el valor de `nombre`. | Si |  |
 
 
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `propiedad(nombre[,valor])`
+Establece o devuelve el valor de una propiedad en forma global.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `a` |  |  |  |  |
-| `b` |  |  |  |  |
-| `c` |  |  |  |  |
+| `nombre` | `string` | Nombre de la propiedad. |  |  |
+| `valor` | `*` | Valor a asignar. Si se omite, devolverá el valor de `nombre`. | Si |  |
+
+
+
+#### Sobrecarga 3: `propiedad(evaluarExpresiones,tamano,nombre[,valor])`
+Establece o devuelve el valor de una propiedad.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `evaluarExpresiones` | `boolean` | Determina si se deben evaluar, o no, las expresiones. |  |  |
+| `tamano` | `string` | Tamaño de pantalla (xl, lg, md, sm, xs). Especificar xs, g o NULL trabajará con el valor global. |  |  |
+| `nombre` | `string` | Nombre de la propiedad. |  |  |
+| `valor` | `*` | Valor a asignar. Si se omite, devolverá el valor de `nombre`. | Si |  |
+
+
+
+#### Sobrecarga 4: `propiedad(evaluarExpresiones,nombre[,valor])`
+Establece o devuelve el valor de una propiedad en forma global.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `evaluarExpresiones` | `boolean` | Determina si se deben evaluar, o no, las expresiones. |  |  |
+| `nombre` | `string` | Nombre de la propiedad. |  |  |
+| `valor` | `*` | Valor a asignar. Si se omite, devolverá el valor de `nombre`. | Si |  |
 
 
 

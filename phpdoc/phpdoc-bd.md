@@ -89,7 +89,9 @@ Bloquea las tablas.
 
 
 
-#### Sobrecarga 2
+#### Sobrecarga 2: `bloquear($modo,$tablas[,$alias])`
+Bloquea las tablas.  
+
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$modo` | `string` | Modo: 'lectura' o 'escritura'. |  |  |
