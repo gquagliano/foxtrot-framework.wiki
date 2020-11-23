@@ -103,8 +103,7 @@ Actualiza el componente.
 
 
 
-### `listo()`
-**Devuelve:** [`componente`](jsdoc-componente)  
+### `listo()`  
 Evento Listo.
 
 ### `valor([valor])`

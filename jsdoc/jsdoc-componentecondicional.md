@@ -38,7 +38,8 @@ Establece el origen de datos.
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `valor([valor])`
-Establece el valor del componente.  
+Establece el valor del componente. Nótese que este componente no tiene valor propio, solo se ofrece este método como sinónimo de `establecerDatos()`; invocarlo sin
+especificar `valor` devolverá `null`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

@@ -71,6 +71,10 @@ Clase `componente` (equivalente a `parent` en OOP).
 **Tipo:** `Object`  
 Almacen de valores de parámetros.
 
+### `listoEjecutado`
+**Tipo:** `boolean`  
+Indica si ya fue ejecutado el evento *Listo*.
+
 ### `propiedadesComunes`
 **Tipo:** [`Obejct`](jsdoc-obejct)  
 Propiedades comunes a todos los componentes.
@@ -264,13 +268,13 @@ Establece el ID de la instancia. Si se omite id, intentará configurar el DOM de
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `establecerNombre(nombre[,oculto])`
+### `establecerNombre([nombre,oculto])`
 Establece el nombre de la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nuevo nombre. |  |  |
-| `oculto` | `boolean` | Si es true, permanecerá oculto, es decir que no se publicará en componentes. | Si | `false` |
+| `nombre` | `string` | Nuevo nombre. Si se omite, se mantendrá el valor actual (especificar `null` o `""` para remover el nombre). | Si |  |
+| `oculto` | `boolean` | Si es `true`, permanecerá oculto, es decir que no se publicará en componentes. Si se omite, se mantendrá el valor actual. | Si |  |
 
 
 **Devuelve:** [`componente`](jsdoc-componente)
@@ -512,24 +516,24 @@ Evento keydown. Devolver `true` suprimirá el evento.
 **Devuelve:** `boolean`
 
 ### `inicializado()`
-**Devuelve:** [`componente`](jsdoc-componente)  
+**Devuelve:** `boolean`|`undefined`  
 Evento 'Inicializado'.
 
 ### `insertado()`
-**Devuelve:** [`componente`](jsdoc-componente)  
+**Devuelve:** `boolean`|`undefined`  
 Evento 'Insertado'. El evento Insertado es invocado cuando el component es insertado en el DOM, ya sea tras ser creado o al
 ser movido, únicamente en modo de edición.
 
 ### `listo()`
-**Devuelve:** [`componente`](jsdoc-componente)  
+**Devuelve:** `boolean`|`undefined`  
 Evento Listo.
 
 ### `editor()`
-**Devuelve:** [`componente`](jsdoc-componente)  
+**Devuelve:** `boolean`|`undefined`  
 Evento `editor`.
 
 ### `editorDesactivado()`
-**Devuelve:** [`componente`](jsdoc-componente)  
+**Devuelve:** `boolean`|`undefined`  
 Evento `editorDesactivado`.
 
 ### `seleccionado(estado)`
@@ -540,7 +544,7 @@ Evento 'Seleccionado'.
 | `estado` | `boolean` |  |  |  |
 
 
-**Devuelve:** [`componente`](jsdoc-componente)
+**Devuelve:** `boolean`|`undefined`
 
 ### `navegacion(nombreVista)`
 Evento 'Navegación'. Devolver `true` suspenderá la navegación.  
@@ -550,10 +554,10 @@ Evento 'Navegación'. Devolver `true` suspenderá la navegación.
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
 
-**Devuelve:** `undefined`|`boolean`
+**Devuelve:** `boolean`|`undefined`
 
 ### `volver()`
-**Devuelve:** `undefined`|`boolean`  
+**Devuelve:** `boolean`|`undefined`  
 Evento 'Volver'. Devolver `true` suspenderá la navegación.
 
 ### `enviarFormulario()`
@@ -587,13 +591,37 @@ Oculta el componente (acceso directo a establecer la propiedad visibilidad=ocult
 **Devuelve:** [`componente`](jsdoc-componente)  
 Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).
 
-### `obtenerPadre()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Devuelve el componente padre.
+### `obtenerPadre([filtro])`
+Devuelve el componente padre o un componente de su ascendencia que coincida con el filtro.  
 
-### `obtenerHijos()`
-**Devuelve:** [`Componente[]`](jsdoc-componente)  
-Devuelve un array de componentes hijos.
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `filtro` | `Object` | Filtro para la búsqueda en la asecendencia. Si se omite, devolverá el padre del componente. | Si |  |
+#### Propiedades de `filtro`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | `string` | Tipo de componente. | Si |  |
+| `nombre` | `string` | Nombre del componente. | Si |  |
+| `elemento` | `Object` | Filtro por propiedades del elemento del DOM (filtro compatible con `Node.es()`). | Si |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `obtenerHijos([filtro])`
+Devuelve un array de componentes hijos o un listado de componentes de su descendencia que coincidan con el filtro.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `filtro` | `Object` | Filtro para la búsqueda en la asecendencia. Si se omite, devolverá el padre del componente. | Si |  |
+#### Propiedades de `filtro`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | `string` | Tipo de componente. | Si |  |
+| `nombre` | `string` | Nombre del componente. | Si |  |
+| `elemento` | `Object` | Filtro por propiedades del elemento del DOM (filtro compatible con `Node.es()`). | Si |  |
+
+
+**Devuelve:** [`Componente[]`](jsdoc-componente)
 
 ### `mover(orden)`
 Mueve el componente a una nueva posición dentro del padre.  

@@ -226,7 +226,7 @@ Excluye los valores de campos ocultos en la próxima consulta.
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
 Permite que se seleccionen registros eliminados en la próxima consulta.
 
-### `procesarRelaciones([$item,$procesarOmitidos,$procesar1n])`
+### `procesarRelaciones([$item,$procesarOmitidos,$procesar1n,&$cadenaRelaciones])`
 Procesa los campos relacionados sobre la instancia especificada luego de haber realizado una consulta con las relaciones desactivadas, o cuando la entidad tenga
 campos con `@omitir`.  
 
@@ -235,6 +235,7 @@ campos con `@omitir`.
 | `$item` | [`\entidad`](phpdoc-entidad) | Item (entidad) a procesar. Si se omite, se procesará la entidad actualmente asignada a la instancia. | Si | `null` |
 | `$procesarOmitidos` | `bool` | Fuerza el procesamiento de los campos con `@omitir`. | Si | `true` |
 | `$procesar1n` | `bool` | Procesar las relaciones `1:n`. | Si | `true` |
+| `&$cadenaRelaciones` | `string[]` | Relaciones procesadas previamente p | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
