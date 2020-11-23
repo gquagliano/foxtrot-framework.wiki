@@ -615,7 +615,9 @@ Establece un valor a guardar.
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `establecerValoresPublicos($valores)`
-Crea una nueva entidad, asignando los valores provistos mediante `entidad::establecerValoresPublicos()`, y la asigna a los valores para la próxima consulta.  
+Crea una nueva entidad, asignando los valores provistos mediante `entidad::establecerValoresPublicos()`, y la asigna a los valores para la próxima consulta. Nótese que
+tras invocar este método, las próximas entidades generadas, por ejemplo al procesar campos relacionales, también utilizarán `establecerValoresPublicos()` hasta que 
+el modelo sea reiniciado.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

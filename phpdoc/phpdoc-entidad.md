@@ -96,7 +96,19 @@ Devuelve un objeto estándar con los valores de la instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$incluirOcultos` | `bool` | Si es false, omitirá los campos ocultos (`@oculto`) y privados (`@privado`). | Si | `false` |
+| `$incluirOcultos` | `bool` | Si es `false`, se omitirán los campos ocultos (`@oculto`) y privados (`@privado`). | Si | `false` |
+
+
+**Devuelve:** `object`
+
+### `filtrarObjeto([$campos,$excluir])`
+Similar a `obtenerObjeto()`, devuelve un objeto estándar con los valores de la instancia pero incluyendo únicamente con las propiedades especificadas, sin tener en cuenta
+si los campos son ocultos o privados.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campos` | `mixed[]` | Listado de campos a incluir. Pueden utilizarse elementos asociativos para campos relacionales, por ejemplo: `['nombre','apellido','ciudad'=>['nombre','provincia']]`. | Si | `null` |
+| `$excluir` | `mixed[]` | Listado de campos a excluir. Para utilizar esta opción, `$campos` debe ser `null` (se incluirán todos los campos *excepto* los especificados). Pueden utilizarse elementos asociativos para campos relacionales. | Si | `null` |
 
 
 **Devuelve:** `object`
