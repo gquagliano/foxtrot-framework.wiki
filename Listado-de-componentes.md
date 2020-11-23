@@ -145,6 +145,14 @@ La propiedad *Modo* (`modo`) permite convertir la barra de menú en un menú flo
 
 Representa un campo de opciones desplegable (`<select>`).
 
+Las opciones pueden asignarse utilizando una expresión en la propiedad *Opciones* (`opciones`), como por ejemplo `{vista.miListaDeOpciones}`, o desde el controlador mediante el método `establecerOpciones()`.
+
+El listado de opciones puede ser un objeto, en cuyo caso los valores serán sus propiedades, o un array de objetos. Las propiedades *Propiedad a mostrar* (`propiedadEtiqueta`) y *Propiedad clave* (`propiedadClave`) permiten controlar qué propiedad de cada objeto se utilizará para representar las opciones del `<select>`.
+
+*Nota:* Cuando se especifique un array de objetos, la propiedad *Propiedad clave* (`propiedadClave`) es requerida, aunque no se necesite enviar el valor al servidor. El método `obtenerItem()` permite obtener *el objeto* seleccionado, pero no funcionará si la propiedad clave no está establecida a un valor único de cada objeto, como un ID. 
+
+*Nota:* El método `valor()` devolverá el valor de la propiedad clave de la opción seleccionada.
+
 ## ![](img/iconos/dialogo.png) Diálogo
 
 Permite construir un diálogo o *pop-up*. El contenido que se construya dentro de este se mostrará dentro del diálogo al invocar `dialogo.abrir()` (donde `dialogo` es el nombre del componente).
