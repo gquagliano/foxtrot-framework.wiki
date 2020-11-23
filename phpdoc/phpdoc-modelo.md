@@ -71,9 +71,15 @@ Carga la configuración desde los metadatos de la clase de la entidad.
 **Devuelve:** `object`  
 Devuelve los campos de las entidades de este modelo.
 
-### `reiniciar()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Reinicia el repositorio.
+### `reiniciar([$preservarConfiguracion])`
+Reinicia el repositorio.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$preservarConfiguracion` | `bool` | Mantener la configuración relacionada al procesamiento de relaciones, campos ocultos, bloqueos, y registros eliminados. | Si | `true` |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `obtenerUltimaConsulta()`
 **Devuelve:** `object`  
@@ -185,6 +191,18 @@ Omite los campos relacionales.
 ### `omitirRelacionesUnoAMuchos()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
 Omite solo las relaciones 1:N.
+
+### `incluirRelaciones($campos)`
+Fuerza el procesamiento de campos relacionales aún cuando estén desactivados o excluídos mediante `@omitir`. Este método puede utilizarse para incluir campos específicos
+cuando todos los demás se hayan desactivado mediante `omitirReleaciones()` o `omitirRelacionesUnoAMuchos()`, o en casos en los que explícitamente se requiera procesar
+relaciones que normalmente se deben omitir.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `...$campos` | `string` | Si se especifica al menos un argumento, forzará únicamente el procesamiento de estos campos. En caso contrario, se forzará el procesamiento de todos los campos relacionales. |  |  |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `preservarRelacionados()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
@@ -716,7 +734,7 @@ Crea una copia de la entidad asignada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$clonarRelaciones` | `string[]` | Nombres de los campos relacionales cuyas entidades relacionales también se deben clonar. Nótese que esto afectará solo un nivel (no recursivo). |  |  |
+| `...$clonarRelaciones` | `string` | Nombres de los campos relacionales cuyas entidades relacionales también se deben clonar. Nótese que esto afectará solo un nivel (no recursivo). |  |  |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
