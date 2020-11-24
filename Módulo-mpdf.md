@@ -11,7 +11,7 @@ Abstrae la implementación de [mPDF](https://mpdf.github.io/) y brinda diferente
 
 ### Configuración
 
-Ninguna.
+El directorio `servidor/modulos/mpdf/temp` debe tener permisos de escritura apropiados. *Debe* mantenerse el archivo `.htaccess` o configuración equivalente que prevenga el acceso al directorio por HTTP.
 
 ### Métodos cliente
 

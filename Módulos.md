@@ -19,7 +19,7 @@ Existen diferentes utilidades que se pueden incluir del lado del cliente y/o del
 
 Para obtener un módulo desde el controlador JS:
 
-    ui.obtenerInstanciaModulo(nombre);
+    ui.obtenerInstanciaModulo("nombre");
 
 Es posible invocar métodos públicos del módulo del lado del servidor mediante la propiedad `servidor`, por ejemplo:
 
@@ -32,7 +32,7 @@ Es posible invocar métodos públicos del módulo del lado del servidor mediante
 
 Para obtener un módulo desde un controlador PHP:
 
-    \foxtrot::obtenerInstanciaModulo($nombre);
+    \foxtrot::obtenerInstanciaModulo('nombre');
 
 ### Compilar/copiar módulos a producción y aplicación embebible (Cordova)
 
@@ -55,11 +55,11 @@ Los módulos se registran en el framework mediante `ui.registrarModulo`:
 
         /**
          * Inicializa la instancia tras ser creada.
-         * @returns {Modulo}
+         * @returns {modulo}
          */
         this.inicializar=function() {
-            //Esta función es opcional, pero si se especifica debe invocar inicializarModulo() siempre.
-            return this.inicializarModulo();
+            //Esta función es opcional, pero si se implementa debe incluir la siguiente línea siempre
+            return this.clasePadre.inicializar.call(this);
         };
     });
 
@@ -84,7 +84,7 @@ La clase privada debe ubicarse en `nombre.php`, denominarse igual que el módulo
 
 **Clase pública:**
 
-La clase privada debe ubicarse en `nombre.pub.php`, denominarse igual que el módulo, extender `\modulo` y residir en el espacio de nombres `\modulos\nombre\publico` (donde `nombre` es el nombre del módulo).
+La clase pública debe ubicarse en `nombre.pub.php`, denominarse igual que el módulo, extender `\modulo` y residir en el espacio de nombres `\modulos\nombre\publico` (donde `nombre` es el nombre del módulo).
 
     namespace modulos\nombre\publico;
     defined('_inc') or exit;
