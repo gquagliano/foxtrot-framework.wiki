@@ -13,7 +13,7 @@ Nombre del módulo.
 
 ### `clasePadre`
 **Tipo:** [`aplicacion`](jsdoc-aplicacion)  
-Clase `componente` (equivalente a `parent` en OOP).
+Clase `modulo` (equivalente a `parent` en OOP).
 
 ## Métodos
 
@@ -32,10 +32,6 @@ Fabrica una instancia de un módulo concreto dada su función.
 **Devuelve:** [`modulo`](jsdoc-modulo)
 
 ### `inicializar()`
-**Devuelve:** [`modulo`](jsdoc-modulo)  
-Inicializa la instancia tras ser creada.
-
-### `inicializarModulo()`
 **Devuelve:** [`modulo`](jsdoc-modulo)  
 Inicializa la instancia tras ser creada.
 
