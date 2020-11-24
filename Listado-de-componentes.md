@@ -95,7 +95,7 @@ Producirá un listado con dos campos, el primero con el valor `Gabriel` y el seg
         { id:2, nombre:"Juan"}
     ]
 
-Nótese que *la el sí debe tener nombre*, y por lo tanto el valor también se envía automáticamente al servidor (eventos `enviar:...` o `enviar-apl:...`) y se incluye en la salida de `ui.obtenerValores()`.
+Nótese que *el bucle sí debe tener nombre*, y por lo tanto el valor también se envía automáticamente al servidor (eventos `enviar:...` o `enviar-apl:...`) y se incluye en la salida de `ui.obtenerValores()`.
 
 ## ![](img/iconos/buscador.png) Buscador (campo de búsqueda)
 
@@ -289,7 +289,7 @@ Cabe mencionar que la pestaña activa en el editor será la pestaña inicial en 
 
 ## ![](img/iconos/tabla.png) Tabla
 
-Una tabla de datos. **Recibe como hijos componentes Fila de tabla**. Cuando se asigne un origen de datos, cada una de las filas se duplicará por cada elemento del mismo.
+Una tabla de datos. **Recibe como hijos componentes Fila de tabla los cuales, a su vez, deben contener componentes Celda de tabla**. Cuando se asigne un origen de datos, cada una de las filas se duplicará por cada elemento del mismo.
 
 Cada fila, al igual que toda su descendencia, tendrá asignado como origen de datos el elemento correspondiente de los datos de la tabla. Este objeto contará con el método `obtenerIndice()` que devolverá el índice del elemento. Esto es especialmente útil para procesar eventos en componentes dentro de la fila, por ejemplo:
 
