@@ -125,7 +125,7 @@ Representa una columna (`<div class="col ...">`) en un componente Fila.
 
 ## ![](img/iconos/columna.png) Columna de tabla
 
-Una columna de tabla de datos (`<td>`). Debe insertarse dentro del componente Fila de tabla, y puede contener cualquier otro componente.
+Una columna de tabla de datos (`<td>`). Debe insertarse *dentro del componente Fila de tabla*, y puede contener cualquier otro componente.
 
 Cada fila, junto con sus columnas (o celdas), se duplicará por cada uno de los elementos del origen de datos de la tabla. Las expresiones tendrán predefinidas las propiedades del elemento que se esté representando.
 
@@ -289,7 +289,7 @@ Cabe mencionar que la pestaña activa en el editor será la pestaña inicial en 
 
 ## ![](img/iconos/tabla.png) Tabla
 
-Una tabla de datos. **Recibe como hijos componentes Fila de tabla los cuales, a su vez, deben contener componentes Celda de tabla**. Cuando se asigne un origen de datos, cada una de las filas se duplicará por cada elemento del mismo.
+Una tabla de datos. **Recibe como hijos componentes Fila de tabla los cuales, a su vez, deben contener componentes Columna de tabla**. Cuando se asigne un origen de datos, cada una de las filas se duplicará por cada elemento del mismo.
 
 Cada fila, al igual que toda su descendencia, tendrá asignado como origen de datos el elemento correspondiente de los datos de la tabla. Este objeto contará con el método `obtenerIndice()` que devolverá el índice del elemento. Esto es especialmente útil para procesar eventos en componentes dentro de la fila, por ejemplo:
 
@@ -306,7 +306,7 @@ Cada fila, al igual que toda su descendencia, tendrá asignado como origen de da
 
 **La forma correcta de utilizar campos dentro de las celdas de la tabla** es asignándoles la propiedad *Propiedad* (`propiedad`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad* (`propiedad`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
 
-Ejemplo: Dadoa una tabla con una fila, una columna y una celda con un campo con Propiedad = `nombre`, cuando se le asigne el siguiente origen de datos:
+Ejemplo: Dada una tabla con una fila, una columna y una celda con un campo con Propiedad = `nombre`, cuando se le asigne el siguiente origen de datos:
 
     componentes.tabla.establecerDatos([
         { id:1, nombre:"Gabriel" },
