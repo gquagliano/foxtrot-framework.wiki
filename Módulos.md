@@ -11,6 +11,7 @@ Existen diferentes utilidades que se pueden incluir del lado del cliente y/o del
 - [Email (`email`)](Módulo-email)
 - [TinyMce (`tinymce`)](Módulo-TinyMce)
 - [PhpSpreadsheet (`phpspreadsheet`)](Módulo-phpspreadsheet)
+- [mPDF (`mpdf`)](Módulo-mpdf)
 
 ### Obtener un módulo
 

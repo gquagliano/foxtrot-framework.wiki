@@ -5,7 +5,7 @@
 
 ***
 
-Abstrae la implementación de [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet).
+Abstrae la implementación de [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) y brinda diferentes métodos útiles.
 
 **Nombre:** `phpspreadsheet`
 
@@ -23,4 +23,4 @@ Ninguno.
 
 ### Métodos servidor (Privados)
 
-[Ver documentación](phpdoc-modulos-phpspreadsheet)
+[Ver documentación](phpdoc-modulos-phpspreadsheet).
