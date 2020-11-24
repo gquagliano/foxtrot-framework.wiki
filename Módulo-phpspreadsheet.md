@@ -1,7 +1,7 @@
 🡐 [Volver a la descripción general de los módulos](Módulos)
 
 **Documentación:**  
-- [Módulo phpspreadsheet](phpdoc-modulos-mpdf)
+- [Módulo mpdf](phpdoc-modulos-mpdf)
 
 ***
 
