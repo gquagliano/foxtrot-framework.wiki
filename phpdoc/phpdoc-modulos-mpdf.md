@@ -12,7 +12,7 @@ Instancia de mPDF
 ## Métodos
 
 ### `crear([$formato,$config])`
-Crea un nuevo libro.  
+Crea un nuevo archivo PDF.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
