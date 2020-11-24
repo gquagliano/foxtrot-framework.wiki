@@ -24,6 +24,7 @@
 - [`\modelo`](phpdoc-modelo)
 - [`\modulo`](phpdoc-modulo)
 - [`\modulos\email`](phpdoc-modulos-email)
+- [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 - [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
 - [`\modulos\publico\recaptcha`](phpdoc-modulos-publico-recaptcha)
 - [`\modulos\recaptcha`](phpdoc-modulos-recaptcha)
@@ -44,4 +45,4 @@
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 23 de Noviembre de 2020*
+*Autogenerado por el script de documentación de Foxtrot el 24 de Noviembre de 2020*
