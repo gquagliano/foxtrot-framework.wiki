@@ -1,13 +1,13 @@
 🡐 [Volver a la descripción general de los módulos](Módulos)
 
 **Documentación:**  
-- [Módulo mpdf](phpdoc-modulos-mpdf)
+- [Módulo phpspreadsheet](phpdoc-modulos-phpspreadsheet)
 
 ***
 
-Abstrae la implementación de [mPDF](https://mpdf.github.io/) y brinda diferentes métodos útiles.
+Abstrae la implementación de [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) y brinda diferentes métodos útiles.
 
-**Nombre:** `mpdf`
+**Nombre:** `phpspreadsheet`
 
 ### Configuración
 
@@ -23,4 +23,4 @@ Ninguno.
 
 ### Métodos servidor (Privados)
 
-[Ver documentación](phpdoc-modulos-mpdf)
+[Ver documentación](phpdoc-modulos-phpspreadsheet).
