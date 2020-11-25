@@ -75,9 +75,27 @@ Cada elemento autogenerado, al igual que toda su descendencia, tendrá asignado 
 
 El valor que se establezca al componente, ya sea mediante `establecerValores()` en la ascendencia o en la vista, o mediante `valor()`, se utilizará como origen de datos.
 
-**Nota:** El componente generará los ítems *dentro del componente padre* (no dentro de sí mismo), por lo que usualmente el bucle deberá ubicarse dentro de un contenedor, una fila, etc.
+**Nota:** El componente generará los ítems *en el componente padre* (no dentro de sí mismo), por lo que usualmente el bucle deberá ubicarse dentro de algún tipo contenedor.
 
 *Este componente toma el valor asignado como origen de datos.*
+
+**La forma correcta de utilizar campos dentro de un bucle** es asignándoles la propiedad *Propiedad* (`propiedad`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad* (`propiedad`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
+
+Ejemplo: Dado un bucle con un campo con Propiedad = `nombre`, cuando se le asigne el siguiente origen de datos:
+
+    componentes.bucle.establecerDatos([
+        { id:1, nombre:"Gabriel" },
+        { id:2, nombre:"Juan"}
+    ]);
+
+Producirá un listado con dos campos, el primero con el valor `Gabriel` y el segundo, `Juan`. Cuando el primer campo se modifique por el valor `Enrique`, `componentes.bucle.valor()` devolverá:
+
+    [
+        { id:1, nombre:"Enrique" },
+        { id:2, nombre:"Juan"}
+    ]
+
+Nótese que *el bucle sí debe tener nombre*, y por lo tanto el valor también se envía automáticamente al servidor (eventos `enviar:...` o `enviar-apl:...`) y se incluye en la salida de `ui.obtenerValores()`.
 
 ## ![](img/iconos/buscador.png) Buscador (campo de búsqueda)
 
@@ -107,7 +125,7 @@ Representa una columna (`<div class="col ...">`) en un componente Fila.
 
 ## ![](img/iconos/columna.png) Columna de tabla
 
-Una columna de tabla de datos (`<td>`). Debe insertarse dentro del componente Fila de tabla, y puede contener cualquier otro componente.
+Una columna de tabla de datos (`<td>`). Debe insertarse *dentro del componente Fila de tabla*, y puede contener cualquier otro componente.
 
 Cada fila, junto con sus columnas (o celdas), se duplicará por cada uno de los elementos del origen de datos de la tabla. Las expresiones tendrán predefinidas las propiedades del elemento que se esté representando.
 
@@ -271,7 +289,7 @@ Cabe mencionar que la pestaña activa en el editor será la pestaña inicial en 
 
 ## ![](img/iconos/tabla.png) Tabla
 
-Una tabla de datos. Recibe como hijos componentes Fila de tabla. Cuando se asigne un origen de datos, cada una de las filas se duplicará por cada elemento del mismo.
+Una tabla de datos. **Recibe como hijos componentes Fila de tabla los cuales, a su vez, deben contener componentes Columna de tabla**. Cuando se asigne un origen de datos, cada una de las filas se duplicará por cada elemento del mismo.
 
 Cada fila, al igual que toda su descendencia, tendrá asignado como origen de datos el elemento correspondiente de los datos de la tabla. Este objeto contará con el método `obtenerIndice()` que devolverá el índice del elemento. Esto es especialmente útil para procesar eventos en componentes dentro de la fila, por ejemplo:
 
@@ -285,6 +303,24 @@ Cada fila, al igual que toda su descendencia, tendrá asignado como origen de da
 *Nota:* Los encabezados se definen en las columnas.
 
 *Este componente toma el valor asignado como origen de datos.*
+
+**La forma correcta de utilizar campos dentro de las celdas de la tabla** es asignándoles la propiedad *Propiedad* (`propiedad`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad* (`propiedad`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
+
+Ejemplo: Dada una tabla con una fila, una columna y una celda con un campo con Propiedad = `nombre`, cuando se le asigne el siguiente origen de datos:
+
+    componentes.tabla.establecerDatos([
+        { id:1, nombre:"Gabriel" },
+        { id:2, nombre:"Juan"}
+    ]);
+
+Producirá una tabla con dos filas, la primera con un campo con el valor `Gabriel` y la segundo con un campo con el valor `Juan`. Cuando el primer campo se modifique por el valor `Enrique`, `componentes.tabla.valor()` devolverá:
+
+    [
+        { id:1, nombre:"Enrique" },
+        { id:2, nombre:"Juan"}
+    ]
+
+Nótese que *la tabla sí debe tener nombre*, y por lo tanto el valor también se envía automáticamente al servidor (eventos `enviar:...` o `enviar-apl:...`) y se incluye en la salida de `ui.obtenerValores()`.
 
 ## ![](img/iconos/texto.png) Texto
 

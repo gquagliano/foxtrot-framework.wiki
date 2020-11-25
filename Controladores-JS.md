@@ -53,10 +53,10 @@ Ver [Estructura de los componentes](Visión-general-de-la-estructura-de-los-comp
 
 Existen diferentes métodos que son invocados en los controladores y los componentes ante determinados eventos. Estos son:
 
-**Controladores y controlador de aplicación**: `listo`, `inicializado`, `navegacion(nombreVista)`, `volver`*, `errorServidor`.
+**Controladores y controlador de aplicación**: `listo`, `inicializado`, `navegacion(nombreVista)`, `volver`*, `errorServidor`, `tamano`.
 
-**Componentes**: `listo`, `navegacion(nombreVista)`, `volver`*.
+**Componentes**: `listo`, `navegacion(nombreVista)`, `volver`*, `tamano`.
 
-* Si el método devuelve `true`, se detendrá el evento.
+\* Si el método devuelve `true`, se detendrá el evento. Sin embargo, en *todos* los casos, si devuelve `true` se detendrá *la propagación* del evento, aunque la acción en sí no se pueda detener.
 
 [Más información sobre el ciclo de vida de la aplicación y el significado de los eventos](Definición-y-ciclo-de-vida-de-la-aplicación).
