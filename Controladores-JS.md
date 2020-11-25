@@ -57,6 +57,6 @@ Existen diferentes métodos que son invocados en los controladores y los compone
 
 **Componentes**: `listo`, `navegacion(nombreVista)`, `volver`*, `tamano`.
 
-\* Si el método devuelve `true`, se detendrá el evento.
+\* Si el método devuelve `true`, se detendrá el evento. Sin embargo, en *todos* los casos, si devuelve `true` se detendrá *la propagación* del evento, aunque la acción en sí no se pueda detener.
 
 [Más información sobre el ciclo de vida de la aplicación y el significado de los eventos](Definición-y-ciclo-de-vida-de-la-aplicación).
