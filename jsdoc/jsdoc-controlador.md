@@ -147,6 +147,16 @@ Establece los valores del controlador.
 ### `inicializado()`  
 Evento 'Inicializado'.
 
+### `tamano(tamano,tamanoAnterior)`
+Evento 'Tamaño'.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `tamano` | `string` | Tamaño actual (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'`). |  |  |
+| `tamanoAnterior` | `string`\|`null` | Tamaño anterior (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'` o `null` si es la primer invocación al cargar la vista). |  |  |
+
+
+
 ### `listo()`  
 Evento 'Listo'.
 

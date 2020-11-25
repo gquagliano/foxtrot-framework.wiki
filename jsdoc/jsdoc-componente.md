@@ -314,6 +314,10 @@ Determina si la propiedad tiene un valor asignado, no vacío y distinto de null,
 
 **Devuelve:** `boolean`|`null`
 
+### `actualizarPropiedadesExpresiones()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Busca las propiedades que tengan asignado un valor con expresiones y aplica los valores resultantes.
+
 ### `propiedadModificada(propiedad[,valor,tamano,valorAnterior])`
 Actualiza el componente tras la modificación de una propiedad.  
 
@@ -436,6 +440,16 @@ Establece los eventos predeterminados.
 **Devuelve:** [`componente`](jsdoc-componente)  
 Establece los eventos predeterminados.
 
+### `evaluarExpresion(cadena)`
+Evalúa una expresión incluyendo las variables relacionadas al componente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `cadena` | `string` | Cadena a evaluar. |  |  |
+
+
+**Devuelve:** `*`
+
 ### `procesarCadenaEvento(nombre[,evento])`
 Procesa una cadena que representa el manejador de un evento, almacenada en las propiedades del componente.  
 
@@ -527,6 +541,16 @@ ser movido, únicamente en modo de edición.
 ### `listo()`
 **Devuelve:** `boolean`|`undefined`  
 Evento Listo.
+
+### `tamano(tamano,tamanoAnterior)`
+Evento 'Tamaño'.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `tamano` | `string` | Tamaño actual (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'`). |  |  |
+| `tamanoAnterior` | `string`\|`null` | Tamaño anterior (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'` o `null` si es la primer invocación al cargar la vista). |  |  |
+
+
 
 ### `editor()`
 **Devuelve:** `boolean`|`undefined`  
