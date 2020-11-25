@@ -18,13 +18,19 @@ El editor se acerca a su versión final. En líneas generales, falta (entre otro
 
 Es posible cambiar el tamaño de pantalla mediante el desplegable de la esquina superior derecha. Esto no solo afecta la visualización, sino que *muchas propiedades se establecen por tamaño de pantalla*.
 
-Los estilos se heredan *del tamaño más pequeño al más grande*. Es decir que si establecemos una propiedad en tamaño Medio, se mantendrá igual en Grande y Extra grande. Algunas propiedades no son adaptativas, como, por ejemplo, los eventos, el nombre del componente o la clase CSS.
+Los estilos se heredan *del tamaño más pequeño al más grande*. Es decir que si establecemos una propiedad en tamaño *Medio*, se mantendrá igual en *Grande* y *Extra grande*. Algunas propiedades no son adaptativas, como, por ejemplo, los eventos, el nombre del componente o la clase CSS.
 
-*Los tamaños Extra pequeño y Global son equivalentes*. Están diferenciados para poder previsualizar la vista en dichos tamaños de pantalla, pero comparten los valores de las propiedades. Esto significa que toda propiedad establecida en cualquiera de los dos tamaños se mantendrá en todos los tamaños, hasta que se sobreescriba en alguno intermedio.
+**Los tamaños *Extra pequeño* y *Global* son equivalentes**. Están diferenciados para poder previsualizar la vista en dichos tamaños de pantalla, pero comparten los valores de las propiedades. Esto significa que toda propiedad establecida en cualquiera de los dos tamaños se mantendrá en todos los tamaños, hasta que se sobreescriba en alguno intermedio.
 
-Por ejemplo, podemos crear una fila con columnas y establecer en Extra pequeño su Tamaño (`tamano`) en `12` (100%) y en Medio, en `6` (50% cada una). Esto producirá que ocupen el 100% del ancho en tamaño Extra pequeño y Pequeño, y el 50% desde tamaño Medio en adelante, *incluso en Global* (aunque en el cuadro de propiedades se muestre el valor global `12`, el valor definitivo se hereda desde Medio).
+Por ejemplo, podemos crear una fila con columnas y establecer en *Extra pequeño* su *Tamaño* (`tamano`) en `12` (100%) y en *Medio*, en `6` (50% cada una). Esto producirá que ocupen el 100% del ancho en tamaño *Extra pequeño* y *Pequeño*, y el 50% desde tamaño *Medio* en adelante, *incluso en Global* (aunque en el cuadro de propiedades se muestre el valor global `12`, el valor definitivo se hereda desde *Medio*).
 
 Además se recomienda, cuando sea posible, aprovechar las [utilidades de Bootstrap](https://getbootstrap.com/docs/4.5/layout/overview/). Por ejemplo, si a la primer columa quisiéramos agregarle un márgen debajo sólo cuando se visualice al 100%, podríamos establecer la clase CSS `mb-3 mb-md-0`.
+
+### Estilos
+
+Las propiedades que afecten estilos serán establecidas directamente en una hoja de estilos CSS, utilizando *media queries* para aquellas adaptativas (según el tamaño de pantalla en que se esté trabajando en el editor).
+
+Excepto cuando el valor establecido presente expresiones (ver a continuación), en cuyo caso será procesado en forma dinámica al cargar la vista, y refrescado cada vez que cambie el tamaño de la ventana.
 
 ### Expresiones
 
