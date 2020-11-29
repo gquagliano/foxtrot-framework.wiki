@@ -11,6 +11,10 @@ Nombre del controlador.
 **Tipo:** [`\cliente`](phpdoc-cliente)  
 Instancia de la interfaz con el cliente.
 
+### `publica` (protegido)
+**Tipo:** `bool`  
+Indica si es la versión pública del controlador.
+
 ### `privado` (protegido)
 **Tipo:** [`\controlador`](phpdoc-controlador)  
 Si es una clase pública, instancia de la versión privada del controlador.
