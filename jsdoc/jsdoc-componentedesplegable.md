@@ -25,6 +25,22 @@ Actualiza el componente.
 
 
 
+### `establecerGrupos(grupos)`
+Establece las opciones del desplegable agrupadas (en `<optgroup>`s).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `grupos` | `Object[]` | Listado de objetos, cada un representando un grupo de opciones. |  |  |
+#### Propiedades de `grupos`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `etiqueta` | `string` | Etiqueta del grupo. |  |  |
+| `opciones` | `Object`\|`Object[]` | Listado de opciones (objeto o array, compatible con `establecerOpciones()`). El tipo de listado (objeto o array) debe ser el mismo en todos los grupos. |  |  |
+| `nombre` | `string` | Nombre del grupo. Si `opciones` es un array, el nombre se utilizará como prefijo en los valores (`nombre_0`, `nombre_1`, etc.). Si se omite, en lugar del nombre, se utilizará el índice del grupo (comenzando desde `0`). | Si |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `establecerOpciones(obj)`
 Establece las opciones del desplegable.  
 
