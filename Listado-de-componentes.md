@@ -167,11 +167,13 @@ Las opciones pueden asignarse utilizando una expresión en la propiedad *Opcione
 
 El listado de opciones puede ser un objeto, en cuyo caso los valores serán sus propiedades, o un array de objetos. Las propiedades *Propiedad a mostrar* (`propiedadEtiqueta`) y *Propiedad clave* (`propiedadClave`) permiten controlar qué propiedad de cada objeto se utilizará para representar las opciones del `<select>`.
 
-También es posible agrupar opciones (`<optgroup>`s) estableciendo la propiedad *Grupos* (`grupos`) o utilizando el método `establecerGrupos()` *en lugar de establecer las opciones*. En este caso, debe proveerse un listado de objetos, cada uno con las propiedades `{etiqueta,opciones}`, donde `etiqueta` es la etiqueta o título del grupo y `opciones` es el objeto o listado de opciones.
+También es posible agrupar opciones (`<optgroup>`s) estableciendo la propiedad *Grupos* (`grupos`) o utilizando el método `establecerGrupos()` *en lugar de establecer las opciones*. En este caso, debe proveerse un listado de objetos, cada uno con las propiedades `{etiqueta,opciones[,nombre]}`, donde `etiqueta` es la etiqueta o título del grupo y `opciones` es el objeto o listado de opciones. No deben mezclarse objetos y arrays en los diferentes grupos.
 
 *Nota:* Cuando se especifique un array de objetos, la propiedad *Propiedad clave* (`propiedadClave`) es requerida, aunque no se necesite enviar el valor al servidor. El método `obtenerItem()` permite obtener *el objeto* seleccionado, pero no funcionará si la propiedad clave no está establecida a un valor único de cada objeto, como un ID. 
 
 *Nota:* El método `valor()` devolverá el valor de la propiedad clave de la opción seleccionada. Asimismo, para seleccionar una opción, debe proveerse *la clave* del elemento a `componente.valor(valor)`.
+
+*Nota:* Cuando se asignen grupos de arrays, el valor tendrá como prefijo el orden (comenzando de `0`) o el nombre del grupo al que pertenece el elemento, seguido de un `_`. Es decir que `valor()` devolverá `0_0` si está seleccionado el primer elemento del primer grupo, `1_0` para el primer elemento del segundo grupo, o `grupoA_0` si el grupo tiene asignada la propiedad `nombre` (=`"grupoA"`). Esto no es válido cuando los grupos sean objetos, en cuyo caso el valor será siempre *la propiedad clave*, la cual debe ser *única entre todos los grupos*.
 
 ## ![](img/iconos/dialogo.png) Diálogo
 
