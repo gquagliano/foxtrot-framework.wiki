@@ -167,9 +167,11 @@ Las opciones pueden asignarse utilizando una expresión en la propiedad *Opcione
 
 El listado de opciones puede ser un objeto, en cuyo caso los valores serán sus propiedades, o un array de objetos. Las propiedades *Propiedad a mostrar* (`propiedadEtiqueta`) y *Propiedad clave* (`propiedadClave`) permiten controlar qué propiedad de cada objeto se utilizará para representar las opciones del `<select>`.
 
+También es posible agrupar opciones (`<optgroup>`s) estableciendo la propiedad *Grupos* (`grupos`) o utilizando el método `establecerGrupos()` *en lugar de establecer las opciones*. En este caso, debe proveerse un listado de objetos, cada uno con las propiedades `{etiqueta,opciones}`, donde `etiqueta` es la etiqueta o título del grupo y `opciones` es el objeto o listado de opciones.
+
 *Nota:* Cuando se especifique un array de objetos, la propiedad *Propiedad clave* (`propiedadClave`) es requerida, aunque no se necesite enviar el valor al servidor. El método `obtenerItem()` permite obtener *el objeto* seleccionado, pero no funcionará si la propiedad clave no está establecida a un valor único de cada objeto, como un ID. 
 
-*Nota:* El método `valor()` devolverá el valor de la propiedad clave de la opción seleccionada.
+*Nota:* El método `valor()` devolverá el valor de la propiedad clave de la opción seleccionada. Asimismo, para seleccionar una opción, debe proveerse *la clave* del elemento a `componente.valor(valor)`.
 
 ## ![](img/iconos/dialogo.png) Diálogo
 
