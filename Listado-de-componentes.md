@@ -99,11 +99,11 @@ Nótese que *el bucle sí debe tener nombre*, y por lo tanto el valor también s
 
 En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el orgen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. **Esto es particularmente útil en los componentes Desplegable**. Ejemplo:
 
-Dado un campo con *Propiedad* = `test`, cuando se asigne (o herede) el siguiente origen de datos:
+Dado un campo con *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente origen de datos:
 
-    { id:1, test:2 }
+    { id:1, dato:2 }
 
-Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `test`, su origen de datos efectivo será `{ id:1, test:2 }` mientras que, al leer o establecer los valores, afectará la propiedad `test`.
+Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `dato`, su origen de datos efectivo será `{ id:1, dato:2 }` mientras que, al leer o establecer los valores, afectará la propiedad `dato`.
 
 ## ![](img/iconos/buscador.png) Buscador (campo de búsqueda)
 
@@ -185,11 +185,11 @@ También es posible agrupar opciones (`<optgroup>`s) estableciendo la propiedad 
 
 En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el orgen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. Ejemplo:
 
-Si el despletable tiene *Propiedad* = `test`, cuando se asigne (o herede) el siguiente origen de datos:
+Si el despletable tiene *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente origen de datos:
 
-    { id:1, test:2 }
+    { id:1, dato:2 }
 
-Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Puede que este no sea el comportamiento deseado porque necesitemos alguna de las otras propiedades para generar el listado de opciones, especialmente cuando se lo inserta dentro de un bucle o una tabla. Si se asigna *Propiedad valor* = `test`, el origen de datos efectivo será `{ id:1, test:2 }` mientras que, al leer o establecer los valores, el desplegable afectará la propiedad `test`.
+Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Puede que este no sea el comportamiento deseado porque necesitemos alguna de las otras propiedades para generar el listado de opciones, especialmente cuando se lo inserta dentro de un bucle o una tabla. Si se asigna *Propiedad valor* = `dato`, el origen de datos efectivo será `{ id:1, dato:2 }` mientras que, al leer o establecer los valores, el desplegable afectará la propiedad `dato`.
 
 ## ![](img/iconos/dialogo.png) Diálogo
 
@@ -346,11 +346,11 @@ Nótese que *la tabla sí debe tener nombre*, y por lo tanto el valor también s
 
 En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el orgen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. **Esto es particularmente útil en los componentes Desplegable**. Ejemplo:
 
-Dado un campo con *Propiedad* = `test`, cuando se asigne (o herede) el siguiente origen de datos:
+Dado un campo con *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente origen de datos:
 
-    { id:1, test:2 }
+    { id:1, dato:2 }
 
-Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `test`, su origen de datos efectivo será `{ id:1, test:2 }` mientras que, al leer o establecer los valores, afectará la propiedad `test`.
+Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `dato`, su origen de datos efectivo será `{ id:1, dato:2 }` mientras que, al leer o establecer los valores, afectará la propiedad `dato`.
 
 ## ![](img/iconos/texto.png) Texto
 
