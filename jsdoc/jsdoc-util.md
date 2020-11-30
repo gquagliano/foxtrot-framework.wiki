@@ -538,3 +538,14 @@ Permite buscar un elemento de un array de objetos comparando por una propiedad d
 
 
 
+### `extraerObjetos(listado,propiedad)`
+Dado un listado de objetos, devuelve un objeto `{propiedad:objeto,...}` (donde `propiedad` es el valor de la propiedad especificada de cada elemento). Nótese que si
+un objeto no presenta la propiedad, no está asignada o es nula, será omitido.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `listado` | `Object[]` | Listado de objetos a procesar. |  |  |
+| `propiedad` | `string` | Nombre de la propiedad a utilizar como claves del nuevo objeto. |  |  |
+
+
+

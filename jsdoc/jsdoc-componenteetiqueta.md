@@ -49,5 +49,5 @@ Establece el valor del componente.
 | `valor` | `*` | Valor a establecer. | Si |  |
 
 
-**Devuelve:** `null`|[`componente`](jsdoc-componente)
+**Devuelve:** `undefined`|[`componente`](jsdoc-componente)
 
