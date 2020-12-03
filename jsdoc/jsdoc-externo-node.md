@@ -108,6 +108,10 @@ Acceso directo a querySelectorAll(sel).
 
 
 
+### `buscarEnfocables()`
+**Devuelve:** `Node[]`  
+Devuelve los elementos que puedan recibir foco. Nótese que devuelve un array (*no NodeList*).
+
 ### `hijos([filtro])`
 Devuelve los hijos directos del elemento.  
 

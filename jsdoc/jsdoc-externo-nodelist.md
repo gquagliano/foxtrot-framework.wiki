@@ -14,6 +14,11 @@ Filtra los elementos y devuelve un nuevo listado como array (¡no NodeList!).
 
 **Devuelve:** `Node[]`|`Element[]`
 
+### `buscarEnfocables()`
+**Devuelve:** `Node[]`  
+Busca en el listado todos los elementos que puedan recibir foco y devuelve un nuevo listado como array (*no NodeList*). Nótese que
+no se evalúan los elementos del listado, *solo la descendencia*  de cada uno.
+
 ### `obtener(i)`
 Devuelve un elemento dado su índice, o null.  
 
