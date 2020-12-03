@@ -38,16 +38,17 @@ Constructor.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$valores` | `object`\|`array` | Valores a asignar en las propiedades de la instancia. | Si | `null` |
+| `$valores` | `object`\|`array` | Valores a asignar en las propiedades de la instancia. **Importante:** Los valores son asignados mediante `establecerValores()`. Utilizá `(new entidad)->establecerValoresPublicos($valores)` si el objeto proviene del cliente. | Si | `null` |
 
 
 
-### `establecerValores($valores)`
+### `establecerValores($valores[,$publicos])`
 Asigna los elementos o propiedades en las propiedades de esta instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$valores` | `object`\|`array` | Valores a asignar en las propiedades de la instancia. |  |  |
+| `$publicos` | `boolean` | Filtrar el objeto manteniendo solo los valores públicos. | Si | `false` |
 
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)

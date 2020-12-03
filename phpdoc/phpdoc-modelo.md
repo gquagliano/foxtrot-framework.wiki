@@ -31,7 +31,7 @@ Crea y devuelve una instancia de la entidad de este modelo.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$fila` | `mixed` | Datos a asignar (objeto, array asociativo o instancia de la entidad). | Si | `null` |
+| `$fila` | `mixed` | Datos a asignar (resultado de la consulta, *no* un objeto arbitrario u otra instancia de la entidad). | Si | `null` |
 
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
