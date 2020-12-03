@@ -13,6 +13,18 @@ Crea el elemento del DOM para esta instancia.
 ### `listo()`  
 Evento 'Listo'.
 
+### `editorDesactivado()`
+**Devuelve:** `boolean`|`undefined`  
+Evento `editorDesactivado`.
+
+### `editor()`
+**Devuelve:** `boolean`|`undefined`  
+Evento `editor`.
+
+### `obtenerPestanaActiva()`
+**Devuelve:** `number`  
+Devuelve *el índice* de la pestaña activa.
+
 ### `actualizarEncabezados([regenerar])`
 Regenera los botones del encabezado.  
 
