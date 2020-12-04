@@ -31,7 +31,7 @@ Envía un mensaje de email.
 | `nombreRemitente` | `string` | Nombre del remitente. |
 | `responder` | `string` | Dirección de respuesta. |
 | `retorno` | `string` | Dirección de retorno. |
-| `plantilla` | `string` | Plantilla (actualmente sin efecto). |
+| `plantilla` | `string` | Plantilla (actualmente el único valor que acepta es `falso` para enviar el uso de la plantilla HTML básica y enviar el cuerpo tal cual fue provisto). |
 | `depuracion` | `bool` | Habilita la salida de depuración por HTTP. |
 | `embeber` | `array` | Listado de imagenes a embeber. Array de objetos [ruta,cid]. |
 | `alternativo` | `string` | Texto alternativo. |
