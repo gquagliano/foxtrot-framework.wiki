@@ -75,7 +75,9 @@ Cada elemento autogenerado, al igual que toda su descendencia, tendrá asignado 
 
 El valor que se establezca al componente, ya sea mediante `establecerValores()` en la ascendencia o en la vista, o mediante `valor()`, se utilizará como origen de datos.
 
-**Nota:** El componente generará los ítems *en el componente padre* (no dentro de sí mismo), por lo que usualmente el bucle deberá ubicarse dentro de algún tipo contenedor.
+> **Nota importante:** El componente debe tener *un solo hijo* para funcionar correctamente, especialmente si contiene campos. Esto puede resolverse fácilmente utilizando un componente contenedor (por ejemplo tipo bloque) y colocando los demás componentes dentro del mismo.  
+>   
+> Además, es importante considerar que el componente generará los ítems duplicados *en el componente padre* (no dentro de sí mismo), por lo que usualmente el bucle deberá ubicarse dentro de algún tipo contenedor.
 
 *Este componente toma el valor asignado como origen de datos.*
 
