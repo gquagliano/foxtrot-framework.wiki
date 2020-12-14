@@ -41,6 +41,7 @@ Cada aplicación cuenta con los siguientes archivos:
 **Nombres y espacios de nombre:**
 
 - Todos los archivos de la aplicación usarán el espacio `\aplicaciones\apl` donde `apl` es el nombre de la aplicación.
+- Cuando el nombre de la aplicación contengan guiones, el espacio de nombres será el valor sin guiones con la primer letra de cada palabra en mayúsculas, por ejemplo, una aplicación `mi-aplicacion` utilizará el espacio `\aplicaciones\miAplicacion`.
 - Todos los archivos públicos (HTTP) de la aplicación usarán el espacio `\aplicaciones\apl\publico` donde `apl` es el nombre de la aplicación.
 - Las clases princales de la aplicación (ambas, la privada como la pública) deben llamarse `aplicacion` y extender `\aplicacion`.
 - Las clases de los controladores (ambas versiones de cada uno, la privada y la pública) deben llamarse igual que el archivo que las contienen y extender `\controlador`.
