@@ -56,6 +56,8 @@ Cliente:
 
 Se puede acceder al editor mediante el comando ubicado a la derecha de cada vista.
 
+[Más información sobre el editor](Editor-de-vistas).
+
 #### ![](img/gestor/ejecutar.png) Ejecutar una vista / Probar vista Cordova
 
 Abre la vista en una nueva ventana. Este comando *funciona únicamente si la aplicación utiliza el enrutador predeterminado*, o para previsualizar vistas Cordova. En caso contarario, normalmente puede ejecutarse la aplicación ingresando en `http://localhost/experimental-foxtrot-framework-master/desarrollo` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor).
@@ -71,8 +73,6 @@ Duplica la vista y su controlador JS.
 #### ![](img/gestor/eliminar.png) Eliminar una vista
 
 Elimina la vista. ***¡Esta acción no se puede deshacer!***
-
-[Más información sobre el editor](Editor-de-vistas).
 
 #### ![](img/gestor/controlador.png) Nuevo controlador de servidor
 
