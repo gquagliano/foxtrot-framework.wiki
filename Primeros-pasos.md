@@ -97,4 +97,6 @@ Si se desea construir Cordova manualmente, una vez completada la operación, el 
 
 #### Probar una vista para Cordova en el navegador web
 
-Acceder a `http://localhost/experimental-foxtrot-framework-master/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
+El comando ![](img/gestor/ejecutar.png) *Ejecutar* del listado de vistas del gestor iniciará la simulación de la vista Cordova en una nueva pestaña del navegador web.
+
+Alternativamente, se puede acceder a `http://localhost/experimental-foxtrot-framework-master/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
