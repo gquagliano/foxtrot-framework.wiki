@@ -263,6 +263,8 @@ Este componente recibe eventos externos con el nombre de la vista a cargar. Es d
 
 *Cada vez que se cambie la vista, se creará una nueva instancia del controlador*.
 
+Cuando se cargue una vista, será invocado el evento `listo`. Asimismo, cuando se cambie de vista, se invocará el evento `fin` en el controlador de la vista saliente (y, si no se lo detiene, en la clase del controlador y en los componentes de la vista).
+
 ## ![](img/iconos/item-menu.png) Item de menú
 
 Permite agregar un ítem de menú. Puede utilizarse dentro del componente Menú o dentro del componente Contenedor de menú. Cada Item puede contener, a su vez, componentes Menú para generar submenús.
