@@ -536,13 +536,14 @@ Abre una ventana emergente con la vista o URL especificada.
 **Devuelve:** [`ui`](jsdoc-ui)  
 Establece los eventos globales de la interfaz.
 
-### `evento(nombre[,params])`
-Invoca el método correspondiente al evento en todos los controladores.  
+### `evento(nombre[,params,obj])`
+Invoca el método correspondiente al evento en todos los controladores. Devuelve `true` si la propagación del evento fue detenida.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del evento. |  |  |
 | `params` | `*` | Parámetros a pasar al método. | Si |  |
+| `obj` | [`controlador`](jsdoc-controlador) | Ejecutar solo en un controlador en particular, dada su instancia. | Si |  |
 
 
 **Devuelve:** `boolean`
@@ -611,6 +612,16 @@ Inicializa la vista y ejecuta su controlador.
 | `html` | `string` | Código HTML, en caso de tratarse de una vista secundaria. | Si |  |
 | `destino` | `Node`\|`Element` | Elemento de destino, en caso de tratarse de una vista secundaria. | Si |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
+### `finalizarVista(nombre)`
+Finaliza la ejecución de la vista e invoca el evento `fin` en su controlador y sus componentes.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombre` | `string` | Nombre de la vista. |  |  |
 
 
 **Devuelve:** [`ui`](jsdoc-ui)

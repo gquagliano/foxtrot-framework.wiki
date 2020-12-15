@@ -21,8 +21,8 @@ de control, ASCII extendido, unicode, caracteres codificados, entre otros.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cadena` | `string` | Cadena a procesar. |  |  |
-| `$admiteBarra` | `bool` | Determina si debe admitir barras (/) en la cadena. | Si | `false` |
-| `$admitePunto` | `bool` | Determina si debe admitir puntos (.) en la cadena. | Si | `false` |
+| `$admiteBarra` | `bool` | Determina si debe admitir barras (`/`, `\`) en la cadena. | Si | `false` |
+| `$admitePunto` | `bool` | Determina si debe admitir puntos (`.`) en la cadena. | Si | `false` |
 | `$otrosAdmitidos` | `string` | Otros caracteres admitidos. Escapar de acuerdo a expresiones regulares. | Si | `''` |
 
 

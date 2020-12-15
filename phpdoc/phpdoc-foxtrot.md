@@ -124,17 +124,19 @@ Limpia una URI.
 
 **Devuelve:** `string`
 
-### `prepararNombreClase($nombre)` (estático)
+### `prepararNombreClase($nombre[,$comoCadena,$namespace])` (estático)
 Valida y corrije un nombre de clase, devolviendo un objeto con las propiedades 'nombre' y 'espacio' con el nombre de la clase y el espacio
-de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo:
-`espacio/consulta-producto` -> `[nombre=>consultaProducto,espacio=>\espacio]`.  
+de nombres relativo respectivamente. Removerá caracteres inválidos y convertirá las barras y los nombres con guión (ejemplo:
+`espacio/sub-espacio/consulta-producto` -> `[nombre=>consultaProducto,espacio=>\espacio\subEspacio\]`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre a procesar. |  |  |
+| `$comoCadena` | `boolean` | Por defecto, el método devuelve un objeto `[nombre,espacio]`. Si `$comoCadena` es `true`, devolverá el espacio de nombre como cadena, sanitizado.  | Si | `false` |
+| `$namespace` | `boolean` | Su es `true`, devolverá una cadena compatible con la sentencia `namespace` (sin `\` inicial ni final). | Si | `false` |
 
 
-**Devuelve:** `object`
+**Devuelve:** `object`|`string`
 
 ### `prepararNombreMetodo($nombre)` (estático)
 Valida y corrije un nombre de método. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: `consulta-producto` -> `consultaProducto`).  
@@ -146,9 +148,23 @@ Valida y corrije un nombre de método. Removerá caracteres inválidos y convert
 
 **Devuelve:** `string`
 
+### `prepararComponenteEspacio($parte)` (estático)
+Valida y corrije una cadena a utilizar en un espacio de nombres. Removerá caracteres inválidos y convertirá los nombres con guión (ejemplo: `consulta-producto` -> `consultaProducto`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$parte` | `string` | Nombre a procesar. |  |  |
+
+
+**Devuelve:** `string`
+
 ### `obtenerInstanciaBd()` (estático)
 **Devuelve:** [`\bd`](phpdoc-bd)  
 Devuelve la instancia de la clase \bd, creándola si es necesario.
+
+### `obtenerModelos()` (estático)
+**Devuelve:** `object[]`  
+Devuelve el listado de las clases de modelo de datos cargadas. Cada elemento del listado es un objeto `[nombre,clase]`.
 
 ### `obtenerInstanciaModelo($nombre[,$bd])` (estático)
 Crea y deuvelve una instancia de un modelo de datos.  

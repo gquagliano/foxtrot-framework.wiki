@@ -37,6 +37,9 @@ Evento 'Inicializado'.
 ### `listo()`  
 Evento 'Listo'.
 
+### `fin()`  
+Evento `fin`.
+
 ### `tamano(tamano,tamanoAnterior)`
 Evento 'Tamaño'.  
 

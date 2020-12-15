@@ -548,6 +548,9 @@ ser movido, únicamente en modo de edición.
 **Devuelve:** `boolean`|`undefined`  
 Evento Listo.
 
+### `fin()`  
+Evento `fin`.
+
 ### `tamano(tamano,tamanoAnterior)`
 Evento 'Tamaño'.  
 

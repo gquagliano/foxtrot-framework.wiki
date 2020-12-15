@@ -160,6 +160,9 @@ Evento 'Tamaño'.
 ### `listo()`  
 Evento 'Listo'.
 
+### `fin()`  
+Evento `fin`.
+
 ### `navegacion(nombreVista)`
 Evento 'Navegación'.  
 
