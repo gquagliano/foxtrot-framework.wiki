@@ -10,6 +10,9 @@ Inicializa la instancia tras ser creada o restaurada.
 ### `crear()`  
 Crea el elemento del DOM para esta instancia.
 
+### `editorDesactivado()`  
+Evento `editorDesactivado`.
+
 ### `obtenerSubmenu()`
 **Devuelve:** [`componente`](jsdoc-componente)  
 Devuelve el componente submenú.

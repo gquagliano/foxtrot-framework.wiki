@@ -41,3 +41,14 @@ Equivalente a `str_replace()` utilizando un array asociativo.
 
 **Devuelve:** `string`
 
+### `preg_replace_array($arr,$cadena)`
+Equivalente a `preg_replace()` utilizando un array asociativo.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$arr` | `array` | Array [expresión=>reemplazar]. |  |  |
+| `$cadena` | `string` | Cadena de origen. |  |  |
+
+
+**Devuelve:** `string`
+
