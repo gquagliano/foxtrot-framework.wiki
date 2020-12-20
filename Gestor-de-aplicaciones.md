@@ -25,6 +25,10 @@ En el futuro, el gestor de aplicaciones debe evolucionar y llegar a contar con a
 
 ## Comandos del gestor
 
+#### Selección de aplicación
+
+El menú desplegable en la esquina superior izquierda permite cambiar entre las diferentes aplicaciones del sistema. **Seleccionar otra aplicación, *no cambia* el enrutamiento de dominios. Cada aplicación debe estar correctamente configurada en el archivo `config.php`.**
+
 #### ![](img/gestor/aplicacion.png) Nueva aplicación
 
 Crea una aplicación en blanco con sus archivos y elementos básicos, y configurará Foxtrot para que la misma se ejecute en el dominio especificado. Los archivos serán creados en `/desarrollo/aplicaciones/nombre/` (donde `nombre` es el nombre de la aplicación).
@@ -61,6 +65,8 @@ Se puede acceder al editor mediante el comando ubicado a la derecha de cada vist
 #### ![](img/gestor/ejecutar.png) Ejecutar una vista / Probar vista Cordova
 
 Abre la vista en una nueva ventana. Este comando *funciona únicamente si la aplicación utiliza el enrutador predeterminado*, o para previsualizar vistas Cordova. En caso contarario, normalmente puede ejecutarse la aplicación ingresando en `http://localhost/experimental-foxtrot-framework-master/desarrollo` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor).
+
+**Importante:** La aplicación debe estar configurada para el dominio actual (usualmente `localhost`) en el archivo `config.php` para que este comando funcione correctamente. El enrutamiento de dominios es independiente de la aplicación seleccionada en el gestor.
 
 #### ![](img/gestor/renombrar.png) Renombrar una vista
 
