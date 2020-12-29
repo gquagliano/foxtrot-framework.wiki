@@ -86,8 +86,6 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
 
 La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la entidad. La clase puede tener otras propiedades que no se correspondan con campos, simplemente evitando el uso de las etiquetas reservadas en su documentación.
 
-Los caracteres especiales en valores de campos de texto son convertidos automáticamente en entidades HTML para ayudar a prevenir inyección de código. Este comportamiento se puede deshabilitar en una propiedad en particular (etiqueta `@html`).
-
 #### Fechas de alta/baja/modificación:
 
 La clase de la entidad generará y mantendrá automáticamente los campos:
@@ -135,8 +133,6 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 *Nota:* Para que el valor del campo de búsqueda se cree o actualice, todas las propiedades deben estar establecidas *a la vez*.
 
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
-
-`@html` Admite código HTML (deshabilita la conversión de los caracteres `&"'<>`).
 
 Existen otras otras etiquetas opcionales que son utilizadas por los asistentes:
 
