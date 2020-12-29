@@ -6,6 +6,9 @@ Clase de gestión de la solicitud.
 ### `incializar()` (estático)  
 Inicializa la clase.
 
+### `procesarOptions()` (estático)  
+Procesa una solicitud OPTIONS (verbo HTTP), si corresponde.
+
 ### `procesarParametros()` (protegido, estático)  
 Procesa y almacena los parámetros de la solicitud.
 

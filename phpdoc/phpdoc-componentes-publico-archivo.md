@@ -5,6 +5,12 @@ Extiende: [`\componente`](phpdoc-componente)
 
 ## Métodos
 
-### `recibirArchivos()`  
+### `recibirArchivos([$datos])`
+  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$datos` |  |  | Si | `null` |
+
 
 

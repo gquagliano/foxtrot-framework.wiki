@@ -773,9 +773,16 @@ Alias de `insertar()`.
 Actualiza los elementos que coincidan con la consulta utilizando los campos del el elemento establecido con `establecerValores()`. Si no se ha establecido una
 condición, utilizará la propiedad `id`.
 
-### `comenzarTransaccion()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Comienza una transacción.
+### `comenzarTransaccion([$modo])`
+Comienza una transacción. La transacción puede comenzarse, finalizarse o descartarse desde cualquier modelo en uso (aún cuando se esté
+trabajando con múltiples modelos a la vez, debe solicitarse solo a uno de ellos).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$modo` |  |  | Si | `self::lecturaEscritura` |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `finalizarTransaccion()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
@@ -783,7 +790,7 @@ Finaliza la transacción.
 
 ### `descartarTransaccion()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Descarta y revierte la transacción.
+Revierte y descarta la transacción.
 
 ### `bloquear($modo)`
 Bloqueará todas las tablas involucradas en la próxima consulta. Las tablas se mantendrán bloqueadas hasta que se invoque `desbloquear()`. *Nota:* Si

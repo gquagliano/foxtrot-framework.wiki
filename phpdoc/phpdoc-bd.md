@@ -25,18 +25,22 @@ Constructor. Los parámetros omitidos o nulos serán recuperados desde \configur
 
 
 ### `__destruct()`  
+Destructor.
 
-
-### `obtenerId()`  
+### `obtenerId()`
+**Devuelve:** `int`  
 Devuelve el último ID insertado.
 
-### `obtenerNumeroFilas()`  
+### `obtenerNumeroFilas()`
+**Devuelve:** `int`  
 Devuelve el número de filas afectadas por la última consulta, ya sea una selección (cantidad de filas seleccionadas) como una actualización (cantidad de filas afectadas.)
 
-### `obtenerError()`  
+### `obtenerError()`
+**Devuelve:** `string`  
 Devuelve la descripción del último error.
 
-### `obtenerNumeroError()`  
+### `obtenerNumeroError()`
+**Devuelve:** `int`  
 Devuelve el número o código del último error.
 
 ### `establecerCredenciales([$servidor,$usuario,$contrasena,$nombre,$prefijo,$puerto])`
@@ -54,10 +58,12 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 
 **Devuelve:** [`\bd`](phpdoc-bd)
 
-### `conectar()`  
+### `conectar()`
+**Devuelve:** [`\bd`](phpdoc-bd)  
 Abre la conexión a la base de datos.
 
-### `desconectar()`  
+### `desconectar()`
+**Devuelve:** [`\bd`](phpdoc-bd)  
 Cierra la conexión a la base de datos.
 
 ### `reemplazarPrefijo($q)`
@@ -65,18 +71,28 @@ Reemplaza el prefijo `#__` antes de los nombres de tabla por el prefijo real de 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$q` |  |  |  |  |
+| `$q` | `string` | Consulta. |  |  |
 
 
+**Devuelve:** `string`
 
-### `comenzarTransaccion()`  
-Abre una transacción.
+### `comenzarTransaccion([$modo])`
+Abre una transacción.  
 
-### `finalizarTransaccion()`  
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$modo` |  |  | Si | `null` |
+
+
+**Devuelve:** [`\bd`](phpdoc-bd)
+
+### `finalizarTransaccion()`
+**Devuelve:** [`\bd`](phpdoc-bd)  
 Finaliza la transacción.
 
-### `descartarTransaccion()`  
-Descarta la transacción, revirtiendo sus efectos.
+### `descartarTransaccion()`
+**Devuelve:** [`\bd`](phpdoc-bd)  
+Revierte y descarta la transacción.
 
 ### `bloquear($modo,$tablas[,$alias])`
 Bloquea las tablas.  
@@ -88,6 +104,7 @@ Bloquea las tablas.
 | `$alias` | `null` | No aplica. | Si | `null` |
 
 
+**Devuelve:** [`\bd`](phpdoc-bd)
 
 #### Sobrecarga 2: `bloquear($modo,$tablas[,$alias])`
 Bloquea las tablas.  
@@ -99,8 +116,10 @@ Bloquea las tablas.
 | `$alias` | `string` | Alias (solo uno). | Si | `null` |
 
 
+**Devuelve:** [`\bd`](phpdoc-bd)
 
-### `desbloquear()`  
+### `desbloquear()`
+**Devuelve:** [`\bd`](phpdoc-bd)  
 Desbloquea las tablas.
 
 ### `consulta($q[,$parametros,$tipos])`
@@ -114,6 +133,7 @@ por el prefijo.
 | `$tipos` |  |  | Si | `null` |
 
 
+**Devuelve:** [`\resultado`](phpdoc-resultado)
 
 ### `preparar($q[,$parametros,$tipos])`
 Comienza una consulta preparada. La cadena `#__` previo a un nombre de tabla se reemplazará
@@ -126,8 +146,10 @@ por el prefijo.
 | `$tipos` |  |  | Si | `null` |
 
 
+**Devuelve:** [`\bd`](phpdoc-bd)
 
-### `ejecutar()`  
+### `ejecutar()`
+**Devuelve:** [`\resultado`](phpdoc-resultado)  
 Ejecuta una sentencia preparada y devuelve una instancia de resultado.
 
 ### `asignar($parametros[,$tipos])`
@@ -139,8 +161,10 @@ Asigna nuevos parámetros a una sentencia preparada.
 | `$tipos` |  |  | Si | `null` |
 
 
+**Devuelve:** [`\bd`](phpdoc-bd)
 
-### `liberar()`  
+### `liberar()`
+**Devuelve:** [`\bd`](phpdoc-bd)  
 Destruye la sentencia preparada.
 
 ### `escape($cadena)`
