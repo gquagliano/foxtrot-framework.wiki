@@ -531,6 +531,17 @@ Abre una ventana emergente con la vista o URL especificada.
 | `ruta` | `string` | URL o nombre de vista de destino. |  |  |
 
 
+**Devuelve:** [`Window`](jsdoc-window)
+
+### `descargar(url)`
+Inicia la descarga de la URL especificada.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `url` | `string` | URL. |  |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
 
 ### `establecerEventos()`
 **Devuelve:** [`ui`](jsdoc-ui)  

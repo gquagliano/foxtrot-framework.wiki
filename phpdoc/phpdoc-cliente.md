@@ -65,6 +65,15 @@ Realiza un redireccionamiento del lado del cliente (solo como respuesta a solici
 
 
 
+### `descargar($url)` (estático)
+Inicia la descarga de la URL especificada en el cliente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$url` | `string` | URL a descargar. |  |  |
+
+
+
 ### `__call($nombre,$args)`
 Redirige los llamados a métodos no definidos hacia el cliente.  
 
