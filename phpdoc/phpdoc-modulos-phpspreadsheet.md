@@ -86,17 +86,19 @@ Escribe una fila, tomando cada elemento de un array como una celda.
 
 **Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
 
-### `leerFila($numero,$datos,$columna)`
-Escribe una fila, tomando cada elemento de un array como una celda.  
+### `leerFila($numero)`
+Lee una fila y devuelve el contenido de sus celdas como un array.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$numero` | `int` | Número de fila, comenzando desde `1`. |  |  |
-| `$datos` | `array` | Datos a escribir. |  |  |
-| `$columna` | `string` | Columna inicial. |  |  |
 
 
 **Devuelve:** `array`
+
+### `obtenerDimensionesHoja()`
+**Devuelve:** `object`  
+Devuelve un objeto `[fila,columna]` con los *índices* (base `1`) de la última celda de la hoja.
 
 ### `escribirCelda($a,$b[,$c])`
 Escribe una celda.  
@@ -144,6 +146,176 @@ Lee una celda.
 
 **Devuelve:** `string`
 
+### `combinar($rango)`
+Combina un rango de celdas.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Rango como coordenadas Excel. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `negrita($rango[,$desactivar])`
+Aplica formato negritaa  un rango de celdas.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Rango como coordenadas Excel. |  |  |
+| `$desactivar` | `bool` | Especificar `true` para *desactivar* la negrita. | Si | `false` |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `color($rango,$color)`
+Aplica un color de texto a un rango de celdas.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Rango como coordenadas Excel. |  |  |
+| `$color` | `string` | Color en RGB hexagesimal. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `fondo($rango,$color)`
+Aplica un color de fondo a un rango de celdas.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Rango como coordenadas Excel. |  |  |
+| `$color` | `string` | Color en RGB hexagesimal. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `ajustarTamano($rango)`
+Ajusta el tamaño de las columnas al contenido.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Nombre de la columna o rango de columnas como coordenadas Excel (ejemplo: `A:Z`). |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+#### Sobrecarga 2: `ajustarTamano($rango)`
+Ajusta el tamaño de las columnas al contenido.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Número de columna, comenzando desde `1`. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `anchoColumna($columna,$ancho)`
+Establece el ancho de la columna.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$columna` | `string` | Nombre de la columna o rango de columnas como coordenadas Excel (ejemplo: `A:Z`). |  |  |
+| `$ancho` | `int` | Ancho a establecer. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+#### Sobrecarga 2: `anchoColumna($columna,$ancho)`
+Establece el ancho de la columna.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$columna` | `string` | Número de columna, comenzando desde `1`. |  |  |
+| `$ancho` | `int` | Ancho a establecer. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+#### Sobrecarga 3: `anchoColumna($columna,$ancho)`
+Establece el ancho de la columna.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$columna` | `string` | Nombre de la columna inicial. |  |  |
+| `$ancho` | `array` | Lista de tamaños a establecer desde la columna inicial hacia la derecha. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+#### Sobrecarga 4: `anchoColumna($columna,$ancho)`
+Establece el ancho de la columna.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$columna` | `string` | Número de columna inicial, comenzando desde `1`. |  |  |
+| `$ancho` | `array` | Lista de tamaños a establecer desde la columna inicial hacia la derecha. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `congelarFilas($numero)`
+Congela las filas hasta la fila especificada *inclusive*.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$numero` | `int` | Número de fila a congelar, comenzando desde `1`. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `congelarColumnas($columna)`
+Congela las columnas hasta la columna especificada *inclusive*.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$columna` | `string` | Nombre de la columna. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+#### Sobrecarga 2: `congelarColumnas($columna)`
+Congela las columnas hasta la columna especificada *inclusive*.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$columna` | `int` | Número de la columna, comenzando desde `1`. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `congelarFilasColumnas($fila,$columna)`
+Congela las filas y columnas hasta la coordenada especificada *inclusive*.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$fila` | `int` | Número de fila, comenzando desde `1`. |  |  |
+| `$columna` | `string` | Nombre de la columna. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+#### Sobrecarga 2: `congelarFilasColumnas($fila,$columna)`
+Congela las filas y columnas hasta la coordenada especificada *inclusive*.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$fila` | `int` | Número de fila, comenzando desde `1`. |  |  |
+| `$columna` | `int` | Número de fila, comenzando desde `1`. |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
+### `aplicarFormato($rango,$formato)`
+Aplica el formato al rango de celdas.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Rango como coordenadas Excel. |  |  |
+| `$formato` | `array` | Array de formato. Ver: https://phpspreadsheet.readthedocs.io/en/latest/topics/recipes/#styles |  |  |
+
+
+**Devuelve:** [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+
 ### `guardarXlsx($ruta)`
 Guarda el libro actual en formato `xlsx`.  
 
@@ -184,4 +356,14 @@ Devuelve el índice de una columna, en base `1`, dado su nombre.
 
 
 **Devuelve:** `int`
+
+### `obtenerRango($rango)`
+Dado un rango, devuelve un array de *índices* de columna.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$rango` | `string` | Rango a procesar. Puede ser un índice de columna (comenzando desde `1`), una letra o un rango con formato `A:Z`. |  |  |
+
+
+**Devuelve:** `array`
 
