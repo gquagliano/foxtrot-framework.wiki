@@ -157,6 +157,59 @@ Crea una instancia de un componente dado su nombre.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
+### `eliminarComponente(componente)`
+Elimina un componente dada su instancia. Equivalente a `componente.eliminar()`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | [`componente`](jsdoc-componente) | Componente a eliminar. |  |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
+### `eliminarComponentes(elemento[,eliminarElemento])`
+Busca y elimina apropiadamente los componentes descendientes del elemento especificado.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `elemento` | `Node` | Elemento a analizar. `elemento` *puede ser un componente*. |  |  |
+| `eliminarElemento` | `boolean` | Si es `true`, luego de eliminar los componentes que pueda contener, también removerá del DOM el nodo especificado en `elemento`. | Si | `true` |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
+#### Sobrecarga 2: `eliminarComponentes(elemento[,eliminarElemento])`
+Busca y elimina apropiadamente los componentes descendientes del elemento especificado.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `elemento` | `NodeList` | Listado de elementos a analizar. |  |  |
+| `eliminarElemento` | `boolean` | Si es `true`, luego de eliminar los componentes que puedan existir en el listado, también removerá del DOM todos los nodos contenidos en `elemento`. | Si | `true` |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
+#### Sobrecarga 3: `eliminarComponentes(elemento[,eliminarElemento])`
+Busca y elimina apropiadamente los componentes descendientes del elemento especificado.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `elemento` | `Node[]` | Listado de elementos a analizar. |  |  |
+| `eliminarElemento` | `boolean` | Si es `true`, luego de eliminar los componentes que puedan existir en el listado, también removerá del DOM todos los nodos contenidos en `elemento`. | Si | `true` |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
+### `componenteEliminado(componente)`
+Finaliza las tareas de limpieza tras la eliminación de un componente. Método de uso interno.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | [`componente`](jsdoc-componente) |  |  |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
 ### `obtenerInstanciasComponentes(vista)`
 Devuelve las instancias de los componentes existentes.  
 
