@@ -4,6 +4,10 @@
 
 ![](img/editor.jpg)
 
+**Problemas:** https://github.com/gquagliano/experimental-foxtrot-framework/issues  
+**Foro y notas para desarrolladores:** https://github.com/gquagliano/experimental-foxtrot-framework/discussions  
+**Pendientes y propuestas:** https://github.com/gquagliano/experimental-foxtrot-framework/projects
+
 **Introducción**
 
 - [Video de introducción](https://youtu.be/j0hDNhlKW3Q)
