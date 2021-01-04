@@ -14,15 +14,15 @@ Persigue los objetivos de:
 
 ### ¿Por qué lo desarrollamos?
 
-- **Porque queremos que todos puedan contar con una herramienta de avanzada que no requiera un curso intensivo para aprender a hacer una aplicación simple**. Cada parte debe tener una forma obvia o intuitiva de realizarse, a fin de que con saber lo básico de programación web y leer algunos párrafos de la documentación, sea suficiente para comenzar.
 - Porque creemos que juntar varias docenas de frameworks y componentes para desarrollar una aplicación es una locura y estamos detrás del *framework-ultra-liviano-multi-plataforma-todo-en-uno* definitivo.
-- Porque creemos que podemos desarrollar una herramienta mejor, pensando en las necesidades reales del desarrollador.
-- Porque no existe (o no encontramos) una herramienta como nuestro editor que sea de código abierto, libre, gratuita, que no te obligue a almacenar tu código en su nube y que persiga el mismo nivel de integración que Foxtrot.
+- **Porque queremos que todos puedan contar con una herramienta de avanzada que no requiera un curso intensivo para aprender a hacer una aplicación simple**. Cada parte debe tener una forma obvia o intuitiva de realizarse, a fin de que con saber lo básico de programación web y leer algunos párrafos de la documentación, sea suficiente para comenzar.
+- **Porque creemos que podemos desarrollar una herramienta mejor**, pensando en las necesidades reales del desarrollador.
+- Porque no existe (o no encontramos) una herramienta como nuestro editor que sea de código abierto, libre, gratuita, que no te obligue a almacenar tu código en su nube y que persiga el mismo nivel de integración con controladores y con el servidor que Foxtrot.
 - Porque buscamos un editor de vistas que no sea un mero diseñador de maquetas, sino que incorpore herramientas de acceso a datos, vinculación automática con los controladores y estructuras de control (bucles, condicionales).
-- Porque buscamos un sistema súper-rápido: La complejidad de Foxtrot está en el diseño de las vistas. Durante la ejecución, es tan liviano, que es prácticamente como no usar un framework, pero manteniendo disponible la funcionalidad de Foxtrot si el código del usuario lo requiere.
+- Porque buscamos un sistema súper-rápido: La complejidad de Foxtrot está en el diseño de las vistas. Durante la ejecución, es tan liviano, que es prácticamente como no usar un framework.
 
 Además, desacoplando la lógica de las vistas del DOM, buscamos:
 
-- Que el desarrollador tenga que preocuparse casi-nada (normalmente, solo estilos) por la estructura de la vista, como en otras plataformas.
+- Que el desarrollador tenga que preocuparse casi-nada por la estructura de la vista, como sucede en otras plataformas (escritorio, Android, iOS).
 - Que gracias a esta abstracción podamos, en el futuro, buscar mejores formas de representar los componentes, o portar el framework a otras plataformas, sin volver obsoleto tu código.
 - Que el acceso a los elementos de la vista sea más simple y directo, a través de los componentes.
