@@ -670,6 +670,16 @@ Actualiza el estado de los items del menú.
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
+### `esMenu(elem)`
+Determina si un elemento o nodo es parte del DOM de un menú que se encuentra abierto.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `elem` | `Node` | Elemento a evaluar. |  |  |
+
+
+**Devuelve:** `boolean`
+
 ### `obtenerMenuAbierto()`
 **Devuelve:** `Object[]`  
 Devuelve los menú actualmente abiertos.
@@ -940,6 +950,16 @@ Actualiza el estado de los items del menú.
 
 
 **Devuelve:** [`ui`](jsdoc-ui)
+
+### `esMenu(elem)`
+Determina si un elemento o nodo es parte del DOM de un menú que se encuentra abierto.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `elem` | `Node` | Elemento a evaluar. |  |  |
+
+
+**Devuelve:** `boolean`
 
 ### `obtenerMenuAbierto()`
 **Devuelve:** `Object[]`  

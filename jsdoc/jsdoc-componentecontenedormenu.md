@@ -13,6 +13,10 @@ Crea el elemento del DOM para esta instancia.
 ### `editor()`  
 Evento 'Editor'.
 
+### `editorDesactivado()`
+**Devuelve:** `boolean`|`undefined`  
+Evento `editorDesactivado`.
+
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente. propiedad puede estar definido tras la modificación de una propiedad.  
 
@@ -115,4 +119,14 @@ Evento `navegación`.
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
 
+
+### `eliminar([descendencia])`
+Elimina el componente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `descendencia` | `boolean` | Si está definido y es `true`, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. Parámetro de uso interno; omitir al solicitar eliminar este componente. | Si |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
 

@@ -10,12 +10,21 @@ Inicializa la instancia tras ser creada o restaurada.
 ### `crear()`  
 Crea el elemento del DOM para esta instancia.
 
-### `editorDesactivado()`  
-Evento `editorDesactivado`.
-
 ### `obtenerSubmenu()`
 **Devuelve:** [`componente`](jsdoc-componente)  
 Devuelve el componente submenú.
+
+### `actualizar([actualizarHijos])`
+Actualiza el componente y sus hijos en forma recursiva (método para sobreescribir.) Este método no redibuja el componente ni reasigna todas sus propiedades. Está diseñado
+para poder solicitar al componente que se refresque o vuelva a cargar determinadas propiedades, como el origen de datos. Cada componente concreto lo implementa, o no, de
+forma específica.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `actualizarHijos` | `boolean` | Determina si se debe desencadenar la actualización de la descendencia del componente. | Si | `true` |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `establecerEventos()`  
 Establece los eventos.

@@ -16,6 +16,10 @@ Devuelve la instancia de la vista que contiene.
 **Devuelve:** `string`  
 Devuelve el nombre de la vista que contiene.
 
+### `cargando()`
+**Devuelve:** `boolean`  
+Devuelve `true` si se encuentra en curso la carga de una vista.
+
 ### `inicializar()`  
 Inicializa la instancia tras ser creada o restaurada.
 
@@ -47,6 +51,10 @@ Evento 'navegación'.
 | `nombreNuevaVista` | `string` |  |  |  |
 
 
+
+### `abortar()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Aborta la carga en curso.
 
 ### `cargarVista(nombre)`
 Inicia la carga de una vista.  
