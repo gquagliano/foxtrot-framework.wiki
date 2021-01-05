@@ -817,20 +817,21 @@ Construye un cuadro de diálogo.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `parametros` | `Object` | Parámetros. |  |  |
-#### Propiedades de `parametros[]`
+#### Propiedades de `parametros`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `cuerpo` | `string`\|`Node`\|`Element` | Elemento o HTML a incluir en el cuerpo. | Si |  |
 | `opciones` | `Object[]` | Botones de acción a generar. | Si |  |
-| `opciones[].etiqueta` | `string` | Etiqueta del botón. | Si |  |
-| `opciones[].clase` | `string` | Clase CSS del botón. | Si |  |
-| `opciones[].predeterminado` | `boolean` | Determina si es la acción predeterminada. | Si |  |
+| `opciones.etiqueta` | `string` | Etiqueta del botón. | Si |  |
+| `opciones.clase` | `string` | Clase CSS del botón. | Si |  |
+| `opciones.predeterminado` | `boolean` | Determina si es la acción predeterminada. | Si |  |
 | `retorno` | `function` | Función de retorno al cerrar el diálogo (Resultado). Recibirá como parámetro el índice del botón, o NULL si fue cancelado. | Si |  |
 | `retornoAbierto` | `function` | Función de retorno al abrir el diálogo. | Si |  |
 | `mostrarCerrar` | `boolean` | Determina si se debe mostrar la X para cancelar el diálogo. | Si | `false` |
 | `eliminar` | `boolean` | Determina si el diálogo se debe eliminar luego de cerrado. | Si | `false` |
 | `modal` | `boolean` | Si es true, deshabilitará las posibilidades de cancelar el diálogo. | Si | `false` |
 | `sobreponer` | `boolean` | Si es true, se forzará que quede por encima de todo, incluso de la precarga. | Si | `false` |
+| `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`. | Si | `null` |
 
 
 **Devuelve:** [`Dialogo`](jsdoc-dialogo)
@@ -938,28 +939,39 @@ Cierra un desplegable.
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
-### `alerta(mensaje[,funcion,etiquetaBoton])`
+### `alerta(mensaje[,funcion,opciones])`
 Muestra un diálogo de alerta o información (equivalente a alert()).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `mensaje` | `string` | Mensaje. Admite HTML. |  |  |
-| `funcion` | `function` | Función de retorno. | Si |  |
+| `funcion` | `function` | Función de retorno al cerrar el diálogo. | Si |  |
+| `opciones` | `Object` | Opciones adicionales. | Si |  |
+#### Propiedades de `opciones`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
 | `etiquetaBoton` | `string` | Etiqueta del botón. | Si | `"Aceptar"` |
+| `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`. | Si | `null` |
 
 
 
-### `confirmar(mensaje[,funcion,cancelar,etiquetaSi,etiquetaNo,etiquetaCancelar])`
+### `confirmar(mensaje[,funcion,opciones])`
 Muestra un diálogo de confirmación.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `mensaje` | `string` | Mensaje. Admite HTML. |  |  |
-| `funcion` | `function` | Función de retorno. Recibirá un parámetro con la respuesta (true, false o null si fue cancelado). | Si |  |
+| `funcion` | `function` | Función de retorno. Recibirá un parámetro con la respuesta (`true`, `false` o `null` si fue cancelado). | Si |  |
+| `opciones` | `Object` | Opciones adicionales. | Si |  |
+#### Propiedades de `opciones`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
 | `cancelar` | `boolean` | Mostrar opción "Cancelar". | Si | `false` |
 | `etiquetaSi` | `string` | Etiqueta del botón afirmativo. | Si | `"Si"` |
 | `etiquetaNo` | `string` | Etiqueta del botón negativo. | Si | `"No"` |
 | `etiquetaCancelar` | `string` | Etiqueta del botón de cancelar. | Si | `"Cancelar"` |
+| `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`. | Si | `null` |
+| `predeterminado` | `number` | Índice del botón predeterminado (`0` Si, `1` No, `2` Cancelar). | Si |  |
 
 
 
