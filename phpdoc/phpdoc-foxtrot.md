@@ -78,6 +78,9 @@ Devuelve el nombre de la aplicación.
 
 
 
+### `instanciarAplicacion()` (protegido, estático)  
+
+
 ### `fabricarEnrutador($enrutador,$uri,$params)` (estático)
 Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido removida la base (prefijo).  
 
