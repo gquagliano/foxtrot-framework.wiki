@@ -90,7 +90,23 @@ Por último, `enrutador` puede ser una función que reciba como parámetros la U
 
 *Nota:* La URI siempre estará sanitizada y comenzará y finalizará con `/`.
 
-El valor predeterminado de `enrutador` es `enrutadorPredeterminado`. Cuando su valor difiera de uno de los enrutadores predefinidos, el mismo será buscado en `/aplicaciones/aplicacion/servidor`. Debe pertenecer al espacio de nombres `\aplicaciones\aplicacion\enrutadores` (donde `aplicacion` es el nombre de la aplicación).
+El valor predeterminado de `enrutador` es `enrutadorPredeterminado`.
+
+#### Enrutador para aplicaciones de una sola página
+
+Cuando se utilice el enrutador `enrutadorUnaPagina`, todas las solicitudes de vistas serán respondidas con una misma vista (el resto de las solicitudes--recursos, métodos, etc.-- funcionarán normalmente). Para que esto sea posible, debe configurarse la vista a utilizar mediante el método `establecerVistaInicio($nombre)` del enrutador.
+
+    class aplicacion extends \aplicacion {
+        function __construct() {
+            \foxtrot::obtenerEnrutador()->establecerVistaInicio('inicio');
+            ...
+        }
+        ...
+    }
+
+#### Enrutador personalizado por aplicación
+
+Cuando el valor de `enrutador` difiera de uno de los enrutadores predefinidos, el mismo será buscado en `/aplicaciones/aplicacion/servidor`. Debe pertenecer al espacio de nombres `\aplicaciones\aplicacion\enrutadores` (donde `aplicacion` es el nombre de la aplicación).
 
 Ejemplo:
 
