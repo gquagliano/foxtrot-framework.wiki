@@ -596,6 +596,17 @@ Inicia la descarga de la URL especificada.
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
+### `confirmarSalida([activar,mensaje])`
+Activa o desactiva el diálogo de confirmación antes de navegar a otra URL o salir de la vista actual.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `activar` | `boolean` | Activa (`true`) o desactiva (`false`) este comportamiento. | Si | `true` |
+| `mensaje` | `string` | Mensaje. Nótese que cuando se utiliza el diálogo nativo, la mayoría de los navegadores actualmente ignora este texto. | Si | `"¿Estás seguro de querer continuar?"` |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
 ### `establecerEventos()`
 **Devuelve:** [`ui`](jsdoc-ui)  
 Establece los eventos globales de la interfaz.

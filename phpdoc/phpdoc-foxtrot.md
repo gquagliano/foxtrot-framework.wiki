@@ -93,6 +93,10 @@ Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido
 
 **Devuelve:** `string`
 
+### `obtenerSolicitud()` (protegido, estático)
+**Devuelve:** `object`  
+Devuelve un objeto `[uri,parametros]` con la URI actual y los parámetros de la solicitud, respectivamente.
+
 ### `inicializarEnrutador()` (protegido, estático)  
 Prepara de enrutador para la ejecución.
 
