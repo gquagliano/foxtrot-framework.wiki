@@ -132,6 +132,23 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 *Nota:* Para que el valor del campo de búsqueda se cree o actualice, todas las propiedades deben estar establecidas *a la vez*.
 
+`@contrasena` Los campos que presenten esta etiqueta serán gestionados como contraseñas, encriptándose automáticamente al asignarles un valor y validando la contraseña al filtrar por este campo. Esto quiere decir que dado un campo:
+
+    /**
+     * @contrasena
+     */
+    public $contrasena;
+
+Tendrá los efectos:
+
+    $modelo->establecerValores(['contrasena'=>'123'])->guardar(); //Encriptará el valor '123' en el campo contrasena
+
+    $modelo->donde(['usuario'=>'prueba','contrasena'=>'123'])->obtenerUno(); //Devolverá únicamente la fila si se logra validar la contraseña
+
+    $modelo->donde(['contrasena'=>'123'])->obtenerListado(); //Devolverá únicamente las filas cuyo campo contrasena se valide contra '123'
+
+*Nota:* Solo es posible filtrar *una* contraseña por consulta. Es decir que algo como: `$modelo->donde(['contrasena'=>'123'])->oDonde(['contrasena'=>'456'])...` tendrá resultados inesperados.
+
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
 
 Existen otras otras etiquetas opcionales que son utilizadas por los asistentes:
