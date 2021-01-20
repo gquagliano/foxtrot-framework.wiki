@@ -72,6 +72,16 @@ Devuelve la instancia de la vista que está controlando actualmente.
 **Devuelve:** [`componente[]`](jsdoc-componente)  
 Devuelve el listado de componentes.
 
+### `obtenerComponente(nombre)`
+Devuelve la instancia de un componente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombre` | `string` | Nombre del componente. |  |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)|`null`
+
 ### `agregarComponente(componente[,nombre])`
 Agrega la instancia del componente al repositorio.  
 

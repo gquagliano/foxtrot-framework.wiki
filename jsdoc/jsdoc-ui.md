@@ -842,7 +842,7 @@ Construye un cuadro de diálogo.
 | `eliminar` | `boolean` | Determina si el diálogo se debe eliminar luego de cerrado. | Si | `false` |
 | `modal` | `boolean` | Si es true, deshabilitará las posibilidades de cancelar el diálogo. | Si | `false` |
 | `sobreponer` | `boolean` | Si es true, se forzará que quede por encima de todo, incluso de la precarga. | Si | `false` |
-| `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`. | Si | `null` |
+| `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `alerta`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`. | Si | `null` |
 
 
 **Devuelve:** [`Dialogo`](jsdoc-dialogo)
@@ -885,118 +885,6 @@ Elimina o destruye un diálogo construido con construirDialogo().
 | `dialogo` | [`Dialogo`](jsdoc-dialogo) |  |  |  |
 
 
-
-### `crearDesplegable(componente[,opciones])`
-Crea un desplegable debajo de un componente.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `componente` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el desplegable. |  |  |
-| `opciones` | `Object` | Configuración del desplegable. | Si |  |
-#### Propiedades de `opciones`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `desplegar` | `string` | Dirección hacia la cual se desplegará, relativo al componente (actualmente "abajo" es el único valor disponible). | Si | `"abajo"` |
-| `reposicionar` | `boolean` | Reposicionar el desplegable si no hay espacio suficiente hasta el borde de la ventana. Si es false, será redimensionado. | Si | `true` |
-| `adaptativo` | `boolean` | Si es true, tendrá una presentación diferente en pantallas pequeñas para mejor usabilidad. | Si | `true` |
-| `clase` | `string` | Clase CSS. | Si |  |
-| `retornoCierre` | `function` | Función de retorno al cerrarse el desplegable en forma automática. | Si |  |
-| `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
-| `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
-
-
-**Devuelve:** [`Desplegable`](jsdoc-desplegable)
-
-#### Sobrecarga 2: `crearDesplegable(componente,elemento[,opciones])`
-Crea un desplegable debajo de un componente.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `componente` | [`Componente`](jsdoc-componente) | Componente relativo al cual se posicionará el desplegable. |  |  |
-| `elemento` | `Element`\|`Node` | Elemento a desplegar. Puede omitirse para crear un desplegable vacío. |  |  |
-| `opciones` | `Object` | Configuración del desplegable. | Si |  |
-#### Propiedades de `opciones`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `desplegar` | `string` | Dirección hacia la cual se desplegará, relativo al componente (actualmente "abajo" es el único valor disponible). | Si | `"abajo"` |
-| `reposicionar` | `boolean` | Reposicionar el desplegable si no hay espacio suficiente hasta el borde de la ventana. Si es false, será redimensionado. | Si | `true` |
-| `adaptativo` | `boolean` | Si es true, tendrá una presentación diferente en pantallas pequeñas para mejor usabilidad. | Si | `true` |
-| `clase` | `string` | Clase CSS. | Si |  |
-| `retornoCierre` | `function` | Función de retorno al cerrarse el desplegable en forma automática. | Si |  |
-| `destruir` | `boolean` | Si es true, será destruido tras cerrarse. | Si | `true` |
-| `mantener` | `boolean` | Si es true, evitará que el desplegable se cierre automáticamente al perderse el foco o desplazarse la página. | Si | `false` |
-
-
-**Devuelve:** [`Desplegable`](jsdoc-desplegable)
-
-### `abrirDesplegable(desplegable)`
-Posiciona y muestra un desplegable.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `desplegable` | [`Desplegable`](jsdoc-desplegable) | Objeto generado con ui.crearDesplegable(). |  |  |
-
-
-**Devuelve:** [`ui`](jsdoc-ui)
-
-### `cerrarDesplegable(desplegable[,animar])`
-Cierra un desplegable.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `desplegable` | [`Desplegable`](jsdoc-desplegable) | Objeto generado con ui.crearDesplegable(). |  |  |
-| `animar` | `boolean` | Cerrar con animación. | Si | `true` |
-
-
-**Devuelve:** [`ui`](jsdoc-ui)
-
-### `alerta(mensaje[,funcion,opciones])`
-Muestra un diálogo de alerta o información (equivalente a alert()).  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `mensaje` | `string` | Mensaje. Admite HTML. |  |  |
-| `funcion` | `function` | Función de retorno al cerrar el diálogo. | Si |  |
-| `opciones` | `Object` | Opciones adicionales. | Si |  |
-#### Propiedades de `opciones`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `etiquetaBoton` | `string` | Etiqueta del botón. | Si | `"Aceptar"` |
-| `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`. | Si | `null` |
-
-
-
-### `confirmar(mensaje[,funcion,opciones])`
-Muestra un diálogo de confirmación.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `mensaje` | `string` | Mensaje. Admite HTML. |  |  |
-| `funcion` | `function` | Función de retorno. Recibirá un parámetro con la respuesta (`true`, `false` o `null` si fue cancelado). | Si |  |
-| `opciones` | `Object` | Opciones adicionales. | Si |  |
-#### Propiedades de `opciones`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `cancelar` | `boolean` | Mostrar opción "Cancelar". | Si | `false` |
-| `etiquetaSi` | `string` | Etiqueta del botón afirmativo. | Si | `"Si"` |
-| `etiquetaNo` | `string` | Etiqueta del botón negativo. | Si | `"No"` |
-| `etiquetaCancelar` | `string` | Etiqueta del botón de cancelar. | Si | `"Cancelar"` |
-| `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`. | Si | `null` |
-| `predeterminado` | `number` | Índice del botón predeterminado (`0` Si, `1` No, `2` Cancelar). | Si |  |
-
-
-
-### `mostrarSombra()`
-**Devuelve:** [`ui`](jsdoc-ui)  
-Muestra la sombra debajo de los diálogos.
-
-### `ocultarSombra()`
-**Devuelve:** [`ui`](jsdoc-ui)  
-Oculta la sombra debajo de los diálogos.
-
-### `obtenerElementoSombra()`
-**Devuelve:** `Node`  
-Devuelve el emlemento de la sombra.
 
 ### `construirMenu(items[,clase])`
 Construye un menú.  

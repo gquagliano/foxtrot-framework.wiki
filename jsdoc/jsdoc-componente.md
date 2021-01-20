@@ -107,6 +107,10 @@ Asigna el nombre de la vista a la cual pertenece el componente.
 **Devuelve:** [`componenteVista`](jsdoc-componentevista)  
 Devuelve la instancia de la vista (componente `Vista`) a la cual pertenece.
 
+### `obtenerControlador()`
+**Devuelve:** [`controlador`](jsdoc-controlador)  
+Devuelve la instancia del controlador de la vista a la cual pertenece.
+
 ### `obtenerNombre()`
 **Devuelve:** `string`  
 Devuelve el nombre de la instancia.
@@ -337,6 +341,12 @@ Actualiza el componente tras la modificación de una propiedad.
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
+### `postPropiedadModificada()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Realiza tareas de mantenimiento tras modificarse una propiedad (método de uso interno). Este método se implementa porque en los componentes
+concretos no es obligatorio invocar `propiedadModificada()` en el padre (es decir, en esta clase), por lo que buscamos hacer la limpieza en
+un paso posterior.
+
 ### `propiedadAdaptada(tamano,nombre)`
 Devuelve el valor efectivo de la propiedad, que puede ser heredado desde un tamaño de pantalla menor al solicitado.  
 
@@ -438,9 +448,6 @@ Devuelve o establece el valor del componente. Si el componente no es un campo, d
 
 
 **Devuelve:** [`componente`](jsdoc-componente)|`undefined`|`*`
-
-### `establecerEventos()`  
-Establece los eventos predeterminados.
 
 ### `establecerEventos()`
 **Devuelve:** [`componente`](jsdoc-componente)  
