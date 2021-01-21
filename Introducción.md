@@ -2,6 +2,8 @@
 
 Foxtrot es un framework de desarrollo rápido (_RAD_) de aplicaciones web y móviles (_PWA_), con un **gestor de aplicaciones interactivo y un editor visual**, que permite integrar el cliente (_frontend_) en JavaScript y el servidor (_backend headless_) en PHP. Desarrollado en Argentina, con su API íntegramente en español.
 
+Tenemos el compromiso de crear **un framework que no sea como todos los demás**, uno que **no sobrecargue** ni al sistema, ni al equipo del usuario, ni la cabeza del programador. Uno que prácticamente **no requiera configuración**, sea **super-fácil** de usar y que esté escrito en **lenguaje casi-humano**.
+
 ### Objetivos
 
 Persigue los objetivos de:
@@ -20,6 +22,8 @@ Persigue los objetivos de:
 - Porque no existe (o no encontramos) una herramienta como nuestro editor que sea de código abierto, libre, gratuita, que no te obligue a almacenar tu código en su nube y que persiga el mismo nivel de integración con controladores y con el servidor que Foxtrot.
 - Porque buscamos un editor de vistas que no sea un mero diseñador de maquetas, sino que incorpore herramientas de acceso a datos, vinculación automática con los controladores y estructuras de control (bucles, condicionales).
 - Porque buscamos un sistema súper-rápido: La complejidad de Foxtrot está en el diseño de las vistas. Durante la ejecución, es tan liviano, que es prácticamente como no usar un framework.
+
+**Ver:** [¿Por qué PHP/JS?](¿Por-qué-PHP-JS%3F)
 
 Además, desacoplando la lógica de las vistas del DOM, buscamos:
 
