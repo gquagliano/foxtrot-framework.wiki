@@ -68,6 +68,8 @@ Abre la vista en una nueva ventana. Este comando *funciona únicamente si la apl
 
 **Importante:** La aplicación debe estar configurada para el dominio actual (usualmente `localhost`) en el archivo `config.php` para que este comando funcione correctamente. El enrutamiento de dominios es independiente de la aplicación seleccionada en el gestor.
 
+**Nota:** Probando vistas Cordova, normalmente tendrás que volver a ejecutarla, o volver a la vista inicial, para poder refrescar la página (refrescar con F5 puede no funcionar).
+
 #### ![](img/gestor/renombrar.png) Renombrar una vista
 
 Permite cambiar la ruta y el nombre de la vista.

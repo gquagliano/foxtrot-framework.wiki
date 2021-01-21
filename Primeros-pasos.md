@@ -8,7 +8,7 @@ Configurar el framework es muy sencillo.
 
 3. Construir el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework-master/construir/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor).
 
-    Luego de actualizar tu repositorio local (`git pull`), o tras realizar cambios en el código fuente del núcleo del framework (directorio `/fuente/`), debe repetirse este proceso.
+    Luego de actualizar tu repositorio local (`git pull`), o tras realizar cambios en el código fuente del núcleo del framework (directorio `/fuente/`), *debe repetirse este proceso*.
 
     *Nota:* Esto solo es necesario ya que se está trabajando con el repositorio fuente de Foxtrot. Eventualmente, se realizarán lanzamientos de producción, con el núcleo del framework ya construído, y este paso será necesario solo para aquellos que deseen realizar modificaciones sobre el mismo.
 
@@ -100,3 +100,5 @@ Si se desea construir Cordova manualmente, una vez completada la operación, el 
 El comando ![](img/gestor/ejecutar.png) *Ejecutar* del listado de vistas del gestor iniciará la simulación de la vista Cordova en una nueva pestaña del navegador web.
 
 Alternativamente, se puede acceder a `http://localhost/experimental-foxtrot-framework-master/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
+
+**Nota:** Probando vistas Cordova, normalmente tendrás que volver a ejecutarla, o volver a la vista inicial, para poder refrescar la página (refrescar con F5 puede no funcionar).
