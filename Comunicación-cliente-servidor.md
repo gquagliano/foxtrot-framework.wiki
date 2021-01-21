@@ -1,8 +1,8 @@
 **Documentación:**  
 - [Controlador (PHP)](phpdoc-controlador)
 - [Controlador (JS)](jsdoc-controlador)
-- [Cliente](phpdoc-cliente) Comunicación servidor->cliente
-- [Servidor](jsdoc-servidor) Comunicación cliente->servidor
+- [Cliente](phpdoc-cliente) (Comunicación servidor->cliente)
+- [Servidor](jsdoc-servidor) (Comunicación cliente->servidor)
 
 ***
 
@@ -25,9 +25,27 @@ Si el primer argumento es una función, recibirá el valor de retorno automátic
         //retorno=6
     },1,2,3);
 
+*Nota:* `this.servidor` admite cinco sobrecargas:
+
+    this.servidor.metodo(); //Sin argumentos
+    
+    this.servidor.metodo(function(retorno) { //Con función de retorno, pero sin argumentos
+    });
+    
+    this.servidor.metodo(function(retorno) { //Con función de retorno (primer argumento) y argumentos
+    },argumento1,argumento2,...);
+    
+    this.servidor.metodo(argumento1,argumento2,argumento3,...); //Con argumentos, pero sin función de retorno
+
+    this.servidor.metodo(opciones); //Con un objeto de opciones
+
+Puede verse que los dos últimos casos son muy similares. *Si el primer argumento es un objeto, se asume que son las opciones de la solicitud*, es decir, el último caso. Un argumento no puede ser una función, por lo que no deberían darse conflictos con los otros casos.
+
+Pueden consultarse las posibles propiedades de `opciones` en la documentación de [Servidor](jsdoc-servidor).
+
 En PHP:
 
-    public function metodo($a,$b,$c) {
+    public function metodo($a,$b,$c) { //Los argumentos especificados en JS se pasan, en orden, al método del servidor.
         return $a+$b+$c;
     }
 
