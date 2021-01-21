@@ -44,7 +44,7 @@ Invoca un método en un controlador de servidor.
 | `componente` | `Object` | Nombre del componente. | Si |  |
 | `controladorOrigen` | `Object` | Nombre del controlador que origina la solicitud. | Si |  |
 | `retorno` | `function` | Función de retorno. Recibirá como único parámetro el valor recibido del servidor. No será invocada si el método no tuvo un valor de retorno. | Si |  |
-| `error` | `function` | Función de error. | Si |  |
+| `error` | `function` | Función de error. Por defecto, será invocado el evento `errorServidor`. | Si | `function` |
 | `listo` | `function` | Función a invocar tras la solicitud (siempre será invocada, independientemente del valor de retorno, excepto en caso de error). | Si |  |
 | `siempre` | `function` | Función a invocar tras la solicitud (siempre será invocada, incluso en caso de error). | Si |  |
 | `parametros` | `Object` | Parámetros o argumentos a enviar. | Si |  |
