@@ -593,13 +593,14 @@ Establece el ordenamiento. Puede invocarse múltiples veces para establecer múl
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `establecerValores($objeto)`
+### `establecerValores($objeto[,$reestablecer])`
 Establece los valores a guardar. En una segunda llamada a este método con un objeto o array, se asignarán los valores a la entidad establecida previamente. Especificar
 una entidad siempre reemplazará la entidad previamente asignada (en caso contrario, solo se actualizarán las propiedades incluidas en el objeto o array).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$objeto` | `object`\|`array`\|[`\entidad`](phpdoc-entidad) | Entidad u objeto o array [propiedad=>valor]. |  |  |
+| `$reestablecer` | `bool` | Si es `true`, reemplazará los valores asignado previamente. En caso contrario, solo los reemplazará si se asigna una instancia de \entidad; asignando un objeto o array asociativo solo actualizará las propiedades presentes en el mismo. | Si | `false` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
@@ -837,6 +838,10 @@ Genera el listado de porciones SQL para selección de campos y tablas relacionad
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `actualizarParametros()` (protegido)
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Regenera los parámetros para la próxima consulta.
 
 ### `construirConsulta([$operacion])` (protegido)
 Construye la consulta SQL.  

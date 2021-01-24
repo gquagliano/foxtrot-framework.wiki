@@ -336,6 +336,16 @@ Crea la instancia del controlador.
 ### `limpiar()`  
 Limpia todos los parámetros de la ui.
 
+### `autofoco([elem])`
+Busca el primer componente o elemento con autofoco y da foco al mismo.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `elem` | `Node` | Limitar a la descendencia del elemento especificado. | Si |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
 ### `obtenerInstanciasVistas()`  
 
 
