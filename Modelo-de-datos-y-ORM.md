@@ -67,6 +67,7 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
          * @relacion 1:n
          * @columna idusuario
          * @orden calle asc
+         * @alias direcciones
          */
         public $direcciones;
 
@@ -113,6 +114,10 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 `@modelo` Nombre del modelo relacionado.
 
 `@relacion` Tipo de relación: `1:1` (uno a uno), `1:0` (uno a uno, o nulo), `1:n` (uno a muchos). Es importante considerar durante el diseño de una entidad que las relaciones uno a muchos se procesan iterando sobre todo el resultado y relacionando fila por fila, luego de realizar la consulta principal, por lo que debe utilizarse con precaución en grandes conjuntos de resultados.
+
+`@alias` Establece el alias de la tabla relacionada. Si se omite, se utilizará un alias interno al cual no debe hacerse referencia ya que puede variar entre consultas.
+
+> En el ejemplo anterior, dado que `$direcciones` tiene `@alias direcciones`, en las consultas podría agregarse una condición del estilo `donde(['direcciones.calle'=>'San juan'])`.
 
 `@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Si una propiedad tiene esta etiqueta para que se omita por defecto pero, en un caso en particular, se desea obtener la entidad relacionada, se debe utilizar el método `$modelo->procesarRelaciones()`.
 
