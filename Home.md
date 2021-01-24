@@ -19,7 +19,7 @@
 - [Editor de vistas](Editor-de-vistas)
   - [Consejos de usabilidad del editor](Editor-de-vistas#consejos-de-usabilidad)
 - Continuar leyendo:
-  - ¿Por qué PHP/JS?
+  - [¿Por qué PHP/JS?](¿Por-qué-PHP-JS%3F)
   - Propósito y filosofía de Foxtrot
 
 **Primeros pasos**
