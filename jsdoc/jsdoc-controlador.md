@@ -98,7 +98,7 @@ Elimina las referencias a la instancia del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `componente` | [`componente`](jsdoc-componente) | Componente. |  |  |
+| `componente` | [`componente`](jsdoc-componente)\|`string` | Componente, instancia o nombre. |  |  |
 
 
 **Devuelve:** [`controlador`](jsdoc-controlador)

@@ -248,16 +248,6 @@ Elimina el componente.
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `eliminarComponente([descendencia])`
-Elimina el componente.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `descendencia` | `boolean` | Si está definido y es `true`, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. | Si |  |
-
-
-**Devuelve:** [`componente`](jsdoc-componente)
-
 ### `restaurar()`
 **Devuelve:** [`componente`](jsdoc-componente)  
 Inicializa la instancia en base a su ID y sus parámetros.
