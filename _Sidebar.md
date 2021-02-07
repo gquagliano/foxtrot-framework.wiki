@@ -11,6 +11,6 @@
 ### Conversemos
 ☝ Comentarios  
 🤷‍♂️ Dudas  
-🤓 Ayuda (sin cargo)  
+🤓 Ayuda 
 ⌨ Contribuciones  
 **Escribinos:** contacto@foxtrot.ar
