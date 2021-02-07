@@ -51,3 +51,11 @@ Elimina el componente.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
+### `ocultar()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Oculta el componente (acceso directo a establecer la propiedad visibilidad=oculto).
+
+### `mostrar()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).
+

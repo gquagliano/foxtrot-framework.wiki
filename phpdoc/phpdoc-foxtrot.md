@@ -115,6 +115,9 @@ Inicializa el framework desde la línea de comandos.
 ### `error()` (estático)  
 
 
+### `procesarConfiguracion()` (protegido, estático)  
+Procesa los valores de configuración establecidos.
+
 ### `ejecutar()` (estático)  
 
 

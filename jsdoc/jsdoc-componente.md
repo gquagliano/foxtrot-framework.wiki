@@ -47,6 +47,10 @@ Indica si el componente se puede arrastrar y soltar.
 **Tipo:** `boolean`  
 Indica si la instancia ya fue inicializada.
 
+### `modoEdicionListo`
+**Tipo:** `boolean`  
+Indica si la instancia ya fue preparado para editar el componente en el editor de vistas.
+
 ### `nombreVista`
 **Tipo:** `string`  
 Nombre de la vista a la cual pertenece la instancia.
@@ -566,6 +570,10 @@ Evento `editor`.
 **Devuelve:** `boolean`|`undefined`  
 Evento `editorDesactivado`.
 
+### `editando()`
+**Devuelve:** `boolean`  
+Devuelve si ya fue preparado para editar.
+
 ### `seleccionado(estado)`
 Evento 'Seleccionado'.  
 
@@ -612,6 +620,11 @@ Habilita el componente (acceso directo a establecer la propiedad deshabilitado=f
 ### `deshabilitar()`
 **Devuelve:** [`componente`](jsdoc-componente)  
 Deshabilita el componente (acceso directo a establecer la propiedad deshabilitado=true).
+
+### `visible()`
+**Devuelve:** `boolean`  
+Devuelve si el componente se encuentra visible *de acuerdo a su propiedad `visibilidad`* (no tiene en cuentra otros
+posibles estilos que puedan mantenerlo oculto).
 
 ### `ocultar()`
 **Devuelve:** [`componente`](jsdoc-componente)  
