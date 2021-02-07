@@ -23,7 +23,7 @@ Persigue los objetivos de:
 - Porque buscamos un editor de vistas que no sea un mero diseñador de maquetas, sino que incorpore herramientas de acceso a datos, vinculación automática con los controladores y estructuras de control (bucles, condicionales).
 - Porque buscamos un sistema súper-rápido: La complejidad de Foxtrot está en el diseño de las vistas. Durante la ejecución, es tan liviano, que es prácticamente como no usar un framework.
 
-**Ver:** [¿Por qué PHP/JS?](¿Por-qué-PHP-JS%3F)
+**Ver:** [¿Por qué PHP/JS?](Por-qué-PHP-JS)
 
 Además, desacoplando la lógica de las vistas del DOM, buscamos:
 
