@@ -62,7 +62,7 @@ La mayoría de las propiedades admite expresiones, que son bloques de código de
 
 - Haciendo doble click sobre un componente que tenga texto editable (*Texto*, *Botón*, *Alternar*) se iniciará la edición de texto. Presionando la tecla *Escape* finalizará la edición. El borde color verde indica que la edición de texto está activa en el componente.
 
-- Los componentes con texto editable (*Texto*, *Botón*, *Alternar*) aceptan componentes hijos (por ejemplo, una imagen) *durante la edición*, es decir, únicamente luego de hacerles doble click (o cuando presentan borde verde).
+- Los componentes con texto editable aceptan componentes hijos (por ejemplo, una imagen) *durante la edición*, es decir, únicamente luego de hacerles doble click (o cuando presentan borde verde). Excepto el *Botón*, que siempre acepta hijos, y de hecho si se van a colocar varios componentes dentro del botón (ej. ícono y texto), se recomienda utilizar un componente *Texto* en lugar de escribir directamente en él.
 
 - Pueden seleccionarse múltiples componetes manteniendo presionada la tecla *Shift*.
 
