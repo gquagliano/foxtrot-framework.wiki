@@ -15,6 +15,10 @@ Acceso al controlador de servidor.
 **Tipo:** [`componente`](jsdoc-componente)  
 Componente vista.
 
+### `aplicacion`
+**Tipo:** [`aplicacion`](jsdoc-aplicacion)  
+Acceso a la clase de la aplicación.
+
 ### `controladorServidor`
 **Tipo:** `string`  
 Nombre del controlador de servidor. Por defecto, coincide con el nombre propio.
@@ -58,6 +62,17 @@ Establece la instancia de la vista que está controlando actualmente.
 | `vista` | [`Componente`](jsdoc-componente) |  |  |  |
 
 
+**Devuelve:** [`controlador`](jsdoc-controlador)
+
+### `establecerAplicacion(aplicacion)`
+Establece la propiedad `aplicacion`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `aplicacion` | [`aplicacion`](jsdoc-aplicacion) |  |  |  |
+
+
+**Devuelve:** [`controlador`](jsdoc-controlador)
 
 ### `obtenerVista(vista)`
 Devuelve la instancia de la vista que está controlando actualmente.  

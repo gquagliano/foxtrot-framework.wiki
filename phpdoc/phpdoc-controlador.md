@@ -19,6 +19,10 @@ Indica si es la versión pública del controlador.
 **Tipo:** [`\controlador`](phpdoc-controlador)  
 Si es una clase pública, instancia de la versión privada del controlador.
 
+### `aplicacion` (protegido)
+**Tipo:** [`\aplicacion`](phpdoc-aplicacion)  
+Instancia de la clase privada de la aplicación.
+
 ## Métodos
 
 ### `__construct()`  
