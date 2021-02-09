@@ -60,7 +60,7 @@ Devuelve o establece el valor del componente.
 
 ### `obtenerDatosActualizados()`
 **Devuelve:** `Object[]`  
-Obtiene una copia del origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
+Devuelve el origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
 
 ### `obtenerValores()`
 **Devuelve:** `Object`  

@@ -191,6 +191,16 @@ Establece el origen de datos.
 **Devuelve:** `Object`  
 Devuelve el origen de datos actual.
 
+### `obtenerDatosActualizados([buscarEn])`
+Devuelve el origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `buscarEn` | [`componente[]`](jsdoc-componente) | Parámetro de uso interno. Listado de componentes donde realizar la búsqueda de campos. | Si |  |
+
+
+**Devuelve:** `Object[]`
+
 ### `obtenerParametrosPropiedad(nombre)`
 Busca una propiedad por su nombre y devuelve sus parámetros.  
 
