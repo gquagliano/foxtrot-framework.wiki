@@ -119,7 +119,9 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 > En el ejemplo anterior, dado que `$direcciones` tiene `@alias direcciones`, en las consultas podría agregarse una condición del estilo `donde(['direcciones.calle'=>'San juan'])`.
 
-`@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Si una propiedad tiene esta etiqueta para que se omita por defecto pero, en un caso en particular, se desea obtener la entidad relacionada, se debe utilizar el método `$modelo->procesarRelaciones()`.
+`@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Si una propiedad tiene esta etiqueta para que se omita por defecto. Pero si, en un caso en particular, se desea obtener la entidad relacionada, se debe utilizar el método `$modelo->procesarRelaciones()`.
+
+`@simple` Por defecto, los campos relacionales son de doble *sentido*: Se asignan al seleccionar y actualizan/crean la entidad relacionada al guardar. Utilizando la etiqueta `@simple`, únicamente se seleccionará la relación, pero los cambios en el valor de la propiedad nunca afectarán la entidad original.
 
 `@columna` Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@columna` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
 
