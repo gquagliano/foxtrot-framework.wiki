@@ -48,13 +48,14 @@ Genera y devuelve una cadena alfanumerica al azar.
 
 **Devuelve:** `string`
 
-### `formatoNumero($valor[,$decimales])` (estático)
+### `formatoNumero($valor[,$decimales,$ocultarDecimales])` (estático)
 Aplica un formato estándar a un valor numérico.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$valor` | `int`\|`float` | Valor a formatear. |  |  |
 | `$decimales` | `int` | Cantidad de decimales. | Si | `2` |
+| `$ocultarDecimales` | `bool` | Trunca los decimales cuando el valor es `.00`. | Si | `false` |
 
 
 **Devuelve:** `string`

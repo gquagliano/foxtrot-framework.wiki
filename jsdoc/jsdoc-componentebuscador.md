@@ -24,13 +24,14 @@ Establece el listado de resultados.
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `buscar(texto[,valor])`
+### `buscar(texto[,valor,todo])`
 Inicia una nueva búsqueda.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `texto` | `string` | Búsqueda por texto. |  |  |
 | `valor` | `string` | Busca un elemento específico. | Si |  |
+| `todo` | `boolean` | Ejecuta la búsqueda de todos los resultados, aunque `texto` esté vacío. | Si | `false` |
 
 
 **Devuelve:** [`componente`](jsdoc-componente)

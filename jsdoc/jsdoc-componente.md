@@ -79,6 +79,10 @@ Almacen de valores de parámetros.
 **Tipo:** `boolean`  
 Indica si ya fue ejecutado el evento *Listo*.
 
+### `actualizacionEnCurso`
+**Tipo:** `boolean`  
+Determina si el componente se encuentra en proceso de actualización o redibujado.
+
 ### `propiedadesComunes`
 **Tipo:** [`Obejct`](jsdoc-obejct)  
 Propiedades comunes a todos los componentes.
@@ -286,6 +290,9 @@ Establece el nombre de la instancia.
 
 
 **Devuelve:** [`componente`](jsdoc-componente)
+
+### `actualizando()`  
+Devuelve `true` si el componente se encuentra en proceso de actualización o redibujado.
 
 ### `actualizar([actualizarHijos])`
 Actualiza el componente y sus hijos en forma recursiva (método para sobreescribir.) Este método no redibuja el componente ni reasigna todas sus propiedades. Está diseñado
