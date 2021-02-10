@@ -109,15 +109,21 @@ Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra
 
 ## ![](img/iconos/buscador.png) Buscador (campo de búsqueda)
 
-Al modificar el valor del campo, invocará el evento **Buscar**, el cual puede ser del lado del servidor o del cliente.
+Cuando el usuario modifique el valor del campo, se invocará el evento *Buscar* (`buscar`), el cual puede ser procesado del lado del servidor o del cliente.
 
-En el caso de métodos de servidor, recibirán un objeto con las propiedades `buscar` y `componente` (nombre del mismo) como primer argumento. En el caso de métodos de cliente, recibirán los parámetros normales de un evento (instancia del componente, objeto del evento), donde el segundo parámetro tendrá la propiedad adicional `buscar`.
+En el caso de métodos de servidor, recibirán un objeto con las propiedades `buscar`, `valor`, `listado` y `componente` (nombre del mismo) como primer argumento.
 
-El método debe devolver un listado (array) de objetos.
+En el caso de métodos de cliente, recibirán los parámetros normales de un evento (`(instancia del componente, objeto del evento)`), donde el segundo parámetro tendrá las propiedades adicionales `buscar`, `valor` y `listado`.
 
-El campo mostrará las etiquetas de acuerdo a la propiedad **Propiedad a mostrar** (puede ser el nombre de una propiedad o una expresión) y devolverá como valor la propiedad establecida en **Propiedad valor** del item seleccionado. Por defecto, la propiedad a mostrar es `titulo` y la propiedad valor `id`. Al establecer el valor del campo, debe especificarse la propiedad valor.
+Cuando la propiedad *Desplegable* (`desplegable`) esté activa, el usuario podrá hacer click para desplegar todos los resultados, es decir, sin ingresar un texto de búsqueda. En ese caso, `listado` será `true`.
 
-Cuando sea necesario obtener un item específico (por ejemplo, cuando se establece el valor del campo), la invocación será la misma pero incluyendo la propiedad `valor` (en lugar de `buscar`) y se establecerá como valor del campo el primer elemento del resultado.
+Cuando sea necesario obtener un item específico (por ejemplo, al establecer el valor del campo), se enviará la solicitud con la propiedad `valor` (en lugar de `buscar`) y automáticamente se establecerá como valor del campo el primer elemento del listado de resultados.
+
+El método debe devolver los resultados **siempre** como un listado (array) de objetos, incluso cuando se trate de un único elemento. Cuando el método del cliente deba realizar llamados al servidor u otros procesos asíncronicos, puede devolver `null` para que el componente quede a la espera; cuando estén disponibles los resultados, debe invocarse `componente.establecerResultados(listado)` (donde `componente` es el nombre del campo de búsqueda).
+
+El campo mostrará las etiquetas de acuerdo a la propiedad *Propiedad a mostrar* (`propiedadEtiqueta`) y devolverá como valor la propiedad establecida en *Propiedad valor* (`propiedadValorItem`). Al establecer el valor del campo (`componente.valor(...)`), debe especificarse el valor de dicha propiedad. En ambos casos, puede ser el nombre de una propiedad de los objetos del listado, o una expresión. Por defecto, la propiedad a mostrar es `titulo` y la propiedad valor `id`.
+
+Desde el código del controlador, también puede obtenerse el objeto seleccionado completo mediante `componente.obtenerItem()`.
 
 ## ![](img/iconos/campo.png) Campo (texto, texto multilínea, numérico, contraseña, editor con formato)
 
