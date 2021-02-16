@@ -11,6 +11,10 @@ Tipo de las entidades (asignar `entidad::class`).
 **Tipo:** `string`  
 Nombre de la tabla.
 
+### `aplicacion` (protegido)
+**Tipo:** [`\aplicacion`](phpdoc-aplicacion)  
+Instancia de la clase privada de la aplicación.
+
 ### `ultimoId` (protegido)
 **Tipo:** `int`  
 Último ID insertado.

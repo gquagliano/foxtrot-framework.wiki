@@ -11,6 +11,10 @@ Tipo del modelo de datos (asignar `modelo::class`).
 **Tipo:** `bool`  
 Establecer a `true` para omitir la creación y el mantenimiento de los campos de fecha.
 
+### `aplicacion` (protegido)
+**Tipo:** [`\aplicacion`](phpdoc-aplicacion)  
+Instancia de la clase privada de la aplicación.
+
 ### `id`
 **Tipo:** `int`  
 ID.
