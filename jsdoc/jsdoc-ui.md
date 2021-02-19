@@ -356,6 +356,10 @@ Busca el primer componente o elemento con autofoco y da foco al mismo.
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
+### `autoseleccionar()`
+**Devuelve:** [`ui`](jsdoc-ui)  
+Prepara la utilidad de auto-seleccionar-todo el contenido de los campos.
+
 ### `obtenerInstanciasVistas()`  
 
 

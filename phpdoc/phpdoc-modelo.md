@@ -757,19 +757,26 @@ Crea una copia de la entidad asignada.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `eliminar([$e])`
+### `eliminar([$id,$e])`
 Elimina los elementos que coincidan con la consulta.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$e` |  |  | Si | `1` |
+| `$id` | `int` | ID del elemento a eliminar. Si se omite, se utilizarán las condiciones preestablecidas. | Si | `null` |
+| `$e` | `int` | Parámetro de uso interno. Valor a asignar al campo de baja lógica. | Si | `1` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `restaurar()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Restaura los elementos que coincidan con la consulta.
+### `restaurar([$id])`
+Restaura los elementos que coincidan con la consulta.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$id` | `int` | ID del elemento a restaurar. Si se omite, se utilizarán las condiciones preestablecidas. | Si | `null` |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `guardar()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
