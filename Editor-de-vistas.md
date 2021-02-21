@@ -36,7 +36,7 @@ Excepto cuando el valor establecido presente expresiones (ver a continuación), 
 
 La mayoría de las propiedades admite expresiones, que son bloques de código delimitados entre `{` y `}`, los cuales son evaluados al momento de leer la propiedad, ya sea por el framework o manualmente mediante `componente.propiedad()`.
 
-[Más información](Descripción-general-del-API-de-Foxtrot#intérprete-lógico-matemático-js).
+[Más información](Expresiones).
 
 ### Consejos de usabilidad
 
