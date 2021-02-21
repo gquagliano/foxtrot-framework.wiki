@@ -19,8 +19,10 @@
 - [`\enrutadorPredetermiando`](phpdoc-enrutadorpredetermiando)
 - [`\enrutadorUnaPagina`](phpdoc-enrutadorunapagina)
 - [`\entidad`](phpdoc-entidad)
+- [`\eventos`](phpdoc-eventos)
 - [`\foxtrot`](phpdoc-foxtrot)
 - [`\http`](phpdoc-http)
+- [`\manejador`](phpdoc-manejador)
 - [`\modelo`](phpdoc-modelo)
 - [`\modulo`](phpdoc-modulo)
 - [`\modulos\email`](phpdoc-modulos-email)
@@ -45,4 +47,4 @@
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 19 de Febrero de 2021*
+*Autogenerado por el script de documentación de Foxtrot el 21 de Febrero de 2021*

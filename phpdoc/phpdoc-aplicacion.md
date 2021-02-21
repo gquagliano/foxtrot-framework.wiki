@@ -8,3 +8,6 @@ Extiende: [`\controlador`](phpdoc-controlador)
 ### `__construct()`  
 Constructor.
 
+### `listo()`  
+Método invocado cuando la inicialización del framework y la aplicación está completa.
+

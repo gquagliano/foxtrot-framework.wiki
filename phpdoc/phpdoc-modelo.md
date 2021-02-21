@@ -21,12 +21,14 @@ Instancia de la clase privada de la aplicación.
 
 ## Métodos
 
-### `__construct([$bd])`
+### `__construct([$bd,$nombre,$tipoEntidad])`
 Constructor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$bd` | [`\bd`](phpdoc-bd) | Instancia de la interfaz de base de datos (por defecto, utilizará la conexión abierta, no iniciará una nueva conexión). | Si | `null` |
+| `$nombre` | `string` | Nombre de la tabla en la base de datos. Se utiliza para aquellos casos en que la clase concreta del modelo no está definida. | Si | `null` |
+| `$tipoEntidad` | `string` | Tipo de la clase de la entidad. Se utiliza para aquellos casos en que la clase concreta del modelo no está definida. | Si | `null` |
 
 
 

@@ -122,7 +122,7 @@ Procesa los valores de configuración establecidos.
 
 
 ### `detener()` (estático)  
-
+Aborta la ejecución de la solicitud.
 
 ### `prepararUri($uri)` (estático)
 Limpia una URI.  

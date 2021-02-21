@@ -3,13 +3,18 @@ Clase base de los repositorios del modelo de datos.
 
 ## Propiedades
 
-### `tipoModelo` (protegido)
+### `tipoModelo` (protegido, estático)
 **Tipo:** `string`  
 Tipo del modelo de datos (asignar `modelo::class`).
 
 ### `omitirFechas` (estático)
 **Tipo:** `bool`  
 Establecer a `true` para omitir la creación y el mantenimiento de los campos de fecha.
+
+### `nombreModelo` (protegido, estático)
+**Tipo:** `string`  
+Nombre del modelo. Se utiliza para generar un modelo en blanco en tiempo de ejecución cuando la clase concreta
+del modelo no existe. Es ignorado si `$tipoModelo` está definido.
 
 ### `aplicacion` (protegido)
 **Tipo:** [`\aplicacion`](phpdoc-aplicacion)  
@@ -86,7 +91,7 @@ En caso de sobreescribir el método, generalmente *debe* invocarse `parent::prep
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
 
-### `fabricarModelo([$bd])`
+### `fabricarModelo([$bd])` (estático)
 Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entidades.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
