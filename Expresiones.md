@@ -10,6 +10,10 @@ Un intérprete de expresiones permite ejecutar y reemplazar las expresiones en f
 
 Cuando se utilicen expresiones en controladores de eventos, si la expresión resuelve a una función, esta será ejecutada al producirse el evento. Por ejemplo: `{aplicacion.funcion}` o `{window.close}` (sin paréntesis). Pero si la expresión *invoca una función*, la misma será ejecutada *al momento de evaluarse la expresión*, tomando como controlador del evento *el resultado de la llamada*. Por ejemplo `{aplicacion.funcion()}` (con paréntesis).
 
+ > **Importante:** Cuando se trabaja con funciones (por ejemplo, una expresión `{controlador.miFuncion}` la cual devolvería dicha función para ser utilizada en el evento), la expresión queda **limitada a miembros separados por puntos**. Siguiendo el ejemplo, `{controlador['miFuncion']}` es  equivalente pero la evaluación de la expresión fallaría.  
+ >   
+ > Esto no aplica cuando se trabaja con *el resultado de funciones*. Por ejemplo `{controlador['miFuncion']()}` (nótese los paréntesis) funcionaría sin problemas, dado que el resultado de la expresión será el valor de retorno. Sin embargo, debe tenerse en consideración el valor de `this` (cuando se ejecute el evento, `this` será `Window` y puede causar problemas).
+
 Las expresiones se definen encerradas entre llaves `{...}`  y tienen acceso al ámbito global y a variables locales específicas.
 
  > *Notas:*  
