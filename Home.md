@@ -49,6 +49,7 @@
   - [Enrutamiento de aplicaciones](Enrutamiento-de-aplicaciones)
   - [Enrutamiento de solicitudes y vistas](Enrutamiento-de-solicitudes-y-vistas)
   - [PHPDOC](phpdoc-indice)
+  - [Gestor de eventos](Gestor-de-eventos)
   - [Ejecución por línea de comandos](Ejecución-por-línea-de-comandos)
 - [Módulos (cliente y servidor)](Módulos)
 - Contribuyendo o extendiendo Foxtrot:
