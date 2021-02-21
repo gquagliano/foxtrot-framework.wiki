@@ -1,6 +1,12 @@
 # `\eventos`
 Clase de gestión de eventos.
 
+## Propiedades
+
+### `instancias` (protegido, estático)
+**Tipo:** `array`  
+Listado de instancias suscriptas.
+
 ## Métodos
 
 ### `suscribir($objeto)` (estático)
@@ -22,7 +28,7 @@ Desuscribe una instancia de `\manejador`.
 
 
 ### `__callStatic($nombre,$argumentos)` (estático)
-  
+Método mágico `__callStatic`. Dispersa la invocación del método a los manejadores.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
