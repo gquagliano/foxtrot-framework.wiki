@@ -22,67 +22,13 @@ Es posible invocar métodos desde uno a otro en forma transparente para el desar
 
 **Ver: [Comunicación cliente<->servidor](Comunicación-cliente-servidor).**
 
-### Intérprete lógico-matemático (JS)
+### Intérprete de expresiones
 
-***Nota:* Debido a que detectamos la necesidad de algunos ajustes, el intérprete actualmente no está disponible y fue reemplazado por un formato más simple que admite los siguientes formatos:**
+El intérprete de expresiones permite ejecutar código JavaScript en forma segura. La mayoría de las propiedades de los componentes utilizan el intérprete de expresiones, de forma tal que se puedan embeber variables dinámicos entre los valores de las mismas. Las expresiones se definen encerradas entre llaves `{...}` y tienen acceso al ámbito global y a variables locales específicas.
 
-- *Admite una sola sentencia por expresión, sin posibilidad de paréntesis, excepto para invocar una función.*
-- `?:` Operador ternario.
-- `foo[bar] foo.bar` Acceso a elementos de arreglos y propiedades de objetos.
-- `func(foo,bar)` Llamado a una función.
-- Variables (sin prefijo).
-- `'cadenas'`
-- `1.23` Números.
-
-~~Desarrollamos un intérprete para permitir la inserción de variables, llamados a funciones y expresiones simples en cualquier texto, donde las expresiones se encierran entre `{` y `}`.~~
-
-~~Sintaxis:~~
-
-~~- `+ - * / % ^` Operaciones aritméticas.~~  
-~~- `== != < > <= >=` Igualdad/desigualdad.~~  
-~~- `! y o ox` Operaciones lógicas (en español).~~  
-~~- `?:` Operador ternario. *Nota:* Cada operación ternaria debe *siempre* presentarse en una única sentencia (entre paréntesis o como un argumento), o puede derivar en resultados inesperados.~~  
-~~- `foo[bar] foo.bar` Acceso a elementos de arreglos y propiedades de objetos.~~  
-~~- `foo(a,b,c)` Llamado a funciones.~~  
-~~- `v verdadero f falso n nulo` Constantes lógicas y otras (en español).~~  
-~~- Variables (sin prefijo).~~  
-
-Ejemplo:
-
-    new expresion("{entra?'Hola':'Adios'}")
-        .establecerVariables({
-            entra:true
-        })
-        .ejecutar();
-    
-`ejecutar()` devolverá como resultado el valor final de la expresión, o `null`.
-
-Se implementa de forma que tenga acceso en forma predefinida a las propiedades del controlador (por ejemplo, `{test}` hará referencia a la propiedad `test` del controlador de la vista actual) y a múltiples propiedades y funciones utiles del framework (ejemplo, `{ui.obtenerTamano()...}`). Se utiliza en propiedades no adaptativas, manejadores de eventos y el contenido de determinados componentes (como ser el componente Etiqueta) en forma automática.
+**Ver: [Expresiones](expresiones).**
 
 El intérprete deberá portarse a PHP si se ofrece la posibilidad de pre-procesar algunos componentes del lado del servidor.
-
-#### Expresiones en propiedades de componentes
-
-Es posible incluir expresiones en los valores de las propiedades de los componentes, pero *solo en aquellas que no son adaptativas*, como manejadores de eventos, clase CSS, valores de campos, etc. Las expresiones en propiedades adaptativas, como, por ejemplo, el color de texto, no serán interpretadas.
-
-#### Valores predefinidos
-
-En las propiedades de componentes que admiten expresiones, como así también al utilizar el método `ui.evaluarExpresion()`, los siguientes objetos estarán disponibles:
-
-- `ui`
-- `util`
-- `aplicacion` Instancia del controlador de la aplicación
-- `controlador` Instancia del controlador de la vista; este valor puede variar entre el controlador principal y el controlador de una vista embebible, según el contexto
-- `principal` Instancia del controlador de la vista principal
-- `componentes` Listado de componentes; este valor puede variar entre el los componentes de la vista principal y los de una vista embebible, según el contexto
-- `componentesPrincipal` Listado de componentes de la vista principal
-- `parametros` Parámetros de la URL (GET)
-- `valor` Valor del componente (solo en expresiones asignadas a eventos)
-- Las instancias de otros controladores también estarán disponibles por nombre
-- Cada componente [puede definir otras variables o fuciones específicas](Listado-de-componentes)
-- Cada propiedad del origen de datos estará definida como una variable
-- `window`
-- `document`
 
 ### Compilación
 
