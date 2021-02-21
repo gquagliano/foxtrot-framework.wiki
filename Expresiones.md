@@ -1,0 +1,35 @@
+**Documentación:**
+
+- [`expresion`](jsdoc-expresion)
+
+****
+
+Las expresiones son sentencias JavaScript (acepta cualquier sentencia JavaScript válida en modo estrícto) que se pueden embeber dentro de una cadena, delimitadas por `{...}`, para ser reemplazadas en forma dinámica por el resultado de su ejecución, siempre que su el mismo sea también una cadena o un número.
+
+Un intérprete de expresiones permite ejecutar y reemplazar las expresiones en forma segura. Es posible utilizar el intérprete manualmente (ver [JSDOC](jsdoc-expresion)), pero  la mayoría de las propiedades de los componentes, lo implementan automáticamente, de forma tal que se puedan embeber variables dinámicos entre los valores de las mismas.
+
+Las expresiones se definen encerradas entre llaves `{...}`  y tienen acceso al ámbito global y a variables locales específicas.
+
+ > *Notas:*  
+ > - Las llaves pueden escaparse con `\`.
+ > - Una cadena puede contener texto y expresiones, como así también múltiples expresiones, por ejemplo: `"Hola {objeto.nombre}"`.
+ > - Si el valor de una propiedad es *únicamente una expresión*, igual requiere las llaves (`"{expresion}"`).
+
+Los siguientes símbolos están definidos en todas las expresiones:
+
+- Variables globales, como `ui`, `util`, `window` o `document`.
+- `nulo`, `verdadero` o `v`, `falso` o `f`.
+- `aplicacion` Instancia del controlador de la aplicación.
+- `parametros` Parámetros de la URL (GET).
+- `controlador` Instancia del controlador de la vista.
+- `principal` Instancia del controlador de la vista principal. A diferencia de `controlador`, cuando se trabaje con vistas embebibles, este será siempre el de la vista principal.
+- `componentes` Instancias de los componentes de la vista principal.
+
+Los siguientes símbolos están definidos en las expresiones dentro de propiedades de componentes:
+
+- `obj` u `objeto`, ver a continuación.
+- `val` o `valor` El valor actual del componente, si corresponde (campos, *Buscador*).
+- `componente` Instancia del componente.
+- `controlador` y `componentes` Corresponderán siempre a la vista a la que pertenece el componente (recordemos que puede existir más de una vista a la vez).
+
+En los componentes que trabajen con un origen de datos, `obj` u `objeto` tendrá asignado el mismo. En aquellos que funcionen como bucles (*Tabla*, *Bucle*, *Buscador*, *Desplegable*, *Árbol*), `obj` / `objeto` será *el elemento que se esté dibujando*, es decir, por ejemplo, una fila de la tabla, o un item del conjunto de resultados.
