@@ -19,6 +19,6 @@ Asimismo, su valor se incluirá al recuperar los valores con `ui.obtenerValores(
 
 También es posible establecer u obtener el valor de un componente en particular mediante `valor()`. Ver documentación de la clase [Componente](jsdoc-componente) para todos los métodos y propiedades comunes a todos los componentes.
 
-Por su parte, el *origen de datos* se utiliza en general para las expresiones, y en algunos componentes en particular, como las tablas y los bucles, para construir el componente. Nótese que cuando se asigne la propiedad *Propiedad* (`propiedad`), solo se tendrá en cuenta dicha propiedad cuando se asigneel origen de datos. El origen de datos se establece mediante `establecerDatos()`.
+Por su parte, el *origen de datos* se utiliza en general para las expresiones, y en algunos componentes en particular, como las tablas y los bucles, para construir el componente. Nótese que cuando se asigne la propiedad *Propiedad* (`propiedad`), se tomará del objeto asignado *solo dicha propiedad*; es decir, si *Propiedad* es `prueba` y se asigna el objeto `{prueba:{a:1},otraPrueba:{b:2}}` acabará asignándose como origen de datos solo `{a:1}`. El origen de datos se establece mediante `establecerDatos()`. Ver: [Expresiones](Expresiones).
 
 Algunos componentes, como las tablas, los bucles y los condicionales, también asumen que el valor asignado mediante `valor()` es el origen de datos. Esto implica, por el motivo que veíamos al principio, que si el componente tiene nombre recibirá su origen de datos cuando se establezcan los valores de la vista o del formulario.
