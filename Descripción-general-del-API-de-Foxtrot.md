@@ -26,7 +26,7 @@ Es posible invocar métodos desde uno a otro en forma transparente para el desar
 
 El intérprete de expresiones permite ejecutar código JavaScript en forma segura. La mayoría de las propiedades de los componentes utilizan el intérprete de expresiones, de forma tal que se puedan embeber variables dinámicos entre los valores de las mismas. Las expresiones se definen encerradas entre llaves `{...}` y tienen acceso al ámbito global y a variables locales específicas.
 
-**Ver: [Expresiones](expresiones).**
+**Ver: [Expresiones](Expresiones).**
 
 El intérprete deberá portarse a PHP si se ofrece la posibilidad de pre-procesar algunos componentes del lado del servidor.
 
