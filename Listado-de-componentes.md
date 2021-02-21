@@ -121,7 +121,7 @@ Cuando sea necesario obtener un item específico (por ejemplo, al establecer el 
 
 El método debe devolver los resultados **siempre** como un listado (array) de objetos, incluso cuando se trate de un único elemento. Cuando el método del cliente deba realizar llamados al servidor u otros procesos asíncronicos, puede devolver `null` para que el componente quede a la espera; cuando estén disponibles los resultados, debe invocarse `componente.establecerResultados(listado)` (donde `componente` es el nombre del campo de búsqueda).
 
-El campo mostrará las etiquetas de acuerdo a la propiedad *Propiedad a mostrar* (`propiedadEtiqueta`) y devolverá como valor la propiedad establecida en *Propiedad valor* (`propiedadValorItem`). Al establecer el valor del campo (`componente.valor(...)`), debe especificarse el valor de dicha propiedad. En ambos casos, puede ser el nombre de una propiedad de los objetos del listado, o una expresión. Por defecto, la propiedad a mostrar es `titulo` y la propiedad valor `id`.
+El campo mostrará las etiquetas de acuerdo a la propiedad *Propiedad a mostrar* (`propiedadEtiqueta`) y devolverá como valor la propiedad establecida en *Propiedad valor* (`propiedadValorItem`). Al establecer el valor del campo (`componente.valor(...)`), debe especificarse el valor de dicha propiedad. En ambos casos, puede ser el nombre de una propiedad de los objetos del listado, o una [expresión](Expresiones). Por defecto, la propiedad a mostrar es `titulo` y la propiedad valor `id`.
 
 Desde el código del controlador, también puede obtenerse el objeto seleccionado completo mediante `componente.obtenerItem()`.
 
@@ -143,7 +143,7 @@ Representa una columna (`<div class="col ...">`) en un componente Fila.
 
 Una columna de tabla de datos (`<td>`). Debe insertarse *dentro del componente Fila de tabla*, y puede contener cualquier otro componente.
 
-Cada fila, junto con sus columnas (o celdas), se duplicará por cada uno de los elementos del origen de datos de la tabla. Las expresiones tendrán predefinidas las propiedades del elemento que se esté representando.
+Cada fila, junto con sus columnas (o celdas), se duplicará por cada uno de los elementos del origen de datos de la tabla. Las expresiones tendrán predefinidas las propiedades del elemento que se esté representando ([Ver más](Expresiones)).
 
 Cada celda define también el encabezado de la columna, el cual será generado automáticamente cuando se utilice un origen de datos. En el editor, cada celda mostrará una etiqueta con su encabezado a modo ilustrativo, sin respetar el diseño o los estilos reales de los encabezados.
 
@@ -151,7 +151,7 @@ Cada celda define también el encabezado de la columna, el cual será generado a
 
 Oculta o muestra el contenido del componente de acuerdo a la propiedad *Condición* (`condicion`). Cuando no se asigne una condición, utilizará el valor asignado mediante `valor()`. Nótese que si el componente tiene nombre, recibirá el valor correspondiente, si existe, al establecer los datos del formulario.
 
-Es posible utilizar como condición cualquier [manejador de evento](Controladores-JS#manejadores-de-eventos), o una expresión la cual será evaluada cuando cambie el orgen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado.
+Es posible utilizar como condición cualquier [manejador de evento](Controladores-JS#manejadores-de-eventos), o una expresión la cual será evaluada cuando cambie el orgen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado ([Ver más](Expresiones)).
 
 El valor que se establezca al componente, ya sea mediante `establecerValores()` en la ascendencia o en la vista, o mediante `valor()`, se utilizará como origen de datos.
 
@@ -179,7 +179,7 @@ La propiedad *Modo* (`modo`) permite convertir la barra de menú en un menú flo
 
 Representa un campo de opciones desplegable (`<select>`).
 
-Las opciones pueden asignarse utilizando una expresión en la propiedad *Opciones* (`opciones`), como por ejemplo `{vista.miListaDeOpciones}`, o desde el controlador mediante el método `establecerOpciones()`.
+Las opciones pueden asignarse utilizando una [expresión](Expresiones) en la propiedad *Opciones* (`opciones`), como por ejemplo `{vista.miListaDeOpciones}`, o desde el controlador mediante el método `establecerOpciones()`.
 
 El listado de opciones puede ser un objeto, en cuyo caso los valores serán sus propiedades, o un array de objetos. Las propiedades *Propiedad a mostrar* (`propiedadEtiqueta`) y *Propiedad clave* (`propiedadClave`) permiten controlar qué propiedad de cada objeto se utilizará para representar las opciones del `<select>`.
 
@@ -211,7 +211,7 @@ Representa un elemento que sirve como espaciador, salto de línea o relleno.
 
 ## ![](img/iconos/etiqueta.png) Etiqueta (estructura de control)
 
-Este componente permite insertar valores del origen de datos. Presenta dos posibles comportamientos: Puede especificarse una propiedad (o una ruta con formato `foo.bar`) en la propiedad Propiedad, o bien una expresión en la propiedad Contenido. Todas las propiedades del origen de datos estarán disponibles en las expresiones, además de los valores estándar ([más información sobre las expresiones](Descripción-general-del-API-de-Foxtrot#intérprete-lógico-matemático-js)).
+Este componente permite insertar valores del origen de datos. Presenta dos posibles comportamientos: Puede especificarse una propiedad (o una ruta con formato `foo.bar`) en la propiedad Propiedad, o bien una expresión en la propiedad Contenido. Todas las propiedades del origen de datos estarán disponibles en las expresiones, además de los valores estándar ([más información sobre las expresiones](Expresiones)).
 
 *Este componente toma el valor asignado como origen de datos.*
 
@@ -255,7 +255,7 @@ Este componente es solo una representación lógica de un formulario, sin otra f
 
 ## ![](img/iconos/imagen.png) Imagen
 
-Permite insertar una imagen cuyo origen es adaptativo, es decir, la URL de la imagen puede variar según el tamaño de pantalla. Admite expresiones en la propiedad Origen. Desde el editor es posible cargar un archivo que quede embebido en la vista (*data*) mediante la propiedad *Embeber archivo*.
+Permite insertar una imagen cuyo origen es adaptativo, es decir, la URL de la imagen puede variar según el tamaño de pantalla. Admite [expresiones](Expresiones) en la propiedad Origen. Desde el editor es posible cargar un archivo que quede embebido en la vista (*data*) mediante la propiedad *Embeber archivo*.
 
 *Nota:* Por la estructura del DOM (un `<img>` dentro de un `<picture>`), normalmente es necesario establecer el ancho y/o alto *máximos* (en lugar del ancho y alto absolutos, a menos que se desee que la imagen tenga el tamaño exacto sin ser adaptativa).
 
