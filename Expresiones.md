@@ -8,6 +8,8 @@ Las expresiones son sentencias JavaScript (acepta cualquier sentencia JavaScript
 
 Un intérprete de expresiones permite ejecutar y reemplazar las expresiones en forma segura. Es posible utilizar el intérprete manualmente (ver [JSDOC](jsdoc-expresion)), pero  la mayoría de las propiedades de los componentes, lo implementan automáticamente, de forma tal que se puedan embeber variables dinámicos entre los valores de las mismas.
 
+Cuando se utilicen expresiones en controladores de eventos, si la expresión resuelve a una función, esta será ejecutada al producirse el evento. Por ejemplo: `{aplicacion.funcion}` o `{window.close}` (sin paréntesis). Pero si la expresión *invoca una función*, la misma será ejecutada *al momento de evaluarse la expresión*, tomando como controlador del evento *el resultado de la llamada*. Por ejemplo `{aplicacion.funcion()}` (con paréntesis).
+
 Las expresiones se definen encerradas entre llaves `{...}`  y tienen acceso al ámbito global y a variables locales específicas.
 
  > *Notas:*  
