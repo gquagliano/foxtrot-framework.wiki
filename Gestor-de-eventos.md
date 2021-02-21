@@ -1,3 +1,9 @@
+**Documentación:**  
+- [Gestor de eventos](phpdoc-eventos)  
+- [Manejador](phpdoc-manejador)
+
+***
+
 La clase del gestor de eventos permite *a la aplicación* (Foxtrot, por el momento, no emite ninguno, aunque podría hacerlo en el futuro) definir eventos globales y manejadores para los mismos, del lado del servidor.
 
 Pueden crearse diferentes clases que extiendan `\manejador` y contengan diferentes métodos, uno por cada evento que se desee escuchar. Por ejemplo:
