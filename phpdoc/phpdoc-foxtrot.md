@@ -187,6 +187,17 @@ Crea y deuvelve una instancia de un modelo de datos.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
+### `obtenerInstanciaModeloPorEntidad($nombre[,$bd])` (estático)
+Crea y deuvelve una instancia de un modelo de datos correspondiente a una entidad.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$nombre` | `string` | Nombre de la entidad cuyo modelo se desea crear. |  |  |
+| `$bd` | [`\bd`](phpdoc-bd) | Instancia de la base de datos. | Si | `null` |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 ### `obtenerInstanciaModulo($nombre[,$publico])` (estático)
 Crea y deuvelve una instancia de un módulo dado su nombre.  
 

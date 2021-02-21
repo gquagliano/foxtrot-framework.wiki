@@ -130,7 +130,7 @@ Gestión de elementos editables (contenteditable).
 Enrutador concreto predeterminado.
 
 ### [`expresion`](jsdoc-expresion) \*
-Intérprete de expresiones (Versión provisoria simplificada).
+Intérprete de expresiones.
 
 ### `modulo`
 

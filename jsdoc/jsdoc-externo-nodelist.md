@@ -205,7 +205,7 @@ Desacopla el elemento del DOM (sin eliminarlo).
 
 
 ### `ejecutarEvento(nombre)`
-Ejecuta todos los manejadores asignados a un evento.  
+Ejecuta todos los controladores asignados a un evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -228,7 +228,7 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 
 ### `removerEventos()`
 **Devuelve:** [`EventTarget`](jsdoc-eventtarget)  
-Remueve todos los manejadores de eventos asignados.
+Remueve todos los controladores de eventos asignados.
 
 ### `removerEvento(nombre,funcion,captura)`
   

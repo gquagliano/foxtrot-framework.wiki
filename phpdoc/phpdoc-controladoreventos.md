@@ -1,5 +1,5 @@
-# `\manejador`
-Clase base para un manejador de eventos, a ser utilizada en la clase del gestor de eventos.
+# `\controladorEventos`
+Clase base para un controlador de eventos, a ser utilizada en la clase del gestor de eventos.
 
 ## Propiedades
 

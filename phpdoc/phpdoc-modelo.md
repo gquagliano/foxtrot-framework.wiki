@@ -58,6 +58,28 @@ Devuelve el nombre del modelo.
 **Devuelve:** `string`  
 Devuelve el nombre de las entidades.
 
+### `fabricarModeloPorEntidad($entidad[,$bd,$replicarConfiguracion])`
+Crea y devuelve una instancia del modelo correspondiente a la entidad especificada.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$entidad` | `string` | Nombre de la entidad. |  |  |
+| `$bd` | [`\bd`](phpdoc-bd) | Instancia de la interfaz de base de datos (por defecto, utilizará la conexión abierta, no iniciará una nueva conexión). | Si | `null` |
+| `$replicarConfiguracion` | `bool` | Crea el modelo con la misma configuración que esta instancia con respecto al procesamiento de relaciones, campos ocultos, etc. | Si | `true` |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `fabricarModeloCampo($campo)` (protegido)
+Fabrica el modelo correspondiente a un campo relacional. Método de uso interno (no realiza validaciones).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campo` | `object` | Campo. |  |  |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 ### `fabricarModelo($modelo[,$bd,$replicarConfiguracion])`
 Crea y devuelve una instancia del modelo especificado.  
 
@@ -69,6 +91,15 @@ Crea y devuelve una instancia del modelo especificado.
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `replicarConfiguracion($obj)` (protegido)
+Copia la configuración de la instancia a la instancia especificada.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$obj` | [`\modelo`](phpdoc-modelo) | Instancia de destino. |  |  |
+
+
 
 ### `cargarEstructura()` (protegido)  
 Carga la configuración desde los metadatos de la clase de la entidad.

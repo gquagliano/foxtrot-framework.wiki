@@ -123,6 +123,16 @@ si los campos son ocultos o privados.
 
 **Devuelve:** `object`
 
+### `fabricarModeloCampo($campo)` (protegido)
+Fabrica el modelo correspondiente a un campo relacional. Método de uso interno (no realiza validaciones).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campo` | `object` | Campo. |  |  |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 ### `procesarRelaciones($campos)`
 Procesa los campos relacionales que no hayan sido asignados.  
 

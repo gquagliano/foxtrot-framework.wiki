@@ -10,6 +10,9 @@ Inicializa la instancia tras ser creada o restaurada.
 ### `crear()`  
 Crea el elemento del DOM para esta instancia.
 
+### `establecerEventos()`  
+Establece los eventos predeterminados.
+
 ### `intro(ev)`
 Evento Intro.  
 

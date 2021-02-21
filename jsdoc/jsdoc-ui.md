@@ -528,13 +528,21 @@ Inlcuye un archivo CSS.
 ### `esMovil()`  
 Determina si se está ejecutando en un dispositivo móvil.
 
-### `evaluarExpresion([variables,funciones])`
+### `evaluarExpresion([valores])`
 Evalúa una expresión utilizando el intérprete configurado con diferentes objetos predefinidos relacionados a la interfaz y la aplicación.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `variables` | `Object` | Variables adicionales. | Si |  |
-| `funciones` | `Object` | Funciones adicionales. | Si |  |
+| `valores` | `Object` | Valores de las variables en la expresión. | Si |  |
+#### Propiedades de `valores`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `objeto` | `*` | Valor de `objeto`. | Si |  |
+| `controlador` | [`controlador`](jsdoc-controlador) | Valor de `controlador`. | Si |  |
+| `componente` | [`componente`](jsdoc-componente) | Valor de `componente`. | Si |  |
+| `componentes` | [`componentes`](jsdoc-componentes) | Valor de `componentes`. | Si | `valores.controlador.componentes` |
+| `this` | `*` | Valor de `this`, si la expresión resuelve a una función. | Si |  |
+| `valor` | `*` | Valor de `valor`. | Si |  |
 
 
 

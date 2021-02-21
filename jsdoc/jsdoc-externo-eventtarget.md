@@ -18,7 +18,7 @@ Devuelve todos los eventos con las funciones asignadas.
 
 
 ### `ejecutarEvento(nombre)`
-Ejecuta todos los manejadores asignados a un evento.  
+Ejecuta todos los controladores asignados a un evento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -42,7 +42,7 @@ elemento coincida con el filtro, pero no cuando se produzca en uno de sus hijos 
 
 ### `removerEventos()`
 **Devuelve:** [`EventTarget`](jsdoc-eventtarget)  
-Remueve todos los manejadores de eventos asignados.
+Remueve todos los controladores de eventos asignados.
 
 ### `removerEvento(nombre,funcion[,captura])`
   
@@ -51,7 +51,7 @@ Remueve todos los manejadores de eventos asignados.
 |--|--|--|--|--|
 | `nombre` | `*` |  |  |  |
 | `funcion` | `*` |  |  |  |
-| `captura` | `boolean` | Si un manejador se registró dos veces, uno con captura y otro sin, cada uno debe ser eliminado por separado. | Si | `false` |
+| `captura` | `boolean` | Si un controlador se registró dos veces, uno con captura y otro sin, cada uno debe ser eliminado por separado. | Si | `false` |
 
 
 

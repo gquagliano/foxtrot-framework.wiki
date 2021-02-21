@@ -37,7 +37,7 @@ Si `contenidoEditable` es `true`, este es el elemento que admite edición de tex
 
 ### `elementoEventos`
 **Tipo:** `Element`|`Node`  
-Elemento al cual se asignan los manejadores de eventos por defecto.
+Elemento al cual se asignan los controladores de eventos por defecto.
 
 ### `arrastrable`
 **Tipo:** `boolean`  
@@ -82,6 +82,10 @@ Indica si ya fue ejecutado el evento *Listo*.
 ### `actualizacionEnCurso`
 **Tipo:** `boolean`  
 Determina si el componente se encuentra en proceso de actualización o redibujado.
+
+### `controlador`
+**Tipo:** [`controlador`](jsdoc-controlador)  
+Instancia del controlador de la vista a la cual pertenece.
 
 ### `propiedadesComunes`
 **Tipo:** [`Obejct`](jsdoc-obejct)  
@@ -464,18 +468,19 @@ Devuelve o establece el valor del componente. Si el componente no es un campo, d
 **Devuelve:** [`componente`](jsdoc-componente)  
 Establece los eventos predeterminados.
 
-### `evaluarExpresion(cadena)`
+### `evaluarExpresion(cadena[,objeto])`
 Evalúa una expresión incluyendo las variables relacionadas al componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `cadena` | `string` | Cadena a evaluar. |  |  |
+| `objeto` | `*` | Valor de `objeto`. | Si | `this.datos` |
 
 
 **Devuelve:** `*`
 
 ### `procesarCadenaEvento(nombre[,evento])`
-Procesa una cadena que representa el manejador de un evento, almacenada en las propiedades del componente.  
+Procesa una cadena que representa el controlador de un evento, almacenada en las propiedades del componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
