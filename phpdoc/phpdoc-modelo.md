@@ -160,7 +160,7 @@ Establece una relación con otro modelo, dado su nombre, clase o instancia. Pued
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Campo a relacionar. Si no es necesario que la entidad se asigne a un campo, especificar `null`. |  |  |
-| `$tipo` | `string` | Tipo de relación (`1:0`, `1:1`, `1:N`) |  |  |
+| `$tipo` | `string` | Tipo de relación (`1:0`, `1:1`, `1:n`) |  |  |
 | `$modelo` | `string` | Nombre del modelo a relacionar. |  |  |
 | `$alias` | `string` | Alias a asignar al modelo relacionado. |  |  |
 | `$condicion` | `string` | Condición, como SQL. |  |  |
@@ -201,7 +201,7 @@ Establece una relación 1:0 con otro modelo, dado su nombre, clase o instancia. 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `relacionarUnoAMuchos($campo,$modelo,$alias,$condicion[,$parametros,$relacionarSiempre])`
-Establece una relación 1:N con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
+Establece una relación 1:n con otro modelo, dado su nombre, clase o instancia. Pueden insertarse parámetros adicionales en la condición con el formato `@nombre`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -227,7 +227,7 @@ Omite los campos relacionales.
 
 ### `omitirRelacionesUnoAMuchos()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Omite solo las relaciones 1:N.
+Omite solo las relaciones 1:n.
 
 ### `incluirRelaciones($campos)`
 Fuerza el procesamiento de campos relacionales aún cuando estén desactivados o excluídos mediante `@omitir`. Este método puede utilizarse para incluir campos específicos
@@ -243,12 +243,12 @@ relaciones que normalmente se deben omitir.
 
 ### `preservarRelacionados()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Al actualizar una fila, preservará las filas relacionadas en campos 1:N que no se incluyan en el listado. Esto significa que, con cada consulta, solo se actualizarán y
+Al actualizar una fila, preservará las filas relacionadas en campos 1:n que no se incluyan en el listado. Esto significa que, con cada consulta, solo se actualizarán y
 se agregarán las nuevas relaciones, pero nunca se eliminarán. Por defecto, esto está desactivado.
 
 ### `limpiarRelacionados()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Al actualizar una fila, se eliminarán las filas relacionadas en campos 1:N que no existan en el listado. Esto significa que, con cada consulta, solo se preservarán
+Al actualizar una fila, se eliminarán las filas relacionadas en campos 1:n que no existan en el listado. Esto significa que, con cada consulta, solo se preservarán
 las relaciones que estén explícitamente asignadas a la entidad. Este es el comportamiento por defecto.
 
 ### `incluirOcultos()`
@@ -630,6 +630,17 @@ Establece el ordenamiento. Puede invocarse múltiples veces para establecer múl
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
+### `ordenadoPorCrudo($orden)`
+Establece el ordenamiento como una expresión SQL. A diferencia de `ordenaroPor()`, no realizará ninguna interpretación del valor
+especificado.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$orden` | `string` | Expresión. |  |  |
+
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
 ### `establecerValores($objeto[,$reestablecer])`
 Establece los valores a guardar. En una segunda llamada a este método con un objeto o array, se asignarán los valores a la entidad establecida previamente. Especificar
 una entidad siempre reemplazará la entidad previamente asignada (en caso contrario, solo se actualizarán las propiedades incluidas en el objeto o array).  
@@ -713,7 +724,7 @@ Ejecuta las consultas de inserción o actualización en los campos relacionales.
 
 ### `ejecutarConsultasRelacionadasUnoAMuchos()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Ejecuta las consultas de inserción o actualización en los campos relacionales 1:N.
+Ejecuta las consultas de inserción o actualización en los campos relacionales 1:n.
 
 ### `obtenerUno()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  

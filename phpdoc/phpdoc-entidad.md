@@ -101,6 +101,10 @@ Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entida
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
+### `obtenerNombreModelo()` (estático)
+**Devuelve:** `string`  
+Devuelve el nombre del modelo de datos. Cuando exista el modelo concreto, devolverá el nombre completo de la clase (con espacio de nombres).
+
 ### `obtenerObjeto([$incluirOcultos])`
 Devuelve un objeto estándar con los valores de la instancia.  
 
