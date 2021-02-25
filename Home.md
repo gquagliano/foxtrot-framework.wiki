@@ -57,6 +57,9 @@
   - Funcionamiento interno de la comunicación cliente<->servidor
   - Estilo de código y lineamientos generales
   - Licencias
+- Anexos:
+  - [Consumir el API de Foxtrot desde otras aplicaciones](Consumir-el-API-de-Foxtrot-desde-otras-aplicaciones)
+  - [Consumir APIs de terceros desde el cliente de Foxtrot](Consumir APIs de terceros desde el cliente de Foxtrot)
 
 **Ejemplos**
 
