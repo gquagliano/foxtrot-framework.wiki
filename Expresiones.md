@@ -8,8 +8,6 @@ Las expresiones son sentencias JavaScript (acepta cualquier sentencia JavaScript
 
 Un intérprete de expresiones permite ejecutar y reemplazar las expresiones en forma segura. Es posible utilizar el intérprete manualmente (ver [JSDOC](jsdoc-expresion)), pero  la mayoría de las propiedades de los componentes, lo implementan automáticamente, de forma tal que se puedan embeber variables dinámicos entre los valores de las mismas.
 
-Cuando se utilicen expresiones en controladores de eventos, si la expresión resuelve a una función, esta será ejecutada al producirse el evento. Por ejemplo: `{aplicacion.funcion}` o `{window.close}` (sin paréntesis). Pero si la expresión *invoca una función*, la misma será ejecutada *al momento de evaluarse la expresión*, tomando como controlador del evento *el resultado de la llamada*. Por ejemplo `{aplicacion.funcion()}` (con paréntesis).
-
 Las expresiones se definen encerradas entre llaves `{...}`  y tienen acceso al ámbito global y a variables locales específicas.
 
  > *Notas:*  
@@ -35,3 +33,14 @@ Los siguientes símbolos están definidos en las expresiones dentro de propiedad
 - `controlador` y `componentes` Corresponderán siempre a la vista a la que pertenece el componente (recordemos que puede existir más de una vista a la vez).
 
 En los componentes que trabajen con un origen de datos, `obj` u `objeto` tendrá asignado el mismo. En aquellos que funcionen como bucles (*Tabla*, *Bucle*, *Buscador*, *Desplegable*, *Árbol*), `obj` / `objeto` será *el elemento que se esté dibujando*, es decir, por ejemplo, una fila de la tabla, o un item del conjunto de resultados.
+
+Cuando se utilicen expresiones en controladores de eventos, si la expresión resuelve a una función, esta será ejecutada al producirse el evento. Por ejemplo: `{aplicacion.funcion}` o `{window.close}` (sin paréntesis). Pero si la expresión *invoca una función*, la misma será ejecutada *al momento de evaluarse la expresión*, tomando como controlador del evento *el resultado de la llamada*. Por ejemplo `{aplicacion.funcion()}` (con paréntesis).
+
+### Limitaciones y particularidades
+
+Cualquier sentencia JavaScript es válida dentro de una expresión. Sin embargo *cuando la expresión deba devolver una función* presenta algunas limitaciones, a saber:
+
+- Cuando la función se obtenga de un objeto, el intérprete intentará mantener como valor de `this` el objeto en cuyo miembro se almacena la función. Por ejemplo: `{objeto.propiedad}`, donde `propiedad` contiene una función, devolverá *un bind* a esa función con `objeto` como valor de `this`. Esto intenta emular el comportamiento esperado de ejecutar `objeto.propiedad()`.
+- Si se utiliza un operador ternario, debe mantenerse simple. `{condicion?objeto.propiedadA:objeto2.propiedadB}` tendrá como valor de `this` cualquiera sea el resultado de la expresión `condicion?objeto:objeto2`, es decir, realizará el proceso descripto en el punto 1 por cada miembro de la expresión ternaria (expcepto la condición).
+- Una expresión sin `.`, o si no es posible resolver lo descripto en los puntos anteriores, ya sea por una excepción o porque el valor no es válido, el *bind* devuelto tendrá `window` como valor de `this`.
+- Cuando se ingrese una expresión en una propiedad dentro del editor de vista, **deben utilizarse únicamente comillas simples (`'`) y evitarse las dobles (`"`)**.
