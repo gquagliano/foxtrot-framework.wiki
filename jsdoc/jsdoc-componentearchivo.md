@@ -13,6 +13,17 @@ Crea el elemento del DOM para esta instancia.
 ### `establecerEventos()`  
 Establece los eventos predeterminados.
 
+### `establecerOpcionesCordova(opciones)`
+Permite sobreescribir las opciones predeterminadas para la integración con el plugin `cordova-plugin-camera` que tiene lugar cuando
+la aplicación se está ejecutando en un dispositivo y la propiedad `multimedia` es `video`, `videoFrontal`, `foto` o `fotoFrontal`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `opciones` | `Object` | Opciones. Ver [https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-camera/index.html](https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-camera/index.html). |  |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
 ### `abortar([limpiar])`
 Aborta la carga en curso.  
 
@@ -29,7 +40,9 @@ Envía los archivos seleccionados al servidor.
 
 ### `procesarArchivos()`
 **Devuelve:** [`Componente`](jsdoc-componente)  
-Genera el valor de archivos.
+Genera el valor de archivos. Nótese que en caso de toma de contenido multimedia en dispositivos (Cordova), los datos del archivo estarán
+establecidos en la propiedad `datos` como Base64 si `destinationType` era `0` o `DATA_URL` (predeterminado), o en `nativo` si `destinationType`
+era `1` o `FILE_URI`.
 
 ### `subiendo()`
 **Devuelve:** `boolean`  
