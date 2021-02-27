@@ -4,15 +4,7 @@ El editor de vistas *WYSIWYG Drag&Drop* trabaja con el HTML/CSS de la vista, sin
 
 El editor también permite configurar visualmente estructuras de control (bucles, condicionales, etc)., variables (acceso a datos) e integraciones con los controladores JS y PHP de la vista.
 
-**Importante:** Es necesario deshabilitar todas las extensiones del navegador que puedan alterar el cuerpo de la página, como bloqueadores de publicidad y *trackers*.
-
-(Idea/TODO) El el futuro, debe también ofrecer la posibilidad de construir controladores vinculados al origen de datos automáticamente mediante programación visual o un lenguaje imperativo simple, incluyendo validaciones y llamados a funciones PHP/JS para procesos específicos más complejos.
-
-El editor se acerca a su versión final. En líneas generales, falta (entre otros detalles y TODOs):
-- Barra de formatos (negrita, cursiva, etc.) al editar textos.
-- Determinar si un elemento puede ser hijo o no de otro al arrastrar y soltar (actualmente cualquier componente puede soltarse dentro de cualquier componente).
-- Completar el desarrollo de componentes concretos (ya están planteados los componentes básicos).
-- Definición de nuevas propiedades comunes a todos los componentes. Sería ideal contar con todas las propiedades CSS.
+> **Importante:** Es necesario deshabilitar todas las extensiones del navegador que puedan alterar el cuerpo de la página, como bloqueadores de publicidad y *trackers*.
 
 ### Estructura adaptativa
 
@@ -35,6 +27,8 @@ Excepto cuando el valor establecido presente expresiones (ver a continuación), 
 ### Expresiones
 
 La mayoría de las propiedades admite expresiones, que son bloques de código delimitados entre `{` y `}`, los cuales son evaluados al momento de leer la propiedad, ya sea por el framework o manualmente mediante `componente.propiedad()`.
+
+ > **Nota importante:** Cuando se ingrese una expresión en una propiedad dentro del editor de vista, **deben utilizarse únicamente comillas simples (`'`) y evitarse las dobles  (`"`)**.
 
 [Más información](Expresiones).
 
