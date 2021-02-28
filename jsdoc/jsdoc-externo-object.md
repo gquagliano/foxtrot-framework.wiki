@@ -47,7 +47,7 @@ Copia las propiedades desde el objeto asignado.
 
 
 
-### `prototipo()`  
+### `obtenerPrototipo()`  
 Devuelve el prototipo del objeto (atajo).
 
 ### `cttr()`  

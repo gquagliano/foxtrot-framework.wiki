@@ -7,9 +7,9 @@ Objeto base para las aplicaciones.
 **Tipo:** [`servidor`](jsdoc-servidor)  
 Acceso al controlador de servidor.
 
-### `clasePadre`
+### `prototipo`
 **Tipo:** [`aplicacion`](jsdoc-aplicacion)  
-Clase `aplicacion` (equivalente a `parent` en OOP).
+Instancia de `aplicacion`.
 
 ## Métodos
 

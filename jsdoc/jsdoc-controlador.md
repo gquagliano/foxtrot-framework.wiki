@@ -36,9 +36,9 @@ Listado de todos los componentes.
 Valores a informar por `obtenerValores()`. Estos valores serán recuperados automáticamente por `ui.obtenerValores()`, por lo que,
 entre otros casos, serán enviados automáticamente al servidor en eventos con prefijo `enviar:`.
 
-### `clasePadre`
-**Tipo:** [`aplicacion`](jsdoc-aplicacion)  
-Clase `componente` (equivalente a `parent` en OOP).
+### `prototipo`
+**Tipo:** [`controlador`](jsdoc-controlador)  
+Instancia de `controlador`.
 
 ## Métodos
 

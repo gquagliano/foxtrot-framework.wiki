@@ -11,9 +11,9 @@ Acceso al controlador de servidor.
 **Tipo:** `string`  
 Nombre del módulo.
 
-### `clasePadre`
-**Tipo:** [`aplicacion`](jsdoc-aplicacion)  
-Clase `modulo` (equivalente a `parent` en OOP).
+### `prototipo`
+**Tipo:** [`modulo`](jsdoc-modulo)  
+Instancia de `modulo`.
 
 ## Métodos
 

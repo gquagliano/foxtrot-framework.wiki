@@ -81,3 +81,13 @@ Dado un listado de objetos (incluso entidades) o arrays asociativos, devuelve un
 
 **Devuelve:** `array`
 
+### `obtenerMinutosZonaHoraria([$zona])` (estático)
+Devuelve la cantidad de minutos correspondiente al desplazamiento (*offset*) de la zona horaria especificada.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$zona` | `string` | Zona horaria. Por defecto, el valor de `configuracion::zonaHoraria`. | Si | `null` |
+
+
+**Devuelve:** `int`
+

@@ -67,9 +67,9 @@ Indica si el componente está oculto, lo cual significa que el mismo no se publi
 **Tipo:** `Element`|`Node`  
 Elemento campo, si el componente presenta algún tipo de campo de ingreso (`input`, `textarea`, etc.)
 
-### `clasePadre`
+### `prototipo`
 **Tipo:** [`componente`](jsdoc-componente)  
-Clase `componente` (equivalente a `parent` en OOP).
+Instancia de `componente`.
 
 ### `valoresPropiedades`
 **Tipo:** `Object`  
