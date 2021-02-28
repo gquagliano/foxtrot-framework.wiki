@@ -1,4 +1,4 @@
-**[Índice](https://github.com/gquagliano/experimental-foxtrot-framework/wiki)**  
+**[Índice](https://github.com/gquagliano/foxtrot-framework/wiki)**  
 [Primeros pasos](Primeros-pasos)  
 [Gestor de aplicaciones](Gestor-de-aplicaciones)  
 [Editor de vistas](Editor-de-vistas)  

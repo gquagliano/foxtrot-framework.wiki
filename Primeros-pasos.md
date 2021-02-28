@@ -6,7 +6,7 @@ Configurar el framework es muy sencillo.
 
 2. Clonar el repositorio, o descargarlo y extraerlo, dentro del directiorio de archivos del servidor.
 
-3. Construir el código fuente del framework ingresando en `http://localhost/experimental-foxtrot-framework-master/construir/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor).
+3. Construir el código fuente del framework ingresando en `http://localhost/foxtrot-framework-master/construir/` (reemplazando `localhost/foxtrot-framework-master` por la URL del servidor).
 
     Luego de actualizar tu repositorio local (`git pull`), o tras realizar cambios en el código fuente del núcleo del framework (directorio `/fuente/`), *debe repetirse este proceso*.
 
@@ -40,7 +40,7 @@ Para la construcción del framework y el gestor de aplicaciones:
 
 ### Acceso al gestor de aplicaciones
 
-Para ingresar al gestor de aplicaciones, acceder a `http://localhost/experimental-foxtrot-framework-master/gestor/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo).
+Para ingresar al gestor de aplicaciones, acceder a `http://localhost/foxtrot-framework-master/gestor/` (reemplazando `localhost/foxtrot-framework-master` por la URL del servidor de desarrollo).
 
 Desde allí se podrá:
 
@@ -71,7 +71,7 @@ La vista de inicio será `inicio`. Puede crearse con el comando ![](img/gestor/v
 
 ### Probar la aplicación
 
-Ingresar a `http://localhost/experimental-foxtrot-framework-master/desarrollo/` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo).
+Ingresar a `http://localhost/foxtrot-framework-master/desarrollo/` (reemplazando `localhost/foxtrot-framework-master` por la URL del servidor de desarrollo).
 
 ### Compilación para producción
 
@@ -99,6 +99,6 @@ Si se desea construir Cordova manualmente, una vez completada la operación, el 
 
 El comando ![](img/gestor/ejecutar.png) *Ejecutar* del listado de vistas del gestor iniciará la simulación de la vista Cordova en una nueva pestaña del navegador web.
 
-Alternativamente, se puede acceder a `http://localhost/experimental-foxtrot-framework-master/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
+Alternativamente, se puede acceder a `http://localhost/foxtrot-framework-master/desarrollo/simular-cordova.php?vista=nombre_vista`, (reemplazando `localhost/foxtrot-framework-master` por la URL del servidor de desarrollo) donde `nombre_vista` es el nombre de la vista que se desea ejecutar, sin extensión.
 
 **Nota:** Probando vistas Cordova, normalmente tendrás que volver a ejecutarla, o volver a la vista inicial, para poder refrescar la página (refrescar con F5 puede no funcionar).

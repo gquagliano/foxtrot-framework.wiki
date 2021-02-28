@@ -16,8 +16,8 @@
 
 ### Pendientes y funcionalidad futura
 
-Ver [Proyectos](https://github.com/gquagliano/experimental-foxtrot-framework/projects).
+Ver [Proyectos](https://github.com/gquagliano/foxtrot-framework/projects).
 
 ### Errores
 
-Se comenzarán a trabajar en [Issues](https://github.com/gquagliano/experimental-foxtrot-framework/issues).
+Se comenzarán a trabajar en [Issues](https://github.com/gquagliano/foxtrot-framework/issues).

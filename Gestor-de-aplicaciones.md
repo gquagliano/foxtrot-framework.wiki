@@ -11,7 +11,7 @@ El gestor de aplicaciones permite:
 
 Para acceder al mismo se debe ingresar a la URL:
 
-`http://localhost/experimental-foxtrot-framework-master/gestor/` (reemplazando `http://localhost/experimental-foxtrot-framework-master/desarrollo/` por la URL del servidor de desarrollo).
+`http://localhost/foxtrot-framework-master/gestor/` (reemplazando `http://localhost/foxtrot-framework-master/desarrollo/` por la URL del servidor de desarrollo).
 
 *Nota:* Debe [construirse el framework](Primeros-pasos) antes de poder acceder al gestor.
 
@@ -37,7 +37,7 @@ Es posible que sea necesario editar el archivo `config.php` de la aplicación pa
 
 Si se ingresa un nombre de dominio, el asistente intentará editar el archivo `desarrollo/config.php`. Esto solo funciona con el enrutador de aplicaciones predeterminado y el formato de configuración de ejemplo. *Debe omitirse el dominio cuando se haya realizado una configuración diferente*.
 
-Ver [Primeros pasos](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/Primeros-pasos) para más información.
+Ver [Primeros pasos](https://github.com/gquagliano/foxtrot-framework/wiki/Primeros-pasos) para más información.
 
 #### ![](img/gestor/vista.png) Nueva vista
 
@@ -64,7 +64,7 @@ Se puede acceder al editor mediante el comando ubicado a la derecha de cada vist
 
 #### ![](img/gestor/ejecutar.png) Ejecutar una vista / Probar vista Cordova
 
-Abre la vista en una nueva ventana. Este comando *funciona únicamente si la aplicación utiliza el enrutador predeterminado*, o para previsualizar vistas Cordova. En caso contarario, normalmente puede ejecutarse la aplicación ingresando en `http://localhost/experimental-foxtrot-framework-master/desarrollo` (reemplazando `localhost/experimental-foxtrot-framework-master` por la URL del servidor).
+Abre la vista en una nueva ventana. Este comando *funciona únicamente si la aplicación utiliza el enrutador predeterminado*, o para previsualizar vistas Cordova. En caso contarario, normalmente puede ejecutarse la aplicación ingresando en `http://localhost/foxtrot-framework-master/desarrollo` (reemplazando `localhost/foxtrot-framework-master` por la URL del servidor).
 
 **Importante:** La aplicación debe estar configurada para el dominio actual (usualmente `localhost`) en el archivo `config.php` para que este comando funcione correctamente. El enrutamiento de dominios es independiente de la aplicación seleccionada en el gestor.
 
@@ -110,7 +110,7 @@ Asistentes de creación de vistas y controladores.
 
 El asistente creará vistas, controladores JS y un controlador PHP, y agregará métodos a la clase del modelo que permitan consultar, dar de alta, modificar y eliminar registros para el modelo especificado. No se sobreescribirán archivos si ya existen.
 
-El asistente soporta algunas etiquetas adicionales en las propiedades de la entidad; ver: [ORM](https://github.com/gquagliano/experimental-foxtrot-framework/wiki/Modelo-de-datos-y-ORM).
+El asistente soporta algunas etiquetas adicionales en las propiedades de la entidad; ver: [ORM](https://github.com/gquagliano/foxtrot-framework/wiki/Modelo-de-datos-y-ORM).
 
 Por defecto, todos los campos serán de ingreso de texto (en el futuro, variará según el tipo de columna y se añadirá la etiqueta `@tipo` para mayor precisión).
 
