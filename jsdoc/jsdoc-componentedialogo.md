@@ -22,6 +22,10 @@ Actualiza el componente tras modificarse el valor de una propiedad.
 ### `crear()`  
 Crea el elemento del DOM para esta instancia.
 
+### `abierto()`
+**Devuelve:** `boolean`  
+Devuelve `true` si el diálog se encuentra actualmente abierto.
+
 ### `abrir([retorno])`
 Abre el diálogo.  
 

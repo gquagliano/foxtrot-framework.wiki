@@ -57,6 +57,10 @@ Evento 'Seleccionado'.
 **Devuelve:** [`Componente`](jsdoc-componente)  
 Crea, configura o elimina el elemento utilizado en el editor para poder seleccionar el menú cuando es invisible.
 
+### `abierto()`
+**Devuelve:** `boolean`  
+Devuelve `true` si el menú (flotante o deslizable) se encuentra actualmente abierto.
+
 ### `abrir(a,b,c,d)`
 Abre el menú flotante o deslizable de acuerdo a su configuración. Si el menú se encuentra en modo bloque, no tiene fecto.  
 

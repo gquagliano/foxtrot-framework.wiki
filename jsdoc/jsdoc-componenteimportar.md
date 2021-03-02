@@ -8,7 +8,7 @@ Extiende: [`componente`](jsdoc-componente)
 **Devuelve:** [`controlador`](jsdoc-controlador)|`null`  
 Devuelve la instancia del controlador de la vista que contiene.
 
-### `obtenerControlador()`
+### `obtenerVista()`
 **Devuelve:** [`componente`](jsdoc-componente)|`null`  
 Devuelve la instancia de la vista que contiene.
 
