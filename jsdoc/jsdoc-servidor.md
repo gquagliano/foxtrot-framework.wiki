@@ -110,3 +110,7 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 
 **Devuelve:** `*`
 
+### `preparar()`
+**Devuelve:** `*`  
+Permite establecer los nombres de los métodos de servidor que utilizará el controlador, por compatibilidad con ES5.
+

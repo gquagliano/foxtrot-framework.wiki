@@ -57,6 +57,8 @@
 - [`util`](jsdoc-util)
 
 ## Externos
+- [`Array`](jsdoc-externo-array)
+- [`Element`](jsdoc-externo-element)
 - [`EventTarget`](jsdoc-externo-eventtarget)
 - [`HTMLDocument`](jsdoc-externo-htmldocument)
 - [`Node`](jsdoc-externo-node)
@@ -65,4 +67,4 @@
 - [`Window`](jsdoc-externo-window)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 2 de Marzo de 2021*
+*Autogenerado por el script de documentación de Foxtrot el 5 de Marzo de 2021*

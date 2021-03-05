@@ -18,6 +18,15 @@ Implementación de forEach en objetos.
 
 
 
+### `porCada(fn)`
+Implementación de forEach en objetos.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `fn` |  |  |  |  |
+
+
+
 ### `intercambiar()`
 **Devuelve:** `Object`  
 Genera y devuelve un nuevo objeto intercambiando las claves por los valores.
@@ -52,6 +61,36 @@ Devuelve el prototipo del objeto (atajo).
 
 ### `cttr()`  
 Devuelve el prototipo del objeto (atajo).
+
+### `entries(obj)`
+*Polyfill* para `Object.entries()`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `obj` | `Object` | Objeto de entrada. |  |  |
+
+
+**Devuelve:** `*[]`
+
+### `values(obj)`
+*Polyfill* para `Object.values()`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `obj` | `Object` | Objeto de entrada. |  |  |
+
+
+**Devuelve:** `*[]`
+
+### `assign(obj)`
+*Polyfill* para `Object.assign()`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `obj` | `Object` | Objeto de entrada. |  |  |
+
+
+**Devuelve:** `*[]`
 
 ### `esModulo()`
 **Devuelve:** `boolean`  
