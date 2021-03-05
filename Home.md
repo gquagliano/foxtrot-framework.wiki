@@ -58,6 +58,7 @@
   - Estilo de código y lineamientos generales
   - Licencias
 - Anexos:
+  - [Compatibilidad con ES5](Compatibilidad-con-ES5)
   - [Consumir el API de Foxtrot desde otras aplicaciones](Consumir-el-API-de-Foxtrot-desde-otras-aplicaciones)
   - [Consumir APIs de terceros desde el cliente de Foxtrot](Consumir-APIs-de-terceros-desde-el-cliente-de-Foxtrot)
 
