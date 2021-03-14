@@ -33,25 +33,57 @@ Establece el origen de datos.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `actualizar()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Actualiza el componente.
+### `actualizar([redibujar])`
+Actualiza el componente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `redibujar` | `boolean` | Si es `true`, descartará el contenido y forzará el redibujado del componente completo. | Si | `false` |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `removerMensajeSinDatos()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Remueve la fila con el mensaje de tabla sin datos, si existe.
 
 ### `mostrarMensajeSinDatos()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
+**Devuelve:** [`componente`](jsdoc-componente)  
 Genera la fila con el mensaje de tabla sin datos.
 
 ### `buscarFilas()`
 **Devuelve:** [`Componente[]`](jsdoc-componente)  
 Devuelve los componentes fila que no sean autogenerados.
 
-### `generarEncabezados()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Genera el encabezado de la tabla
+### `generarEncabezados([regenerar])`
+Genera el encabezado de la tabla  
 
-### `generarFilas()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Genera las filas de la tabla
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `regenerar` | `boolean` | Si es `true` y ya existe la fila de encabezados, será eliminada y regenerada. | Si | `false` |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `generarFila(obj,indice)`
+Genera o actualiza una fila de la tabla.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `obj` | `*` |  |  |  |
+| `indice` | `*` |  |  |  |
+
+
+
+### `generarFilas([indice])`
+Genera las filas de la tabla.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `indice` | `number` | Índice del objeto de datos que se desea generar. Si se omite, iterará sobre todo el origen de datos.  | Si |  |
+
+
+**Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `valor([valor])`
 Devuelve o establece el valor del componente.  
@@ -77,6 +109,16 @@ Agrega una nueva fila.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `agregarFilas(listado)`
+Agrega los elementos del listado provisto.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `listado` | `*[]` | Listado (*array*) de elementos a insertar. |  |  |
 
 
 **Devuelve:** [`componente`](jsdoc-componente)

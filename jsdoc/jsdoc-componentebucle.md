@@ -24,29 +24,43 @@ Establece el origen de datos.
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
-### `actualizar()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Actualiza el componente.
-
-### `mostrarMensajeSinDatos()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Genera el mensaje de bloque sin datos.
-
-### `generarItem(elemento,obj,indice)`
-Genera y devuelve un nuevo item.  
+### `actualizar([redibujar])`
+Actualiza el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` | [`Componente`](jsdoc-componente) | Elemento a clonar. |  |  |
-| `obj` | `Object` | Objeto a representar (datos del item). |  |  |
+| `redibujar` | `boolean` | Si es `true`, descartará el contenido y forzará el redibujado del componente completo. | Si | `false` |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `removerMensajeSinDatos()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Elimina el mensaje de bloque sin datos, si existe.
+
+### `mostrarMensajeSinDatos()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Genera el mensaje de bloque sin datos.
+
+### `generarItem(indice)`
+Genera y agrega un nuevo item.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
 
-**Devuelve:** [`Componente`](jsdoc-componente)
+**Devuelve:** [`componente`](jsdoc-componente)
 
-### `generarItems()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Genera los items del componente.
+### `generarItems([indice])`
+Genera los items del componente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `indice` | `number` | Índice del objeto de datos que se desea generar. Si se omite, iterará sobre todo el origen de datos.  | Si |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `valor([valor])`
 Devuelve o establece el valor del componente.  
@@ -72,6 +86,16 @@ Agrega un nuevo elemento.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `agregarElementos(listado)`
+Agrega los elementos del listado provisto.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `listado` | `*[]` | Listado (*array*) de elementos a insertar. |  |  |
 
 
 **Devuelve:** [`componente`](jsdoc-componente)
