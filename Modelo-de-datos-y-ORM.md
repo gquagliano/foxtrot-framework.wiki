@@ -4,14 +4,17 @@
 
 ***
 
+ > **Consideraciones de seguridad:**  
+ > Únicamente los valores asignados a los parámetros son tratados como inseguros. Valores provinientes del usuario o de orígenes externos **únicamente** deberían utilizarse en una consulta mediante parámetros (utilizando `donde()` y sus variantes). **Jamás** debe utilizarse una variable sin validar y sanitizar para formar nombres de modelos de datos, tablas o campos.
+
 El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación (es decir, `aplicaciones/aplicacion/servidor/modelo`) bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
 
 Las clases de modelos se corresponden con las tablas y heredan métodos para filtrar, crear, actualizar y eliminar registros (entidades), a la vez que pueden definir métodos específicos.
 
     namespace aplicaciones\ejemplo\modelo;
     class usuarios extends \modelo {
-        protected $tipoEntidad=usuario::class;
-        protected $nombre='tabla_usuarios'; //(opcional)
+        protected static $tipoEntidad=usuario::class;
+        protected static $tabla='tabla_usuarios'; //(opcional)
     }
 
 La propiedad `$tipoEntidad` relaciona el modelo con el tipo de entidades que representa. Puede asignarse la propiedad `$nombre` para cambiar el nombre de la tabla en la base de datos (por defecto, coincide con el nombre de la clase del modelo).
@@ -44,7 +47,7 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
 
     namespace aplicaciones\ejemplo\modelo;
     class usuario extends \entidad {
-        protected $tipoModelo=usuarios::class;
+        protected static $tipoModelo=usuarios::class;
 
         //id y e (campo de baja lógica) son automáticos, no requieren propiedad ni comentario
 
@@ -103,7 +106,7 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 #### Etiquetas:
 
-`@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero(longitud) sin signo`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero`.
+`@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero sin signo(longitud)`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero` y `entero sin signo`.
 
 *Nota:* En los enteros, `(longitud)` es la longitud **en bytes**, de 1 (`TINYINT`) a 8 (`BIGINT`). Por defecto, es 3 bytes (`MEDIUMINT`).
 
@@ -205,4 +208,6 @@ Ejemplo con modelos relacionados:
 
 **Nota:** El ORM solo está probado con MySQL. Si bien está diseñado de forma que el motor de base de datos pueda variar, desacoplando el modelo de la interfaz con el servidor de bases de datos, es muy probable que el código SQL que genera el modelo no sea 100% compatible con otros motores, aunque se escriba otra interfaz perfectmente funcional. Esto es un tema a mejorar en el futuro.
 
-Cuando la clase concreta del modelo no tenga métodos ni propiedades propias, puede optarse por omitir su declaración. Cuando la clase del modelo no exista, puede fabricarse mediante `entidad::fabricarModelo()` (`foxtrot::obtenerInstanciaModelo()` no funcionará si no existe). Para que este mecanismo funcione, la entidad debe establecer explícitamente la propiedad `$nombreModelo` (estática) coincidente con el nombre de la tabla en la base de datos.
+**Nota:** Se han implementado métodos para bloqueo de tablas, transacciones y reutilización de consultas preparadas, que se documentarán próximamente. Puede encontrarse la documentación propia de los métodos en [el PHPDOC de Modelo](phpdoc-modelo).
+
+Cuando la clase concreta del modelo no tenga métodos ni propiedades propias, puede optarse por omitir su declaración. Cuando la clase del modelo no exista, puede fabricarse mediante `entidad::fabricarModeloPorEntidad()` (`foxtrot::fabricarModelo()` no funcionará si no existe). Para que este mecanismo funcione, la entidad debe establecer explícitamente la propiedad `$nombreModelo` (estática) coincidente con el nombre de la tabla en la base de datos.
