@@ -2,8 +2,6 @@
 - [Modelo](phpdoc-modelo)  
 - [Entidad](phpdoc-entidad)
 
-***
-
  > **Consideraciones de seguridad:**  
  > Únicamente los valores asignados a los parámetros son tratados como inseguros. Valores provinientes del usuario o de orígenes externos **únicamente** deberían utilizarse en una consulta mediante parámetros (utilizando `donde()` y sus variantes). **Jamás** debe utilizarse una variable sin validar y sanitizar para formar nombres de modelos de datos, tablas o campos.
 
@@ -35,7 +33,7 @@ Al actualizar una entidad con campos `1:n`, quedará relacionada *solo* a aquell
 
 > **Importante:** Cuando en un campo `1:n` quede asignado un array vacío, se asumirá que no tiene ninguna relación, **eliminándose toda relación preexistente**. Si este no es el efecto deseado, el campo debe permanecer `null`, o bien debe deshabilitarse este comportamiento mediante `$modelo->preservarRelacionados()` antes de guardar.
 >
-> En caso de relaciones `1:1` o `1:0`, si no se asigna una entidad ni `null` simplemente quedará en `0` el campo correspondiente (`@columna`), pero no afectará el modelo foráneo.
+> En caso de relaciones `1:1` o `1:0`, si no se asigna una entidad ni `null` simplemente quedará en `0` el campo correspondiente (`@campo`), pero no afectará el modelo foráneo.
 
 **Nota:** Las relaciones `1:n` no se realizan con `JOIN`, sino que son procesadas luego de la consulta principal. Esto significa que en grandes conjuntos de datos puede tener un severo efecto en el rendimiento del programa. Se recomienda mantener deshabilitadas las relaciones `1:n` mediante alguno de los mecanismos mencionados (según sea más conveniente para cada caso) y procesarlas explícitamente solo cuando sea necesario.
 
@@ -68,7 +66,7 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
          * @tipo relacional
          * @modelo direcciones
          * @relacion 1:n
-         * @columna idusuario
+         * @campo idusuario
          * @orden calle asc
          * @alias direcciones
          */
@@ -78,7 +76,7 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
          * @tipo relacional
          * @modelo imagenes
          * @relacion 1:0
-         * @columna idfoto
+         * @campo idfoto
          */
         public $foto;
 
@@ -126,7 +124,7 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 `@simple` Por defecto, los campos relacionales son de doble *sentido*: Se asignan al seleccionar y actualizan/crean la entidad relacionada al guardar. Utilizando la etiqueta `@simple`, únicamente se seleccionará la relación, pero los cambios en el valor de la propiedad nunca afectarán la entidad original.
 
-`@columna` Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@columna` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
+`@campo` (preferido) o `@columna` (deprecado) Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@campo` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
 
 `@predeterminado` Valor predeterminado. Si se omite, será `NULL`, o `0` para los campos booleanos. *Nota:* No es necesario utilizar comillas para el valor predeterminado; puede espeficiarse una cadena, un valor numérico o simplemente `@predeterminado` (sin valor) para una cadena vacía en lugar de `NULL`.
 
