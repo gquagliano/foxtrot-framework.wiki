@@ -88,6 +88,8 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
 
 La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la entidad. La clase puede tener otras propiedades que no se correspondan con campos, simplemente evitando el uso de las etiquetas reservadas en su documentación.
 
+Cuando la clase concreta del modelo no tenga métodos ni propiedades concretas, puede optarse por omitir su declaración. Cuando la clase del modelo no exista, puede fabricarse mediante `entidad::fabricarModeloPorEntidad()` (`foxtrot::fabricarModelo()` no funcionará si no existe). Para que este mecanismo funcione, la entidad debe establecer explícitamente la propiedad `$nombreModelo` (estática) coincidente con el nombre de la tabla en la base de datos.
+
 #### Fechas de alta/baja/modificación:
 
 La clase de la entidad generará y mantendrá automáticamente los campos:
@@ -198,14 +200,71 @@ Ejemplo con modelos relacionados:
         ->establecerValores($usuario)
         ->guardar(); //Creará la foto y luego el usuario
 
-**Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.). Debe invocarse `parent::procesarValores()` desde este método.
+#### Incluir parámetros en las consultas
 
-**Nota:** Si existe, el método `prepararValores($operacion)` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.). Debe invocarse `parent::prepararValores($operacion)` desde este método.
+Además de especificarse valores en forma segura mediante `establecerValores()` y `donde()` (y sus variantes), es posible añadir fragmentos de código SQL con parámetros. Estos se definen con el formato `@nombre`. Métodos que aceptan este formato son:
 
-**Nota:** Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
+`donde('campo=@valor',['valor'=>123])` Agrega una condición mediante SQL; el segundo parámetro es un listado de valores para las variables (variantes de `donde()` como `oDonde()` o `yDonde()` son idénticas).
 
-**Nota:** El ORM solo está probado con MySQL. Si bien está diseñado de forma que el motor de base de datos pueda variar, desacoplando el modelo de la interfaz con el servidor de bases de datos, es muy probable que el código SQL que genera el modelo no sea 100% compatible con otros motores, aunque se escriba otra interfaz perfectmente funcional. Esto es un tema a mejorar en el futuro.
+`relacionar(modelo::relacion10,'modeloForaneo','alias','alias.idprueba=@valor',['valor'=>1])` Agrega una relación donde el cuarto parámetro es la condición (`ON ...`) y el quinto, los valores para las variables definidas en la condición.
 
-**Nota:** Se han implementado métodos para bloqueo de tablas, transacciones y reutilización de consultas preparadas, que se documentarán próximamente. Puede encontrarse la documentación propia de los métodos en [el PHPDOC de Modelo](phpdoc-modelo).
+#### Reutilización de sentencias preparadas
 
-Cuando la clase concreta del modelo no tenga métodos ni propiedades propias, puede optarse por omitir su declaración. Cuando la clase del modelo no exista, puede fabricarse mediante `entidad::fabricarModeloPorEntidad()` (`foxtrot::fabricarModelo()` no funcionará si no existe). Para que este mecanismo funcione, la entidad debe establecer explícitamente la propiedad `$nombreModelo` (estática) coincidente con el nombre de la tabla en la base de datos.
+Toda instancia del modelo de datos puede reutilizarse reemplazando los valores de los parámetros, tanto luego de realizada la primer consulta o explícitamente preparando una sentencia.
+
+##### Reutilizar un modelo tras una consulta
+
+    $modelo=(new productos)
+    ->establecerValores([
+        'nombre'=>'Producto Uno'
+    ])
+    ->crear();
+
+    $modelo->reutilizar([
+        'nombre'=>'Producto Dos'
+    ])
+    ->crear();
+
+    $modelo2=(new productos)
+    ->donde('id=@n',[
+        'n'=>1
+    ]);
+
+    $item=$modelo2->obtenerItem();
+
+    $item=$modelo2->reutilizar([
+        'n'=>2
+    ])
+    ->obtenerItem();
+
+##### Preparar una consulta
+
+    $modelo=(new productos)
+    ->establecerValores([
+        //Deben definirse cuáles serán los campos a establecer, aunque todavía no se tengan los valores reales
+        'nombre'=>''
+    ])
+    ->preparar(productos::crear); //Parámetro: operación para la cuál se prepara
+
+    //...
+
+    $modelo->reutilizar([
+        'nombre'=>'Producto Uno'
+    ])
+    ->crear();
+
+##### Consideraciones importantes
+
+1. Solo las consultas que utilicen `donde()` *con parámetros* o `establecerValores()` pueden prepararse. Esto se debe a que `reutilizar()` espera exactamente los mismos parámetros o propiedades utilizados previamente (ver ejemplos anteriores). Intentar reutilizar otro tipo de consultas resultará en error.
+
+2. No pueden procesarse relaciones `1:N` mientras se mantiene una consulta preparada. Si el modelo presenta campos relacionales `1:N`, pueden deshabilitarse mediante `omitirRelaciones1N()`. Tampoco pueden realizarse otras consultas (ni siquiera mediante otra instancia del modelo o en una instancia de otro modelo diferente) mientras se mantiene una consulta preparada. Cualquiera de los dos casos provocará que se descarte la sentencia preparada.
+
+#### Notas
+
+* Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.). Debe invocarse `parent::procesarValores()` desde este método.
+
+* Si existe, el método `prepararValores($operacion)` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.). Debe invocarse `parent::prepararValores($operacion)` desde este método.
+
+* Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
+
+* Se han implementado métodos para bloqueo de tablas y transacciones, que se documentarán próximamente. Puede encontrarse la documentación propia de los métodos en [el PHPDOC de Modelo](phpdoc-modelo).
