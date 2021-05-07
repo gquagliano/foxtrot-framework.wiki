@@ -3,7 +3,7 @@
 - [Entidad](phpdoc-entidad)
 
  > **Consideraciones de seguridad:**  
- > Únicamente los valores asignados a los parámetros son tratados como inseguros. Valores provinientes del usuario o de orígenes externos **únicamente** deberían utilizarse en una consulta mediante parámetros (utilizando `donde()` y sus variantes). **Jamás** debe utilizarse una variable sin validar y sanitizar para formar nombres de modelos de datos, tablas o campos.
+ > Únicamente los valores asignados a los parámetros son tratados como inseguros. Valores provinientes del usuario o de orígenes externos **únicamente** deberían utilizarse en una consulta mediante parámetros (utilizando `establecerValores()`, `teniendo()`, `donde()`  y sus variantes). **Jamás** debe utilizarse una variable sin validar y sanitizar para formar nombres de modelos de datos, tablas o campos.
 
 El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación (es decir, `aplicaciones/aplicacion/servidor/modelo`) bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
 
@@ -30,6 +30,8 @@ Durante las operaciones de selección, serán asignadas las entidades (`1:1` o `
 Durante las operaciones de inserción y actualización, serán procesados los campos relacionales en forma recursiva, creando o actualizando las entidades asignadas en ellos, según corresponda. Este comportamiento se puede deshabilitar invocando `omitirRelaciones()`, en cuyo caso solo se almacenará el ID de la entidad asignada, pero el modelo foráneo no se verá afectado. 
 
 Al actualizar una entidad con campos `1:n`, quedará relacionada *solo* a aquellas entidades que estén asignadas en dichos campos, insertando o *eliminando*, según corresponda, en la tabla foránea.
+
+Al utilizar modelos relacionales, deben utilizarse alias (mediante `establecerAlias()` o `@alias`) para hacer referencia a los campos en las condiciones. `teniendo()`, `donde()` y sus variantes siempre asumen que los campos son del propio modelo a menos que presenten el formato `alias.campo`.
 
 > **Importante:** Cuando en un campo `1:n` quede asignado un array vacío, se asumirá que no tiene ninguna relación, **eliminándose toda relación preexistente**. Si este no es el efecto deseado, el campo debe permanecer `null`, o bien debe deshabilitarse este comportamiento mediante `$modelo->preservarRelacionados()` antes de guardar.
 >
@@ -157,7 +159,9 @@ Tendrá los efectos:
 
     $modelo->donde(['contrasena'=>'123'])->obtenerListado(); //Devolverá únicamente las filas cuyo campo contrasena se valide contra '123'
 
-*Nota:* Solo es posible filtrar *una* contraseña por consulta. Es decir que algo como: `$modelo->donde(['contrasena'=>'123'])->oDonde(['contrasena'=>'456'])...` tendrá resultados inesperados.
+*Nota:* Solo es posible filtrar *una* contraseña por consulta. Es decir que algo como: `$modelo->donde(['contrasena'=>'123'])->oDonde(['contrasena'=>'456'])...` tendrá resultados inesperados. La presencia de un campo de contraseña en una condición implica *siempre* una condición `Y`.
+
+*Nota:* No es posible validar contraseñas en campos de modelos relacionados.
 
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
 
