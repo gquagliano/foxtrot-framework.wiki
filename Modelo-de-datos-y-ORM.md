@@ -29,13 +29,9 @@ Durante las operaciones de selección, serán asignadas las entidades (`1:1` o `
 
 Durante las operaciones de inserción y actualización, serán procesados los campos relacionales en forma recursiva, creando o actualizando las entidades asignadas en ellos, según corresponda. Este comportamiento se puede deshabilitar invocando `omitirRelaciones()`, en cuyo caso solo se almacenará el ID de la entidad asignada, pero el modelo foráneo no se verá afectado. 
 
-Al actualizar una entidad con campos `1:n`, quedará relacionada *solo* a aquellas entidades que estén asignadas en dichos campos, insertando o *eliminando*, según corresponda, en la tabla foránea.
-
 Al utilizar modelos relacionales, deben utilizarse alias (mediante `establecerAlias()` o `@alias`) para hacer referencia a los campos en las condiciones. `teniendo()`, `donde()` y sus variantes siempre asumen que los campos son del propio modelo a menos que presenten el formato `alias.campo`.
 
-> **Importante:** Cuando en un campo `1:n` quede asignado un array vacío, se asumirá que no tiene ninguna relación, **eliminándose toda relación preexistente**. Si este no es el efecto deseado, el campo debe permanecer `null`, o bien debe deshabilitarse este comportamiento mediante `$modelo->preservarRelacionados()` antes de guardar.
->
-> En caso de relaciones `1:1` o `1:0`, si no se asigna una entidad ni `null` simplemente quedará en `0` el campo correspondiente (`@campo`), pero no afectará el modelo foráneo.
+> **Importante:** Cuando esté activada la opción de eliminar relaciones (mediante `$modelo->eliminarRelacionados()` o la etiqueta `@eliminar` en el campo) y el campo relacional quede en `0` o, en el caso de relaciones `1:n`, array vacío, se **eliminarán de la tabla foránea los registros previamente asignados**.
 
 **Nota:** Las relaciones `1:n` no se realizan con `JOIN`, sino que son procesadas luego de la consulta principal. Esto significa que en grandes conjuntos de datos puede tener un severo efecto en el rendimiento del programa. Se recomienda mantener deshabilitadas las relaciones `1:n` mediante alguno de los mecanismos mencionados (según sea más conveniente para cada caso) y procesarlas explícitamente solo cuando sea necesario.
 
@@ -127,6 +123,8 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 `@omitir` Omite el campo relacional en el procesamiento automático de relaciones. Si una propiedad tiene esta etiqueta para que se omita por defecto. Pero si, en un caso en particular, se desea obtener la entidad relacionada, se debe utilizar el método `$modelo->procesarRelaciones()`.
 
 `@simple` Por defecto, los campos relacionales son de doble *sentido*: Se asignan al seleccionar y actualizan/crean la entidad relacionada al guardar. Utilizando la etiqueta `@simple`, únicamente se seleccionará la relación, pero los cambios en el valor de la propiedad nunca afectarán la entidad original.
+
+`@eliminar` Si, al modificar un registro, el valor del campo relacional pasa de tener un valor a `0`, o se modifica el listado de elementos de una relación `1:n`, **se eliminarán** los registros de la tabla foránea que ya no formen parte de la relación.
 
 `@campo` (preferido) o `@columna` (deprecado) Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@campo` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
 
