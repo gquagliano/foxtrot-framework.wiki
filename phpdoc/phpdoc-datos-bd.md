@@ -1,11 +1,5 @@
-# `\bd`
-Interfaz de bases de datos MySQL.
-
-## Propiedades
-
-### `e` (protegido)
-**Tipo:** [`\mysqli`](phpdoc-mysqli)  
-
+# `\datos\bd`
+Interfaz para las clases del origen de datos.
 
 ## Métodos
 
@@ -26,6 +20,10 @@ Constructor. Los parámetros omitidos o nulos serán recuperados desde \configur
 
 ### `__destruct()`  
 Destructor.
+
+### `fabricarConstructor()`
+**Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)  
+Fabrica y devuelve una instancia del constructor de consultas.
 
 ### `obtenerId()`
 **Devuelve:** `int`  
@@ -56,14 +54,14 @@ Establece las credenciales. Los parámetros omitidos o nulos serán recuperados 
 | `$puerto` | `int` | Puerto del servidor. | Si | `3306` |
 
 
-**Devuelve:** [`\bd`](phpdoc-bd)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
 ### `conectar()`
-**Devuelve:** [`\bd`](phpdoc-bd)  
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
 Abre la conexión a la base de datos.
 
 ### `desconectar()`
-**Devuelve:** [`\bd`](phpdoc-bd)  
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
 Cierra la conexión a la base de datos.
 
 ### `reemplazarPrefijo($q)`
@@ -76,22 +74,22 @@ Reemplaza el prefijo `#__` antes de los nombres de tabla por el prefijo real de 
 
 **Devuelve:** `string`
 
-### `comenzarTransaccion([$modo])`
+### `comenzarTransaccion($modo)`
 Abre una transacción.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modo` |  |  | Si | `null` |
+| `$modo` |  |  |  |  |
 
 
-**Devuelve:** [`\bd`](phpdoc-bd)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
 ### `finalizarTransaccion()`
-**Devuelve:** [`\bd`](phpdoc-bd)  
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
 Finaliza la transacción.
 
 ### `descartarTransaccion()`
-**Devuelve:** [`\bd`](phpdoc-bd)  
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
 Revierte y descarta la transacción.
 
 ### `bloquear($modo,$tablas[,$alias])`
@@ -99,32 +97,32 @@ Bloquea las tablas.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modo` | `string` | Modo: 'lectura' o 'escritura'. |  |  |
+| `$modo` | `string` | Modo: 'bd::soloLectura' o 'bd::lecturaEscritura'. |  |  |
 | `$tablas` | `array` | Tablas a bloquear. Cada elemento puede ser una cadena (nombre de la tabla) o un arreglo [tabla,alias]. |  |  |
 | `$alias` | `null` | No aplica. | Si | `null` |
 
 
-**Devuelve:** [`\bd`](phpdoc-bd)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
 #### Sobrecarga 2: `bloquear($modo,$tablas[,$alias])`
 Bloquea las tablas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$modo` | `string` | Modo: 'lectura' o 'escritura'. |  |  |
+| `$modo` | `string` | Modo: 'bd::soloLectura' o 'bd::lecturaEscritura'. |  |  |
 | `$tablas` | `string` | Nombre de la tabla a bloquear (solo una). |  |  |
 | `$alias` | `string` | Alias (solo uno). | Si | `null` |
 
 
-**Devuelve:** [`\bd`](phpdoc-bd)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
 ### `desbloquear()`
-**Devuelve:** [`\bd`](phpdoc-bd)  
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
 Desbloquea las tablas.
 
 ### `consulta($q[,$parametros,$tipos])`
-Ejecuta una consulta MySQL y devuelve una instancia de resultado. La cadena `#__` previo a un nombre de tabla se reemplazará
-por el prefijo.  
+Ejecuta una consulta MySQL y devuelve una instancia de resultado. Pueden utilizarse parámetros con nombre precedidos por `@` y la cadena `#__` previo a un nombre
+de tabla representando el prefijo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -133,11 +131,11 @@ por el prefijo.
 | `$tipos` |  |  | Si | `null` |
 
 
-**Devuelve:** [`\resultado`](phpdoc-resultado)
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `preparar($q[,$parametros,$tipos])`
-Comienza una consulta preparada. La cadena `#__` previo a un nombre de tabla se reemplazará
-por el prefijo.  
+Comienza una consulta preparada. Pueden utilizarse parámetros con nombre precedidos por `@` y la cadena `#__` previo a un nombre
+de tabla representando el prefijo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -146,10 +144,30 @@ por el prefijo.
 | `$tipos` |  |  | Si | `null` |
 
 
-**Devuelve:** [`\bd`](phpdoc-bd)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
+
+### `actualizarParametros($parametros)`
+Actualiza los valores de los parámetros para volver a ejecutar la consulta preparada.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$parametros` |  |  |  |  |
+
+
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
+
+### `establecer($resultado)`
+Establece el resultado de una consulta anterior para continuar con su ejecución (ej. tras utilizar una consulta preparada).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$resultado` | [`\datos\resultado`](phpdoc-datos-resultado) | Resultado. |  |  |
+
+
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
 ### `ejecutar()`
-**Devuelve:** [`\resultado`](phpdoc-resultado)  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
 Ejecuta una sentencia preparada y devuelve una instancia de resultado.
 
 ### `asignar($parametros[,$tipos])`
@@ -157,17 +175,17 @@ Asigna nuevos parámetros a una sentencia preparada.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$parametros` |  |  |  |  |
-| `$tipos` |  |  | Si | `null` |
+| `$parametros` | `array` | Array de parámetros ordenados. |  |  |
+| `$tipos` | `string` | Cadena de tipos (`i`, `d`, `s`, `b`). Opcional, si se omite, se autodetectarán los tipos. | Si | `null` |
 
 
-**Devuelve:** [`\bd`](phpdoc-bd)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
 ### `liberar()`
-**Devuelve:** [`\bd`](phpdoc-bd)  
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
 Destruye la sentencia preparada.
 
-### `escape($cadena)`
+### `escapar($cadena)`
 Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL, tomando en cuenta el conjunto de caracteres actual de la conexión.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

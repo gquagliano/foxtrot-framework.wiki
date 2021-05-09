@@ -29,17 +29,18 @@ Evento 'Tamaño'.
 
 
 
-### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
-Actualiza el componente.  
+### `propiedadModificada(propiedad[,valor,tamano,valorAnterior])`
+Actualiza el componente tras la modificación de una propiedad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `propiedad` |  |  |  |  |
-| `valor` |  |  |  |  |
-| `tamano` |  |  |  |  |
-| `valorAnterior` |  |  |  |  |
+| `propiedad` | `string` | Nombre de la propiedad. |  |  |
+| `valor` | `*` | Valor asignado. | Si |  |
+| `tamano` | `string` | Tamaño de pantalla. | Si | `"g"` |
+| `valorAnterior` | `*` | Valor anterior. | Si |  |
 
 
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `actualizar()`  
 Actualiza el componente.

@@ -1,30 +1,21 @@
-# `\resultado`
-Gestor/iterador de resultados de consultas a la base de datos.
+# `\datos\resultado`
+Interfaz del gestor/iterador de resultados de consultas.
 
 ## Métodos
-
-### `__destruct()`  
-
 
 ### `establecer($r)`
 Establece el objeto resultado con el que se va a trabajar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$r` | [`mysqli_result`](phpdoc-mysqli-result) |  |  |  |
+| `$r` | `mixed` |  |  |  |
 
 
-**Devuelve:** [`resultado`](phpdoc-resultado)
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
-### `establecerStmt($r)`
-Establece el objeto STMT con el que se va a trabajar.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$r` | [`mysqli_stmt`](phpdoc-mysqli-stmt) |  |  |  |
-
-
-**Devuelve:** [`resultado`](phpdoc-resultado)
+### `liberar()`
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
+Realiza las tareas de cierre y limpieza del objeto de resultados.
 
 ### `aObjeto()`
 **Devuelve:** `object`|`null`  
@@ -52,25 +43,29 @@ Mueve el puntero al número de fila especificado.
 | `$numero` | `int` | Número de fila de destino. |  |  |
 
 
-**Devuelve:** [`resultado`](phpdoc-resultado)
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
+
+### `remover()`
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
+Remueve la última fila recuperada del set de resultados actual.
+
+### `obtenerNumeroFilas()`
+**Devuelve:** `int`  
+Devuelve el número de filas en el resultado actual.
+
+### `obtenerId()`
+**Devuelve:** `int`  
+Devuelve el ID insertado.
 
 ### `primero()`
 **Devuelve:** `object`|`null`  
 Devuelve el primer resultado, moviendo el puntero (vuelve al comienzo y avanza la posición al segundo resultado).
 
 ### `rebobinar()`
-**Devuelve:** [`resultado`](phpdoc-resultado)  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
 Mueve el puntero al primer resultado (alias de `irA(0)`).
 
 ### `siguiente()`
-**Devuelve:** [`resultado`](phpdoc-resultado)  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
 Devuelve la fila actual como objeto y avanza el resultado (alias de `aObjeto()`.)
-
-### `remover()`
-**Devuelve:** [`resultado`](phpdoc-resultado)  
-Remueve la última fila recuperada del set de resultados actual.
-
-### `obtenerNumeroFilas()`
-**Devuelve:** `int`  
-Devuelve el número de filas en el resultado actual.
 

@@ -12,6 +12,10 @@ Clase principal del sistema (prototipo).
 ### `obtenerUrl()` (estático)  
 
 
+### `url()` (estático)
+**Devuelve:** `string`  
+Alias de `obtenerUrl()`.
+
 ### `esCli()` (estático)
 **Devuelve:** `bool`  
 Devuelve true si la solicitud proviene de la línea de comandos.
@@ -46,11 +50,15 @@ Devuelve la instancia de la clase de aplicación.
 
 ### `aplicacion()` (estático)
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)  
-Alias de obtenerAplicacion().
+Alias de `obtenerAplicacion()`.
 
 ### `obtenerAplicacionPublica()` (estático)
 **Devuelve:** [`\aplicacion`](phpdoc-aplicacion)  
 Devuelve la instancia de la clase pública de aplicación.
+
+### `publica()` (estático)
+**Devuelve:** [`\aplicacion`](phpdoc-aplicacion)  
+Alias de `obtenerAplicacionPublica()`.
 
 ### `obtenerJsonAplicacion()` (estático)
 **Devuelve:** `object`  
@@ -168,37 +176,52 @@ Valida y corrije una cadena a utilizar en un espacio de nombres. Removerá carac
 
 **Devuelve:** `string`
 
-### `obtenerInstanciaBd()` (estático)
-**Devuelve:** [`\bd`](phpdoc-bd)  
+### `obtenerDatosClase($this,$base)` (estático)
+Obtiene y devuelve el nombre, la ruta relativa y la clase a partir de una instancia de un objeto, o `null` si no corresponde.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$this` | `mixed` | Objeto a analizar. |  |  |
+| `$base` | `string` | Espacio base relativo a `\aplicacion\nombreApl\`. |  |  |
+
+
+**Devuelve:** `object`|`null`
+
+### `obtenerBd()` (estático)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
 Devuelve la instancia de la clase \bd, creándola si es necesario.
+
+### `bd()` (estático)
+**Devuelve:** [`\datos\bd`](phpdoc-datos-bd)  
+Alias de `obtenerBd()`.
 
 ### `obtenerModelos()` (estático)
 **Devuelve:** `object[]`  
 Devuelve el listado de las clases de modelo de datos cargadas. Cada elemento del listado es un objeto `[nombre,clase]`.
 
-### `obtenerInstanciaModelo($nombre[,$bd])` (estático)
+### `fabricarModelo($nombre[,$bd])` (estático)
 Crea y deuvelve una instancia de un modelo de datos.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre del modelo a crear. |  |  |
-| `$bd` | [`\bd`](phpdoc-bd) | Instancia de la base de datos. | Si | `null` |
+| `$bd` | [`\datos\bd`](phpdoc-datos-bd) | Instancia de la base de datos. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerInstanciaModeloPorEntidad($nombre[,$bd])` (estático)
+### `fabricarModeloPorEntidad($nombre[,$bd])` (estático)
 Crea y deuvelve una instancia de un modelo de datos correspondiente a una entidad.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la entidad cuyo modelo se desea crear. |  |  |
-| `$bd` | [`\bd`](phpdoc-bd) | Instancia de la base de datos. | Si | `null` |
+| `$bd` | [`\datos\bd`](phpdoc-datos-bd) | Instancia de la base de datos. | Si | `null` |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `obtenerInstanciaModulo($nombre[,$publico])` (estático)
+### `fabricarModulo($nombre[,$publico])` (estático)
 Crea y deuvelve una instancia de un módulo dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -209,7 +232,7 @@ Crea y deuvelve una instancia de un módulo dado su nombre.
 
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
-### `obtenerInstanciaComponente($nombre[,$publico])` (estático)
+### `fabricarComponente($nombre[,$publico])` (estático)
 Crea y deuvelve una instancia de un componente dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -220,7 +243,7 @@ Crea y deuvelve una instancia de un componente dado su nombre.
 
 **Devuelve:** [`\modulo`](phpdoc-modulo)
 
-### `obtenerInstanciaControlador($nombre[,$publico])` (estático)
+### `fabricarControlador($nombre[,$publico])` (estático)
 Crea y devuelve una instancia de un controlador dado su nombre.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
