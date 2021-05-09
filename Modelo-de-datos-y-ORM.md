@@ -2,7 +2,8 @@
 - [Modelo](phpdoc-modelo)  
 - [Entidad](phpdoc-entidad)
 
-***
+ > **Consideraciones de seguridad:**  
+ > Únicamente los valores asignados a los parámetros son tratados como inseguros. Valores provinientes del usuario o de orígenes externos **únicamente** deberían utilizarse en una consulta mediante parámetros (utilizando `establecerValores()`, `teniendo()`, `donde()`  y sus variantes). **Jamás** debe utilizarse una variable sin validar y sanitizar para formar nombres de modelos de datos, tablas o campos.
 
 El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación (es decir, `aplicaciones/aplicacion/servidor/modelo`) bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
 
@@ -10,8 +11,8 @@ Las clases de modelos se corresponden con las tablas y heredan métodos para fil
 
     namespace aplicaciones\ejemplo\modelo;
     class usuarios extends \modelo {
-        protected $tipoEntidad=usuario::class;
-        protected $nombre='tabla_usuarios'; //(opcional)
+        protected static $tipoEntidad=usuario::class;
+        protected static $tabla='tabla_usuarios'; //(opcional)
     }
 
 La propiedad `$tipoEntidad` relaciona el modelo con el tipo de entidades que representa. Puede asignarse la propiedad `$nombre` para cambiar el nombre de la tabla en la base de datos (por defecto, coincide con el nombre de la clase del modelo).
@@ -28,11 +29,9 @@ Durante las operaciones de selección, serán asignadas las entidades (`1:1` o `
 
 Durante las operaciones de inserción y actualización, serán procesados los campos relacionales en forma recursiva, creando o actualizando las entidades asignadas en ellos, según corresponda. Este comportamiento se puede deshabilitar invocando `omitirRelaciones()`, en cuyo caso solo se almacenará el ID de la entidad asignada, pero el modelo foráneo no se verá afectado. 
 
-Al actualizar una entidad con campos `1:n`, quedará relacionada *solo* a aquellas entidades que estén asignadas en dichos campos, insertando o *eliminando*, según corresponda, en la tabla foránea.
+Al utilizar modelos relacionales, deben utilizarse alias (mediante `establecerAlias()` o `@alias`) para hacer referencia a los campos en las condiciones. `teniendo()`, `donde()` y sus variantes siempre asumen que los campos son del propio modelo a menos que presenten el formato `alias.campo`.
 
-> **Importante:** Cuando en un campo `1:n` quede asignado un array vacío, se asumirá que no tiene ninguna relación, **eliminándose toda relación preexistente**. Si este no es el efecto deseado, el campo debe permanecer `null`, o bien debe deshabilitarse este comportamiento mediante `$modelo->preservarRelacionados()` antes de guardar.
->
-> En caso de relaciones `1:1` o `1:0`, si no se asigna una entidad ni `null` simplemente quedará en `0` el campo correspondiente (`@columna`), pero no afectará el modelo foráneo.
+> **Importante:** Cuando esté activada la opción de eliminar relaciones (mediante `$modelo->eliminarRelacionados()` o la etiqueta `@eliminar` en el campo) y el campo relacional quede en `0` o, en el caso de relaciones `1:n`, array vacío, se **eliminarán de la tabla foránea los registros previamente asignados**.
 
 **Nota:** Las relaciones `1:n` no se realizan con `JOIN`, sino que son procesadas luego de la consulta principal. Esto significa que en grandes conjuntos de datos puede tener un severo efecto en el rendimiento del programa. Se recomienda mantener deshabilitadas las relaciones `1:n` mediante alguno de los mecanismos mencionados (según sea más conveniente para cada caso) y procesarlas explícitamente solo cuando sea necesario.
 
@@ -44,7 +43,7 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
 
     namespace aplicaciones\ejemplo\modelo;
     class usuario extends \entidad {
-        protected $tipoModelo=usuarios::class;
+        protected static $tipoModelo=usuarios::class;
 
         //id y e (campo de baja lógica) son automáticos, no requieren propiedad ni comentario
 
@@ -65,7 +64,7 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
          * @tipo relacional
          * @modelo direcciones
          * @relacion 1:n
-         * @columna idusuario
+         * @campo idusuario
          * @orden calle asc
          * @alias direcciones
          */
@@ -75,7 +74,7 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
          * @tipo relacional
          * @modelo imagenes
          * @relacion 1:0
-         * @columna idfoto
+         * @campo idfoto
          */
         public $foto;
 
@@ -86,6 +85,8 @@ Una vez que se hayan creado las entidades con sus propiedades, o tras modificar 
     }
 
 La propiedad `tipoModelo` guarda la relación con el modelo al que pertenece la entidad. La clase puede tener otras propiedades que no se correspondan con campos, simplemente evitando el uso de las etiquetas reservadas en su documentación.
+
+Cuando la clase concreta del modelo no tenga métodos ni propiedades concretas, puede optarse por omitir su declaración. Cuando la clase del modelo no exista, puede fabricarse mediante `entidad::fabricarModeloPorEntidad()` (`foxtrot::fabricarModelo()` no funcionará si no existe). Para que este mecanismo funcione, la entidad debe establecer explícitamente la propiedad `$nombreModelo` (estática) coincidente con el nombre de la tabla en la base de datos.
 
 #### Fechas de alta/baja/modificación:
 
@@ -103,7 +104,7 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 #### Etiquetas:
 
-`@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero(longitud) sin signo`, `decimal(entero.decimales)`, `decimal(entero.decimales) sin signo`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero`.
+`@tipo` Define el tipo de dato: `texto`, `cadena(longitud)`, `entero`, `entero sin signo`, `entero(longitud)`, `entero sin signo(longitud)`, `decimal(entero.decimales)`, `decimal sin signo(entero.decimales)`, `logico` (booleano), `relacional`, `fecha`, (en el futuro, se agregarán otros tipos, como *fulltext* o campos geoespaciales). Puede omitirse la longitud en `entero` y `entero sin signo`.
 
 *Nota:* En los enteros, `(longitud)` es la longitud **en bytes**, de 1 (`TINYINT`) a 8 (`BIGINT`). Por defecto, es 3 bytes (`MEDIUMINT`).
 
@@ -123,7 +124,9 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 `@simple` Por defecto, los campos relacionales son de doble *sentido*: Se asignan al seleccionar y actualizan/crean la entidad relacionada al guardar. Utilizando la etiqueta `@simple`, únicamente se seleccionará la relación, pero los cambios en el valor de la propiedad nunca afectarán la entidad original.
 
-`@columna` Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@columna` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
+`@eliminar` Si, al modificar un registro, el valor del campo relacional pasa de tener un valor a `0`, o se modifica el listado de elementos de una relación `1:n`, **se eliminarán** los registros de la tabla foránea que ya no formen parte de la relación.
+
+`@campo` (preferido) o `@columna` (deprecado) Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@campo` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
 
 `@predeterminado` Valor predeterminado. Si se omite, será `NULL`, o `0` para los campos booleanos. *Nota:* No es necesario utilizar comillas para el valor predeterminado; puede espeficiarse una cadena, un valor numérico o simplemente `@predeterminado` (sin valor) para una cadena vacía en lugar de `NULL`.
 
@@ -154,7 +157,9 @@ Tendrá los efectos:
 
     $modelo->donde(['contrasena'=>'123'])->obtenerListado(); //Devolverá únicamente las filas cuyo campo contrasena se valide contra '123'
 
-*Nota:* Solo es posible filtrar *una* contraseña por consulta. Es decir que algo como: `$modelo->donde(['contrasena'=>'123'])->oDonde(['contrasena'=>'456'])...` tendrá resultados inesperados.
+*Nota:* Solo es posible filtrar *una* contraseña por consulta. Es decir que algo como: `$modelo->donde(['contrasena'=>'123'])->oDonde(['contrasena'=>'456'])...` tendrá resultados inesperados. La presencia de un campo de contraseña en una condición implica *siempre* una condición `Y`.
+
+*Nota:* No es posible validar contraseñas en campos de modelos relacionados.
 
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
 
@@ -197,12 +202,71 @@ Ejemplo con modelos relacionados:
         ->establecerValores($usuario)
         ->guardar(); //Creará la foto y luego el usuario
 
-**Nota:** Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.). Debe invocarse `parent::procesarValores()` desde este método.
+#### Incluir parámetros en las consultas
 
-**Nota:** Si existe, el método `prepararValores($operacion)` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.). Debe invocarse `parent::prepararValores($operacion)` desde este método.
+Además de especificarse valores en forma segura mediante `establecerValores()` y `donde()` (y sus variantes), es posible añadir fragmentos de código SQL con parámetros. Estos se definen con el formato `@nombre`. Métodos que aceptan este formato son:
 
-**Nota:** Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
+`donde('campo=@valor',['valor'=>123])` Agrega una condición mediante SQL; el segundo parámetro es un listado de valores para las variables (variantes de `donde()` como `oDonde()` o `yDonde()` son idénticas).
 
-**Nota:** El ORM solo está probado con MySQL. Si bien está diseñado de forma que el motor de base de datos pueda variar, desacoplando el modelo de la interfaz con el servidor de bases de datos, es muy probable que el código SQL que genera el modelo no sea 100% compatible con otros motores, aunque se escriba otra interfaz perfectmente funcional. Esto es un tema a mejorar en el futuro.
+`relacionar(modelo::relacion10,'modeloForaneo','alias','alias.idprueba=@valor',['valor'=>1])` Agrega una relación donde el cuarto parámetro es la condición (`ON ...`) y el quinto, los valores para las variables definidas en la condición.
 
-Cuando la clase concreta del modelo no tenga métodos ni propiedades propias, puede optarse por omitir su declaración. Cuando la clase del modelo no exista, puede fabricarse mediante `entidad::fabricarModelo()` (`foxtrot::obtenerInstanciaModelo()` no funcionará si no existe). Para que este mecanismo funcione, la entidad debe establecer explícitamente la propiedad `$nombreModelo` (estática) coincidente con el nombre de la tabla en la base de datos.
+#### Reutilización de sentencias preparadas
+
+Toda instancia del modelo de datos puede reutilizarse reemplazando los valores de los parámetros, tanto luego de realizada la primer consulta o explícitamente preparando una sentencia.
+
+##### Reutilizar un modelo tras una consulta
+
+    $modelo=(new productos)
+    ->establecerValores([
+        'nombre'=>'Producto Uno'
+    ])
+    ->crear();
+
+    $modelo->reutilizar([
+        'nombre'=>'Producto Dos'
+    ])
+    ->crear();
+
+    $modelo2=(new productos)
+    ->donde('id=@n',[
+        'n'=>1
+    ]);
+
+    $item=$modelo2->obtenerItem();
+
+    $item=$modelo2->reutilizar([
+        'n'=>2
+    ])
+    ->obtenerItem();
+
+##### Preparar una consulta
+
+    $modelo=(new productos)
+    ->establecerValores([
+        //Deben definirse cuáles serán los campos a establecer, aunque todavía no se tengan los valores reales
+        'nombre'=>''
+    ])
+    ->preparar(productos::crear); //Parámetro: operación para la cuál se prepara
+
+    //...
+
+    $modelo->reutilizar([
+        'nombre'=>'Producto Uno'
+    ])
+    ->crear();
+
+##### Consideraciones importantes
+
+1. Solo las consultas que utilicen `donde()` *con parámetros* o `establecerValores()` pueden prepararse. Esto se debe a que `reutilizar()` espera exactamente los mismos parámetros o propiedades utilizados previamente (ver ejemplos anteriores). Intentar reutilizar otro tipo de consultas resultará en error.
+
+2. No pueden procesarse relaciones `1:N` mientras se mantiene una consulta preparada. Si el modelo presenta campos relacionales `1:N`, pueden deshabilitarse mediante `omitirRelaciones1N()`. Tampoco pueden realizarse otras consultas (ni siquiera mediante otra instancia del modelo o en una instancia de otro modelo diferente) mientras se mantiene una consulta preparada. Cualquiera de los dos casos provocará que se descarte la sentencia preparada.
+
+#### Notas
+
+* Si existe, el método `procesarValores()` de la entidad será invocado por el modelo luego de haber asignado sus propiedades tras una consulta. Este método puede implementarse para realizar post-proceso de los datos (formatos, conversiones, etc.). Debe invocarse `parent::procesarValores()` desde este método.
+
+* Si existe, el método `prepararValores($operacion)` de la entidad será invocado por el modelo previo a realizarse una consulta de inserción o actualización. Este método puede implementarse para realizar pre-proceso de los datos antes de guardar (formatos, conversiones, etc.). Debe invocarse `parent::prepararValores($operacion)` desde este método.
+
+* Si existe, el método `instalar()` de cada modelo será invocado luego de que hayan sido creadas todas las tablas en la base de datos.
+
+* Se han implementado métodos para bloqueo de tablas y transacciones, que se documentarán próximamente. Puede encontrarse la documentación propia de los métodos en [el PHPDOC de Modelo](phpdoc-modelo).
