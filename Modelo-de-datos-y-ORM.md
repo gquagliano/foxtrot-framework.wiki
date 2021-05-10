@@ -2,7 +2,8 @@
 - [Modelo](phpdoc-modelo)  
 - [Entidad](phpdoc-entidad)
 
- > **Consideraciones de seguridad:**  
+ > #### Consideraciones de seguridad:
+ > 
  > Únicamente los valores asignados a los parámetros son tratados como inseguros. Valores provinientes del usuario o de orígenes externos **únicamente** deberían utilizarse en una consulta mediante parámetros (utilizando `establecerValores()`, `teniendo()`, `donde()`  y sus variantes). **Jamás** debe utilizarse una variable sin validar y sanitizar para formar nombres de modelos de datos, tablas o campos.
 
 El modelo de datos de una aplicación está compuesto por dos tipos de clases: Modelos (repositorios), que heredan `\modelo`, y entidades (singular), que heredan `\entidad`. Todas las clases deben residir en el directorio `servidor/modelo` de la aplicación (es decir, `aplicaciones/aplicacion/servidor/modelo`) bajo el espacio de nombres `aplicaciones\aplicacion\modelo` (donde `aplicacion` es el nombre de la misma).
