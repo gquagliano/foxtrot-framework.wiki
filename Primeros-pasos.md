@@ -1,5 +1,9 @@
 **[Video de introducción](https://youtu.be/j0hDNhlKW3Q):** Instalación, descripción del gestor, el editor y la estructura del sistema, y vistazo general a las principales funciones.
 
+> #### ¡Muy importante!  
+>
+> El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
+
 Configurar el framework es muy sencillo.
 
 1. Contar con un servidor local Apache con la última versión de PHP, o, como mínimo, 7.2+. Para utilizar Nginx, debe crearse la configuración equivalente al `.htaccess` (lo agregaremos a la brevedad).
@@ -13,10 +17,6 @@ Configurar el framework es muy sencillo.
     *Nota:* Esto solo es necesario ya que se está trabajando con el repositorio fuente de Foxtrot. Eventualmente, se realizarán lanzamientos de producción, con el núcleo del framework ya construído, y este paso será necesario solo para aquellos que deseen realizar modificaciones sobre el mismo.
 
 4. Opcionalmente, configurar las credenciales predeterminadas de la base de datos, servidor SMTP y otras características en `desarrollo/config.php` (el asistente realizará la configuración mínima automáticamente).
-
-> #### ¡Muy importante!  
->
-> El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
 
 #### Requerimientos
 
