@@ -22,6 +22,15 @@ de comunicación con el cliente de Foxtrot.
 
 
 
+### `establecerFormatearSalida([$activar])` (estático)
+Activa o desactiva el formateo de la respuesta, para depuración, en las respuestas web.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$activar` | `bool` | Activar o desactivar la opción. | Si | `true` |
+
+
+
 ### `establecerAplicacion()`
 **Devuelve:** [`\cliente`](phpdoc-cliente)  
 Establece que la instancia del cliente es para comunicación, por defecto, con el controlador de aplicación.

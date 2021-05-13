@@ -19,6 +19,10 @@ Agrega una relación.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
+### `guardar()`
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
+Guarda los valores actualmente asignados. Actualizará o creará el registro según esté asignada o no el campo `id`.
+
 ### `oDonde()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
 Agrega une condición `O` (`OR`). Ver `donde()` para información sobre los parámetros.

@@ -210,6 +210,16 @@ Crea y deuvelve una instancia de un modelo de datos.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
+### `fabricarEntidad($nombre)` (estático)
+Crea y deuvelve una instancia de una entidad del modelo de datos.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$nombre` | `string` | Nombre de la entidad a crear. |  |  |
+
+
+**Devuelve:** [`\entidad`](phpdoc-entidad)
+
 ### `fabricarModeloPorEntidad($nombre[,$bd])` (estático)
 Crea y deuvelve una instancia de un modelo de datos correspondiente a una entidad.  
 

@@ -16,13 +16,14 @@ Constructor.
 **Devuelve:** `string`  
 Devuelve el nombre de la entidad.
 
-### `asignarObjeto($objeto[,$aceptarPrivados])`
+### `asignarObjeto($objeto[,$aceptarPrivados,$soloPublicos])`
 Asigna los valores a las propiedades de la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$objeto` | `array`\|`object` | Objeto u array asociativo de valores. |  |  |
 | `$aceptarPrivados` | `bool` | Solo si es `true`, se admitirá la asignación de propiedades privadas (`@privado`). | Si | `false` |
+| `$soloPublicos` | `bool` | Si es `true`, únicamente se procesarán los campos públicos (`@publico`). | Si | `false` |
 
 
 **Devuelve:** [`\entidadBase`](phpdoc-entidadbase)
@@ -37,9 +38,15 @@ Devuelve un objeto estándar con las propiedades públicas de esta instancia y s
 
 **Devuelve:** `object`
 
-### `procesarRelaciones()`
-**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)  
-Procesa los campos relacionales de esta instancia.
+### `procesarRelaciones([$actualizar])`
+Procesa los campos relacionales de esta instancia.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$actualizar` | `bool` | Solo si es `true` se volverán a procesar los campos que ya tengan su valor asignado. | Si | `false` |
+
+
+**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)
 
 ### `fabricarModelo([$bd])` (estático)
 Fabrica y devuelve una instancia del modelo o repositorio de este tipo de entidades.  

@@ -190,22 +190,24 @@ Establece el agrupamiento (`GROUP BY`).
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `establecerValores($valores[,$reemplazar])`
+### `establecerValores($valores[,$reemplazar,$soloPublicos])`
 Establece los valores para la operación de inserción o actualización. Solo se considerarán aquellas propiedades cuyo valor no sea
 `null` (además de ser válidas).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$valores` | `object`\|`array`\|[`\entidadBase`](phpdoc-entidadbase) | Valores como objeto, array asociativo o instancia de una entidad. |  |  |
+| `$valores` | `object`\|`array`\|[`\entidadBase`](phpdoc-entidadbase) | Valores como objeto, array asociativo o instancia de una entidad. Cuando se especifique una instancia de la entidad, *siempre* se reemplazarán los valores previos (independientemente del valor de `$reemplazar`). |  |  |
 | `$reemplazar` | `bool` | Si es `false`, actualizará los valores asignados previamente. | Si | `false` |
+| `$soloPublicos` | `bool` | Si es `true`, únicamente se procesarán los campos públicos (es decir, que presenten `@publico`). | Si | `false` |
 
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `establecerValoresPublicos($valores[,$reemplazar])`
-Establece los valores para la operación de inserción o actualización. Solo se considerarán aquellas propiedades *públicas* (es decir,
-que presenten `@publico` y cuyo valor no sea `null` (además de ser válidas). Este método debe utilizarse cuando se reciban valores
-desde el cliente.  
+Establece los valores para la operación de inserción o actualización, considerando únicamente los campos que sean válidos, públicos (es
+decir, que presenten `@publico`) y cuyo valor no sea `null`. Este método debe utilizarse cuando se reciban valores
+desde el cliente. Nótese que, a diferencia de `establecerValores()`, si se especifica una instancia de una entidad, solo se tomarán
+sus valores (no se preservará la instancia provista).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -306,10 +308,6 @@ Descarta la transacción (*rollback*). Nótese que la transacción finalizará i
 ### `estimarCantidad()`
 **Devuelve:** `int`  
 Estima y devuelve la cantidad de registros que devolvería una consulta con la configuración actual.
-
-### `guardar()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Guarda los valores actualmente asignados. Actualizará o creará el registro según esté asignada o no el campo `id`.
 
 ### `actualizar([$id])`
 Actualiza el o los registros con los valores actualmente asignados.  
