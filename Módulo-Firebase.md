@@ -39,9 +39,9 @@ Se deben agregar los siguientes parámetros en la configuración de la aplicaci�
 
 #### Cordova
 
-En Android, debe ubicarse el archivo `google-services.json` en `platform/android/app`.
+En Android, debe ubicarse el archivo `google-services.json` en `platforms/android/app`.
 
-En iOS, debe incluirse el archivo `GoogleService-Info.plist`.
+En iOS, debe incluirse el archivo `GoogleService-Info.plist` en `platforms/ios/[Aplicacion]`.
 
 [Ver más sobre cómo obtener estos archivos de configuración](https://support.google.com/firebase/answer/7015592?hl=es-419).
 
