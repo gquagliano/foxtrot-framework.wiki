@@ -7,13 +7,17 @@
 
 ***
 
-Permite implementar en forma simple Firebase y todas sus librerías. Al momento, **incluye métodos para implementar notificaciones Push en navegadores web de escritorio y móviles** mediante FCM (Firebase Cloud Messaging). Otras librerías de Firebase pueden importarse, pero no hay aún métodos útiles para ellas.
+Permite implementar en forma simple Firebase y todas sus librerías. Al momento, **incluye métodos para implementar notificaciones *Push* en navegadores web de escritorio, escritorios móviles y aplicaciones Cordova (Android, iOS)** mediante *FCM* (Firebase Cloud Messaging). Otras librerías de Firebase pueden importarse, pero no hay aún métodos útiles para ellas.
 
-Con respecto a las notificaciones Push, el módulo se encargará de generar el *Service Worker* automáticamente y de3 gestionar las credenciales establecidas, todas ellas, en el archivo `config.php`.
+Con respecto a las notificaciones *Push* para aplicaciones web, el módulo se encargará de generar el *Service Worker* automáticamente y de3 gestionar las credenciales establecidas, todas ellas, en el archivo `config.php`.
 
-Próximamente se ajustarán los métodos para implementar notificaciones en aplicaciones Android e iOS (Cordova), y en el futuro pueden sumarse utilidades para abstraer o automatizar la implementación de otras librerías Firebase.
+En Cordova, hoy implementa el *plug-in* `cordova-plugin-firebase-messaging`, pero el proósito de este módulo es abstraer el código de la aplicación de la implementación. Sin embargo, puede encontrarse más información sobre la configuración y personalización de las notificaciones [en el repositorio del *plug-in*](https://github.com/chemerisuk/cordova-plugin-firebase-messaging).
 
-**Nombre:** `recaptcha`
+*Nota:* Por el momento, las notificaciones *Push* Cordova solo han sido probadas en Android.
+
+Próximamente se ampliarán los métodos útiles para gestión de notificaciones *Push*, y en el futuro pueden sumarse utilidades para abstraer o automatizar la implementación de otras librerías Firebase.
+
+**Nombre:** `firebase`
 
 ### Configuración
 
@@ -33,11 +37,21 @@ Se deben agregar los siguientes parámetros en la configuración de la aplicaci�
 
 [Ver más información para obtener estas credenciales](https://firebase.google.com/docs/cloud-messaging/js/client).
 
+#### Cordova
+
+En Android, debe ubicarse el archivo `google-services.json` en `platform/android/app`.
+
+En iOS, debe incluirse el archivo `GoogleService-Info.plist`.
+
+[Ver más sobre cómo obtener estos archivos de configuración](https://support.google.com/firebase/answer/7015592?hl=es-419).
+
 ### Métodos cliente
 
-`cargar([opciones])` Carga Firebase y, según las opciones, obtiene la configuración e incluye librerías.
+`cargar([opciones])` Carga Firebase y, según las opciones, obtiene la configuración e incluye librerías. Invocar este método solo se requiere en aplicaciones web (*no* en Cordova).
 
-`notificaciones(opciones)` Inicia las notificaciones Push, solicitando autorización si corresponde.
+`notificaciones(opciones)` Inicia las notificaciones Push web, solicitando autorización si corresponde.
+
+`notificacionesCordova(opciones)` Inicia las notificaciones Push Cordova, solicitando autorización si corresponde.
 
 [Ver documentación completa](jsdoc-modulofirebase).
 
@@ -49,13 +63,13 @@ Se deben agregar los siguientes parámetros en la configuración de la aplicaci�
 
 ### Métodos servidor (Privados)
 
-`enviarNotificacion($para,$notificacion)` Envía una notificación Push al tema o dispositivo (*token*) `$para`.
+`enviarNotificacion($para,$notificacion[,$datos])` Envía una notificación Push al tema o dispositivo (*token*) `$para`.
 
 [Ver documentación completa](jsdoc-modulofirebase).
 
 ### Ejemplo de autorización (cliente) y envío (servidor) de notificaciones Push
 
-#### Cliente
+#### Cliente (aplicación web)
 
 Puede realizarse ante un evento (ej. click en un botón de "Activar notificaciones") o al cargar la aplicación (función `listo()` del controlador).
 
@@ -75,6 +89,20 @@ Puede realizarse ante un evento (ej. click en un botón de "Activar notificacion
             }
          });
 
+#### Cliente (Cordova)
+
+    ui.obtenerInstanciaModulo("firebase")
+        .notificacionesCordova({
+            retorno:function(token) {
+                //Notificaciones activadas, podemos enviar el token al servidor para asociarlo al usuario actual, ejemplo:
+                //t.servidor.registrarTokenFirebase(token);
+            },
+            notificacion:function(datos) {
+                //Notificación recibida en segundo plano (el usuario tocó la notificación)
+                //Aquí se recibe el objeto especificado en `$datos` al enviar la notificación (más otras propiedades)
+            }
+        });
+
 #### Servidor
 
     \foxtrot::fabricarModulo('firebase');
@@ -82,5 +110,12 @@ Puede realizarse ante un evento (ej. click en un botón de "Activar notificacion
             'titulo'=>'¡Hola!',
             'cuerpo'=>'Esta es una notificación Push',
             'icono'=>\foxtrot::url().'recursos/img/icono.png', //opcional
-            'accion'=>\foxtrot::url() //opcional, URL a abrir al clickear la notificación
+            'accion'=>\foxtrot::url() //opcional, URL a abrir al clickear la notificación, debe omitirse si el destinatario es Cordova
+        ],
+        //Solo si el destinatario es Cordova, al tocar la notificación, se recibirá el siguiente objeto
+        [
+            'datoA'=>123,
+            'datoB'=>456
         ]);
+
+ > *Nota:* Si la aplicación estará enviando notificaciones a diferentes plataformas (web, Android, iOS), debería almacenarse junto con cada token desde qué plataforma fue recibido.
