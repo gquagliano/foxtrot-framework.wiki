@@ -2,7 +2,7 @@
 
 **Documentación:**  
 - [Módulo Recaptcha (PHP)](phpdoc-modulos-recaptcha)
-- [Módulo Recaptcha (JS)](phpdoc-modulos-recaptcha)
+- [Módulo Recaptcha (JS)](jsdoc-modulorecaptcha)
 - [Controlador de servidor, métodos públicos](phpdoc-modulos-publico-recaptcha)
 
 ***
