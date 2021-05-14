@@ -34,8 +34,10 @@
 - [`\modeloBase`](phpdoc-modelobase)
 - [`\modulo`](phpdoc-modulo)
 - [`\modulos\email`](phpdoc-modulos-email)
+- [`\modulos\firebase`](phpdoc-modulos-firebase)
 - [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 - [`\modulos\phpspreadsheet`](phpdoc-modulos-phpspreadsheet)
+- [`\modulos\publico\firebase`](phpdoc-modulos-publico-firebase)
 - [`\modulos\publico\recaptcha`](phpdoc-modulos-publico-recaptcha)
 - [`\modulos\recaptcha`](phpdoc-modulos-recaptcha)
 - [`\mysqli\bd`](phpdoc-mysqli-bd)
@@ -58,4 +60,4 @@
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 13 de Mayo de 2021*
+*Autogenerado por el script de documentación de Foxtrot el 14 de Mayo de 2021*

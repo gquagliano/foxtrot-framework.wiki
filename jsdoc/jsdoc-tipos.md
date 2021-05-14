@@ -135,6 +135,9 @@ Intérprete de expresiones.
 ### `modulo`
 
 
+### [`moduloFirebase`](jsdoc-modulofirebase) \*
+Módulo Firebase.
+
 ### [`moduloRecaptcha`](jsdoc-modulorecaptcha) \*
 Módulo concreto Recaptcha.
 

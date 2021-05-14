@@ -49,6 +49,7 @@
 - [`enrutadorPredeterminado`](jsdoc-enrutadorpredeterminado)
 - [`expresion`](jsdoc-expresion)
 - [`modulo`](jsdoc-modulo)
+- [`moduloFirebase`](jsdoc-modulofirebase)
 - [`moduloRecaptcha`](jsdoc-modulorecaptcha)
 - [`moduloTinymce`](jsdoc-modulotinymce)
 - [`servidor`](jsdoc-servidor)
@@ -67,4 +68,4 @@
 - [`Window`](jsdoc-externo-window)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 13 de Mayo de 2021*
+*Autogenerado por el script de documentación de Foxtrot el 14 de Mayo de 2021*
