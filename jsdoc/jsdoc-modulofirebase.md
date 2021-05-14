@@ -42,8 +42,23 @@ Configura el SDK de Firebase.
 
 **Devuelve:** [`moduloFirebase`](jsdoc-modulofirebase)
 
-### `notificaciones(opciones)`
-Inicializa y autoriza notificaciones Push a través de FCM (Firebase Cloud Messaging).  
+### `notificacionesCordova(opciones)`
+Inicializa y autoriza notificaciones Push a través de FCM (Firebase Cloud Messaging) en aplicaciones Cordova.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `opciones` | `Object` | Opciones. |  |  |
+#### Propiedades de `opciones`
+| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `retorno` | `function` | Función de retorno. Recibirá como único parámetro la clave o *token*. | Si |  |
+| `error` | `function` | Función de retorno en caso de error o cancelación de la solicitud. | Si |  |
+
+
+**Devuelve:** [`moduloFirebase`](jsdoc-modulofirebase)
+
+### `notificacionesWeb(opciones)`
+Inicializa y autoriza notificaciones Push a través de FCM (Firebase Cloud Messaging) en el navegador web de escritorio o móvil.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
