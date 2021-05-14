@@ -3,6 +3,7 @@
 [Gestor de aplicaciones](Gestor-de-aplicaciones)  
 [Editor de vistas](Editor-de-vistas)  
 [Componentes](Listado-de-componentes)  
+[Módulos](Módulos)  
 [Comunicación cliente<->servidor](Comunicación-cliente-servidor)  
 [Modelo de datos - ORM](Modelo-de-datos-y-ORM)  
 [PHPDOC](phpdoc-indice)  
