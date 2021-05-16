@@ -1,6 +1,6 @@
 **[Video de introducción](https://youtu.be/j0hDNhlKW3Q):** Instalación, descripción del gestor, el editor y la estructura del sistema, y vistazo general a las principales funciones.
 
-> #### ¡Muy importante!  
+> ### ¡Muy importante!  
 >
 > El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
 
@@ -27,6 +27,7 @@ Para la construcción del framework y el gestor de aplicaciones:
 - Tanto para poder realizar la compilación como para construir Cordova automáticamente desde el gestor, debe estar habilitada la función `shell_exec()`. Además, se recomiendan valores elevados de `max_execution_time` y `max_input_time` (`0` no es ideal) o bien permitir al gestor establecer estos valores habilitando `set_time_limit()` e `ini_set()`.
 
 *Notas:*
+- No es posible ejecutar Electron desde el gestor (ver detalles a continuación).
 - Utilizando FCGI, los tiempos de ejecución de este pueden ser limitantes (ej. `FcgidIOTimeout`).
 - Usualmente en instalaciones locales predeterminadas con FCGI, suele sobreescribirse el PATH desde la configuración de Apache.
 - Las variables de entorno `USERPROFILE` (Windows), `HOME` (\*nix), `CORDOVA_HOME`, `ANDROID_SDK_ROOT` y `JAVA_HOME` (JDK) deben estar establecidas.
@@ -94,6 +95,14 @@ Ingresar a `http://localhost/foxtrot-framework-master/desarrollo/` (reemplazando
 Si se desea construir Cordova manualmente, una vez completada la operación, el contenido del directorio `embeber` debe copiarse tal cual al directorio `www` de la aplicación y debe editarse el `config.xml` para que la página de inicio sea `index-cordova.html`.
 
 *Nota:* Si se ha construido la aplicación previamente desde la línea de comandos o desde el IDE de Android, la construcción desde Foxtrot puede fallar. En ese caso, ejecutar `cordova clean` y desinstalar la aplicación en el dispositivo suele resolver el problema.
+
+#### Integración con Electron
+
+El gestor de aplicaciones puede encargarse de la construicción de la aplicación para Electron a través de Cordova, desde el comando ![](img/gestor/embebible.png) *Construir embebible*. Sin embargo, si PHP se está ejecutando a través del servicio de Apache (lo más probable es que ese sea el caso), en Windows, no es posible ejecutar la interfaz de la aplicación.
+
+En este caso, debe construirse la aplicación marcando la opción "Solo construir, no ejecutar" y luego ejecutarse desde la línea de comandos:
+
+    cordova run electron
 
 #### Probar una vista para Cordova en el navegador web
 
