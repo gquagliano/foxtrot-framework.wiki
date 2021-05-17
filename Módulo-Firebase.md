@@ -11,7 +11,7 @@ Permite implementar en forma simple Firebase y todas sus librerías. Al momento,
 
 Con respecto a las notificaciones *Push* para aplicaciones web, el módulo se encargará de generar el *Service Worker* automáticamente y de3 gestionar las credenciales establecidas, todas ellas, en el archivo `config.php`.
 
-En Cordova, hoy implementa el *plug-in* `cordova-plugin-firebase-messaging`, pero el proósito de este módulo es abstraer el código de la aplicación de la implementación. Sin embargo, puede encontrarse más información sobre la configuración y personalización de las notificaciones [en el repositorio del *plug-in*](https://github.com/chemerisuk/cordova-plugin-firebase-messaging).
+En Cordova, hoy implementa el *plug-in* `cordova-plugin-firebasex`. Si bien el proósito de este módulo es abstraer el código de la aplicación de la implementación, se requiere, al menos, instalar el *plug-in* manualmente (`cordova plugin add cordova-plugin-firebasex`). Puede encontrarse más información sobre la instalación, configuración y personalización [en el repositorio del *plug-in*](https://github.com/dpa99c/cordova-plugin-firebasex).
 
 *Nota:* Por el momento, las notificaciones *Push* Cordova solo han sido probadas en Android.
 
