@@ -15,7 +15,7 @@ Los componentes que tengan nombre (propiedad *Nombre* `nombre`) recibirán autom
 
 Referencias a los componentes con nombre estarán disponibles en la variable global `componentes` (ej. `componentes.nombreComponente`) y en la propiedad `componentes` de cada controlador. *Los componentes de las vistas embebibles también se registran en el objeto global lo cual puede causar colisiones de nombres* (si la vista principal y la embebible tienen componentes de igual nombre causaría resultados inesperados). Por lo tanto, al trabajar con vistas embebibles, se recomienda acceder a los componentes exclusivamente mediante `this.componentes.nombreComponente` (donde `this` es la instancia del controlador).
 
-Asimismo, su valor se incluirá al recuperar los valores con `ui.obtenerValores()` o `componente.obtenerValores()` y será enviado automáticamente al servidor ante eventos con prefijo `enviar:...` o `apl-enviar:...`.
+Asimismo, su valor se incluirá al recuperar los valores con `ui.obtenerValores()` o `componente.obtenerValores()` y será enviado automáticamente al servidor ante eventos con prefijo `enviar:...` o `enviar-apl:...`.
 
 También es posible establecer u obtener el valor de un componente en particular mediante `valor()`. Ver documentación de la clase [Componente](jsdoc-componente) para todos los métodos y propiedades comunes a todos los componentes.
 
