@@ -24,6 +24,8 @@ Cuando se establece como cadena, los siguientes valores son posibles:
 - *Expresiones*: Si la expresión resuelve a una función, será ejecutada al producirse el evento, por ejemplo `{aplicacion.funcion}` o `{window.close}`, (sin paréntesis: la expresión *devuelve la función*). Nótese que si la expresión *invoca una función* (con paréntesis), la misma será ejecutada *al momento de evaluarse la expresión*, devolviendo el resultado de esa función, por ejemplo `{aplicacion.funcion()}` se ejecuta inmediatamente.
 - *Nombre de método*: Intentará invocar el método en el controlador de la vista, pudiendo tratarse tanto del controlador principal como del controlador de la vista embebible, según dónde se ubique el componente.
 
+ > *Nota:* Los prefijos `servidor:`, `servidor-apl:`, `enviar:` y `enviar-apl:` desencadenan una comunicación con el servidor. [Ver más sobre la comunicación cliente-servidor](https://github.com/gquagliano/foxtrot-framework/wiki/Comunicaci%C3%B3n-cliente-servidor).
+
 Cuando se utiliza `propiedad()`, el valor puede ser una función.
 
 Se suprimirá la difusión del evento (*bubbling*) y la acción predeterminada cuando se encuentre un manejador válido.
