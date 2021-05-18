@@ -549,3 +549,24 @@ un objeto no presenta la propiedad, no está asignada o es nula, será omitido.
 
 
 
+### `buscarElemento(array,buscar)`
+Busca un elemento del array.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `array` | `*[]` | Array. |  |  |
+| `buscar` | `*` | Valor a buscar por coincidencia exacta, o expresión regular. |  |  |
+
+
+**Devuelve:** `number`|`null`
+
+### `removerElemento(array,buscar)`
+Busca y remueve un elemento del array.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `array` | `*[]` | Array. |  |  |
+| `buscar` | `*` | Valor a buscar por coincidencia exacta, o expresión regular. |  |  |
+
+
+

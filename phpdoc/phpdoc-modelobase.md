@@ -158,12 +158,22 @@ Establece los campos a seleccionar.
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `limite($origen,$cantidad)`
+### `limite($origen[,$b])`
 Establece el límite.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$origen` | `int` | Origen o registro inicial, comenzando desde `0`. |  |  |
+| `$b` | `int` | Cantidad. | Si | `null` |
+
+
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
+
+#### Sobrecarga 2: `limite($cantidad)`
+Establece el límite.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
 | `$cantidad` | `int` | Cantidad. |  |  |
 
 

@@ -87,6 +87,10 @@ Determina si el componente se encuentra en proceso de actualización o redibujad
 **Tipo:** [`controlador`](jsdoc-controlador)  
 Instancia del controlador de la vista a la cual pertenece.
 
+### `clasesCss`
+**Tipo:** `*[]`  
+Listado todas las de clases CSS propias del componente posibles. Cada componente concreto debe agregar las propias.
+
 ### `propiedadesComunes`
 **Tipo:** [`Obejct`](jsdoc-obejct)  
 Propiedades comunes a todos los componentes.
@@ -355,6 +359,12 @@ Actualiza el componente tras la modificación de una propiedad.
 
 
 **Devuelve:** [`componente`](jsdoc-componente)
+
+### `preservarClasesCss()`  
+Actualiza `clasesCssEstablecidas` con las clases internas actualmente asignadas, a fin de poder reestablecerse mediante `establecerClasesCss()`.
+
+### `establecerClasesCss()`  
+Establece o reestablece las clases CSS propias del componente.
 
 ### `postPropiedadModificada()`
 **Devuelve:** [`componente`](jsdoc-componente)  

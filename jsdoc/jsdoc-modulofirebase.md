@@ -52,7 +52,7 @@ Inicializa y autoriza notificaciones Push a través de FCM (Firebase Cloud Messa
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `retorno` | `function` | Función de retorno. Recibirá como único parámetro la clave o *token*. | Si |  |
-| `error` | `function` | Función de retorno en caso de error o cancelación de la solicitud. | Si |  |
+| `error` | `function` | Función de retorno en caso de error o cancelación de la solicitud. Recibirá como único parámetro el error (como cadena), `false` si fue cancelada o denegada la autorización o `null` si no fue posible iniciar el servicio. | Si |  |
 
 
 **Devuelve:** [`moduloFirebase`](jsdoc-modulofirebase)

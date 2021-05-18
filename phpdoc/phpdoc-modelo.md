@@ -84,13 +84,13 @@ Agrega una condición HAVING Y.
 Agrega una condición `WHERE` o `HAVING`. El primer parámetro debe ser siempre el tipo de condición (`condicion::donde` o
 `condicion::teniendo`) mientras que el resto de los parámetros son idénticos a los de `donde()` y `teniendo()`.
 
-### `pagina($numero,$cantidad)`
+### `pagina($cantidad,$numero)`
 Establece la paginación.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$numero` | `int` | Número de página, comenzando desde `1`. |  |  |
 | `$cantidad` | `int` | Cantidad de elementos por página. |  |  |
+| `$numero` | `int` | Número de página, comenzando desde `1`. |  |  |
 
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
