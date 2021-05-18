@@ -10,7 +10,15 @@ La comunicación cliente-servidor es posible únicamente entre JS y las clases P
 
 Esto es así porque una clase puede presentar métodos públicos que no necesariamente deban ser públicos *de cara al cliente*. Por eso, cada clase se divide en la clase privada (donde los métodos `public` no son accesibles por HTTP) y la clase pública, `.pub.php`, donde *todos* los métodos `public` son accesibles por HTTP.
 
-En JS:
+**En el editor de vistas**, todos los eventos admiten los prefijos `servidor:`, `servidor-apl:`, `enviar:` y `enviar-apl:`, que desencadenan en forma automática la comunicación con el servidor.
+
+En los casos de `servidor:` y `enviar:`, si el valor es un nombre de método válido, será equivalente a ejecutar el método en el controlador de servidor de la vista actual. Si el valor tiene el formato `controlador.metodo`, se ejecutará el método en `controlador` (nótese que puede contener una ruta, por ejemplo `ruta/al/controlador.metodo`).
+
+En los casos de `servidor-apl:` y `enviar-apl:`, se invocará el método del controlador principal (público) de la aplicación; es decir, en `aplicacion.pub.php`.
+
+La diferencia entre `servidor[-apl]:` y `enviar[-apl]:` es que el segundo incluye los valores de todos los campos con nombre (resultado de `ui.obtenerValores()`.
+
+En el código JS:
 
     this.servidor.metodo(1,2,3);
 
