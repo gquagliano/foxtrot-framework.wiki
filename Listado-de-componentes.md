@@ -4,13 +4,59 @@
 
 ***
 
+**Índice:**
+
+- Campos
+    - [![](img/iconos/archivo.png) Archivo](#-archivo-campo-de-carga-de-archivo)
+    - [![](img/iconos/buscador.png) Buscador](#-buscador-campo-de-búsqueda)
+    - [![](img/iconos/campo.png) Campo](#-campo-texto-texto-multilínea-numérico-contraseña-editor-con-formato)
+    - [![](img/iconos/desplegable.png) Desplegable](#-desplegable-campo)
+    - [![](img/iconos/fecha.png) Fecha](#-fecha-campo-de-selección-de-fecha)
+    - [![](img/iconos/hora.png) Hora](#-hora-campo-de-selección-de-hora)
+    - [![](img/iconos/alternar.png) Opción](#-campo-de-opción)
+- Contenedores
+    - [![](img/iconos/columna.png) Columna](#-columna)
+    - [![](img/iconos/contenedor.png) Contenedor](#-contenedor)
+    - [![](img/iconos/deslizable.png) Deslizable (*slider*)](#-deslizable-slider)
+    - [![](img/iconos/dialogo.png) Diálogo](#-diálogo)
+    - [![](img/iconos/fila.png) Fila ](#-fila)
+    - [![](img/iconos/form.png) Formulario](#-formulario)
+    - [![](img/iconos/pestana.png) Pestaña](#-pestaña)
+    - [![](img/iconos/pestanas.png) Pestañas (contenedor de pestañas)](#-pestañas-contenedor-de-pestañas)
+    - [Vista](#vista)
+- Estructuras de control
+    - [![](img/iconos/bucle.png) Bucle](#-bucle-estructura-de-control)
+    - [![](img/iconos/codigo.png) Código (HTML)](#-código-html)
+    - [![](img/iconos/condicional.png) Condicional](#condicional-estructura-de-control)
+    - [![](img/iconos/etiqueta.png) Etiqueta](#-etiqueta-estructura-de-control)
+    - [![](img/iconos/importar.png) Importar](#-importar-estructura-de-control)
+- Tablas y listados
+    - [![](img/iconos/agenda.png) Agenda](#-agenda)
+    - [![](img/iconos/arbol.png) Arbol](#-arbol)
+    - [![](img/iconos/columna.png) Columna de tabla](#-columna-de-tabla)
+    - [![](img/iconos/fila.png) Fila de tabla](#-fila-de-tabla)
+    - [![](img/iconos/navegacion.png) Navegación (paginado)](#-navegación-paginado)
+    - [![](img/iconos/tabla.png) Tabla](#-tabla)
+- Menú
+    - [![](img/iconos/contenedor-menu.png) Contenedor de menú](#-contenedor-de-menú-barra-de-navegación-y-menú-adaptativo)
+    - [![](img/iconos/item-menu.png) Item de menú](#-item-de-menú)
+    - [![](img/iconos/menu.png) Menú desplegable o contextual](#-menú-desplegable-o-contextual)
+- Contenidos
+    - [![](img/iconos/boton.png) Botón o enlace](#-botón-botón-o-enlace)
+    - [![](img/iconos/espaciador.png) Espaciador](#-espaciador)
+    - [![](img/iconos/icono.png) Icono](#-icono)
+    - [![](img/iconos/imagen.png) Imagen](#-imagen)
+    - [![](img/iconos/texto.png) Texto](#-texto)
+
+***
+
 *Referencias:* Al mencionar propiedades, se utiliza el formato: *Etiqueta* (`nombre`), donde *Etiqueta* es cómo se describe la propiedad en el editor y `nombre` es el nombre real de la propiedad, a utilizar en caso de asignar o leer la misma desde JS (`componente.propiedad()`).
 
 ## ![](img/iconos/agenda.png) Agenda
 
 *Pendiente.*
 
-## ![](img/iconos/arbol.png) Árbol
+## ![](img/iconos/arbol.png) Arbol
 
 Genera una lista con formato de árbol o lista jerárquica (también conocido como *tree view*) a partir del origen de datos. El origen de datos debe ser un listado o *array* de objetos, donde cada objeto presente una propiedad que contenga, a su vez, el listado de objetos hijos. El nombre de esta propiedad se establece en la propiedad *Propiedad* (`propiedad`).
 
@@ -249,7 +295,7 @@ Este componente es solo una representación lógica de un formulario, sin otra f
 
 *Pendiente.*
 
-## ![](img/iconos/icono.png) Ícono
+## ![](img/iconos/icono.png) Icono
 
 *Pendiente.*
 
