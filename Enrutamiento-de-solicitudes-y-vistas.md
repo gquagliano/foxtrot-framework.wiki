@@ -1,10 +1,10 @@
 **Documentación:**  
 - [Enrutador](phpdoc-enrutador)
-    - [Api](phpdoc-enrutadorapi)
-    - [Predetermiando](phpdoc-enrutadorpredetermiando)
-    - [Una pagina](phpdoc-enrutadorunapagina)
+    - [Api](phpdoc-enrutadores-api)
+    - [Predeterminado](phpdoc-enrutadores-predeterminado)
+    - [Una pagina](phpdoc-enrutadores-unapagina)
 - [Enrutador de aplicación](phpdoc-enrutadoraplicacion)
-    - [Predeterminado](phpdoc-enrutadoraplicacionpredeterminado)
+    - [Predeterminado](phpdoc-enrutadores-aplicacion-predeterminado)
 - [Tipo de solicitud](phpdoc-tiposolicitud)
     - [Método de aplicacion](phpdoc-solicitud-tipos-aplicacion)
     - [Método de componente](phpdoc-solicitud-tipos-componente)
@@ -20,9 +20,9 @@
 
 Foxtrot determina el significado de cada solicitud HTTP mediante la clase `enrutador`. Existen dos clases concretas que realizan el enrutamiento predeterminado:
 
-- `enrutadorPredetermiando` Procesa todas las solicitudes al API de Foxtrot y además las solicitudes de vistas y recursos
-- `enrutadorUnaPagina` Procesa todas las solicitudes al API de Foxtrot y solicitudes de recursos, pero cuando se solicita una vista siempre carga la vista inicial; este enrutador sirve para crear una aplicación de una sola página con vistas embebibles.
-- `enrutadorApi` Redirige todas las URI a los controladores en lugar de vistas, con el formato `/controlador/metodo` o `/ruta/controlador/metodo`. Este enrutador solo admite como otros tipos de solicitudes el acceso a recursos y páginas estáticas (no hay posibilidad de acceder a métodos del controlador de la aplicación, componentes, etc.).
+- `predeterminado` Procesa todas las solicitudes al API de Foxtrot y además las solicitudes de vistas y recursos
+- `unaPagina` Procesa todas las solicitudes al API de Foxtrot y solicitudes de recursos, pero cuando se solicita una vista siempre carga la vista inicial; este enrutador sirve para crear una aplicación de una sola página con vistas embebibles.
+- `api` Redirige todas las URI a los controladores en lugar de vistas, con el formato `/controlador/metodo` o `/ruta/controlador/metodo`. Este enrutador solo admite como otros tipos de solicitudes el acceso a recursos y páginas estáticas (no hay posibilidad de acceder a métodos del controlador de la aplicación, componentes, etc.).
 
 Además, existen diferentes tipos de solicitudes que responden de diferente forma. Estos son (en orden de evaluación):
 
@@ -77,9 +77,11 @@ También es posible definir diferentes *bases* con diferentes enrutadores establ
 
 Esto último significa que todas las URI con prefijo `/api/` serán procesadas por `enrutadorApi` y cualquier otra por `enrutadorPredeterminado`.
 
-*Nota:* El listado debe estar ordenado de la ruta más específica a la menos específica.  
-*Nota:* Las rutas se toman completas, es decir, sin remover la base. Por lo tanto, si la base es `/api/`, debe existir el controlador (público) o el subdirectorio `api`.  
-*Nota:* Las rutas deben comenzar y finalizar con `/`.
+*Notas:* 
+- El listado debe estar ordenado de la ruta más específica a la menos específica. Es decir que la búsqueda se detendrá ante el primer elemento que coincida con la *URI* actual.
+- Es posible utilizar expresiones regulares. Cada ruta se compara con el URI mediante una expresión formada por `#^`, el valor (*clave*) y `#`. Por ejemplo: `'/api/'` sería equivalente a comparar `#^/api/#`; o `/.+` a `#^/.+#`.
+- Las rutas se toman completas, es decir, sin remover la base. Por lo tanto, si la base es `/api/`, debe existir el controlador (público) o el subdirectorio `api`.  
+- Las rutas deben comenzar y finalizar con `/`.
 
 Por último, `enrutador` puede ser una función que reciba como parámetros la URI actual y los parámetros, y devuelva la instancia del enrutador.
 
@@ -110,11 +112,11 @@ Cuando el valor de `enrutador` difiera de uno de los enrutadores predefinidos, e
 
 Ejemplo:
 
-    namespace aplicaciones\foxtrot\enrutadores;
+    namespace aplicaciones\miAplicacion\enrutadores;
 
     defined('_inc') or exit;
 
-    class miEnrutador extends \enrutadorPredetermiando {
+    class miEnrutador extends \enrutadores\predeterminado {
         public function analizar() {
             $uri=$this->obtenerUri(); //La URI ya fue sanitizada y validada, y no no incluye ?
 
