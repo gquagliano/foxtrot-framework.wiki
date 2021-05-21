@@ -18,7 +18,7 @@
 
 ***
 
-Foxtrot determina el significado de cada solicitud HTTP mediante la clase `enrutador`. Existen dos clases concretas que realizan el enrutamiento predeterminado:
+Foxtrot determina el significado de cada solicitud HTTP mediante la clase `enrutador`. Existen múltiples clases concretas que realizan el enrutamiento predeterminado:
 
 - `predeterminado` Procesa todas las solicitudes al API de Foxtrot y además las solicitudes de vistas y recursos
 - `unaPagina` Procesa todas las solicitudes al API de Foxtrot y solicitudes de recursos, pero cuando se solicita una vista siempre carga la vista inicial; este enrutador sirve para crear una aplicación de una sola página con vistas embebibles.
