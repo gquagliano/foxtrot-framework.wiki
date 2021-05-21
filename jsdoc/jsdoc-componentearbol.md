@@ -38,6 +38,18 @@ Abre los ítems especificados dadas sus rutas.
 
 **Devuelve:** [`componenteArbol`](jsdoc-componentearbol)
 
+### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
+Actualiza el componente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `propiedad` |  |  |  |  |
+| `valor` |  |  |  |  |
+| `tamano` |  |  |  |  |
+| `valorAnterior` |  |  |  |  |
+
+
+
 ### `actualizar()`
 **Devuelve:** [`Componente`](jsdoc-componente)  
 Actualiza el componente.
@@ -154,12 +166,13 @@ Determina si un nivel se encuentra expandido o no.
 
 **Devuelve:** `boolean`
 
-### `obtenerObjeto([ruta])`
+### `obtenerObjeto([ruta,actualizarValores])`
 Devuelve un objeto correspondiente a un nivel e índice.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ruta` | `string` | Ruta como índices separados por punto, comenzando desde `0` (por ejemplo `0.1.0`). | Si |  |
+| `actualizarValores` | `boolean` | Determina si se debe utilizar el listado de valores actualizados (`true`) o el origen de datos actual. | Si | `true` |
 
 
 **Devuelve:** `object`|`null`

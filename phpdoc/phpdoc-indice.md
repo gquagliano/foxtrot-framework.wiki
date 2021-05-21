@@ -19,11 +19,11 @@
 - [`\datos\relacion`](phpdoc-datos-relacion)
 - [`\datos\resultado`](phpdoc-datos-resultado)
 - [`\enrutador`](phpdoc-enrutador)
-- [`\enrutadorApi`](phpdoc-enrutadorapi)
 - [`\enrutadorAplicacion`](phpdoc-enrutadoraplicacion)
-- [`\enrutadorAplicacionPredeterminado`](phpdoc-enrutadoraplicacionpredeterminado)
-- [`\enrutadorPredetermiando`](phpdoc-enrutadorpredetermiando)
-- [`\enrutadorUnaPagina`](phpdoc-enrutadorunapagina)
+- [`\enrutadores\api`](phpdoc-enrutadores-api)
+- [`\enrutadores\aplicacion\predeterminado`](phpdoc-enrutadores-aplicacion-predeterminado)
+- [`\enrutadores\predeterminado`](phpdoc-enrutadores-predeterminado)
+- [`\enrutadores\unaPagina`](phpdoc-enrutadores-unapagina)
 - [`\entidad`](phpdoc-entidad)
 - [`\entidadBase`](phpdoc-entidadbase)
 - [`\eventos`](phpdoc-eventos)
@@ -60,4 +60,4 @@
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 18 de Mayo de 2021*
+*Autogenerado por el script de documentación de Foxtrot el 21 de Mayo de 2021*

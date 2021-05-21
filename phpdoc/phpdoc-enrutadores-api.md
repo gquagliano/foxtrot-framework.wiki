@@ -1,4 +1,4 @@
-# `\enrutadorApi`
+# `\enrutadores\api`
 Enrutador de solicitudes predeterminado para.
 
 Extiende: [`\enrutador`](phpdoc-enrutador)
