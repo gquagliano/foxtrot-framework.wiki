@@ -71,15 +71,15 @@ El enrutador a utilizar se especifica en el archivo `config.php` (global o de ap
 También es posible definir diferentes *bases* con diferentes enrutadores estableciendo un array en el parámetro `enrutador`:
 
         'enrutador'=>[
-            '/api/'=>'enrutadorApi',
-            '/'=>'enrutadorPredeterminado'
+            '/api/'=>'api',
+            '/'=>'predeterminado'
         ]
 
-Esto último significa que todas las URI con prefijo `/api/` serán procesadas por `enrutadorApi` y cualquier otra por `enrutadorPredeterminado`.
+Esto último significa que todas las *URI* con prefijo `/api/` serán procesadas por `api` y cualquier otra *URI*, por `predeterminado`.
 
 *Notas:* 
 - El listado debe estar ordenado de la ruta más específica a la menos específica. Es decir que la búsqueda se detendrá ante el primer elemento que coincida con la *URI* actual.
-- Es posible utilizar expresiones regulares. Cada ruta se compara con el URI mediante una expresión formada por `#^`, el valor (*clave*) y `#`. Por ejemplo: `'/api/'` sería equivalente a comparar `#^/api/#`; o `/.+` a `#^/.+#`.
+- Es posible utilizar expresiones regulares. Cada ruta se compara con el URI mediante una expresión formada por `#^`, el valor (*clave*) y `#`. Por ejemplo: `'/api/'` sería equivalente a comparar `#^/api/#`; o `/prueba-.+/` a `#^/prueba-.+/#`.
 - Las rutas se toman completas, es decir, sin remover la base. Por lo tanto, si la base es `/api/`, debe existir el controlador (público) o el subdirectorio `api`.  
 - Las rutas deben comenzar y finalizar con `/`.
 
@@ -90,9 +90,9 @@ Por último, `enrutador` puede ser una función que reciba como parámetros la U
             return new \aplicaciones\aplicacion\miEnrutador;
         }
 
-*Nota:* La URI siempre estará sanitizada y comenzará y finalizará con `/`.
+*Nota:* La *URI* siempre habrá sido previamente sanitizada y comenzará y finalizará con `/`.
 
-El valor predeterminado de `enrutador` es `enrutadorPredeterminado`.
+El valor predeterminado de `enrutador` es `predeterminado`.
 
 #### Enrutador para aplicaciones de una sola página
 
