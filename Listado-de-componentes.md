@@ -58,7 +58,17 @@
 
 ## ![](img/iconos/arbol.png) Arbol
 
-Genera una lista con formato de árbol o lista jerárquica (también conocido como *tree view*) a partir del origen de datos. El origen de datos debe ser un listado o *array* de objetos, donde cada objeto presente una propiedad que contenga, a su vez, el listado de objetos hijos. El nombre de esta propiedad se establece en la propiedad *Propiedad* (`propiedad`).
+Genera una lista con formato de árbol o lista jerárquica (también conocido como *tree view*) a partir del origen de datos. El origen de datos debe ser un listado o *array* de objetos, donde cada objeto presente una propiedad que contenga, a su vez, el listado de objetos hijos. El nombre de esta propiedad se establece en la propiedad *Propiedad* (`propiedad`). Ejemplo, asignando *Propiedad* igual a `subitems`:
+
+    componentes.miArbol.establecerDatos([
+        {
+            nombre: "Item 1",
+            subitems: [
+                { nombre: "Subitem 1" },
+                { nombre: "Subitem 2" }
+            ]
+        }
+    ]);
 
 El componente generará un `<ul>` anidado. El tema *Sistema* incluye estilos mejorados para este componente.
 
@@ -75,6 +85,18 @@ Nótese que los eventos, como *Click* (`click`), se ejecutarán *sobre el compon
 Esto solo es válido para los manejadores de eventos asignados directamente al componente. Los eventos en los hijos funcionan igual que en las estructuras de control ([Ver más](Controladores-JS)). En este último caso, el origen de datos del componente presenta los métodos adicionales `obtenerNivel()` y `obtenerRuta()`.
 
 En todos los casos, la **ruta** es una concatenación de los índices hasta el item, separados por punto (ejemplo `0.1.0`).
+
+**La forma correcta de utilizar campos dentro de un árbol** es asignándoles la propiedad *Propiedad valor* (`propiedadValor`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad valor* (`propiedadValor`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
+
+**Filtrar valor devuelto:**
+
+La propiedad *Valor devuelto* (`devuelve`) permite establecer si, al obtener el valor del componente (mediante `valor()`, `ui.obtenerValores()` o al enviar los datos al servidor), debe mantenerse la estructura anidada, o devolverse un listado plano de todos los elementos.
+
+La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluído en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
+
+ > *Nota:* Al utilizar la propiedad *Filtrar valor devuelto* con *Valor devuelto* igual a *Origen de datos actualizado* (`normal`), no se incluirá la descandencia de aquellos items que no coincidan con el filtro. Por el contrario, si *Valor devuelto* es *Listado plano* (`listado`), todos los ítems que coincidan con el filtro se incluirán en el valor devuelto, independientemente de si su ascendencia también está incluida o no.
+
+La propiedad *Devolver propiedades* (`filtrarPropiedades`) permite establecer el listado de nombres de propiedades (separadas por coma) que se deben incluir en cada item del valor (por defecto, el componente devuelve el objeto asignado).
 
 ## ![](img/iconos/archivo.png) Archivo (campo de carga de archivo)
 
@@ -127,7 +149,7 @@ El valor que se establezca al componente, ya sea mediante `establecerValores()` 
 
 *Este componente toma el valor asignado como origen de datos.*
 
-**La forma correcta de utilizar campos dentro de un bucle** es asignándoles la propiedad *Propiedad* (`propiedad`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad* (`propiedad`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
+**La forma correcta de utilizar campos dentro de un bucle** es asignándoles la propiedad *Propiedad valor* (`propiedadValor`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad valor* (`propiedadValor`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
 
 Ejemplo: Dado un bucle con un campo con Propiedad = `nombre`, cuando se le asigne el siguiente origen de datos:
 
@@ -152,6 +174,12 @@ Dado un campo con *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente
     { id:1, dato:2 }
 
 Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `dato`, su origen de datos efectivo será `{ id:1, dato:2 }` mientras que, al leer o establecer los valores, afectará la propiedad `dato`.
+
+**Filtrar valor devuelto:**
+
+La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluído en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
+
+La propiedad *Devolver propiedades* (`filtrarPropiedades`) permite establecer el listado de nombres de propiedades (separadas por coma) que se deben incluir en cada item del valor (por defecto, el componente devuelve el objeto asignado).
 
 ## ![](img/iconos/buscador.png) Buscador (campo de búsqueda)
 
@@ -382,7 +410,7 @@ Cada fila, al igual que toda su descendencia, tendrá asignado como origen de da
 
 *Este componente toma el valor asignado como origen de datos.*
 
-**La forma correcta de utilizar campos dentro de las celdas de la tabla** es asignándoles la propiedad *Propiedad* (`propiedad`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad* (`propiedad`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
+**La forma correcta de utilizar campos dentro de las celdas de la tabla** es asignándoles la propiedad *Propiedad valor* (`propiedadValor`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad valor* (`propiedadValor`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
 
 Ejemplo: Dada una tabla con una fila, una columna y una celda con un campo con Propiedad = `nombre`, cuando se le asigne el siguiente origen de datos:
 
@@ -407,6 +435,12 @@ Dado un campo con *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente
     { id:1, dato:2 }
 
 Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `dato`, su origen de datos efectivo será `{ id:1, dato:2 }` mientras que, al leer o establecer los valores, afectará la propiedad `dato`.
+
+**Filtrar valor devuelto:**
+
+La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluído en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
+
+La propiedad *Devolver propiedades* (`filtrarPropiedades`) permite establecer el listado de nombres de propiedades (separadas por coma) que se deben incluir en cada item del valor (por defecto, el componente devuelve el objeto asignado).
 
 ## ![](img/iconos/texto.png) Texto
 
