@@ -4,15 +4,15 @@ Componente concreto Importar.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `obtenerControlador()`
+### `obtenerControladorInterior()`
 **Devuelve:** [`controlador`](jsdoc-controlador)|`null`  
 Devuelve la instancia del controlador de la vista que contiene.
 
-### `obtenerVista()`
+### `obtenerVistaInterior()`
 **Devuelve:** [`componente`](jsdoc-componente)|`null`  
 Devuelve la instancia de la vista que contiene.
 
-### `obtenerNombreVista()`
+### `obtenerNombreVistaInterior()`
 **Devuelve:** `string`  
 Devuelve el nombre de la vista que contiene.
 

@@ -90,7 +90,7 @@ Componente concreto Menú contextual.
 ### [`componenteNavegacion`](jsdoc-componentenavegacion) \*
 Componente concreto Navegación.
 
-### [`componenteAlternar`](jsdoc-componentealternar) \*
+### [`componenteOpcion`](jsdoc-componenteopcion) \*
 Componente concreto Opción.
 
 ### [`componentePestana`](jsdoc-componentepestana) \*

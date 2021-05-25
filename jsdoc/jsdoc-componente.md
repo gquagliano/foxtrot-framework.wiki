@@ -51,9 +51,9 @@ Indica si la instancia ya fue inicializada.
 **Tipo:** `boolean`  
 Indica si la instancia ya fue preparado para editar el componente en el editor de vistas.
 
-### `nombreVista`
-**Tipo:** `string`  
-Nombre de la vista a la cual pertenece la instancia.
+### `vista`
+**Tipo:** [`componenteVista`](jsdoc-componentevista)  
+Vista a la cual pertenece la instancia.
 
 ### `datos`
 **Tipo:** `Object`  
@@ -105,16 +105,12 @@ Propiedades del componente concreto (a sobreescribir por el componente concreto)
 **Devuelve:** `string`  
 Devuelve el ID de la instancia.
 
-### `obtenerNombreVista()`
-**Devuelve:** `string`  
-Devuelve el nombre de la vista a la cual pertenece.
-
-### `establecerNombreVista(nombre)`
-Asigna el nombre de la vista a la cual pertenece el componente.  
+### `establecerVista(vista)`
+Asigna la vista a la cual pertenece el componente.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nombre de la vista. |  |  |
+| `vista` | [`componenteVista`](jsdoc-componentevista) | Instancia de la vista. |  |  |
 
 
 **Devuelve:** [`componente`](jsdoc-componente)
@@ -170,8 +166,13 @@ Establece el selector para el elemento, actualizando los estilos preexistentes.
 ### `obtenerElemento()`  
 Devuelve el elemento correspondiente a esta instancia, o uno nuevo si es una nueva instancia.
 
-### `obtenerCampo()`  
+### `obtenerCampo()`
+**Devuelve:** [`HTMLElement`](jsdoc-htmlelement)  
 Devuelve el elemento del campo de esta instancia.
+
+### `esCampo()`
+**Devuelve:** `boolean`  
+Devuelve si el componente es o no un campo.
 
 ### `obtenerContenedor()`  
 Devuelve el elemento correspondiente al contenedor de los hijos de esta instancia.
@@ -181,10 +182,6 @@ Devuelve un objeto con todos los parámetros de configuración.
 
 ### `esArrastrable()`  
 Determina si el componente debe poder arrastrarse para reposicionarse o no.
-
-### `obtenerPadre()`
-**Devuelve:** `Object`|`null`  
-Devuelve el componente padre.
 
 ### `establecerDatos(obj[,actualizar,dispersar,ignorarPropiedad])`
 Establece el origen de datos.  
@@ -270,6 +267,16 @@ Elimina el componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `descendencia` | `boolean` | Si está definido y es `true`, indica que se está eliminando el componente por ser descendencia de otro componente eliminado. Parámetro de uso interno; omitir al solicitar eliminar este componente. | Si |  |
+
+
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `establecerElemento(elem)`
+Establece el elemento del DOM correspondiente a esta instancia.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `elem` | `Node`\|`Element` | Elemento. |  |  |
 
 
 **Devuelve:** [`componente`](jsdoc-componente)
@@ -666,37 +673,13 @@ Oculta el componente (acceso directo a establecer la propiedad visibilidad=ocult
 **Devuelve:** [`componente`](jsdoc-componente)  
 Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).
 
-### `obtenerPadre([filtro])`
-Devuelve el componente padre o un componente de su ascendencia que coincida con el filtro.  
+### `obtenerHijos()`
+**Devuelve:** [`componente[]`](jsdoc-componente)  
+Devuelve un array de componentes hijos, o un listado de componentes de su descendencia que coincidan con el filtro.
 
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `filtro` | `Object` | Filtro para la búsqueda en la asecendencia. Si se omite, devolverá el padre del componente. | Si |  |
-#### Propiedades de `filtro`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `componente` | `string` | Tipo de componente. | Si |  |
-| `nombre` | `string` | Nombre del componente. | Si |  |
-| `elemento` | `Object` | Filtro por propiedades del elemento del DOM (filtro compatible con `Node.es()`). | Si |  |
-
-
-**Devuelve:** [`componente`](jsdoc-componente)
-
-### `obtenerHijos([filtro])`
-Devuelve un array de componentes hijos o un listado de componentes de su descendencia que coincidan con el filtro.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `filtro` | `Object` | Filtro para la búsqueda en la asecendencia. Si se omite, devolverá el padre del componente. | Si |  |
-#### Propiedades de `filtro`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `componente` | `string` | Tipo de componente. | Si |  |
-| `nombre` | `string` | Nombre del componente. | Si |  |
-| `elemento` | `Object` | Filtro por propiedades del elemento del DOM (filtro compatible con `Node.es()`). | Si |  |
-
-
-**Devuelve:** [`Componente[]`](jsdoc-componente)
+### `obtenerPadre()`
+**Devuelve:** [`componente`](jsdoc-componente)  
+Devuelve el componente padre.
 
 ### `mover(orden)`
 Mueve el componente a una nueva posición dentro del padre.  

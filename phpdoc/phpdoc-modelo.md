@@ -25,59 +25,103 @@ Guarda los valores actualmente asignados. Actualizará o creará el registro seg
 
 ### `oDonde()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `O` (`OR`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`). Ver `donde()` para información sobre los parámetros.
 
 ### `oxDonde()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `XOR` (*`O` exclusivo*). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*). Ver `donde()` para información sobre los parámetros.
 
 ### `yDonde()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `Y` (`AND`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`). Ver `donde()` para información sobre los parámetros.
+
+### `dondeNo()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición negada. Ver `donde()` para información sobre los parámetros.
 
 ### `oDondeNo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `O` (`OR`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
 
 ### `oxDondeNo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `XOR` (*`O` exclusivo*) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
 
 ### `yDondeNo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `Y` (`AND`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
+
+### `dondeComo()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
 
 ### `oDondeComo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `O` (`OR`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
 
 ### `oxDondeComo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `OX` (*`O` exclusivo*) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `OX` (*`O` exclusivo*) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
 
 ### `yDondeComo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `Y` (`AND`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+
+### `dondeNoComo()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
 
 ### `oDondeNoComo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `O` (`OR`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
 
 ### `oxDondeNoComo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `XOR` (*`O` exclusivo*) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
 
 ### `yDondeNoComo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega une condición `Y` (`AND`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+
+### `dondeEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+
+### `oDondeEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición `O` (`OR`) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+
+### `oxDondeEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición `XOR` (*`O` exclusivo*) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+
+### `yDondeEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición `Y` (`AND`) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+
+### `dondeNoEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
+
+### `oDondeNoEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición `O` (`OR`) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
+
+### `oxDondeNoEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición `XOR` (*`O` exclusivo*) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
+
+### `yDondeNoEn()`
+**Devuelve:** [`\modelo`](phpdoc-modelo)  
+Agrega una condición `Y` (`AND`) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
 
 ### `donde()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición Y.
+Agrega una condición `Y` (`AND`).
 
 ### `teniendo()`
 **Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición HAVING Y.
+Agrega una condición `HAVING` `Y` (`AND`).
 
 ### `dondeTeniendo()` (protegido)
 **Devuelve:** [`\modelo`](phpdoc-modelo)  

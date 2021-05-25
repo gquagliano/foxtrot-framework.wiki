@@ -1,4 +1,4 @@
-# `componenteAlternar`
+# `componenteOpcion`
 Componente concreto Opción.
 
 Extiende: [`componente`](jsdoc-componente)

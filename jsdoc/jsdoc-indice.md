@@ -9,7 +9,6 @@
 - [`calendario`](jsdoc-calendario)
 - [`componente`](jsdoc-componente)
 - [`componenteAgenda`](jsdoc-componenteagenda)
-- [`componenteAlternar`](jsdoc-componentealternar)
 - [`componenteArbol`](jsdoc-componentearbol)
 - [`componenteArchivo`](jsdoc-componentearchivo)
 - [`componenteBoton`](jsdoc-componenteboton)
@@ -38,6 +37,7 @@
 - [`componenteItemMenu`](jsdoc-componenteitemmenu)
 - [`componenteMenu`](jsdoc-componentemenu)
 - [`componenteNavegacion`](jsdoc-componentenavegacion)
+- [`componenteOpcion`](jsdoc-componenteopcion)
 - [`componentePestana`](jsdoc-componentepestana)
 - [`componentePestanas`](jsdoc-componentepestanas)
 - [`componenteTabla`](jsdoc-componentetabla)
@@ -68,4 +68,4 @@
 - [`Window`](jsdoc-externo-window)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 21 de Mayo de 2021*
+*Autogenerado por el script de documentación de Foxtrot el 25 de Mayo de 2021*

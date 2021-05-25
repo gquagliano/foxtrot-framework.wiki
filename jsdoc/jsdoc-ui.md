@@ -162,7 +162,7 @@ Crea una instancia de un componente dado su nombre.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `comp` | `Object`\|`string` | Nombre del componente u objeto que representa el componente, si se está creando un componente previamente guardado (desde JSON). |  |  |
-| `vista` | `string` | Nombre de la vista. | Si |  |
+| `vista` | [`componenteVista`](jsdoc-componentevista) | Instancia de la vista. | Si |  |
 
 
 **Devuelve:** [`Componente`](jsdoc-componente)
@@ -258,12 +258,12 @@ Elimina la instancia de un componente dado su ID, instancia, nombre o elemento d
 
 
 
-### `obtenerValores([nombreVista])`
+### `obtenerValores([vista])`
 Busca todos los componentes con nombre y devuelve un objeto con sus valores.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombreVista` | `string` | Nombre de la vista. Si se omite, se devolverán todos los campos de la página. | Si |  |
+| `vista` | [`componenteVista`](jsdoc-componentevista) | Instancia de la vista. Si se omite, o es `null`, se devolverán todos los campos de la página. | Si |  |
 
 
 **Devuelve:** `Object`
@@ -277,6 +277,26 @@ Establece los valores de todos los componentes cuyos nombres coincidan con las p
 | `nombreVista` | `string` | Nombre de la vista. Si se omite, se aplicará sobre todos los campos de la página. | Si |  |
 
 
+
+### `agregarComponente(componente)`
+Registra un componente en el almacén global `componentes`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | [`componente`](jsdoc-componente) | Instancia del componente. |  |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
+### `removerComponente(componente)`
+Remueve un componente del almacén global `componentes`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `componente` | [`componente`](jsdoc-componente) | Instancia del componente. |  |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
 
 ### `obtenerHtml([paginaCompleta])`
 Devuelve el HTML de la vista.  
@@ -322,13 +342,38 @@ Almacena el JSON para la vista principal.
 
 
 
-### `procesarJson(json[,controlador])`
+### `procesarJson(json[,controlador,vista,soloVista])`
 Inicializa la vista y sus componentes dado su json.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `json` | `Object` | Objeto (JSON de la vista decodificado). |  |  |
+| `json` | `Object`\|`string` | Objeto de la vista. |  |  |
 | `controlador` | [`controlador`](jsdoc-controlador) | Instancia del controlador de la vista. | Si |  |
+| `vista` | [`componenteVista`](jsdoc-componentevista) | Instancia de la vista. | Si |  |
+| `soloVista` | `boolean` | Si es `true`, buscará e inicializará únicamente el componente de la vista; `false`, solo los componentes excepto la vista; `null` (o la omisión del parámetro) procesará todos los componentes. | Si | `null` |
+
+
+**Devuelve:** `string`|`undefined`
+
+### `procesarJsonVista(json[,controlador])`
+Inicializa la vista dado su json.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `json` | `Object`\|`string` | Objeto de la vista. |  |  |
+| `controlador` | [`controlador`](jsdoc-controlador) | Instancia del controlador de la vista. | Si |  |
+
+
+**Devuelve:** [`componenteVista`](jsdoc-componentevista)
+
+### `procesarJsonComponentes(json[,controlador,vista])`
+Inicializa los componentes de la vista (excepto el componente Vista propiamente dicho) dado su json.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `json` | `Object`\|`string` | Objeto de la vista. |  |  |
+| `controlador` | [`controlador`](jsdoc-controlador) | Instancia del controlador de la vista. | Si |  |
+| `vista` | [`componenteVista`](jsdoc-componentevista) | Instancia de la vista. | Si |  |
 
 
 **Devuelve:** [`ui`](jsdoc-ui)
@@ -447,15 +492,17 @@ Devuelve el listado de controladores disponibles.
 ### `obtenerInstanciasControladores()`  
 Devuelve el listado de controladores instanciados.
 
-### `obtenerInstanciaControlador(nombre,principal)`
+### `obtenerInstanciaControlador(nombre[,principal,unico])`
 Busca y devuelve un controlador dado su nombre, creándolo si no existe.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` |  |  |  |  |
-| `principal` |  |  |  |  |
+| `nombre` | `string` | Nombre del controlador. |  |  |
+| `principal` | `boolean` | Determina si es el controlador de la vista principal. | Si | `false` |
+| `unico` | `boolean` | Si es `false`, devolverá la instancia existente en lugar de crear una nueva (*singleton*). | Si | `false` |
 
 
+**Devuelve:** [`controlador`](jsdoc-controlador)
 
 ### `obtenerInstanciaControladorVista(nombre)`
 Devuelve la instancia del controlador para la vista dada. No creará el controlador si no existe.  
@@ -723,12 +770,23 @@ Inicializa la vista y ejecuta su controlador.
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
-### `finalizarVista(nombre)`
+### `finalizarVista(vista)`
 Finaliza la ejecución de la vista e invoca el evento `fin` en su controlador y sus componentes.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `nombre` | `string` | Nombre de la vista. |  |  |
+| `vista` | [`componenteVista`](jsdoc-componentevista) | Vista. |  |  |
+
+
+**Devuelve:** [`ui`](jsdoc-ui)
+
+### `vistaFinalizada(vista)`
+Elimina todas las referencias a la vista, su controlador y sus componentes. Se espera el llamado a este método desde el controlador
+tras responder al evento `fin`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `vista` | [`componenteVista`](jsdoc-componentevista) | Vista. |  |  |
 
 
 **Devuelve:** [`ui`](jsdoc-ui)
@@ -875,25 +933,27 @@ Construye un cuadro de diálogo.
 | `modal` | `boolean` | Si es true, deshabilitará las posibilidades de cancelar el diálogo. | Si | `false` |
 | `sobreponer` | `boolean` | Si es true, se forzará que quede por encima de todo, incluso de la precarga. | Si | `false` |
 | `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `alerta`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`, `ok`, `problema-red`. | Si | `null` |
+| `destino` | `string`\|`Node`\|`Element` | Elemento de destino, dentro del cual se creará el diálogo. | Si | `document.body` |
 
 
-**Devuelve:** [`Dialogo`](jsdoc-dialogo)
+**Devuelve:** [`dialogo`](jsdoc-dialogo)
 
 ### `abrirDialogo(dialogo)`
 Abre un diálogo construido con construirDialogo().  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `dialogo` | [`Dialogo`](jsdoc-dialogo) |  |  |  |
+| `dialogo` | [`dialogo`](jsdoc-dialogo) |  |  |  |
 
 
+**Devuelve:** [`ui`](jsdoc-ui)
 
 ### `obtenerDialogoAbierto()`
 **Devuelve:** [`Dialogo`](jsdoc-dialogo)|`null`  
 Devuelve el diálogo actualmente abierto.
 
 ### `obtenerDialogosAbiertos()`
-**Devuelve:** [`Dialogo[]`](jsdoc-dialogo)  
+**Devuelve:** [`dialogo[]`](jsdoc-dialogo)  
 Devuelve todos los diálogos abiertos.
 
 ### `cerrarDialogo([dialogo,opcion,omitirAnimacion,eliminar])`
@@ -901,7 +961,7 @@ Cierra un diálogo construido con construirDialogo().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `dialogo` | [`Dialogo`](jsdoc-dialogo) | Diálogo. | Si |  |
+| `dialogo` | [`dialogo`](jsdoc-dialogo) | Diálogo. | Si |  |
 | `opcion` | `number` | Número de opción que cierra el diálogo, o NULL. | Si | `null` |
 | `omitirAnimacion` | `boolean` | Si es true, ierra el diálogo inmediatamente. | Si | `false` |
 | `eliminar` | `boolean` | Eliminar el diálogo luego de cerrar. Si se omite, se tomará de la configuración del diálogo. | Si |  |
@@ -914,7 +974,7 @@ Elimina o destruye un diálogo construido con construirDialogo().
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `dialogo` | [`Dialogo`](jsdoc-dialogo) |  |  |  |
+| `dialogo` | [`dialogo`](jsdoc-dialogo) |  |  |  |
 
 
 

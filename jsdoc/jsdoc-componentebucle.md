@@ -72,6 +72,10 @@ Devuelve o establece el valor del componente.
 
 **Devuelve:** `*`
 
+### `extraerValor()`
+**Devuelve:** `*`  
+Genera y devuelve el valor de retorno según las propiedades `filtrarPropiedades` y `filtrarItems`.
+
 ### `obtenerDatosActualizados()`
 **Devuelve:** `Object[]`  
 Devuelve el origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)

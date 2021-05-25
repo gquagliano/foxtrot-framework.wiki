@@ -98,9 +98,16 @@ Analiza un valor y devuelve el mismo valor procesado, o tal cual, según corresp
 
 **Devuelve:** `*`
 
-### `evaluar()`
-**Devuelve:** `*` Cuando la cadena contenga una única expresión, el valor de retorno puede ser cualquier tipo resultante de la misma. Cuando se trate de una cadena con múltiples expresiones, el retorno siempre será una cadena con las expresiones reemplazadas por sus valores.  
-Busca y ejecuta todas las expresiones presentes en una cadena. Las llaves pueden escaparse con \{ \} para evitar que una expresión sea evaluada.
+### `evaluar(cadena,retorno)`
+Busca y ejecuta todas las expresiones presentes en una cadena. Las llaves pueden escaparse con \{ \} para evitar que una expresión sea evaluada.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `cadena` | `string` | Cadena a analizar. |  |  |
+| `retorno` | `function`\|`null` | Función personalizada para el reemplazo de cada expresión hallada. Opcional (por defecto, ejecutará la expresión y la sustituirá por el resultado). |  |  |
+
+
+**Devuelve:** `*` Cuando la cadena contenga una única expresión, el valor de retorno puede ser cualquier tipo resultante de la misma. Cuando se trate de una cadena con múltiples expresiones, el retorno siempre será una cadena con las expresiones reemplazadas por sus valores.
 
 ### `esExpresion(obj)`
 Determina si un objeto es una expresión o no.  
@@ -121,4 +128,14 @@ Determina si una cadena probablemente contiene expresiones o no.
 
 
 **Devuelve:** `boolean`
+
+### `remover(valor)`
+Remueve todas las expresiones presentes en la cadena.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `valor` | `*` | Valor a evaluar. |  |  |
+
+
+**Devuelve:** `string`
 

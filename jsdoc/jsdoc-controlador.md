@@ -74,14 +74,8 @@ Establece la propiedad `aplicacion`.
 
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
-### `obtenerVista(vista)`
-Devuelve la instancia de la vista que está controlando actualmente.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `vista` | [`Componente`](jsdoc-componente) |  |  |  |
-
-
+### `obtenerVista()`  
+Devuelve la instancia de la vista que está controlando actualmente.
 
 ### `obtenerComponentes()`
 **Devuelve:** [`componente[]`](jsdoc-componente)  
@@ -97,13 +91,12 @@ Devuelve la instancia de un componente.
 
 **Devuelve:** [`componente`](jsdoc-componente)|`null`
 
-### `agregarComponente(componente[,nombre])`
+### `agregarComponente(componente)`
 Agrega la instancia del componente al repositorio.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `componente` | [`componente`](jsdoc-componente) | Componente. |  |  |
-| `nombre` | `string` | Si se especifica el nombre, será agregado a componentes en lugar de instanciasComponentes. | Si |  |
 
 
 **Devuelve:** [`controlador`](jsdoc-controlador)
@@ -113,7 +106,7 @@ Elimina las referencias a la instancia del componente.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `componente` | [`componente`](jsdoc-componente)\|`string` | Componente, instancia o nombre. |  |  |
+| `componente` | [`componente`](jsdoc-componente) | Componente. |  |  |
 
 
 **Devuelve:** [`controlador`](jsdoc-controlador)
@@ -186,7 +179,8 @@ Evento 'Tamaño'.
 Evento 'Listo'.
 
 ### `fin()`  
-Evento `fin`.
+Evento `fin`. Si se sobreescribe, debe invocar `this.prototipo.fin.call(this)` a fin de completar la limpieza. *Nota:* El evento
+`fin` no se puede detener.
 
 ### `navegacion(nombreVista)`
 Evento 'Navegación'.  
