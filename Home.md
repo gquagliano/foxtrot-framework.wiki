@@ -4,6 +4,8 @@
 
 ![](img/editor.jpg)
 
+**🌎 English version:** https://github.com/gquagliano/foxtrot-framework-en/wiki
+
 **Problemas:** https://github.com/gquagliano/foxtrot-framework/issues  
 **Foro y notas para desarrolladores:** https://github.com/gquagliano/foxtrot-framework/discussions  
 **Pendientes y propuestas:** https://github.com/gquagliano/foxtrot-framework/projects
