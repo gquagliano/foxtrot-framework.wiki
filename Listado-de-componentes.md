@@ -54,7 +54,58 @@
 
 ## ![](img/iconos/agenda.png) Agenda
 
-*Pendiente.*
+Representa una agenda diaria (solo un día) con eventos. Todos los eventos deben tener un horario inicial y un horario final; por el momento, no soporta eventos para *"todo el día"* o recordatorios.
+
+El origen de datos debe ser un listado de eventos, y se repetirá el contenido del componente por cada uno de ellos. En otras palabras, *todos* los componentes que se inserten dentro de la Agenda serán el contenido *de cada uno* de los eventos del día.
+
+ > **Nota:** Todas las fechas deben estar en tiempo *Epoch*. Cabe aclarar que esto implica que los horarios siempre se asumen UTC y son convertidos a hora local del cliente.
+
+Deben configurarse las propiedades de cada objeto a utilizar como fechas. Por defecto, serán `desde` y `hasta`. Si cualquiera de las dos fecha es indefinida, o no es numérica, se omitirá el elemento.
+
+Cada elemento autogenerado, al igual que toda su descendencia, tendrá asignado como origen de datos el elemento correspondiente de los datos del evento. Este objeto contará con el método `obtenerIndice()` que devolverá el índice del elemento. Esto es especialmente útil para procesar eventos en componentes, por ejemplo:
+
+    //Dentro del bucle se ha insertado un botón "Eliminar" con el evento Click = clickEliminar
+    this.clickEliminar=function(comp) {
+        var datos=comp.obtenerDatos(),
+            indice=datos.obtenerIndice();
+        componentes.agenda.removerElemento(indice);
+    };
+
+El valor que se establezca al componente, ya sea mediante `establecerValores()` en la ascendencia o en la vista, o mediante `valor()`, se utilizará como origen de datos.
+
+*Este componente toma el valor asignado como origen de datos.*
+
+**La forma correcta de utilizar campos dentro de la agenda** es asignándoles la propiedad *Propiedad valor* (`propiedadValor`) y *no* un nombre. Esto se debe a que, al duplicarse los componentes, la propiedad nombre produciría interferencia por existir múltiples componentes con el mismo nombre. Cada campo automáticamente tomará y devolverá su valor a partir del valor de *Propiedad valor* (`propiedadValor`). Este valor, además, puede ser un nombre de propiedad o una ruta (`propiedad.propiedad2`).
+
+Ejemplo: Insertando un campo con Propiedad = `descripcion`, cuando se le asigne a la agenda el siguiente origen de datos:
+
+    componentes.agenda.establecerDatos([
+        { desde:1623074400, hasta:1623076200, id:1, descripcion:"Reunión" },
+        { desde:1623079800, hasta:1623081600, id:2, descripcion:"Almuerzo"}
+    ]);
+
+Generará los dos eventos, cada uno con su campo; el primero con el valor `Reunión` y el segundo, `Almuerzo`. Cuando el primer campo se modifique por el valor `Reunión con Gabriel`, `componentes.agenda.valor()` devolverá:
+
+    [
+        { desde:1623074400, hasta:1623076200, id:1, descripcion:"Reunión con Gabriel" },
+        { desde:1623079800, hasta:1623081600, id:2, descripcion:"Almuerzo"}
+    ]
+
+Nótese que *la agenda sí debe tener nombre*, y por lo tanto el valor también se envía automáticamente al servidor (eventos `enviar:...` o `enviar-apl:...`) y se incluye en la salida de `ui.obtenerValores()`.
+
+En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el origen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. **Esto es particularmente útil en los componentes Desplegable**. Ejemplo:
+
+Dado un campo con *Propiedad* = `eventos`, cuando se asigne (o herede) el siguiente origen de datos:
+
+    { propiedadA:1, propiedadB:2, eventos:[...] }
+
+Los datos efectivamente asignados serán el listado asignado a `eventos` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `eventos`, su origen de datos efectivo será el objeto original pero, al leer o establecer los valores, afectará la propiedad `eventos`.
+
+**Filtrar valor devuelto:**
+
+La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluido en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
+
+La propiedad *Devolver propiedades* (`filtrarPropiedades`) permite establecer el listado de nombres de propiedades (separadas por coma) que se deben incluir en cada item del valor (por defecto, el componente devuelve el objeto asignado).
 
 ## ![](img/iconos/arbol.png) Arbol
 
@@ -92,9 +143,9 @@ En todos los casos, la **ruta** es una concatenación de los índices hasta el i
 
 La propiedad *Valor devuelto* (`devuelve`) permite establecer si, al obtener el valor del componente (mediante `valor()`, `ui.obtenerValores()` o al enviar los datos al servidor), debe mantenerse la estructura anidada, o devolverse un listado plano de todos los elementos.
 
-La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluído en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
+La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluido en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
 
- > *Nota:* Al utilizar la propiedad *Filtrar valor devuelto* con *Valor devuelto* igual a *Origen de datos actualizado* (`normal`), no se incluirá la descandencia de aquellos items que no coincidan con el filtro. Por el contrario, si *Valor devuelto* es *Listado plano* (`listado`), todos los ítems que coincidan con el filtro se incluirán en el valor devuelto, independientemente de si su ascendencia también está incluida o no.
+ > *Nota:* Al utilizar la propiedad *Filtrar valor devuelto* con *Valor devuelto* igual a *Origen de datos actualizado* (`normal`), no se incluirá la descendencia de aquellos items que no coincidan con el filtro. Por el contrario, si *Valor devuelto* es *Listado plano* (`listado`), todos los ítems que coincidan con el filtro se incluirán en el valor devuelto, independientemente de si su ascendencia también está incluida o no.
 
 La propiedad *Devolver propiedades* (`filtrarPropiedades`) permite establecer el listado de nombres de propiedades (separadas por coma) que se deben incluir en cada item del valor (por defecto, el componente devuelve el objeto asignado).
 
@@ -106,7 +157,7 @@ Permite realizar la carga de un archivo o múltiples archivos. El componente sub
 
 `archivo` Nombre del archivo almacenado en el directorio de temporales privados (constante `_temporalesPrivados`=.
 
-La propiedad *Multimedia* (`multimedia`) permite configurar el campo para que intente obtener audio, fotos o videos desde el dispositivo del cliente. Normalmente esto sólo funcionará en dispositivos móviles, permitiéndo seleccionar un archivo con normalidad cuando no sea soportado.
+La propiedad *Multimedia* (`multimedia`) permite configurar el campo para que intente obtener audio, fotos o videos desde el dispositivo del cliente. Normalmente esto sólo funcionará en dispositivos móviles, permitiendo seleccionar un archivo con normalidad cuando no sea soportado.
 
 El evento *Modificación* (`modificacion`) será invocado cuando el usuario seleccione o deseleccione un archivo. Luego, el evento *Listo* (`listo`) será invocado cuando la subida haya finalizado.
 
@@ -138,7 +189,7 @@ Cada elemento autogenerado, al igual que toda su descendencia, tendrá asignado 
     this.clickEliminar=function(comp) {
         var datos=comp.obtenerDatos(),
             indice=datos.obtenerIndice();
-        componentes.bucle.removerFila(indice);
+        componentes.bucle.removerElemento(indice);
     };
 
 El valor que se establezca al componente, ya sea mediante `establecerValores()` en la ascendencia o en la vista, o mediante `valor()`, se utilizará como origen de datos.
@@ -167,7 +218,7 @@ Producirá un listado con dos campos, el primero con el valor `Gabriel` y el seg
 
 Nótese que *el bucle sí debe tener nombre*, y por lo tanto el valor también se envía automáticamente al servidor (eventos `enviar:...` o `enviar-apl:...`) y se incluye en la salida de `ui.obtenerValores()`.
 
-En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el orgen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. **Esto es particularmente útil en los componentes Desplegable**. Ejemplo:
+En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el origen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. **Esto es particularmente útil en los componentes Desplegable**. Ejemplo:
 
 Dado un campo con *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente origen de datos:
 
@@ -177,7 +228,7 @@ Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra
 
 **Filtrar valor devuelto:**
 
-La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluído en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
+La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluido en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
 
 La propiedad *Devolver propiedades* (`filtrarPropiedades`) permite establecer el listado de nombres de propiedades (separadas por coma) que se deben incluir en cada item del valor (por defecto, el componente devuelve el objeto asignado).
 
@@ -193,7 +244,7 @@ Cuando la propiedad *Desplegable* (`desplegable`) esté activa, el usuario podr�
 
 Cuando sea necesario obtener un item específico (por ejemplo, al establecer el valor del campo), se enviará la solicitud con la propiedad `valor` (en lugar de `buscar`) y automáticamente se establecerá como valor del campo el primer elemento del listado de resultados.
 
-El método debe devolver los resultados **siempre** como un listado (array) de objetos, incluso cuando se trate de un único elemento. Cuando el método del cliente deba realizar llamados al servidor u otros procesos asíncronicos, puede devolver `null` para que el componente quede a la espera; cuando estén disponibles los resultados, debe invocarse `componente.establecerResultados(listado)` (donde `componente` es el nombre del campo de búsqueda).
+El método debe devolver los resultados **siempre** como un listado (array) de objetos, incluso cuando se trate de un único elemento. Cuando el método del cliente deba realizar llamados al servidor u otros procesos asincrónicos, puede devolver `null` para que el componente quede a la espera; cuando estén disponibles los resultados, debe invocarse `componente.establecerResultados(listado)` (donde `componente` es el nombre del campo de búsqueda).
 
 El campo mostrará las etiquetas de acuerdo a la propiedad *Propiedad a mostrar* (`propiedadEtiqueta`) y devolverá como valor la propiedad establecida en *Propiedad valor* (`propiedadValorItem`). Al establecer el valor del campo (`componente.valor(...)`), debe especificarse el valor de dicha propiedad. En ambos casos, puede ser el nombre de una propiedad de los objetos del listado, o una [expresión](Expresiones). Por defecto, la propiedad a mostrar es `titulo` y la propiedad valor `id`.
 
@@ -225,7 +276,7 @@ Cada celda define también el encabezado de la columna, el cual será generado a
 
 Oculta o muestra el contenido del componente de acuerdo a la propiedad *Condición* (`condicion`). Cuando no se asigne una condición, utilizará el valor asignado mediante `valor()`. Nótese que si el componente tiene nombre, recibirá el valor correspondiente, si existe, al establecer los datos del formulario.
 
-Es posible utilizar como condición cualquier [manejador de evento](Controladores-JS#manejadores-de-eventos), o una expresión la cual será evaluada cuando cambie el orgen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado ([Ver más](Expresiones)).
+Es posible utilizar como condición cualquier [manejador de evento](Controladores-JS#manejadores-de-eventos), o una expresión la cual será evaluada cuando cambie el origen de datos, se invoque `actualizar()` o se establezca el valor del componente. En las expresiones, `valor` contendrá el valor asignado ([Ver más](Expresiones)).
 
 El valor que se establezca al componente, ya sea mediante `establecerValores()` en la ascendencia o en la vista, o mediante `valor()`, se utilizará como origen de datos.
 
@@ -265,9 +316,9 @@ También es posible agrupar opciones (`<optgroup>`s) estableciendo la propiedad 
 
 *Nota:* Cuando se asignen grupos de arrays, el valor tendrá como prefijo el orden (comenzando de `0`) o el nombre del grupo al que pertenece el elemento, seguido de un `_`. Es decir que `valor()` devolverá `0_0` si está seleccionado el primer elemento del primer grupo, `1_0` para el primer elemento del segundo grupo, o `grupoA_0` si el grupo tiene asignada la propiedad `nombre` (=`"grupoA"`). Esto no es válido cuando los grupos sean objetos, en cuyo caso el valor será siempre *la propiedad clave*, la cual debe ser *única entre todos los grupos*.
 
-En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el orgen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. Ejemplo:
+En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el origen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. Ejemplo:
 
-Si el despletable tiene *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente origen de datos:
+Si el desplegable tiene *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente origen de datos:
 
     { id:1, dato:2 }
 
@@ -297,9 +348,9 @@ También admite el ingreso de fechas por teclado, con los siguientes formatos (d
 
 - `0` Será convertido al día del mes actual.
 - `0/0` Será convertido al día y mes del año actual.
-- `0/0/00` Será convertido a la fecha correspondiende, completando el año (`20..`).
+- `0/0/00` Será convertido a la fecha correspondiente, completando el año (`20..`).
 
-El campo devuelve (lo que es equivalente, también, a que envía al servidor) la fecha *epoch*, en formato numérico, a las 0:00 del día seleccionado. Asimismo, cuando se deba establecer una fecha, tanto desde el editor como mediante `valor()`, se debe especificar la fecha *epoch*. Esto busca elimianar cualquier duda o controversia en los formatos de fecha. Nótese que el *epoch* siempre es UTC.
+El campo devuelve (lo que es equivalente, también, a que envía al servidor) la fecha *epoch*, en formato numérico, a las 0:00 del día seleccionado. Asimismo, cuando se deba establecer una fecha, tanto desde el editor como mediante `valor()`, se debe especificar la fecha *epoch*. Esto busca eliminar cualquier duda o controversia en los formatos de fecha. Nótese que el *epoch* siempre es UTC.
 
 *Nota:* Por el momento, trabaja únicamente en formato *dia/mes/año de cuatro dígitos* o `j/n/Y`.
 
@@ -355,7 +406,7 @@ Cabe aclarar que el doble click iniciará la edición de texto, al igual que en 
 
 ## ![](img/iconos/menu.png) Menú desplegable o contextual
 
-Genera un menú independiente, inicialmente oculto, el cual puede utilizarse luego como menú desplegable cuando el usario interactúe con otro componente (por ejemplo, un botón) o como menú contextual (click secundario). Admite como hijos componentes Item de menú.
+Genera un menú independiente, inicialmente oculto, el cual puede utilizarse luego como menú desplegable cuando el usuario interactúe con otro componente (por ejemplo, un botón) o como menú contextual (click secundario). Admite como hijos componentes Item de menú.
 
 Nota: Los menús quedarán siembre visibles dentro el editor, a fin de poder visualizar y modificar los mismos, a menos que se oculten los elementos invisibles con el comando correspondiente de la barra de herramientas.
 
@@ -428,7 +479,7 @@ Producirá una tabla con dos filas, la primera con un campo con el valor `Gabrie
 
 Nótese que *la tabla sí debe tener nombre*, y por lo tanto el valor también se envía automáticamente al servidor (eventos `enviar:...` o `enviar-apl:...`) y se incluye en la salida de `ui.obtenerValores()`.
 
-En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el orgen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. **Esto es particularmente útil en los componentes Desplegable**. Ejemplo:
+En algunos casos puede ser necesario leer/establecer el valor en una propiedad determinada, pero sin filtrar el origen de datos asignado. Para estos casos existe la propiedad *Propiedad valor* (`propiedadValor`), que hace exactamente eso: Tiene prioridad sobre *Propiedad* (`propiedad`) en la recuperación/almacenamiento del valor del campo, pero no afecta en absoluto el origen de datos asignado. **Esto es particularmente útil en los componentes Desplegable**. Ejemplo:
 
 Dado un campo con *Propiedad* = `dato`, cuando se asigne (o herede) el siguiente origen de datos:
 
@@ -438,7 +489,7 @@ Los datos efectivamente asignados serán el valor `2` (ya que *Propiedad* filtra
 
 **Filtrar valor devuelto:**
 
-La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluído en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
+La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluido en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
 
 La propiedad *Devolver propiedades* (`filtrarPropiedades`) permite establecer el listado de nombres de propiedades (separadas por coma) que se deben incluir en cada item del valor (por defecto, el componente devuelve el objeto asignado).
 
