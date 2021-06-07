@@ -101,6 +101,14 @@ Dado un campo con *Propiedad* = `eventos`, cuando se asigne (o herede) el siguie
 
 Los datos efectivamente asignados serán el listado asignado a `eventos` (ya que *Propiedad* filtra el objeto). Pero si el campo tiene *Propiedad valor* = `eventos`, su origen de datos efectivo será el objeto original pero, al leer o establecer los valores, afectará la propiedad `eventos`.
 
+**Detectar clicks:**
+
+Al procesar el evento *Click* (`click`), al igual que cualquier otro evento del mouse o toques, del componente del lado del cliente, la función recibirá los dos parámetros estándar: La instancia del componente y el objeto del evento (`MouseEvent` en este caso). Pero el evento (segundo argumento) tendrá una propiedad adicional `fecha` con la fecha (y hora) de inicio de la franja horaria en la que se hizo el click, en tiempo Epoch.
+
+Al procesar el mismo del lado del servidor, el objeto recibido en el primer argumento presentará la propiedad `fecha`.
+
+Los clicks en los distintos elementos o eventos pueden trabajarse mediante los componentes hijos.
+
 **Filtrar valor devuelto:**
 
 La propiedad *Filtrar valor devuelto* (`filtrarItems`) permite establecer el nombre de una propiedad que debe evaluarse como verdadera (*[truthy](https://developer.mozilla.org/es/docs/Glossary/Truthy)*) en cada elemento a fin de ser incluido en el listado. Esta opción es útil si, por ejemplo, se agrega un campo de opción (*checkbox*) y se desea que el valor devuelto incluya solo aquellos items marcados, evitando tener que filtrar el resultado manualmente.
