@@ -60,7 +60,10 @@ El origen de datos debe ser un listado de eventos, y se repetirá el contenido d
 
  > **Nota:** Todas las fechas deben estar en tiempo *Epoch*. Cabe aclarar que esto implica que los horarios siempre se asumen UTC y son convertidos a hora local del cliente.
 
-Deben configurarse las propiedades de cada objeto a utilizar como fechas. Por defecto, serán `desde` y `hasta`. Si cualquiera de las dos fecha es indefinida, o no es numérica, se omitirá el elemento.
+Deben configurarse las propiedades de cada objeto a utilizar como valores de inicio y final del evento. Por defecto, serán `desde` y `hasta`. Si cualquiera de las dos fecha es indefinida, o no es numérica, se omitirá el elemento. Existen dos modos de indicar estos valores según la propiedad *Modo de origen* (`modo`):
+
+- *Fechas* (predeterminado): Ambas propiedades deben ser tiempo Epoch. Se requerirá que la propiedad *Fecha* (`fecha`) esté establecida y solo mostrará los eventos que correspondan al día indicado.
+- *Horas o minutos*: Ambas propiedades admiten tanto la hora como cadena en formato `H:mm` (siempre 24 hs.) o la cantidad *de minutos* desde las 0:00. Por ejemplo, `15:30` equivaldría a `930`.
 
 Cada elemento autogenerado, al igual que toda su descendencia, tendrá asignado como origen de datos el elemento correspondiente de los datos del evento. Este objeto contará con el método `obtenerIndice()` que devolverá el índice del elemento. Esto es especialmente útil para procesar eventos en componentes, por ejemplo:
 
@@ -108,6 +111,8 @@ Al procesar el evento *Click* (`click`), al igual que cualquier otro evento del 
 Al procesar el mismo del lado del servidor, el objeto recibido en el primer argumento presentará la propiedad `fecha`.
 
 Los clicks en los distintos elementos o eventos pueden trabajarse mediante los componentes hijos.
+
+*Nota:* El valor será la fecha completa (en tiempo Epoch) o el número de minutos dependiendo de la configuración de la propiedad *Modo de origen* (`modo`).
 
 **Filtrar valor devuelto:**
 
