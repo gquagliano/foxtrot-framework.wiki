@@ -63,7 +63,7 @@ El origen de datos debe ser un listado de eventos, y se repetirá el contenido d
 Deben configurarse las propiedades de cada objeto a utilizar como valores de inicio y final del evento. Por defecto, serán `desde` y `hasta`. Si cualquiera de las dos fecha es indefinida, o no es numérica, se omitirá el elemento. Existen dos modos de indicar estos valores según la propiedad *Modo de origen* (`modo`):
 
 - *Fechas* (predeterminado): Ambas propiedades deben ser tiempo Epoch. Se requerirá que la propiedad *Fecha* (`fecha`) esté establecida y solo mostrará los eventos que correspondan al día indicado.
-- *Horas o minutos*: Ambas propiedades admiten tanto la hora como cadena en formato `H:mm` (siempre 24 hs.) o la cantidad *de minutos* desde las 0:00. Por ejemplo, `15:30` equivaldría a `930`.
+- *Horas o minutos*: Ambas propiedades admiten tanto la hora como cadenas en formato `H:mm` (siempre 24 hs.) o la cantidad *de minutos* desde las 0:00. Por ejemplo, `15:30` equivaldría a `930`.
 
 Cada elemento autogenerado, al igual que toda su descendencia, tendrá asignado como origen de datos el elemento correspondiente de los datos del evento. Este objeto contará con el método `obtenerIndice()` que devolverá el índice del elemento. Esto es especialmente útil para procesar eventos en componentes, por ejemplo:
 
@@ -113,6 +113,31 @@ Al procesar el mismo del lado del servidor, el objeto recibido en el primer argu
 Los clicks en los distintos elementos o eventos pueden trabajarse mediante los componentes hijos.
 
 *Nota:* El valor será la fecha completa (en tiempo Epoch) o el número de minutos dependiendo de la configuración de la propiedad *Modo de origen* (`modo`).
+
+***Tip:* Construir un calendario semanal:**
+
+Pueden utilizarse múltiples componentes Agenda, o bien uno dentro de un componente *Bucle*. Los horarios desde - hasta pueden sincronizarse automáticamente (es decir, si un día se extiende, se alinearán los demás) mediante la propiedad *Grupo* (`grupo`) (todos los componentes que tengan en mismo valor en esta propiedad se sincronizarán entre sí). Utilizando un bucle, puede asignarse la propiedad *Propiedad valor* `propiedadValor` para obtener los eventos desde el origen de datos del bucle, por ejemplo:
+
+    componentes.bucleDias.establecerDatos([
+        {
+            dia:"Lunes",
+            eventos:[
+                { desde:..., hasta:..., descripcion:... },
+                { desde:..., hasta:..., descripcion:... },
+                { desde:..., hasta:..., descripcion:... },
+                ...
+            ]
+        },
+        {
+            dia:"Martes",
+            eventos:[
+                ...
+            ]
+        },
+        ...
+    ]);
+
+En este ejemplo, `bucleDias` sería un componente *Bucle* (podría contener una columna y, dentro, la agenda) y el componente *Agenda* debería tener *Propiedad valor* `propiedadValor` igual a `eventos` y *Grupo* `grupo`, algún valor arbitrario, como ser `semana`.
 
 **Filtrar valor devuelto:**
 
