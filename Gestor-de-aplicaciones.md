@@ -90,6 +90,8 @@ Crea un nuevo controlador de servidor (PHP). El nombre puede presentar `/` para 
 
 Crea las clases para un nuevo modelo de datos con su entidad. El nombre del modelo puede presentar `/` para crear las clases en un subdirectorio (el nombre de la entidad *no debe* tener `/`, residirá automáticamente en la misma ruta que el modelo).
 
+Es posible crear solo la clase de la entidad, sin implementar una clase concreta del modelo. Para ello, debe marcarse la opción *Crear solo la entidad*. En este caso, el nombre del modelo *no debe contener `/`*, y si se desea crear la entidad en un subdirectorio la ruta debe especificarse en el nombre *de la entidad* (lo opuesto al caso normal).
+
 *Nota:* Luego de agregar las propiedades a la clase de la entidad, se puede crear la tabla correspondiente en la base de datos mediante el comando Sincronizar.
 
 [Más información sobre la estrcutrura de las clases del ORM](Modelo-de-datos-y-ORM).
