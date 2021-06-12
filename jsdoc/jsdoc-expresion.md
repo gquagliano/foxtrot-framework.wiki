@@ -10,8 +10,6 @@ Intérprete de expresiones.
 | `expr` |  |  |  |  |
 
 
-
-
 ## Métodos
 
 ### `establecerObjeto(valor)`
@@ -20,7 +18,6 @@ Establece el valor de `obj` / `objeto` en la expresión.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. |  |  |
-
 
 **Devuelve:** [`expresion`](jsdoc-expresion)
 
@@ -31,7 +28,6 @@ Establece el valor de `this` para que, si la expresión devuelve una función, e
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. |  |  |
 
-
 **Devuelve:** [`expresion`](jsdoc-expresion)
 
 ### `establecerValor(valor)`
@@ -40,7 +36,6 @@ Establece el valor de `valor` / `val` en la expresión.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. |  |  |
-
 
 **Devuelve:** [`expresion`](jsdoc-expresion)
 
@@ -51,7 +46,6 @@ Establece el valor de `controlador` en la expresión.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. |  |  |
 
-
 **Devuelve:** [`expresion`](jsdoc-expresion)
 
 ### `establecerComponente(valor)`
@@ -60,7 +54,6 @@ Establece el valor de `componente` en la expresión.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. |  |  |
-
 
 **Devuelve:** [`expresion`](jsdoc-expresion)
 
@@ -71,7 +64,6 @@ Establece el valor de `componentes` en la expresión.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. |  |  |
 
-
 **Devuelve:** [`expresion`](jsdoc-expresion)
 
 ### `establecerExpresion(expr)`
@@ -81,12 +73,11 @@ Establece la expresión a analizar.
 |--|--|--|--|--|
 | `expr` |  |  |  |  |
 
-
 **Devuelve:** [`expresion`](jsdoc-expresion)
 
 ### `ejecutar()`
-**Devuelve:** `*`  
-Ejecuta la expresión.
+Ejecuta la expresión.  
+**Devuelve:** `*`
 
 ### `analizarValor(valor)`
 Analiza un valor y devuelve el mismo valor procesado, o tal cual, según corresponda por su tipo.  
@@ -94,7 +85,6 @@ Analiza un valor y devuelve el mismo valor procesado, o tal cual, según corresp
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a analizar. |  |  |
-
 
 **Devuelve:** `*`
 
@@ -106,7 +96,6 @@ Busca y ejecuta todas las expresiones presentes en una cadena. Las llaves pueden
 | `cadena` | `string` | Cadena a analizar. |  |  |
 | `retorno` | `function`\|`null` | Función personalizada para el reemplazo de cada expresión hallada. Opcional (por defecto, ejecutará la expresión y la sustituirá por el resultado). |  |  |
 
-
 **Devuelve:** `*` Cuando la cadena contenga una única expresión, el valor de retorno puede ser cualquier tipo resultante de la misma. Cuando se trate de una cadena con múltiples expresiones, el retorno siempre será una cadena con las expresiones reemplazadas por sus valores.
 
 ### `esExpresion(obj)`
@@ -115,7 +104,6 @@ Determina si un objeto es una expresión o no.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `*` | Valor a evaluar. |  |  |
-
 
 **Devuelve:** `boolean`
 
@@ -126,7 +114,6 @@ Determina si una cadena probablemente contiene expresiones o no.
 |--|--|--|--|--|
 | `obj` | `*` | Valor a evaluar. |  |  |
 
-
 **Devuelve:** `boolean`
 
 ### `remover(valor)`
@@ -135,7 +122,6 @@ Remueve todas las expresiones presentes en la cadena.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a evaluar. |  |  |
-
 
 **Devuelve:** `string`
 

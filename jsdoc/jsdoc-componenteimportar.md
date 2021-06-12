@@ -5,30 +5,27 @@ Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
 ### `obtenerControladorInterior()`
-**Devuelve:** [`controlador`](jsdoc-controlador)|`null`  
-Devuelve la instancia del controlador de la vista que contiene.
+Devuelve la instancia del controlador de la vista que contiene.  
+**Devuelve:** [`controlador`](jsdoc-controlador)|`null`
 
 ### `obtenerVistaInterior()`
-**Devuelve:** [`componente`](jsdoc-componente)|`null`  
-Devuelve la instancia de la vista que contiene.
+Devuelve la instancia de la vista que contiene.  
+**Devuelve:** [`componente`](jsdoc-componente)|`null`
 
 ### `obtenerNombreVistaInterior()`
-**Devuelve:** `string`  
-Devuelve el nombre de la vista que contiene.
+Devuelve el nombre de la vista que contiene.  
+**Devuelve:** `string`
 
 ### `cargando()`
-**Devuelve:** `boolean`  
-Devuelve `true` si se encuentra en curso la carga de una vista.
+Devuelve `true` si se encuentra en curso la carga de una vista.  
+**Devuelve:** `boolean`
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
-### `listo()`  
-Evento Listo.
-
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+### `listo()`
+Evento Listo.  
 ### `eventoExterno(valor,evento)`
 Recepción de eventos externos.  
 
@@ -37,11 +34,9 @@ Recepción de eventos externos.
 | `valor` | `*` |  |  |  |
 | `evento` | `Object` |  |  |  |
 
-
-
 ### `actualizar()`
-**Devuelve:** [`componenteImportar`](jsdoc-componenteimportar)  
-Actualiza el componente y la vista que contiene.
+Actualiza el componente y la vista que contiene.  
+**Devuelve:** [`componenteImportar`](jsdoc-componenteimportar)
 
 ### `navegacion(nombreNuevaVista)`
 Evento 'navegación'.  
@@ -50,11 +45,9 @@ Evento 'navegación'.
 |--|--|--|--|--|
 | `nombreNuevaVista` | `string` |  |  |  |
 
-
-
 ### `abortar()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Aborta la carga en curso.
+Aborta la carga en curso.  
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `cargarVista(nombre)`
 Inicia la carga de una vista.  
@@ -62,7 +55,6 @@ Inicia la carga de una vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` |  |  |  |
-
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
@@ -73,7 +65,6 @@ Cierra la vista actual.
 |--|--|--|--|--|
 | `retorno` | `function` |  |  |  |
 
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `valor([valor])`
@@ -83,9 +74,7 @@ Devuelve o establece los valores de la vista que contiene.
 |--|--|--|--|--|
 | `valor` | `Object` | Valores a establecer. | Si |  |
 
-
-
 ### `obtenerValores()`
-**Devuelve:** `Object`  
-Devuelve los valores de la vista que contiene.
+Devuelve los valores de la vista que contiene.  
+**Devuelve:** `Object`
 

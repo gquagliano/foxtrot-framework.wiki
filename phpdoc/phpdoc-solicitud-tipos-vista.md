@@ -6,8 +6,8 @@ Extiende: [`\tipoSolicitud`](phpdoc-tiposolicitud)
 ## Métodos
 
 ### `ejecutar()`
-**Devuelve:** [`\tipoSolicitud\tipos\vista`](phpdoc-tiposolicitud-tipos-vista)  
-Ejecuta la solicitud.
+Ejecuta la solicitud.  
+**Devuelve:** [`\tipoSolicitud\tipos\vista`](phpdoc-tiposolicitud-tipos-vista)
 
 ### `es($url,$parametros)` (estático)
 Determina si los parámetros dados a una solicitud de este tipo.  
@@ -17,12 +17,11 @@ Determina si los parámetros dados a una solicitud de este tipo.
 | `$url` | `string` | URL |  |  |
 | `$parametros` | `object` | Parámetros de la solicitud. |  |  |
 
-
 **Devuelve:** `bool`
 
 ### `obtenerVista()`
-**Devuelve:** `string`  
-Devuelve el nombre de la vista solicitada
+Devuelve el nombre de la vista solicitada  
+**Devuelve:** `string`
 
 ### `establecerVista($nombre)`
 Establece el nombre de la vista.  
@@ -30,7 +29,6 @@ Establece el nombre de la vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` | Nombre de la vista. |  |  |
-
 
 **Devuelve:** [`\tipoSolicitud\tipos\vista`](phpdoc-tiposolicitud-tipos-vista)
 

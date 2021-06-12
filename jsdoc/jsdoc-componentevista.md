@@ -17,7 +17,6 @@ Asigna el controlador de la vista.
 |--|--|--|--|--|
 | `controlador` | [`controlador`](jsdoc-controlador) | Instancia del controlador. |  |  |
 
-
 **Devuelve:** [`componenteVista`](jsdoc-componentevista)
 
 ### `establecerNombreVista(nombre)`
@@ -27,20 +26,19 @@ Establece el nombre de la vista.
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre. |  |  |
 
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `obtenerNombreVista()`
-**Devuelve:** `string`  
-Devuelve el nombre de la vista.
+Devuelve el nombre de la vista.  
+**Devuelve:** `string`
 
 ### `establecerPrincipal()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Establece que esta vista es la vista principal.
+Establece que esta vista es la vista principal.  
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `esPrincipal()`
-**Devuelve:** `boolean`  
-Devuelve si la vista es la vista principal.
+Devuelve si la vista es la vista principal.  
+**Devuelve:** `boolean`
 
 ### `agregarComponente(componente)`
 Agrega un componente a la descendencia de esta instancia.  
@@ -48,7 +46,6 @@ Agrega un componente a la descendencia de esta instancia.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `componente` | [`componente`](jsdoc-componente) | Componente a agregar. |  |  |
-
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
@@ -59,16 +56,14 @@ Remueve un componente de la descendencia de esta instancia.
 |--|--|--|--|--|
 | `componente` | [`componente`](jsdoc-componente) | Componente a remover. |  |  |
 
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `inicializar()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Inicializa la instancia.
+Inicializa la instancia.  
+**Devuelve:** [`componente`](jsdoc-componente)
 
-### `restaurar()`  
-Inicializa la instancia en base a su ID y sus parámetros.
-
+### `restaurar()`
+Inicializa la instancia en base a su ID y sus parámetros.  
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente tras la modificación de una propiedad.  
 
@@ -79,8 +74,6 @@ Actualiza el componente tras la modificación de una propiedad.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-
-
 ### `actualizar([actualizarHijos])`
 Actualiza toda la vista. Este método no redibuja los componentes ni reasigna todas sus propiedades. Está diseñado para poder
 solicitar a los componentes que se refresquen o vuelvan a cargar determinadas propiedades, como el origen de datos.  
@@ -89,10 +82,9 @@ solicitar a los componentes que se refresquen o vuelvan a cargar determinadas pr
 |--|--|--|--|--|
 | `actualizarHijos` | `boolean` | Determina si se debe desencadenar la actualización de la descendencia del componente. | Si | `true` |
 
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `obtenerHijos()`
-**Devuelve:** [`componente[]`](jsdoc-componente)  
-Devuelve un listado de componentes hijos (descendencia directa).
+Devuelve un listado de componentes hijos (descendencia directa).  
+**Devuelve:** [`componente[]`](jsdoc-componente)
 

@@ -12,6 +12,6 @@ Extiende: [`\enrutador`](phpdoc-enrutador)
 ## Métodos
 
 ### `analizar()`
-**Devuelve:** [`\enrutador`](phpdoc-enrutador)  
-Analiza la URL provista, estableciendo las propiedades del entutador.
+Analiza la URL provista, estableciendo las propiedades del entutador.  
+**Devuelve:** [`\enrutador`](phpdoc-enrutador)
 

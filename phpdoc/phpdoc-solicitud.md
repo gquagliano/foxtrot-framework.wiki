@@ -3,15 +3,12 @@ Clase de gestión de la solicitud.
 
 ## Métodos
 
-### `incializar()` (estático)  
-Inicializa la clase.
-
-### `procesarOptions()` (estático)  
-Procesa una solicitud OPTIONS (verbo HTTP), si corresponde.
-
-### `procesarParametros()` (protegido, estático)  
-Procesa y almacena los parámetros de la solicitud.
-
+### `incializar()` (estático)
+Inicializa la clase.  
+### `procesarOptions()` (estático)
+Procesa una solicitud OPTIONS (verbo HTTP), si corresponde.  
+### `procesarParametros()` (protegido, estático)
+Procesa y almacena los parámetros de la solicitud.  
 ### `obtenerTodo(&$destino,$nombres,$tipo)` (protegido, estático)
 Obtiene todos los parámetros disponibles en la solicitud.  
 
@@ -21,18 +18,14 @@ Obtiene todos los parámetros disponibles en la solicitud.
 | `$nombres` | `array` |  |  |  |
 | `$tipo` | `int` |  |  |  |
 
-
-
-### `procesarArgv()` (protegido, estático)  
-Procesa los argumentos de la línea de comandos.
-
+### `procesarArgv()` (protegido, estático)
+Procesa los argumentos de la línea de comandos.  
 ### `obtenerNombre($nombre)` (protegido, estático)
 Devuelve un nombre de parámetro sanitizado y sin guiones (nombre-param -> nombreParam).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` | `string` |  |  |  |
-
 
 **Devuelve:** `string`
 
@@ -45,12 +38,10 @@ Establece un encabezado en la respuesta HTTP.
 | `$valor` | `string` | Valor a establecer. |  |  |
 | `$respuesta` | `int` | Código de respuesta. | Si | `null` |
 
-
-
 ### `obtenerParametros()` (estático)
-**Devuelve:** `object`  
 Devuelve los parámetros de la URI actual (`GET`). En el caso de estar ejecutándose desde la línea de comandos, devolverá los argumentos con nombre. Nota: Los nombres
-con guiones serás convertidos con al formato nombre-param -> nombreParam.
+con guiones serás convertidos con al formato nombre-param -> nombreParam.  
+**Devuelve:** `object`
 
 ### `establecerParametros($parametros)` (estático)
 Agrega parámetros a la solicitud.  
@@ -59,8 +50,6 @@ Agrega parámetros a la solicitud.
 |--|--|--|--|--|
 | `$parametros` | `array` | Parámetros a agregar. |  |  |
 
-
-
 ### `removerParametros($parametros)` (estático)
 Remueve parámetros de la solicitud.  
 
@@ -68,12 +57,10 @@ Remueve parámetros de la solicitud.
 |--|--|--|--|--|
 | `...$parametros` |  |  |  |  |
 
-
-
 ### `obtenerCuerpo()` (estático)
-**Devuelve:** `object`  
 Devuelve los parámetros del cuerpo de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Los nombres
-con guiones serás convertidos con al formato nombre-param -> nombreParam.
+con guiones serás convertidos con al formato nombre-param -> nombreParam.  
+**Devuelve:** `object`
 
 ### `establecerCuerpo($parametros)` (estático)
 Agrega parámetros al cuerpo de la solicitud.  
@@ -82,8 +69,6 @@ Agrega parámetros al cuerpo de la solicitud.
 |--|--|--|--|--|
 | `$parametros` | `array` | Parámetros a agregar. |  |  |
 
-
-
 ### `removerCuerpo($parametros)` (estático)
 Remueve parámetros del cuerpo de la solicitud.  
 
@@ -91,16 +76,14 @@ Remueve parámetros del cuerpo de la solicitud.
 |--|--|--|--|--|
 | `...$parametros` |  |  |  |  |
 
-
-
 ### `obtenerArchivos()` (estático)
-**Devuelve:** `object`  
-Devuelve los archivos adjuntos en la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.
+Devuelve los archivos adjuntos en la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.  
+**Devuelve:** `object`
 
 ### `obtenerCookies()` (estático)
-**Devuelve:** `object`  
 Devuelve las cookies de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Los nombres
-con guiones serás convertidos con al formato nombre-param -> nombreParam.
+con guiones serás convertidos con al formato nombre-param -> nombreParam.  
+**Devuelve:** `object`
 
 ### `establecerCookie($nombre,$valor[,$expira,$ruta,$dominio])` (estático)
 Agrega una cookie.  
@@ -113,8 +96,6 @@ Agrega una cookie.
 | `$ruta` | `string` |  | Si | `null` |
 | `$dominio` | `string` |  | Si | `null` |
 
-
-
 ### `removerCookie($nombres)` (estático)
 Remueve una cookie.  
 
@@ -122,14 +103,12 @@ Remueve una cookie.
 |--|--|--|--|--|
 | `...$nombres` |  |  |  |  |
 
-
-
 ### `obtenerMétodo()` (estático)
-**Devuelve:** `string`  
-Devuelve el método de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.
+Devuelve el método de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.  
+**Devuelve:** `string`
 
 ### `obtenerEncabezados()` (estático)
-**Devuelve:** `object`  
 Devuelve los encabezados HTTP de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Las claves
-con guiones serás convertidas con al formato nombre-param -> nombreParam (ejemplo: Content-Type -> contentType).
+con guiones serás convertidas con al formato nombre-param -> nombreParam (ejemplo: Content-Type -> contentType).  
+**Devuelve:** `object`
 

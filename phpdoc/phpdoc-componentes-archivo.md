@@ -15,7 +15,6 @@ Almacena un archivo recibido en su ubicación final. Devuelve la ruta final.
 | `$nombre` | `string` | Nombre de destino. Por defecto, se utilizará el nombre recibido desde el cliente, sanitizado. | Si | `null` |
 | `$codificar` | `bool` | Codificar el archivo en destino. | Si | `false` |
 
-
 **Devuelve:** `string`
 
 ### `recibirArchivos($archivos,$ext[,$destino,$retornoError,$codificar])`
@@ -29,7 +28,6 @@ nombre local respectivamente.
 | `$destino` | `string` | Ruta de destino. | Si | `null` |
 | `$retornoError` | `callable` | Función a invocar en caso de un archivo inválido. Recibirá los parámetros del archivo como argumento. | Si | `null` |
 | `$codificar` | `bool` | Codificar el archivo en destino. | Si | `false` |
-
 
 **Devuelve:** `object[]`
 

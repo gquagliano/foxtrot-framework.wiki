@@ -36,7 +36,6 @@ Envía un mensaje de email.
 | `embeber` | `array` | Listado de imagenes a embeber. Array de objetos [ruta,cid]. |
 | `alternativo` | `string` | Texto alternativo. |
 
-
 **Devuelve:** `bool`
 
 ### `generarAlternativo($html)` (protegido)
@@ -45,7 +44,6 @@ Genera y devuelve el texto alternativo a partir del código HTML.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$html` | `string` |  |  |  |
-
 
 **Devuelve:** `string`
 

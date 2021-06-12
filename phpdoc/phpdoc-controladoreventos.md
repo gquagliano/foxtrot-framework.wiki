@@ -9,6 +9,5 @@ Instancia de la clase de la aplicación.
 
 ## Métodos
 
-### `__construct()`  
-Constructor.
-
+### `__construct()`
+Constructor.  

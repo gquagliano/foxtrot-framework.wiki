@@ -18,8 +18,8 @@ Instancia de `modulo`.
 ## Métodos
 
 ### `obtenerServidor()`
-**Devuelve:** [`Servidor`](jsdoc-servidor)  
-Devuelve la instancia del gestor de la interfaz con el servidor.
+Devuelve la instancia del gestor de la interfaz con el servidor.  
+**Devuelve:** [`Servidor`](jsdoc-servidor)
 
 ### `fabricarModulo(fn)`
 Fabrica una instancia de un módulo concreto dada su función.  
@@ -28,10 +28,9 @@ Fabrica una instancia de un módulo concreto dada su función.
 |--|--|--|--|--|
 | `fn` |  |  |  |  |
 
-
 **Devuelve:** [`modulo`](jsdoc-modulo)
 
 ### `inicializar()`
-**Devuelve:** [`modulo`](jsdoc-modulo)  
-Inicializa la instancia tras ser creada.
+Inicializa la instancia tras ser creada.  
+**Devuelve:** [`modulo`](jsdoc-modulo)
 

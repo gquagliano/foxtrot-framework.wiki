@@ -12,16 +12,16 @@ Extiende: [`\datos\bd`](phpdoc-datos-bd)
 ## Métodos
 
 ### `fabricarConstructor()`
-**Devuelve:** [`\mysqli\constructor`](phpdoc-mysqli-constructor)  
-Fabrica y devuelve una instancia del constructor de consultas.
+Fabrica y devuelve una instancia del constructor de consultas.  
+**Devuelve:** [`\mysqli\constructor`](phpdoc-mysqli-constructor)
 
 ### `conectar()`
-**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)  
-Abre la conexión a la base de datos.
+Abre la conexión a la base de datos.  
+**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `desconectar()`
-**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)  
-Cierra la conexión a la base de datos.
+Cierra la conexión a la base de datos.  
+**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `comenzarTransaccion($modo)`
 Abre una transacción.  
@@ -30,16 +30,15 @@ Abre una transacción.
 |--|--|--|--|--|
 | `$modo` |  |  |  |  |
 
-
 **Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `finalizarTransaccion()`
-**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)  
-Finaliza la transacción.
+Finaliza la transacción.  
+**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `descartarTransaccion()`
-**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)  
-Revierte y descarta la transacción.
+Revierte y descarta la transacción.  
+**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `bloquear($modo,$tablas[,$alias])`
 Bloquea las tablas.  
@@ -49,7 +48,6 @@ Bloquea las tablas.
 | `$modo` | `string` | Modo: 'bd::soloLectura' o 'bd::lecturaEscritura'. |  |  |
 | `$tablas` | `array` | Tablas a bloquear. Cada elemento puede ser una cadena (nombre de la tabla) o un arreglo [tabla,alias]. |  |  |
 | `$alias` | `null` | No aplica. | Si | `null` |
-
 
 **Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
@@ -62,12 +60,11 @@ Bloquea las tablas.
 | `$tablas` | `string` | Nombre de la tabla a bloquear (solo una). |  |  |
 | `$alias` | `string` | Alias (solo uno). | Si | `null` |
 
-
 **Devuelve:** [`\datos\bd`](phpdoc-datos-bd)
 
 ### `desbloquear()`
-**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)  
-Desbloquea las tablas.
+Desbloquea las tablas.  
+**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `consulta($q[,$parametros,$tipos])`
 Ejecuta una consulta MySQL y devuelve una instancia de resultado. Pueden utilizarse parámetros con nombre precedidos por `@` y la cadena `#__` previo a un nombre
@@ -78,7 +75,6 @@ de tabla representando el prefijo.
 | `$q` |  |  |  |  |
 | `$parametros` |  |  | Si | `null` |
 | `$tipos` |  |  | Si | `null` |
-
 
 **Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)
 
@@ -91,7 +87,6 @@ de tabla representando el prefijo.
 | `$q` |  |  |  |  |
 | `$parametros` |  |  | Si | `null` |
 | `$tipos` |  |  | Si | `null` |
-
 
 **Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
@@ -106,7 +101,6 @@ Reemplaza las variables `@foo` por `?` y los prefijos de tabla `#__`, rellenando
 | `&$parametros` | `array` | Salida de los parámetros en orden. | Si | `null` |
 | `&$tiposParametros` | `string` | Cadena de tipos para `$parametros`. | Si | `null` |
 
-
 **Devuelve:** `string`
 
 ### `reemplazarVariables_procesarBufer($bufer,$variables,$tipos,$parametros,$tiposParametros)` (protegido)
@@ -120,7 +114,6 @@ Proceso intermedio de `reemplazarVariables()`.
 | `$parametros` | `array` |  |  |  |
 | `$tiposParametros` | `array` |  |  |  |
 
-
 **Devuelve:** `string`
 
 ### `establecer($resultado)`
@@ -130,12 +123,11 @@ Establece el resultado de una consulta anterior (ej. una consulta preparada) par
 |--|--|--|--|--|
 | `$resultado` | [`\mysqli\resultado`](phpdoc-mysqli-resultado) | Resultado. |  |  |
 
-
 **Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `ejecutar()`
-**Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)  
-Ejecuta una sentencia preparada y devuelve una instancia de resultado.
+Ejecuta una sentencia preparada y devuelve una instancia de resultado.  
+**Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)
 
 ### `estimarTipo($valor)` (protegido)
 Estima el tipo para un valor dado.  
@@ -143,7 +135,6 @@ Estima el tipo para un valor dado.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$valor` | `mixed` | Valor a evaluar. |  |  |
-
 
 **Devuelve:** `string`
 
@@ -155,7 +146,6 @@ Asigna nuevos parámetros a una sentencia preparada.
 | `$parametros` | `array` | Array de parámetros ordenados. |  |  |
 | `$tipos` | `string` | Cadena de tipos (`i`, `d`, `s`, `b`). Opcional, si se omite, se autodetectarán los tipos. | Si | `null` |
 
-
 **Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `actualizarParametros($parametros)`
@@ -165,12 +155,11 @@ Actualiza los valores de los parámetros para volver a ejecutar la consulta prep
 |--|--|--|--|--|
 | `$parametros` |  |  |  |  |
 
-
 **Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `liberar()`
-**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)  
-Destruye la sentencia preparada.
+Destruye la sentencia preparada.  
+**Devuelve:** [`\mysqli\bd`](phpdoc-mysqli-bd)
 
 ### `escape($cadena)`
 Escapa los caracteres especiales de una cadena para usarla en una sentencia SQL, tomando en cuenta el conjunto de caracteres
@@ -179,7 +168,6 @@ actual de la conexión.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cadena` | `string` |  |  |  |
-
 
 **Devuelve:** `string`
 

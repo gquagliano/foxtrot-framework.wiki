@@ -13,6 +13,5 @@ Devuelve el código SQL de la condición.
 | `$condicionPrevia` | [`\datos\condicion`](phpdoc-datos-condicion) | Condición previa, o `null`. | Si | `null` |
 | `$incluirAlias` | `bool` | Incluir los alias de campos en la salida. | Si | `true` |
 
-
 **Devuelve:** `string`
 

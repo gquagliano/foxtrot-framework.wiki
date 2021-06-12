@@ -19,12 +19,11 @@ Crea un nuevo archivo PDF.
 | `$formato` | `string` | Formato de página. | Si | `'A4'` |
 | `$config` | `array` | Parámetros de configuración adicionales. | Si | `null` |
 
-
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
 ### `obtenerInstancia()`
-**Devuelve:** [`\Mpdf\Mpdf`](phpdoc-mpdf-mpdf)  
-Devuelve la instancia de mPDF.
+Devuelve la instancia de mPDF.  
+**Devuelve:** [`\Mpdf\Mpdf`](phpdoc-mpdf-mpdf)
 
 ### `escribirHtml($html)`
 Escribe el código HTML en el archivo PDF.  
@@ -32,7 +31,6 @@ Escribe el código HTML en el archivo PDF.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$html` |  |  |  |  |
-
 
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
@@ -43,12 +41,11 @@ Agrega un salto de página.
 |--|--|--|--|--|
 | `$formato` | `string` | Formato de la nueva página. | Si | `'A4'` |
 
-
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
 ### `enviar()`
-**Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)  
-Envía el archivo PDF al cliente.
+Envía el archivo PDF al cliente.  
+**Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
 ### `guardar($ruta)`
 Guarda el archivo PDF.  
@@ -56,7 +53,6 @@ Guarda el archivo PDF.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$ruta` | `string` | Ruta absoluta de destino. |  |  |
-
 
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
@@ -68,7 +64,6 @@ Establece un texto de marca de agua.
 | `$texto` | `string` | Texto. |  |  |
 | `$config` | `array` | Configuración adicional. | Si | `null` |
 
-
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
 ### `establecerFondo($ruta)`
@@ -78,7 +73,6 @@ Establece el fondo de la página.
 |--|--|--|--|--|
 | `$ruta` | `string` | Ruta absoluta de la imagen de fondo. |  |  |
 
-
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
 ### `configurar($parametros)`
@@ -87,7 +81,6 @@ Aplica los parámetros de configuración especificados.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$parametros` | `array` | Array asociativo [propiedad/método=>valor]. |  |  |
-
 
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 

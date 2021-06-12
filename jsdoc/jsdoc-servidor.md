@@ -10,7 +10,6 @@ Establece las opciones predeterminadas.
 |--|--|--|--|--|
 | `opciones` | `*` | Opciones. Ver documentación de invocarMetodo(). |  |  |
 
-
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `establecerUrl(url)`
@@ -20,12 +19,11 @@ Establece la URL para las próximas consultas.
 |--|--|--|--|--|
 | `url` | `string` |  |  |  |
 
-
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `abortarTodo()`
-**Devuelve:** [`servidor`](jsdoc-servidor)  
-Aborta todas las solicitudes en curso.
+Aborta todas las solicitudes en curso.  
+**Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `invocarMetodo([opciones])`
 Invoca un método en un controlador de servidor.  
@@ -55,7 +53,6 @@ Invoca un método en un controlador de servidor.
 | `tiempo` | `number` | Tiempo límite (si se omite, será el valor por defecto de ajax). | Si |  |
 | `archivos` | `Object[]` | Archivos a enviar. Debe ser un array de objetos `{ datos:File o Blob, nombre:"nombre" }`. Solo tendrá efecto cuando `opciones.formulario` sea `true`.  | Si |  |
 
-
 **Devuelve:** [`Ajax`](jsdoc-ajax)
 
 ### `establecerOpcionesProximaConsulta(opciones)`
@@ -64,7 +61,6 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` | `Object` |  |  |  |
-
 
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
@@ -76,7 +72,6 @@ Evalúa y ejecuta la respuesta recibida desde el servidor.
 | `resp` | `string` | Respuesta recibida. |  |  |
 | `opciones` | `Object` | Opciones establecidas al iniciar la solicitud. |  |  |
 
-
 **Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `fabricar([controlador,controladorOrigen])`
@@ -87,7 +82,6 @@ Genera una instancia de una clase que redirigirá todas las llamadas a métodos 
 | `controlador` | `string` | Nombre del controlador, o null. | Si | `null` |
 | `controladorOrigen` | `string`\|[`Controlador`](jsdoc-controlador) | Instancia o nombre del controlador que está fabricando la instancia. | Si |  |
 
-
 **Devuelve:** [`Proxy`](jsdoc-proxy)
 
 ### `establecerPredeterminados(opciones)`
@@ -96,7 +90,6 @@ Establece las opciones predeterminadas.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `opciones` | `*` | Opciones. Ver documentación de servidor.invocarMetodo(). |  |  |
-
 
 **Devuelve:** `*`
 
@@ -107,10 +100,14 @@ Establece opciones a ser utilizadas únicamente en la consulta inmediatamente si
 |--|--|--|--|--|
 | `opciones` | `Object` |  |  |  |
 
-
 **Devuelve:** `*`
 
-### `preparar()`
-**Devuelve:** `*`  
-Permite establecer los nombres de los métodos de servidor que utilizará el controlador, por compatibilidad con ES5.
+### `preparar(..metodos)`
+Permite establecer los nombres de los métodos de servidor que utilizará el controlador, por compatibilidad con ES5.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `..metodos` | `string` | Nombres de métodos. |  |  |
+
+**Devuelve:** `*`
 

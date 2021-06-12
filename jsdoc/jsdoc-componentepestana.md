@@ -4,15 +4,12 @@ Componente concreto Pestaña.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
-### `insertado()`  
-Evento 'Insertado' (componente creado o movido en modo de edición).
-
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+### `insertado()`
+Evento 'Insertado' (componente creado o movido en modo de edición).  
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente tras la modificación de una propiedad.  
 
@@ -23,23 +20,21 @@ Actualiza el componente tras la modificación de una propiedad.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-
-
 ### `actualizarContenedor()`
-**Devuelve:** [`componentePestana`](jsdoc-componentepestana)  
-Actualiza el contenedor de pestañas (componente Pestañas).
+Actualiza el contenedor de pestañas (componente Pestañas).  
+**Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 ### `activar()`
-**Devuelve:** [`componentePestana`](jsdoc-componentepestana)  
-Activa, o trae al frente, la pestaña.
+Activa, o trae al frente, la pestaña.  
+**Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 ### `desactivar()`
-**Devuelve:** [`componentePestana`](jsdoc-componentepestana)  
-Desactiva la pestaña.
+Desactiva la pestaña.  
+**Devuelve:** [`componentePestana`](jsdoc-componentepestana)
 
 ### `esActiva()`
-**Devuelve:** `boolean`  
-Devuelve si la pestaña es la pestaña activa o no.
+Devuelve si la pestaña es la pestaña activa o no.  
+**Devuelve:** `boolean`
 
 ### `eliminar(descendencia)`
 Elimina el componente.  
@@ -48,14 +43,13 @@ Elimina el componente.
 |--|--|--|--|--|
 | `descendencia` | `*` | Parámetro de uso interno. |  |  |
 
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `ocultar()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Oculta el componente (acceso directo a establecer la propiedad visibilidad=oculto).
+Oculta el componente (acceso directo a establecer la propiedad visibilidad=oculto).  
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `mostrar()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).
+Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).  
+**Devuelve:** [`componente`](jsdoc-componente)
 

@@ -10,6 +10,5 @@ Métodos y propiedades añadidos al prototipo de `Array`.
 |--|--|--|--|--|
 | `valor` | `*` | Valor de entrada. |  |  |
 
-
 **Devuelve:** `*[]`
 

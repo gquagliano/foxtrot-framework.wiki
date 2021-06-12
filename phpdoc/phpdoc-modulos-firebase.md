@@ -23,14 +23,13 @@ Envia una notificación FCM (Firebase Cloud Messaging).
 | `$notificacion` | `object`\|`array` | Cuerpo de la notificación. Puede incluir las propiedades: `titulo`, `cuerpo`, `icono`, `accion` (URL). No debe incluirse `accion` cuando la notificación esté destinada a aplicaciones Cordova. |  |  |
 | `$datos` | `object`\|`array` | Datos a enviar junto con la notificación. | Si | `null` |
 
-
 **Devuelve:** `bool`
 
 ### `obtenerError()`
-**Devuelve:** `string`  
-Devuelve el último mensaje de error, o `null`.
+Devuelve el último mensaje de error, o `null`.  
+**Devuelve:** `string`
 
 ### `obtenerRespuesta()`
-**Devuelve:** `string`  
-Devuelve el cuerpo de respuesta de la última solicitud.
+Devuelve el cuerpo de respuesta de la última solicitud.  
+**Devuelve:** `string`
 

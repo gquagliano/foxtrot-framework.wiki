@@ -43,16 +43,16 @@ Instancia de `controlador`.
 ## Métodos
 
 ### `obtenerNombre()`
-**Devuelve:** `string`  
-Devuelve el nombre de la instancia.
+Devuelve el nombre de la instancia.  
+**Devuelve:** `string`
 
 ### `obtenerServidor()`
-**Devuelve:** [`servidor`](jsdoc-servidor)  
-Devuelve la instancia del gestor de la interfaz con el servidor.
+Devuelve la instancia del gestor de la interfaz con el servidor.  
+**Devuelve:** [`servidor`](jsdoc-servidor)
 
 ### `obtenerNombreVista()`
-**Devuelve:** `string`  
-Devuelve el nombre de la vista que está controlando actualmente.
+Devuelve el nombre de la vista que está controlando actualmente.  
+**Devuelve:** `string`
 
 ### `establecerVista(vista)`
 Establece la instancia de la vista que está controlando actualmente.  
@@ -60,7 +60,6 @@ Establece la instancia de la vista que está controlando actualmente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `vista` | [`Componente`](jsdoc-componente) |  |  |  |
-
 
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
@@ -71,15 +70,18 @@ Establece la propiedad `aplicacion`.
 |--|--|--|--|--|
 | `aplicacion` | [`aplicacion`](jsdoc-aplicacion) |  |  |  |
 
-
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
-### `obtenerVista()`  
-Devuelve la instancia de la vista que está controlando actualmente.
+### `obtenerVista(vista)`
+Devuelve la instancia de la vista que está controlando actualmente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `vista` | [`Componente`](jsdoc-componente) |  |  |  |
 
 ### `obtenerComponentes()`
-**Devuelve:** [`componente[]`](jsdoc-componente)  
-Devuelve el listado de componentes.
+Devuelve el listado de componentes.  
+**Devuelve:** [`componente[]`](jsdoc-componente)
 
 ### `obtenerComponente(nombre)`
 Devuelve la instancia de un componente.  
@@ -87,7 +89,6 @@ Devuelve la instancia de un componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` | `string` | Nombre del componente. |  |  |
-
 
 **Devuelve:** [`componente`](jsdoc-componente)|`null`
 
@@ -98,7 +99,6 @@ Agrega la instancia del componente al repositorio.
 |--|--|--|--|--|
 | `componente` | [`componente`](jsdoc-componente) | Componente. |  |  |
 
-
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
 ### `removerComponente(componente)`
@@ -107,7 +107,6 @@ Elimina las referencias a la instancia del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `componente` | [`componente`](jsdoc-componente) | Componente. |  |  |
-
 
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
@@ -118,16 +117,12 @@ Establece el nombre de la instancia.
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
 
-
-
 ### `establecerNombreControlador(nombre)`
 Establece el nombre de la instancia.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `nombre` |  |  |  |  |
-
-
 
 ### `fabricarControlador(nombre,fn)`
 Fabrica una instancia de un controlador concreto dada su función.  
@@ -137,20 +132,15 @@ Fabrica una instancia de un controlador concreto dada su función.
 | `nombre` |  |  |  |  |
 | `fn` |  |  |  |  |
 
-
-
-### `inicializar()`  
-Inicializa la instancia.
-
-### `inicializarControlador()`  
-Inicializa la instancia.
-
-### `obtenerPropiedades()`  
-Devuelve los parámetros del controlador para su almacenamiento.
-
+### `inicializar()`
+Inicializa la instancia.  
+### `inicializarControlador()`
+Inicializa la instancia.  
+### `obtenerPropiedades()`
+Devuelve los parámetros del controlador para su almacenamiento.  
 ### `obtenerValores()`
-**Devuelve:** `Object`  
-Devuelve los valores del controlador (propiedades asignadas en this.valores).
+Devuelve los valores del controlador (propiedades asignadas en this.valores).  
+**Devuelve:** `Object`
 
 ### `establecerValores(obj)`
 Establece los valores del controlador.  
@@ -159,12 +149,10 @@ Establece los valores del controlador.
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto {valores:propiedades} a asignar. |  |  |
 
-
 **Devuelve:** [`controlador`](jsdoc-controlador)
 
-### `inicializado()`  
-Evento 'Inicializado'.
-
+### `inicializado()`
+Evento 'Inicializado'.  
 ### `tamano(tamano,tamanoAnterior)`
 Evento 'Tamaño'.  
 
@@ -173,15 +161,11 @@ Evento 'Tamaño'.
 | `tamano` | `string` | Tamaño actual (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'`). |  |  |
 | `tamanoAnterior` | `string`\|`null` | Tamaño anterior (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'` o `null` si es la primer invocación al cargar la vista). |  |  |
 
-
-
-### `listo()`  
-Evento 'Listo'.
-
-### `fin()`  
+### `listo()`
+Evento 'Listo'.  
+### `fin()`
 Evento `fin`. Si se sobreescribe, debe invocar `this.prototipo.fin.call(this)` a fin de completar la limpieza. *Nota:* El evento
-`fin` no se puede detener.
-
+`fin` no se puede detener.  
 ### `navegacion(nombreVista)`
 Evento 'Navegación'.  
 
@@ -189,12 +173,9 @@ Evento 'Navegación'.
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
-
-
 ### `volver()`
-**Devuelve:** `boolean`  
-Evento 'Volver'.
+Evento 'Volver'.  
+**Devuelve:** `boolean`
 
-### `errorServidor()`  
-Evento 'Error Servidor'.
-
+### `errorServidor()`
+Evento 'Error Servidor'.  

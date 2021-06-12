@@ -11,7 +11,6 @@ del sistema de archivos local y admitiendo únicamente / como separador. Nota: N
 |--|--|--|--|--|
 | `$ruta` | `string` | Ruta a procesar. |  |  |
 
-
 **Devuelve:** `object`
 
 ### `limpiarValor($cadena[,$admiteBarra,$admitePunto,$otrosAdmitidos])` (estático)
@@ -25,7 +24,6 @@ de control, ASCII extendido, unicode, caracteres codificados, entre otros.
 | `$admitePunto` | `bool` | Determina si debe admitir puntos (`.`) en la cadena. | Si | `false` |
 | `$otrosAdmitidos` | `string` | Otros caracteres admitidos. Escapar de acuerdo a expresiones regulares. | Si | `''` |
 
-
 **Devuelve:** `string`
 
 ### `convertirGuiones($cadena)` (estático)
@@ -35,7 +33,6 @@ Dada una cadena, removerá los guiones con el formato: nombre-metodo -> nombreMe
 |--|--|--|--|--|
 | `$cadena` | `string` | Cadena a procesar. Nota: No limpia la cadena de entrada. |  |  |
 
-
 **Devuelve:** `string`
 
 ### `cadenaAzar([$longitud])` (estático)
@@ -44,7 +41,6 @@ Genera y devuelve una cadena alfanumerica al azar.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$longitud` | `int` | Longitud. | Si | `10` |
-
 
 **Devuelve:** `string`
 
@@ -57,7 +53,6 @@ Aplica un formato estándar a un valor numérico.
 | `$decimales` | `int` | Cantidad de decimales. | Si | `2` |
 | `$ocultarDecimales` | `bool` | Trunca los decimales cuando el valor es `.00`. | Si | `false` |
 
-
 **Devuelve:** `string`
 
 ### `minutosAHoras($min)` (estático)
@@ -66,7 +61,6 @@ Convierte el número de minutos en H:i.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$min` | `integer` | Minutos. Admite valores negativos. |  |  |
-
 
 **Devuelve:** `string`
 
@@ -78,7 +72,6 @@ Dado un listado de objetos (incluso entidades) o arrays asociativos, devuelve un
 | `$listado` | `array`\|`object` | Listado a procesar. |  |  |
 | `$propiedad` | `string` | Nombre de la propiedad (o clave, si `$listado` contiene arrays asociativos). |  |  |
 
-
 **Devuelve:** `array`
 
 ### `obtenerMinutosZonaHoraria([$zona])` (estático)
@@ -87,7 +80,6 @@ Devuelve la cantidad de minutos correspondiente al desplazamiento (*offset*) de 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$zona` | `string` | Zona horaria. Por defecto, el valor de `configuracion::zonaHoraria`. | Si | `null` |
-
 
 **Devuelve:** `int`
 

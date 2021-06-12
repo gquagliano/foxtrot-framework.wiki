@@ -4,26 +4,23 @@ Componente concreto Bloque de pestañas.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
-### `listo()`  
-Evento 'Listo'.
-
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+### `listo()`
+Evento 'Listo'.  
 ### `editorDesactivado()`
-**Devuelve:** `boolean`|`undefined`  
-Evento `editorDesactivado`.
+Evento `editorDesactivado`.  
+**Devuelve:** `boolean`|`undefined`
 
 ### `editor()`
-**Devuelve:** `boolean`|`undefined`  
-Evento `editor`.
+Evento `editor`.  
+**Devuelve:** `boolean`|`undefined`
 
 ### `obtenerPestanaActiva()`
-**Devuelve:** `number`  
-Devuelve *el índice* de la pestaña activa.
+Devuelve *el índice* de la pestaña activa.  
+**Devuelve:** `number`
 
 ### `actualizarEncabezados([regenerar])`
 Regenera los botones del encabezado.  
@@ -32,12 +29,11 @@ Regenera los botones del encabezado.
 |--|--|--|--|--|
 | `regenerar` | `boolean` | Regenerar botones. | Si | `true` |
 
-
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 ### `desactivarTodas()`
-**Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)  
-Desactiva todas las pestañas.
+Desactiva todas las pestañas.  
+**Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
 ### `activarPestana(pestana)`
 Activa una pestaña dado su orden o instancia.  
@@ -45,7 +41,6 @@ Activa una pestaña dado su orden o instancia.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `pestana` | `number`\|[`Componente`](jsdoc-componente) | Pestaña a activar. |  |  |
-
 
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 
@@ -55,7 +50,6 @@ Ejecuta el evento pestanaActivada.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `pestana` | [`componentePestana`](jsdoc-componentepestana) | Pestaña activada. |  |  |
-
 
 **Devuelve:** [`componentePestanas`](jsdoc-componentepestanas)
 

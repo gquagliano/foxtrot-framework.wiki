@@ -4,22 +4,18 @@ Componente concreto Campo.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
-### `establecerEventos()`  
-Establece los eventos predeterminados.
-
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+### `establecerEventos()`
+Establece los eventos predeterminados.  
 ### `intro(ev)`
 Evento Intro.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
-
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
@@ -33,8 +29,6 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-
-
 ### `valor([valor])`
 Devuelve o establece el valor del campo.  
 
@@ -42,18 +36,17 @@ Devuelve o establece el valor del campo.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
-
 **Devuelve:** `*`|`undefined`
 
 ### `cargarTinymce()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Carga y configura el editor de texto.
+Carga y configura el editor de texto.  
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `removerTinymce()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Remueve el editor de texto.
+Remueve el editor de texto.  
+**Devuelve:** [`componente`](jsdoc-componente)
 
 ### `obtenerTinymce()`
-**Devuelve:** `Object`|`null`  
-Devuelve la instancia de TinyMCE.
+Devuelve la instancia de TinyMCE.  
+**Devuelve:** `Object`|`null`
 

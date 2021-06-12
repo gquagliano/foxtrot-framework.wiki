@@ -10,5 +10,3 @@ Métodos y propiedades añadidos al prototipo de `Element`.
 |--|--|--|--|--|
 | `fn` | `function` | Función. |  |  |
 
-
-

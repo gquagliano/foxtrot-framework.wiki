@@ -6,12 +6,12 @@ Extiende: [`\datos\constructor`](phpdoc-datos-constructor)
 ## Métodos
 
 ### `fabricarCondicion()`
-**Devuelve:** [`\mysqli\condicion`](phpdoc-mysqli-condicion)  
-Devuelve la instancia de una nueva condición.
+Devuelve la instancia de una nueva condición.  
+**Devuelve:** [`\mysqli\condicion`](phpdoc-mysqli-condicion)
 
 ### `fabricarRelacion()`
-**Devuelve:** [`\mysqli\relacion`](phpdoc-mysqli-relacion)  
-Devuelve la instancia de una nueva relación.
+Devuelve la instancia de una nueva relación.  
+**Devuelve:** [`\mysqli\relacion`](phpdoc-mysqli-relacion)
 
 ### `construirConsultaCondiciones($operacion,$variables,$tipos)` (protegido)
 Construye y devuelve el fragmento de la consulta SQL a partir de `WHERE ...`.  
@@ -21,7 +21,6 @@ Construye y devuelve el fragmento de la consulta SQL a partir de `WHERE ...`.
 | `$operacion` | `int` |  |  |  |
 | `$variables` | `array` |  |  |  |
 | `$tipos` | `array` |  |  |  |
-
 
 **Devuelve:** `string`
 
@@ -34,7 +33,6 @@ Construye el fragmento SQL correspondiente a la selección `SELECT ... FROM ...`
 | `$variables` | `array` |  |  |  |
 | `$tipos` | `array` |  |  |  |
 
-
 **Devuelve:** `string`
 
 ### `construirConsultaActualizacionInsercion($operacion,$variables,$tipos)` (protegido)
@@ -46,7 +44,6 @@ Construye una consulta de actualización (`UPDATE`) o inserción (`INSERT INTO`)
 | `$variables` | `array` |  |  |  |
 | `$tipos` | `array` |  |  |  |
 
-
 **Devuelve:** `string`
 
 ### `construirConsulta($operacion)`
@@ -56,7 +53,6 @@ Construye la consulta a partir de la configuración actual.
 |--|--|--|--|--|
 | `$operacion` | `int` | Operación a realizar (ver constantes `constructor::operacion...`). |  |  |
 
-
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
 ### `construirCamposSeleccion($operacion)` (protegido)
@@ -65,7 +61,6 @@ Construye el fragmento SQL correspondiente al listado de campos a seleccionar.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$operacion` | `int` |  |  |  |
-
 
 **Devuelve:** `string`
 
@@ -77,7 +72,6 @@ Construye el fragmento de la consulta SQL correspondiente a los campos a asignar
 | `$operacion` | `int` |  |  |  |
 | `$variables` | `array` |  |  |  |
 | `$tipos` | `array` |  |  |  |
-
 
 **Devuelve:** `string`
 
@@ -91,7 +85,6 @@ Construye el código SQL correspondiente a las condiciones `WHERE` o `HAVING`.
 | `$variables` | `array` |  |  |  |
 | `$tipos` | `array` |  |  |  |
 
-
 **Devuelve:** `string`
 
 ### `traducirTipo($tipo,$valor)` (estático)
@@ -103,10 +96,9 @@ no es válido o es `null`, se estimará en base al contenido de `$valor`.
 | `$tipo` | `int` | Tipo. |  |  |
 | `$valor` | `mixed` | Valor. |  |  |
 
-
 **Devuelve:** `string`
 
 ### `obtenerVariableTemporal()` (estático)
-**Devuelve:** `string`  
-Genera y devuelve un nombre único para una variable temporal.
+Genera y devuelve un nombre único para una variable temporal.  
+**Devuelve:** `string`
 

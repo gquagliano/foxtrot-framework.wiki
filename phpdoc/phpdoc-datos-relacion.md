@@ -13,25 +13,23 @@ Establece los parámetros de la relación.
 | `$alias` | `string` | Alias del esquema (tabla) foráneo. |  |  |
 | `$condicion` | [`\datos\condicion`](phpdoc-datos-condicion) | Condición (`ON ...`). |  |  |
 
-
 **Devuelve:** [`\datos\relacion`](phpdoc-datos-relacion)
 
 ### `obtenerSql()`
-**Devuelve:** `string`  
-Devuelve el código SQL de la relación.
+Devuelve el código SQL de la relación.  
+**Devuelve:** `string`
 
-### `obtenerTipo()`  
-Devuelve el tipo de relación.
-
+### `obtenerTipo()`
+Devuelve el tipo de relación.  
 ### `obtenerEsquema()`
-**Devuelve:** `string`  
-Devuelve el nombre del esquema (tabla) foráneo.
+Devuelve el nombre del esquema (tabla) foráneo.  
+**Devuelve:** `string`
 
 ### `obtenerAlias()`
-**Devuelve:** `string`  
-Devuelve el alias.
+Devuelve el alias.  
+**Devuelve:** `string`
 
 ### `obtenerCondicion()`
-**Devuelve:** [`\datos\condicion`](phpdoc-datos-condicion)  
-Devuelve la condición.
+Devuelve la condición.  
+**Devuelve:** [`\datos\condicion`](phpdoc-datos-condicion)
 

@@ -4,12 +4,12 @@ Interfaz de los constructores de consultas.
 ## Métodos
 
 ### `fabricarCondicion()`
-**Devuelve:** [`\datos\condicion`](phpdoc-datos-condicion)  
-Devuelve la instancia de una nueva condición.
+Devuelve la instancia de una nueva condición.  
+**Devuelve:** [`\datos\condicion`](phpdoc-datos-condicion)
 
 ### `fabricarRelacion()`
-**Devuelve:** [`\datos\relacion`](phpdoc-datos-relacion)  
-Devuelve la instancia de una nueva relación.
+Devuelve la instancia de una nueva relación.  
+**Devuelve:** [`\datos\relacion`](phpdoc-datos-relacion)
 
 ### `construirConsulta($operacion)`
 Construye la consulta a partir de la configuración actual.  
@@ -18,16 +18,15 @@ Construye la consulta a partir de la configuración actual.
 |--|--|--|--|--|
 | `$operacion` | `int` | Operación a realizar (ver constantes `constructor::operacion...`). |  |  |
 
-
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
 ### `obtenerCampos()`
-**Devuelve:** `array`  
-Devuelve los campos a seleccionar, insertar o actualizar.
+Devuelve los campos a seleccionar, insertar o actualizar.  
+**Devuelve:** `array`
 
 ### `obtenerConsulta()`
-**Devuelve:** `object`  
-Devuelve los parámetros de la consulta construida.
+Devuelve los parámetros de la consulta construida.  
+**Devuelve:** `object`
 
 ### `seleccionarCampo($aliasEsquema,$nombre[,$aliasCampo])`
 Agrega un campo a seleccionar.  
@@ -38,7 +37,6 @@ Agrega un campo a seleccionar.
 | `$nombre` | `string` | Nombre del campo. |  |  |
 | `$aliasCampo` | `string` | Alias del campo. | Si | `null` |
 
-
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
 ### `seleccionarSql($sql)`
@@ -47,7 +45,6 @@ Agrega un fragmento SQL en la selección.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$sql` | `string` | Código SQL. |  |  |
-
 
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
@@ -60,7 +57,6 @@ Establece la asignación de un campo para consultas de inserción o actualizaci�
 | `$valor` | `mixed` | Valor. |  |  |
 | `$tipo` | `int` | Tipo del valor (ver constantes `constructor::tipo....`). Opcional; si se omite, se estimará el tipo automáticamente. | Si | `null` |
 
-
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
 ### `establecerEsquema($nombre[,$alias])`
@@ -71,7 +67,6 @@ Establece el esquema (tabla).
 | `$nombre` | `string` | Nombre. |  |  |
 | `$alias` | `string` | Alias. | Si | `null` |
 
-
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
 ### `agregarCondicion($condicion)`
@@ -80,7 +75,6 @@ Agrega una condición.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$condicion` | [`\datos\condicion`](phpdoc-datos-condicion) | Condición. |  |  |
-
 
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
@@ -91,16 +85,15 @@ Agrega una relación.
 |--|--|--|--|--|
 | `$relacion` | [`\datos\relacion`](phpdoc-datos-relacion) | Relación. |  |  |
 
-
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
 ### `obtenerRelaciones()`
-**Devuelve:** `array`  
-Devuelve las relaciones.
+Devuelve las relaciones.  
+**Devuelve:** `array`
 
 ### `obtenerCondiciones()`
-**Devuelve:** `array`  
-Devuelve las condiciones.
+Devuelve las condiciones.  
+**Devuelve:** `array`
 
 ### `establecerLimite($origen[,$cantidad])`
 Establece el límite.  
@@ -109,7 +102,6 @@ Establece el límite.
 |--|--|--|--|--|
 | `$origen` | `int`\|`null` | Orígen o registro inicial, comenzando de `0`. Si es `null`, se mantendrá cualquier valor previamente asignado. |  |  |
 | `$cantidad` | `int`\|`null` | Cantidad de registros. Si es `null`, se mantendrá cualquier valor previamente asignado. | Si | `null` |
-
 
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
@@ -121,7 +113,6 @@ Establece el ordenamiento de la selección.
 | `$campo` | `string` | Nombre del campo. |  |  |
 | `$sentido` | `string` | Sentido (`'asc'` o `'desc'`). |  |  |
 
-
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 
 ### `establecerAgrupamiento($campo)`
@@ -130,7 +121,6 @@ Establece el agrupamiento (`GROUP BY`).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Nombre del campo. |  |  |
-
 
 **Devuelve:** [`\datos\constructor`](phpdoc-datos-constructor)
 

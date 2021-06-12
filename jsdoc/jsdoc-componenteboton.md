@@ -4,12 +4,10 @@ Componente concreto Botón.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
 
@@ -19,6 +17,4 @@ Actualiza el componente.
 | `valor` |  |  |  |  |
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
-
-
 

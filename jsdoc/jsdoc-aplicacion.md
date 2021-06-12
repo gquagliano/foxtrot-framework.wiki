@@ -13,9 +13,8 @@ Instancia de `aplicacion`.
 
 ## Métodos
 
-### `obtenerServidor()`  
-Devuelve la instancia del gestor de la interfaz con el servidor.
-
+### `obtenerServidor()`
+Devuelve la instancia del gestor de la interfaz con el servidor.  
 ### `fabricarAplicacion(fn)`
 Fabrica una instancia de una aplicación concreta dada su función.  
 
@@ -23,23 +22,16 @@ Fabrica una instancia de una aplicación concreta dada su función.
 |--|--|--|--|--|
 | `fn` |  |  |  |  |
 
-
-
-### `inicializar()`  
-Inicializa la instancia.
-
-### `inicializarAplicacion()`  
-Inicializa la instancia.
-
-### `inicializado()`  
-Evento 'Inicializado'.
-
-### `listo()`  
-Evento 'Listo'.
-
-### `fin()`  
-Evento `fin`.
-
+### `inicializar()`
+Inicializa la instancia.  
+### `inicializarAplicacion()`
+Inicializa la instancia.  
+### `inicializado()`
+Evento 'Inicializado'.  
+### `listo()`
+Evento 'Listo'.  
+### `fin()`
+Evento `fin`.  
 ### `tamano(tamano,tamanoAnterior)`
 Evento 'Tamaño'.  
 
@@ -48,8 +40,6 @@ Evento 'Tamaño'.
 | `tamano` | `string` | Tamaño actual (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'`). |  |  |
 | `tamanoAnterior` | `string`\|`null` | Tamaño anterior (`'xl'`,`'lg'`,`'md'`,`'sm'`,`'xs'` o `null` si es la primer invocación al cargar la vista). |  |  |
 
-
-
 ### `navegacion(nombreVista)`
 Evento 'Navegación'.  
 
@@ -57,12 +47,9 @@ Evento 'Navegación'.
 |--|--|--|--|--|
 | `nombreVista` | `string` | Nombre de la vista de destino. |  |  |
 
-
-
 ### `volver()`
-**Devuelve:** `boolean`  
-Evento 'Volver'.
+Evento 'Volver'.  
+**Devuelve:** `boolean`
 
-### `errorServidor()`  
-Evento 'Error Servidor'.
-
+### `errorServidor()`
+Evento 'Error Servidor'.  

@@ -22,7 +22,6 @@ Establece el objeto resultado con el que se va a trabajar.
 |--|--|--|--|--|
 | `$r` | [`\mysqli_result`](phpdoc-mysqli-result) |  |  |  |
 
-
 **Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)
 
 ### `establecerStmt($r)`
@@ -32,24 +31,23 @@ Establece la sentencia con la que se va a trabajar.
 |--|--|--|--|--|
 | `$r` | [`\mysqli_stmt`](phpdoc-mysqli-stmt) |  |  |  |
 
-
 **Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)
 
 ### `liberar()`
-**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
-Destruye el resultado o la sentencia preparada.
+Destruye el resultado o la sentencia preparada.  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `obtenerStmt()`
-**Devuelve:** [`\mysqli_stmt`](phpdoc-mysqli-stmt)  
-Devuelve la sentencia actual.
+Devuelve la sentencia actual.  
+**Devuelve:** [`\mysqli_stmt`](phpdoc-mysqli-stmt)
 
 ### `aObjeto()`
-**Devuelve:** `object`|`null`  
-Devuelve la fila actual como objeto y avanza el resultado.
+Devuelve la fila actual como objeto y avanza el resultado.  
+**Devuelve:** `object`|`null`
 
 ### `aArray()`
-**Devuelve:** `array`|`null`  
-Devuelve la fila actual como arreglo asociativo y avanza el resultado.
+Devuelve la fila actual como arreglo asociativo y avanza el resultado.  
+**Devuelve:** `array`|`null`
 
 ### `campo($nombre)`
 Devuelve el valor de un campo de la fila actual.  
@@ -57,7 +55,6 @@ Devuelve el valor de un campo de la fila actual.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
-
 
 **Devuelve:** `mixed`
 
@@ -68,18 +65,17 @@ Mueve el puntero al número de fila especificado.
 |--|--|--|--|--|
 | `$numero` | `int` | Número de fila de destino. |  |  |
 
-
 **Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)
 
 ### `remover()`
-**Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)  
-Remueve la última fila recuperada del set de resultados actual.
+Remueve la última fila recuperada del set de resultados actual.  
+**Devuelve:** [`\mysqli\resultado`](phpdoc-mysqli-resultado)
 
 ### `obtenerNumeroFilas()`
-**Devuelve:** `int`  
-Devuelve el número de filas en el resultado actual.
+Devuelve el número de filas en el resultado actual.  
+**Devuelve:** `int`
 
 ### `obtenerId()`
-**Devuelve:** `int`  
-Devuelve el ID insertado.
+Devuelve el ID insertado.  
+**Devuelve:** `int`
 

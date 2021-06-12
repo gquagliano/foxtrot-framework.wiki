@@ -15,11 +15,9 @@ Constructor.
 | `$nombre` | `string` | Nombre del modelo de datos. Parámetro de uso interno (normalmente debe omitirse). | Si | `null` |
 | `$tipoEntidad` | `string` | Nombre completo del tipo de las entidades. Parámetro de uso interno (normalmente debe omitirse). | Si | `null` |
 
-
-
 ### `fabricarEntidad()`
-**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)  
-Devuelve una nueva instancia de las entidades de este modelo.
+Devuelve una nueva instancia de las entidades de este modelo.  
+**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)
 
 ### `fabricarModeloCampo($campo)` (protegido)
 Fabrica el modelo de datos correspondiente a un campo relacional.  
@@ -28,24 +26,23 @@ Fabrica el modelo de datos correspondiente a un campo relacional.
 |--|--|--|--|--|
 | `$campo` | `object` | Parámetros del campo a evaluar. |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `obtenerTabla()`
-**Devuelve:** `string`  
-Devuelve el nombre de la tabla o esquema.
+Devuelve el nombre de la tabla o esquema.  
+**Devuelve:** `string`
 
 ### `obtenerNombre()`
-**Devuelve:** `string`  
-Devuelve el nombre del modelo.
+Devuelve el nombre del modelo.  
+**Devuelve:** `string`
 
 ### `obtenerCampos()`
-**Devuelve:** `object`  
-Devuelve los campos de las entidades.
+Devuelve los campos de las entidades.  
+**Devuelve:** `object`
 
 ### `obtenerAlias()`
-**Devuelve:** `string`  
-Devuelve el alias.
+Devuelve el alias.  
+**Devuelve:** `string`
 
 ### `establecerAlias($alias)`
 Establece el alias.  
@@ -54,20 +51,19 @@ Establece el alias.
 |--|--|--|--|--|
 | `$alias` |  |  |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `obtenerCantidad()`
-**Devuelve:** `int`|`null`  
-Devuelve la cantidad de filas seleccionadas o afectadas en la última consulta.
+Devuelve la cantidad de filas seleccionadas o afectadas en la última consulta.  
+**Devuelve:** `int`|`null`
 
 ### `obtenerId()`
-**Devuelve:** `int`|`null`  
-Devuelve el ID del último registro insertado.
+Devuelve el ID del último registro insertado.  
+**Devuelve:** `int`|`null`
 
 ### `reiniciar()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Reinicia la instancia para construir una nueva consulta.
+Reinicia la instancia para construir una nueva consulta.  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `obtenerOcultos([$activar])`
 Establece que se deben asignar los campos ocultos.  
@@ -75,7 +71,6 @@ Establece que se deben asignar los campos ocultos.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$activar` | `bool` | Activar o desactivar este parámetro. | Si | `true` |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -86,7 +81,6 @@ Establece que se deben omitir todos los campos relacionales.
 |--|--|--|--|--|
 | `$omitir` | `bool` | Activar o desactivar este comportamiento. | Si | `true` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `omitirRelaciones1N([$omitir])`
@@ -96,7 +90,6 @@ Establece que se deben omitir los campos relacionales tipo `1:n`.
 |--|--|--|--|--|
 | `$omitir` | `bool` | Activar o desactivar este comportamiento. | Si | `true` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `seleccionarEliminados([$activar])`
@@ -105,7 +98,6 @@ Establece que se deben incluir en la selección los registros con baja lógica.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$activar` | `bool` | Activar o desactivar este parámetro. | Si | `true` |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -117,7 +109,6 @@ parámetro afecta únicamente las consultas de selección.
 |--|--|--|--|--|
 | `...$campos` |  |  |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `eliminarRelacionados([$activar])`
@@ -127,12 +118,11 @@ Establece que se deben eliminar los registros de las tablas foráneas cuando las
 |--|--|--|--|--|
 | `$activar` | `bool` | Activar o desactivar este parámetro. | Si | `true` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `obtenerEntidad()`
-**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)  
-Devuelve la entidad actual.
+Devuelve la entidad actual.  
+**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)
 
 ### `abrirGrupo([$union])`
 Abre un grupo de condiciones o paréntesis.  
@@ -141,12 +131,11 @@ Abre un grupo de condiciones o paréntesis.
 |--|--|--|--|--|
 | `$union` | `int` | Unión con la condición anterior, `modeloBase::y` (`AND`), `modeloBase::o` (`OR`), `modeloBase::ox` (`XOR`). | Si | `self::y` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `cerrarGrupo()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Cierra un grupo de condiciones o paréntesis.
+Cierra un grupo de condiciones o paréntesis.  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `seleccionar($campos)`
 Establece los campos a seleccionar.  
@@ -154,7 +143,6 @@ Establece los campos a seleccionar.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `...$campos` |  |  |  |  |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -166,7 +154,6 @@ Establece el límite.
 | `$origen` | `int` | Origen o registro inicial, comenzando desde `0`. |  |  |
 | `$b` | `int` | Cantidad. | Si | `null` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 #### Sobrecarga 2: `limite($cantidad)`
@@ -175,7 +162,6 @@ Establece el límite.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cantidad` | `int` | Cantidad. |  |  |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -187,7 +173,6 @@ Establece el ordenamiento.
 | `$campo` | `string` | Nombre del campo. Si se omite el alias, se asume campo de este modelo. |  |  |
 | `$sentido` | `string`\|`null` | Sentido (`'asc'` o `'desc'`). | Si | `null` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `agrupar($campo)`
@@ -196,7 +181,6 @@ Establece el agrupamiento (`GROUP BY`).
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `string` | Nombre del campo. Si se omite el alias, se asume campo de este modelo. |  |  |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -209,7 +193,6 @@ Establece los valores para la operación de inserción o actualización. Solo se
 | `$valores` | `object`\|`array`\|[`\entidadBase`](phpdoc-entidadbase) | Valores como objeto, array asociativo o instancia de una entidad. Cuando se especifique una instancia de la entidad, *siempre* se reemplazarán los valores previos (independientemente del valor de `$reemplazar`). |  |  |
 | `$reemplazar` | `bool` | Si es `false`, actualizará los valores asignados previamente. | Si | `false` |
 | `$soloPublicos` | `bool` | Si es `true`, únicamente se procesarán los campos públicos (es decir, que presenten `@publico`). | Si | `false` |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -224,7 +207,6 @@ sus valores (no se preservará la instancia provista).
 | `$valores` | `object`\|`array`\|[`\entidadBase`](phpdoc-entidadbase) | Valores como objeto, array asociativo o instancia de una entidad. |  |  |
 | `$reemplazar` | `bool` | Si es `false`, actualizará los valores asignados previamente. | Si | `false` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `obtenerListado([$comoObjetoEstandar])`
@@ -235,7 +217,6 @@ un array vacío.
 |--|--|--|--|--|
 | `$comoObjetoEstandar` | `bool` | Si es `true`, devolverá objetos estándar en lugar de instancias de la entidad. | Si | `false` |
 
-
 **Devuelve:** `array`
 
 ### `obtenerUno([$comoObjetoEstandar])`
@@ -244,7 +225,6 @@ Ejecuta la consulta y devuelve un único registro, o `null`.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$comoObjetoEstandar` | `bool` | Si es `true`, devolverá un objeto estándar en lugar de una instancia de la entidad. | Si | `false` |
-
 
 **Devuelve:** `object`|[`\entidadBase`](phpdoc-entidadbase)
 
@@ -256,12 +236,11 @@ Busque y devuelve el registro de ID `$id`, o `null`. Nótese que la búsqueda se
 | `$id` | `int` | ID a buscar. |  |  |
 | `$comoObjetoEstandar` | `bool` | Si es `true`, devolverá un objeto estándar en lugar de una instancia de la entidad. | Si | `false` |
 
-
 **Devuelve:** `object`|[`\entidadBase`](phpdoc-entidadbase)
 
 ### `obtenerResultado()`
-**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
-Ejecuta la consulta y devuelve el resultado crudo.
+Ejecuta la consulta y devuelve el resultado crudo.  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `preparar([$operacion])`
 Prepara la consulta.  
@@ -269,7 +248,6 @@ Prepara la consulta.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$operacion` | `int` | Operación a realizar (`modeloBase::seleccionar`, `modeloBase::actualizar`, `modeloBase::crear`, `modeloBase::eliminar`, `modeloBase::contar`). | Si | `self::seleccionar` |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -280,7 +258,6 @@ Establece que se va a reutilizar la consulta preparada con nuevos parámetros.
 |--|--|--|--|--|
 | `$parametros` | `array`\|`object`\|[`\entidadBase`](phpdoc-entidadbase) | Nuevos valores a asignar. |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `bloquear($modo)`
@@ -290,12 +267,11 @@ Realiza el bloqueo de tablas.
 |--|--|--|--|--|
 | `$modo` | `int` | Modo (`modeloBase::soloLectura`, `modeloBase::lecturaEscritura`). |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `desbloquear()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Desbloquea las tablas. Nótese que se desbloquearán inmediatamente (no luego de realizada la consulta).
+Desbloquea las tablas. Nótese que se desbloquearán inmediatamente (no luego de realizada la consulta).  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `comenzarTransaccion($modo)`
 Comienza una transacción. Nótese que la transacción comenzará inmediatamente (no al realizar la consulta).  
@@ -304,20 +280,19 @@ Comienza una transacción. Nótese que la transacción comenzará inmediatamente
 |--|--|--|--|--|
 | `$modo` | `int` | Modo (`modeloBase::soloLectura`, `modeloBase::lecturaEscritura`). |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `finalizarTransaccion()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Finaliza la transacción (*commit*). Nótese que la transacción finalizará inmediatamente (no luego de realizar la consulta).
+Finaliza la transacción (*commit*). Nótese que la transacción finalizará inmediatamente (no luego de realizar la consulta).  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `descartarTransaccion()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Descarta la transacción (*rollback*). Nótese que la transacción finalizará inmediatamente (no luego de realizar la consulta).
+Descarta la transacción (*rollback*). Nótese que la transacción finalizará inmediatamente (no luego de realizar la consulta).  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `estimarCantidad()`
-**Devuelve:** `int`  
-Estima y devuelve la cantidad de registros que devolvería una consulta con la configuración actual.
+Estima y devuelve la cantidad de registros que devolvería una consulta con la configuración actual.  
+**Devuelve:** `int`
 
 ### `actualizar([$id])`
 Actualiza el o los registros con los valores actualmente asignados.  
@@ -326,12 +301,11 @@ Actualiza el o los registros con los valores actualmente asignados.
 |--|--|--|--|--|
 | `$id` | `int` | ID a actualizar. Opcional, si se omite, se utilizará el valor del campo `id`. | Si | `null` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `crear()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Crea el registro con los valores actualemnte asignados.
+Crea el registro con los valores actualemnte asignados.  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `eliminar([$id])`
 Elimina un registro.  
@@ -339,7 +313,6 @@ Elimina un registro.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$id` | `int` | ID. Nótese que se combinará con cualquier condición preexistente. | Si | `null` |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -350,12 +323,11 @@ Recupera (restaura) un registro eliminado.
 |--|--|--|--|--|
 | `$id` | `int` | ID. Nótese que se combinará con cualquier condición preexistente. | Si | `null` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `obtenerUltimaConsulta()`
-**Devuelve:** `object`  
-Devuelve los detalles de la última consulta ejecutada.
+Devuelve los detalles de la última consulta ejecutada.  
+**Devuelve:** `object`
 
 ### `obtenerTipo($campo)` (protegido)
 Devuelve el tipo correspondiente a un campo de la entidad.  
@@ -363,7 +335,6 @@ Devuelve el tipo correspondiente a un campo de la entidad.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$campo` | `object` | Parámetros del campo a evaluar. |  |  |
-
 
 **Devuelve:** `int`
 
@@ -378,7 +349,6 @@ Agrega una condición.
 | `$union` | `int` | Unión con la condición anterior, `modeloBase::y` (`AND`), `modeloBase::o` (`OR`), `modeloBase::ox` (`XOR`). | Si | `self::y` |
 | `$tipoCondicion` | `int` | Tipo de condición, `modeloBase::donde` (`WHERE`) o `modeloBase::teniendo` (`HAVING`). | Si | `self::donde` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `agregarCondicionBusqueda($alias,$campo,$valor,$union[,$tipoCondicion])`
@@ -391,7 +361,6 @@ Agrega una condición para un campo de búsqueda (`@busqueda`).
 | `$valor` | `string` | Valor a buscar. |  |  |
 | `$union` | `int` | Unión con la condición anterior, `modeloBase::y` (`AND`), `modeloBase::o` (`OR`), `modeloBase::ox` (`XOR`). |  |  |
 | `$tipoCondicion` | `int` | Tipo de condición, `modeloBase::donde` (`WHERE`) o `modeloBase::teniendo` (`HAVING`). | Si | `self::donde` |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -406,7 +375,6 @@ Agrega una condición como un fragmento de código SQL.
 | `$union` | `int` | Unión con la condición anterior, `modeloBase::y` (`AND`), `modeloBase::o` (`OR`), `modeloBase::ox` (`XOR`). | Si | `self::y` |
 | `$tipo` | `int` | Tipo de condición, `modeloBase::donde` (`WHERE`) o `modeloBase::teniendo` (`HAVING`). | Si | `condicion::donde` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `agregarRelacion($tipo,$modelo,$alias,$campo,$campoForaneo)`
@@ -419,7 +387,6 @@ Agrega una relación con un modelo foráneo.
 | `$alias` | `string` | Alias. |  |  |
 | `$campo` | `string` | Nombre del campo local. |  |  |
 | `$campoForaneo` | `string` | Nombre del campo foráneo. |  |  |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -435,12 +402,11 @@ Agrega una relación cuya condición (`ON ...`) es un fragmento de código SQL.
 | `$parametros` | `array` | Parámetros utilizados en la sentencia, como `['nombre'=>valor]`. | Si | `null` |
 | `$tipos` | `array` | Tipos de los valores, como `['nombre'=>tipo]` (ver constantes `constructor::tipo`).  Opcional; si se omite, se estimarán los tipos automáticamente. | Si | `null` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `ejecutarConsulta()` (protegido)
-**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
-Ejecuta la sentencia construída.
+Ejecuta la sentencia construída.  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `agregarTodosLosCampos([$modelo,$alias])`
 Agrega todos los campos a la próxima operación de selección.  
@@ -450,12 +416,11 @@ Agrega todos los campos a la próxima operación de selección.
 | `$modelo` | [`\modeloBase`](phpdoc-modelobase) | Modelo del cual extraer el listado de campos. Opcional; si se omite, se asume el modelo actual. | Si | `null` |
 | `$alias` | `string` | Alias del modelo. Opcional; si se omite, se obtendrá de `$modelo`. | Si | `null` |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `prepararSeleccionPredeterminada()` (protegido)
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Prepara el constructor para una operación de selección estándar.
+Prepara el constructor para una operación de selección estándar.  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `filaAObjeto($fila[,$comoObjetoEstandar,$modelo,$procesarRelaciones])` (protegido)
 Procesa una fila o registro de resultados.  
@@ -467,7 +432,6 @@ Procesa una fila o registro de resultados.
 | `$modelo` | [`\modeloBase`](phpdoc-modelobase) | Modelo del cual extraer el listado de campos. Opcional; si se omite, se asume el modelo actual. | Si | `null` |
 | `$procesarRelaciones` | `bool` | Solo si es `true` se procesarán los campos relacionales. | Si | `true` |
 
-
 **Devuelve:** `object`|[`\entidadBase`](phpdoc-entidadbase)
 
 ### `procesarRelacionesSeleccion($comoObjetoEstandar)`
@@ -476,7 +440,6 @@ Procesa los campos relacionales tras una operación de selección.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$comoObjetoEstandar` | `bool` | Si es `false`, devolverá una instancia de la entidad. |  |  |
-
 
 **Devuelve:** `object`|[`\entidadBase`](phpdoc-entidadbase)
 
@@ -488,16 +451,15 @@ son bajas lógicas, que son en realidad actualizaciones del campo `e`).
 |--|--|--|--|--|
 | `$operacion` | `int` | Operación (`modeloBase::seleccionar`, etc.). |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `agregarRelaciones()` (protegido)
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Agrega todas las relaciones correspondientes a los campos relacionales de la entidad.
+Agrega todas las relaciones correspondientes a los campos relacionales de la entidad.  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `agregarValores()` (protegido)
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Agrega todos los valores correspondientes a la entidad asignada.
+Agrega todos los valores correspondientes a la entidad asignada.  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `construirValorBusqueda($cadena)` (protegido)
 Construye el valor final a almacenar en una columna de búsqueda.  
@@ -505,7 +467,6 @@ Construye el valor final a almacenar en una columna de búsqueda.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cadena` | `string` | Cadena a procesar. |  |  |
-
 
 **Devuelve:** `string`
 
@@ -516,7 +477,6 @@ Procesa los campos relacionales previo a ejecutar la consulta.
 |--|--|--|--|--|
 | `$operacion` | `int` | Operación que se realizará en la consulta (`modeloBase::seleccionar`, etc.). |  |  |
 
-
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `procesarRelacionesActualizacionInsercion($operacion)` (protegido)
@@ -525,7 +485,6 @@ Procesa los campos relacionales postarior a la ejecución de la consulta.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$operacion` | `int` | Operación que se realizó (`modeloBase::seleccionar`, etc.). |  |  |
-
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 

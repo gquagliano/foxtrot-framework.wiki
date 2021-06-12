@@ -25,20 +25,19 @@ Instancia de la clase privada de la aplicación.
 
 ## Métodos
 
-### `__construct()`  
-Constructor.
-
+### `__construct()`
+Constructor.  
 ### `obtenerNombre()`
-**Devuelve:** `string`  
-Devuelve el nombre del controlador.
+Devuelve el nombre del controlador.  
+**Devuelve:** `string`
 
 ### `obtenerCliente()`
-**Devuelve:** [`\cliente`](phpdoc-cliente)  
-Devuelve la interfaz con el cliente.
+Devuelve la interfaz con el cliente.  
+**Devuelve:** [`\cliente`](phpdoc-cliente)
 
 ### `obtenerClasePrivada()`
-**Devuelve:** [`\controlador`](phpdoc-controlador)  
-Devuelve la instancia de la versión privada del controlador.
+Devuelve la instancia de la versión privada del controlador.  
+**Devuelve:** [`\controlador`](phpdoc-controlador)
 
 ### `html($html)`
 Procesa y devuelve el código HTML de la vista.  
@@ -46,7 +45,6 @@ Procesa y devuelve el código HTML de la vista.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$html` | `string` |  |  |  |
-
 
 **Devuelve:** `string`
 

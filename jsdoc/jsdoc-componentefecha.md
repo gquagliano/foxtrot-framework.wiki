@@ -4,22 +4,18 @@ Componente concreto Campo de fecha o calendario.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
-### `establecerEventos()`  
-Establece los eventos predeterminados.
-
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+### `establecerEventos()`
+Establece los eventos predeterminados.  
 ### `intro(ev)`
 Evento Intro.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
-
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
@@ -33,15 +29,13 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-
-
 ### `abrirCalendario()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Despliega el calendario.
+Despliega el calendario.  
+**Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrarCalendario()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Cierra el calendario.
+Cierra el calendario.  
+**Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `establecerValor(epoch)`
 Establece la fecha.  
@@ -50,12 +44,11 @@ Establece la fecha.
 |--|--|--|--|--|
 | `epoch` | `number`\|`null` | Fecha epoch. |  |  |
 
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `validarValor()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Valida y convierte el valor actual del campo.
+Valida y convierte el valor actual del campo.  
+**Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `valor([valor])`
 Devuelve o establece el valor del componente.  
@@ -63,7 +56,6 @@ Devuelve o establece el valor del componente.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
-
 
 **Devuelve:** `*`|[`Componente`](jsdoc-componente)
 

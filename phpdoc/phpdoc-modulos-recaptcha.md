@@ -15,6 +15,5 @@ Verifica un token.
 |--|--|--|--|--|
 | `$token` | `string` | Token a verificar. |  |  |
 
-
 **Devuelve:** `bool`
 

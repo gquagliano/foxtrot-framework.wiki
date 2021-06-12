@@ -4,11 +4,13 @@ Componente concreto Tabla de datos.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+**Devuelve:** [`componenteArbol`](jsdoc-componentearbol)
 
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+**Devuelve:** [`componenteArbol`](jsdoc-componentearbol)
 
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente tras la modificación de una propiedad.  
@@ -20,40 +22,23 @@ Actualiza el componente tras la modificación de una propiedad.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
+**Devuelve:** [`componenteArbol`](jsdoc-componentearbol)
 
-
-### `establecerDatos(obj[,actualizar])`
-Establece el origen de datos.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `obj` | `Object` | Objeto a asignar. |  |  |
-| `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
-
-
-**Devuelve:** [`Componente`](jsdoc-componente)
-
-### `actualizar([redibujar])`
-Actualiza el componente.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `redibujar` | `boolean` | Si es `true`, descartará el contenido y forzará el redibujado del componente completo. | Si | `false` |
-
-
-**Devuelve:** [`componente`](jsdoc-componente)
+### `actualizarIterativo()`
+Actualiza el componente iterativo.  
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
 ### `removerMensajeSinDatos()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Remueve la fila con el mensaje de tabla sin datos, si existe.
+Remueve la fila con el mensaje de tabla sin datos, si existe.  
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
 ### `mostrarMensajeSinDatos()`
-**Devuelve:** [`componente`](jsdoc-componente)  
-Genera la fila con el mensaje de tabla sin datos.
+Genera la fila con el mensaje de tabla sin datos.  
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
 ### `buscarFilas()`
-**Devuelve:** [`Componente[]`](jsdoc-componente)  
-Devuelve los componentes fila que no sean autogenerados.
+Devuelve los componentes fila que no sean autogenerados.  
+**Devuelve:** [`componente[]`](jsdoc-componente)
 
 ### `generarEncabezados([regenerar])`
 Genera el encabezado de la tabla  
@@ -62,18 +47,16 @@ Genera el encabezado de la tabla
 |--|--|--|--|--|
 | `regenerar` | `boolean` | Si es `true` y ya existe la fila de encabezados, será eliminada y regenerada. | Si | `false` |
 
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
-**Devuelve:** [`componente`](jsdoc-componente)
-
-### `generarFila(obj,indice)`
+### `generarFila(indice)`
 Genera o actualiza una fila de la tabla.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` |  |  |  |
-| `indice` | `*` |  |  |  |
+| `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
 
-
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
 ### `generarFilas([indice])`
 Genera las filas de la tabla.  
@@ -82,30 +65,7 @@ Genera las filas de la tabla.
 |--|--|--|--|--|
 | `indice` | `number` | Índice del objeto de datos que se desea generar. Si se omite, iterará sobre todo el origen de datos.  | Si |  |
 
-
-**Devuelve:** [`Componente`](jsdoc-componente)
-
-### `valor([valor])`
-Devuelve o establece el valor del componente.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `valor` | `*` | Valor a establecer | Si |  |
-
-
-**Devuelve:** `*`
-
-### `extraerValor()`
-**Devuelve:** `*`  
-Genera y devuelve el valor de retorno según las propiedades `filtrarPropiedades` y `filtrarItems`.
-
-### `obtenerDatosActualizados()`
-**Devuelve:** `Object[]`  
-Devuelve el origen de datos actualizado con las propiedades que hayan cambiado por tratarse de componentes de ingreso de datos (campos, etc.)
-
-### `obtenerValores()`
-**Devuelve:** `Object`  
-Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
 ### `agregarFila(obj)`
 Agrega una nueva fila.  
@@ -114,8 +74,7 @@ Agrega una nueva fila.
 |--|--|--|--|--|
 | `obj` | `*` | Elemento a insertar. |  |  |
 
-
-**Devuelve:** [`componente`](jsdoc-componente)
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
 ### `agregarFilas(listado)`
 Agrega los elementos del listado provisto.  
@@ -124,8 +83,7 @@ Agrega los elementos del listado provisto.
 |--|--|--|--|--|
 | `listado` | `*[]` | Listado (*array*) de elementos a insertar. |  |  |
 
-
-**Devuelve:** [`componente`](jsdoc-componente)
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
 ### `removerFila(indice)`
 Remueve una fila dado su índice.  
@@ -134,6 +92,5 @@ Remueve una fila dado su índice.
 |--|--|--|--|--|
 | `indice` | `number` | Número de fila (basado en 0). |  |  |
 
-
-**Devuelve:** [`componente`](jsdoc-componente)
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 

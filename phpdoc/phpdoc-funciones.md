@@ -8,15 +8,12 @@ Realiza un redireccionamiento.
 | `$uri` | `string` | URI o URL. |  |  |
 | `$params` | `array`\|`object` | Parámetros adicionales. Utilizando esta opción, se codificarán los valores y se tendrá en cuenta si la URL ya presenta o no parámetros. | Si | `null` |
 
-
-
 ### `h($cadena)`
 Alias de `htmlentites()`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cadena` | `string` |  |  |  |
-
 
 **Devuelve:** `string`
 
@@ -26,7 +23,6 @@ Alias de `html_entity_decode()`.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$cadena` | `string` |  |  |  |
-
 
 **Devuelve:** `string`
 
@@ -38,7 +34,6 @@ Equivalente a `str_replace()` utilizando un array asociativo.
 | `$arr` | `array` | Array [buscar=>reemplazar]. |  |  |
 | `$cadena` | `string` | Cadena de origen. |  |  |
 
-
 **Devuelve:** `string`
 
 ### `preg_replace_array($arr,$cadena)`
@@ -48,7 +43,6 @@ Equivalente a `preg_replace()` utilizando un array asociativo.
 |--|--|--|--|--|
 | `$arr` | `array` | Array [expresión=>reemplazar]. |  |  |
 | `$cadena` | `string` | Cadena de origen. |  |  |
-
 
 **Devuelve:** `string`
 

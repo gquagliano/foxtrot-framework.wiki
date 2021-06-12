@@ -4,15 +4,12 @@ Componente concreto Campo de búsqueda.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
-### `establecerEventos()`  
-Establece los eventos predeterminados.
-
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
+### `establecerEventos()`
+Establece los eventos predeterminados.  
 ### `establecerResultados(resultados[,buscandoUnico])`
 Establece el listado de resultados.  
 
@@ -20,7 +17,6 @@ Establece el listado de resultados.
 |--|--|--|--|--|
 | `resultados` | `object[]` | Listado. |  |  |
 | `buscandoUnico` | `boolean` | Indica si se está buscando un valor único (para mostrar el valor del campo) o, si es `false`, un listado. | Si | `false` |
-
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
@@ -33,7 +29,6 @@ Inicia una nueva búsqueda.
 | `valor` | `string` | Busca un elemento específico. | Si |  |
 | `todo` | `boolean` | Ejecuta la búsqueda de todos los resultados, aunque `texto` esté vacío. | Si | `false` |
 
-
 **Devuelve:** [`componente`](jsdoc-componente)
 
 ### `abortarBusqueda([revertir])`
@@ -43,16 +38,15 @@ Aborta la búsqueda actual.
 |--|--|--|--|--|
 | `revertir` | `boolean` | Revertir el valor del campo. | Si | `false` |
 
-
 **Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `cerrarResultados()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Cierra el desplegable de resultados.
+Cierra el desplegable de resultados.  
+**Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `mostrarResultados()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Muestra el desplegable de resultados.
+Muestra el desplegable de resultados.  
+**Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `establecerValor(indice)`
 Establece el valor entre los resultados de la búsqueda.  
@@ -60,7 +54,6 @@ Establece el valor entre los resultados de la búsqueda.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `indice` | `number`\|`null` | Índice del elemento a seleccionar, o null para reestablecer el valor. |  |  |
-
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
@@ -71,15 +64,12 @@ Mueve la selección arriba/abajo.
 |--|--|--|--|--|
 | `ev` | `Event` |  |  |  |
 
-
-
 ### `procesarIntro(ev)`
 Procesa la tecla Intro (distinto al evento Intro).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `ev` |  |  |  |  |
-
 
 **Devuelve:** [`Componente`](jsdoc-componente)
 
@@ -89,8 +79,6 @@ Evento Modificacion.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `evento` | `Object` | Parámetros del evento. |  |  |
-
-
 
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente.  
@@ -102,11 +90,8 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-
-
-### `listo()`  
-Evento Listo.
-
+### `listo()`
+Evento Listo.  
 ### `valor([valor])`
 Devuelve o establece el valor del componente.  
 
@@ -114,10 +99,9 @@ Devuelve o establece el valor del componente.
 |--|--|--|--|--|
 | `valor` | `*` | Valor a establecer. Si se omite, devolverá el valor actual. | Si |  |
 
-
 **Devuelve:** `*`|[`componente`](jsdoc-componente)
 
 ### `obtenerItem()`
-**Devuelve:** `Object`  
-Devuelve el objeto correspondiente al item seleccionado.
+Devuelve el objeto correspondiente al item seleccionado.  
+**Devuelve:** `Object`
 

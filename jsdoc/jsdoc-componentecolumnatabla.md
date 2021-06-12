@@ -4,15 +4,13 @@ Componente concreto Columna de tabla.
 Extiende: [`componente`](jsdoc-componente)
 ## Métodos
 
-### `inicializar()`  
-Inicializa la instancia tras ser creada o restaurada.
-
-### `crear()`  
-Crea el elemento del DOM para esta instancia.
-
+### `inicializar()`
+Inicializa la instancia tras ser creada o restaurada.  
+### `crear()`
+Crea el elemento del DOM para esta instancia.  
 ### `editor()`
-**Devuelve:** [`Componente`](jsdoc-componente)  
-Evento `editor`.
+Evento `editor`.  
+**Devuelve:** [`Componente`](jsdoc-componente)
 
 ### `propiedadModificada(propiedad,valor,tamano,valorAnterior)`
 Actualiza el componente tras la modificación de una propiedad.  
@@ -24,11 +22,9 @@ Actualiza el componente tras la modificación de una propiedad.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-
-
 ### `generarTh()`
-**Devuelve:** `Node`  
-Genera y devuelve la celda <th> para el encabezado de la tabla.
+Genera y devuelve la celda <th> para el encabezado de la tabla.  
+**Devuelve:** `Node`
 
 ### `generarTd(obj,indice)`
 Genera y devuelve la celda <td> para el cuerpo de la tabla.  
@@ -37,7 +33,6 @@ Genera y devuelve la celda <td> para el cuerpo de la tabla.
 |--|--|--|--|--|
 | `obj` | `Object` | Objeto a representar (datos de la fila). |  |  |
 | `indice` | `number` | Indice del origen de datos (índice del elemento). |  |  |
-
 
 **Devuelve:** `Node`
 

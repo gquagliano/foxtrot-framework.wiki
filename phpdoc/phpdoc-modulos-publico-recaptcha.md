@@ -6,6 +6,6 @@ Extiende: [`\modulo`](phpdoc-modulo)
 ## Métodos
 
 ### `obtenerConfiguracion()`
-**Devuelve:** `object`  
-Devuelve la configuración pública de Recaptcha.
+Devuelve la configuración pública de Recaptcha.  
+**Devuelve:** `object`
 

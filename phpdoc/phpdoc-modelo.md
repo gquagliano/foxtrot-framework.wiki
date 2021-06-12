@@ -16,117 +16,394 @@ Agrega una relación.
 | `$condicion` | `string` | Condición como SQL. |  |  |
 | `$parametros` | `array`\|`object` | Parámetros para la condición (opcional). | Si | `null` |
 
-
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `guardar()`
-**Devuelve:** [`\modeloBase`](phpdoc-modelobase)  
-Guarda los valores actualmente asignados. Actualizará o creará el registro según esté asignada o no el campo `id`.
+Guarda los valores actualmente asignados. Actualizará o creará el registro según esté asignada o no el campo `id`.  
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `oDonde()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `O` (`OR`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oxDonde()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `XOR` (*`O` exclusivo*). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `yDonde()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `Y` (`AND`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `dondeNo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición negada. Ver `donde()` para información sobre los parámetros.
+Agrega una condición negada. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oDondeNo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `O` (`OR`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oxDondeNo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `XOR` (*`O` exclusivo*) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `yDondeNo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `Y` (`AND`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por desigualdad (`<>`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `dondeComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oDondeComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `O` (`OR`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oxDondeComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `OX` (*`O` exclusivo*) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `OX` (*`O` exclusivo*) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `yDondeComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `Y` (`AND`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por búsqueda parcial (`LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `dondeNoComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oDondeNoComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `O` (`OR`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oxDondeNoComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `XOR` (*`O` exclusivo*) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `yDondeNoComo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `Y` (`AND`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por búsqueda parcial no coincidente (`NOT LIKE`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `dondeEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oDondeEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `O` (`OR`) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oxDondeEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `XOR` (*`O` exclusivo*) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `yDondeEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `Y` (`AND`) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por listado de valores (`IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `dondeNoEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oDondeNoEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `O` (`OR`) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `O` (`OR`) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `oxDondeNoEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `XOR` (*`O` exclusivo*) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `XOR` (*`O` exclusivo*) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `yDondeNoEn()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `Y` (`AND`) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.
+Agrega una condición `Y` (`AND`) por listado de valores no coincidentes (`NOT IN()`). Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `donde()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `Y` (`AND`).
+### `dondeMayor()`
+Agrega una condición donde el valor del campo es mayor (`>`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `teniendo()`
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
-Agrega una condición `HAVING` `Y` (`AND`).
+### `oDondeMayor()`
+Agrega una condición `O` (`OR`) donde el valor del campo es mayor (`>`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `oxDondeMayor()`
+Agrega una condición `XOR` (*`O` exclusivo*) donde el valor del campo es mayor (`>`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `yDondeMayor()`
+Agrega una condición `Y` (`AND`) donde el valor del campo es mayor (`>`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `dondeMayorIgual()`
+Agrega una condición donde el valor del campo es mayor o igual (`>=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `oDondeMayorIgual()`
+Agrega una condición `O` (`OR`) donde el valor del campo es mayor o igual (`>=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `oxDondeMayorIgual()`
+Agrega una condición `XOR` (*`O` exclusivo*) donde el valor del campo es mayor o igual (`>=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `yDondeMayorIgual()`
+Agrega una condición `Y` (`AND`) donde el valor del campo es mayor o igual (`>=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `dondeMenor()`
+Agrega una condición donde el valor del campo es menor (`<`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `oDondeMenor()`
+Agrega una condición `O` (`OR`) donde el valor del campo es menor (`<`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `oxDondeMenor()`
+Agrega una condición `XOR` (*`O` exclusivo*) donde el valor del campo es menor (`<`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `yDondeMenor()`
+Agrega una condición `Y` (`AND`) donde el valor del campo es menor (`<`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `dondeMenorIgual()`
+Agrega una condición donde el valor del campo es menor o igual (`<=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `oDondeMenorIgual()`
+Agrega una condición `O` (`OR`) donde el valor del campo es menor o igual (`<=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `oxDondeMenorIgual()`
+Agrega una condición `XOR` (*`O` exclusivo*) donde el valor del campo es menor o igual (`<=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `yDondeMenorIgual()`
+Agrega una condición `Y` (`AND`) donde el valor del campo es menor o igual (`<=`) que el valor dado. Ver `donde()` para información sobre los parámetros.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `donde($entidad,$operador)`
+Agrega una condición `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$entidad` | [`\entidad`](phpdoc-entidad) | Utilizar las propiedades definidas de la entidad como condiciones. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 2: `donde($union,$entidad,$operador)`
+Agrega una condición.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$entidad` | [`\entidad`](phpdoc-entidad) | Utilizar las propiedades definidas de la entidad como condiciones. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 3: `donde($condiciones,$operador)`
+Agrega una condición `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condiciones` | `array`\|`object` | Objeto o array asociativo `[campo=>valor]`. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 4: `donde($union,$condiciones,$operador)`
+Agrega una condición.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$condiciones` | `array`\|`object` | Objeto o array asociativo `[campo=>valor]`. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 5: `donde($campo,$valor,$operador)`
+Agrega una condición `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 6: `donde($union,$campo,$valor,$operador)`
+Agrega una condición.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 7: `donde($campo,$operador,$valor)`
+Agrega una condición `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campo` | `string` | Campo. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 8: `donde($union,$campo,$operador,$valor)`
+Agrega una condición.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$campo` | `string` | Campo. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 9: `donde($sql,$parametros,$valor)`
+Agrega una condición `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$sql` | `string` | Condición como SQL. |  |  |
+| `$parametros` | `array`\|`object` | Array asociativo de parámetros (opcional). |  |  |
+| `$valor` | `array`\|`mixed` | Array asociativo de tipos de datos (`[parametro=>tipo]`, opcional). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 10: `donde($union,$sql,$parametros,$valor)`
+Agrega una condición.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$sql` | `string` | Condición como SQL. |  |  |
+| `$parametros` | `array`\|`object` | Array asociativo de parámetros (opcional). |  |  |
+| `$valor` | `array`\|`mixed` | Array asociativo de tipos de datos (`[parametro=>tipo]`, opcional). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+### `teniendo($entidad,$operador)`
+Agrega una condición `HAVING` `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$entidad` | [`\entidad`](phpdoc-entidad) | Utilizar las propiedades definidas de la entidad como condiciones. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 2: `teniendo($union,$entidad,$operador)`
+Agrega una condición `HAVING`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$entidad` | [`\entidad`](phpdoc-entidad) | Utilizar las propiedades definidas de la entidad como condiciones. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 3: `teniendo($condiciones,$operador)`
+Agrega una condición `HAVING` `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$condiciones` | `array`\|`object` | Objeto o array asociativo `[campo=>valor]`. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 4: `teniendo($union,$condiciones,$operador)`
+Agrega una condición `HAVING`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$condiciones` | `array`\|`object` | Objeto o array asociativo `[campo=>valor]`. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 5: `teniendo($campo,$valor,$operador)`
+Agrega una condición `HAVING` `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 6: `teniendo($union,$campo,$valor,$operador)`
+Agrega una condición `HAVING`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$campo` | `string` | Campo. |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`) a utilizar para comparar los  valores (por defecto, `=`). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 7: `teniendo($campo,$operador,$valor)`
+Agrega una condición `HAVING` `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$campo` | `string` | Campo. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 8: `teniendo($union,$campo,$operador,$valor)`
+Agrega una condición `HAVING`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$campo` | `string` | Campo. |  |  |
+| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
+| `$valor` | `mixed` | Valor. |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 9: `teniendo($sql,$parametros,$valor)`
+Agrega una condición `HAVING` `Y` (`AND`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$sql` | `string` | Condición como SQL. |  |  |
+| `$parametros` | `array`\|`object` | Array asociativo de parámetros (opcional). |  |  |
+| `$valor` | `array`\|`mixed` | Array asociativo de tipos de datos (`[parametro=>tipo]`, opcional). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 10: `teniendo($union,$sql,$parametros,$valor)`
+Agrega una condición `HAVING`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
+| `$sql` | `string` | Condición como SQL. |  |  |
+| `$parametros` | `array`\|`object` | Array asociativo de parámetros (opcional). |  |  |
+| `$valor` | `array`\|`mixed` | Array asociativo de tipos de datos (`[parametro=>tipo]`, opcional). |  |  |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `dondeTeniendo()` (protegido)
-**Devuelve:** [`\modelo`](phpdoc-modelo)  
 Agrega una condición `WHERE` o `HAVING`. El primer parámetro debe ser siempre el tipo de condición (`condicion::donde` o
-`condicion::teniendo`) mientras que el resto de los parámetros son idénticos a los de `donde()` y `teniendo()`.
+`condicion::teniendo`) mientras que el resto de los parámetros son idénticos a los de `donde()` y `teniendo()`.  
+**Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `pagina($cantidad,$numero)`
 Establece la paginación.  
@@ -136,20 +413,19 @@ Establece la paginación.
 | `$cantidad` | `int` | Cantidad de elementos por página. |  |  |
 | `$numero` | `int` | Número de página, comenzando desde `1`. |  |  |
 
-
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
 ### `entidad()`
-**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)  
-Devuelve la entidad actual.
+Devuelve la entidad actual.  
+**Devuelve:** [`\entidadBase`](phpdoc-entidadbase)
 
 ### `id()`
-**Devuelve:** `int`|`null`  
-Devuelve el ID del último registro insertado.
+Devuelve el ID del último registro insertado.  
+**Devuelve:** `int`|`null`
 
 ### `cantidad()`
-**Devuelve:** `int`|`null`  
-Devuelve la cantidad de filas seleccionadas o afectadas en la última consulta.
+Devuelve la cantidad de filas seleccionadas o afectadas en la última consulta.  
+**Devuelve:** `int`|`null`
 
 ### `establecer($campo,$valor)`
 Establece el valor de un solo campo.  
@@ -159,9 +435,7 @@ Establece el valor de un solo campo.
 | `$campo` | `string` | Nombre del campo. |  |  |
 | `$valor` | `mixed` | Valor a asignar. |  |  |
 
-
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `instalar()`  
-Inicializa la tabla luego de la primer sincronización desde el gestor de aplicaciones.
-
+### `instalar()`
+Inicializa la tabla luego de la primer sincronización desde el gestor de aplicaciones.  

@@ -18,10 +18,9 @@ Establece el nombre de la vista de inicio. Este método puede ser invocado en el
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
 
-
 **Devuelve:** [`\enrutador`](phpdoc-enrutador)
 
 ### `analizar()`
-**Devuelve:** [`\enrutador`](phpdoc-enrutador)  
-Analiza la URL provista, estableciendo las propiedades del entutador.
+Analiza la URL provista, estableciendo las propiedades del entutador.  
+**Devuelve:** [`\enrutador`](phpdoc-enrutador)
 

@@ -10,20 +10,19 @@ Establece el objeto resultado con el que se va a trabajar.
 |--|--|--|--|--|
 | `$r` | `mixed` |  |  |  |
 
-
 **Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `liberar()`
-**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
-Realiza las tareas de cierre y limpieza del objeto de resultados.
+Realiza las tareas de cierre y limpieza del objeto de resultados.  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `aObjeto()`
-**Devuelve:** `object`|`null`  
-Devuelve la fila actual como objeto y avanza el resultado.
+Devuelve la fila actual como objeto y avanza el resultado.  
+**Devuelve:** `object`|`null`
 
 ### `aArray()`
-**Devuelve:** `array`|`null`  
-Devuelve la fila actual como arreglo asociativo y avanza el resultado.
+Devuelve la fila actual como arreglo asociativo y avanza el resultado.  
+**Devuelve:** `array`|`null`
 
 ### `campo($nombre)`
 Devuelve el valor de un campo de la fila actual.  
@@ -31,7 +30,6 @@ Devuelve el valor de un campo de la fila actual.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$nombre` |  |  |  |  |
-
 
 **Devuelve:** `mixed`
 
@@ -42,30 +40,29 @@ Mueve el puntero al número de fila especificado.
 |--|--|--|--|--|
 | `$numero` | `int` | Número de fila de destino. |  |  |
 
-
 **Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `remover()`
-**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
-Remueve la última fila recuperada del set de resultados actual.
+Remueve la última fila recuperada del set de resultados actual.  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `obtenerNumeroFilas()`
-**Devuelve:** `int`  
-Devuelve el número de filas en el resultado actual.
+Devuelve el número de filas en el resultado actual.  
+**Devuelve:** `int`
 
 ### `obtenerId()`
-**Devuelve:** `int`  
-Devuelve el ID insertado.
+Devuelve el ID insertado.  
+**Devuelve:** `int`
 
 ### `primero()`
-**Devuelve:** `object`|`null`  
-Devuelve el primer resultado, moviendo el puntero (vuelve al comienzo y avanza la posición al segundo resultado).
+Devuelve el primer resultado, moviendo el puntero (vuelve al comienzo y avanza la posición al segundo resultado).  
+**Devuelve:** `object`|`null`
 
 ### `rebobinar()`
-**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
-Mueve el puntero al primer resultado (alias de `irA(0)`).
+Mueve el puntero al primer resultado (alias de `irA(0)`).  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
 ### `siguiente()`
-**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)  
-Devuelve la fila actual como objeto y avanza el resultado (alias de `aObjeto()`.)
+Devuelve la fila actual como objeto y avanza el resultado (alias de `aObjeto()`.)  
+**Devuelve:** [`\datos\resultado`](phpdoc-datos-resultado)
 
