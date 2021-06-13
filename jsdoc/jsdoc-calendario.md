@@ -36,7 +36,7 @@ Construye el calendario dentro del elemento especificado.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `destino` | `Node`\|`Element` | Elemento de destino. |  |  |
+| `destino` | `Node` | Elemento de destino. |  |  |
 
 **Devuelve:** [`Calendario`](jsdoc-calendario)
 

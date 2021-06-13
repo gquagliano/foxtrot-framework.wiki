@@ -116,7 +116,7 @@ Agrega los elementos especificados antes del primer hijo de esta instancia.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` | `Node`\|`Element` | Elemento a anteponer. |  |  |
+| `elemento` | `Node` | Elemento a anteponer. |  |  |
 
 **Devuelve:** `Node`
 
@@ -146,7 +146,7 @@ Agrega este elemento como primer hijo de los elementos especificados.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elemento` | `Node`\|`Element` | Elemento de destino. |  |  |
+| `elemento` | `Node` | Elemento de destino. |  |  |
 
 **Devuelve:** `Node`
 
@@ -169,7 +169,7 @@ se evalúan como OR. Los valores de los filtros se evalúan como cadena (no es s
 | `datos` | `string`\|`RegExp` | Datos (dataset). Objeto {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
 | `metadatos` | `string`\|`RegExp` | Metadatos (internos). Objeto. Coincidencia exacta o RegExp. | Si |  |
 | `tipo` | `string`\|`RegExp` | Tipo de campo {nombre:valor}. Coincidencia exacta o RegExp. | Si |  |
-| `elemento` | `Node`\|`Element` | Instancia de un nodo o elemento. | Si |  |
+| `elemento` | `Node` | Instancia de un nodo o elemento. | Si |  |
 | `visible` | `boolean` | Visibilidad. Nótese que un elemento oculto mediande `visibility` u opacidad se considera visible ya que forma parte del DOM. | Si |  |
 
 **Devuelve:** `boolean`
@@ -285,7 +285,7 @@ Acceso a innerText.
 |--|--|--|--|--|
 | `texto` |  |  |  |  |
 
-**Devuelve:** `Node`|`Element`
+**Devuelve:** `Node`
 
 ### `obtenerTexto()`
 Acceso a innerText.  

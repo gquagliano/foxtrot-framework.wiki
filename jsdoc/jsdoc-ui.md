@@ -633,7 +633,7 @@ Inicializa la vista y ejecuta su controlador.
 | `principal` | `boolean` | Determina si se trata de la vista principal. |  |  |
 | `json` | `Object` | Objeto JSON decodificado de la vista. | Si |  |
 | `html` | `string` | Código HTML, en caso de tratarse de una vista secundaria. | Si |  |
-| `destino` | `Node`\|`Element` | Elemento de destino, en caso de tratarse de una vista secundaria. | Si |  |
+| `destino` | `Node` | Elemento de destino, en caso de tratarse de una vista secundaria. | Si |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
 
 **Devuelve:** [`ui`](jsdoc-ui)
@@ -661,13 +661,14 @@ tras responder al evento `fin`.
 Inicia la ejecución del sistema.  
 **Devuelve:** [`ui`](jsdoc-ui)
 
-### `construirMenu(items[,clase])`
+### `construirMenu(items[,clase,destino])`
 Construye un menú.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `items` | `Object[]` | Items del menú. |  |  |
 | `clase` | `string` | Clase CSS. | Si |  |
+| `destino` | `Node` | Elemento de destino. | Si | `ui.obtenerCuerpo()` |
 #### Propiedades de `items[]`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -707,7 +708,7 @@ Abre un menú.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `Object[]`\|`Object` | Array de items de menú, un menú generado con ui.construirMenu() o cualquier elemento del DOM compatible. |  |  |
-| `posicion` | `Node`\|`Element`\|`Object` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
+| `posicion` | `Node`\|`Object` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
 | `clase` | `string` | Clase CSS. | Si |  |
 
 **Devuelve:** [`ui`](jsdoc-ui)
@@ -717,7 +718,7 @@ Hace aparecer el elemento en forma animada utilizando animaciones CSS.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elem` | `Node`\|`Element` | Elemento. |  |  |
+| `elem` | `Node` | Elemento. |  |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
 
 **Devuelve:** [`ui`](jsdoc-ui)
@@ -727,7 +728,7 @@ Hace desaparecer y oculta el elemento en forma animada utilizando animaciones CS
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elem` | `Node`\|`Element` | Elemento. |  |  |
+| `elem` | `Node` | Elemento. |  |  |
 | `retorno` | `function` | Función de retorno. | Si |  |
 
 **Devuelve:** [`ui`](jsdoc-ui)
@@ -737,7 +738,7 @@ Oculta el elemento mediante el mismo mecanismo que animarDesaparecer(), pero de 
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elem` | `Node`\|`Element` | Elemento. |  |  |
+| `elem` | `Node` | Elemento. |  |  |
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -746,7 +747,7 @@ Detiene la animación en curso.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `elem` | `Node`\|`Element` | Elemento. |  |  |
+| `elem` | `Node` | Elemento. |  |  |
 
 **Devuelve:** [`ui`](jsdoc-ui)
 
@@ -777,7 +778,7 @@ Construye un cuadro de diálogo.
 #### Propiedades de `parametros`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `cuerpo` | `string`\|`Node`\|`Element` | Elemento o HTML a incluir en el cuerpo. | Si |  |
+| `cuerpo` | `string`\|`Node` | Elemento o HTML a incluir en el cuerpo. | Si |  |
 | `opciones` | `Object[]` | Botones de acción a generar. | Si |  |
 | `opciones.etiqueta` | `string` | Etiqueta del botón. | Si |  |
 | `opciones.clase` | `string` | Clase CSS del botón. | Si |  |
@@ -789,7 +790,7 @@ Construye un cuadro de diálogo.
 | `modal` | `boolean` | Si es true, deshabilitará las posibilidades de cancelar el diálogo. | Si | `false` |
 | `sobreponer` | `boolean` | Si es true, se forzará que quede por encima de todo, incluso de la precarga. | Si | `false` |
 | `icono` | `string` | Ícono. Admite una ruta relativa al directorio `recursos` de la aplicación actual, una URL absoluta, o uno de los siguientes valores: `pregunta`, `exclamacion`, `alerta`, `error`, `informacion`, `ubicacion`, `audio`, `camara`, `notificacion`, `seguridad`, `ok`, `problema-red`. | Si | `null` |
-| `destino` | `string`\|`Node`\|`Element` | Elemento de destino, dentro del cual se creará el diálogo. | Si | `document.body` |
+| `destino` | `string`\|`Node` | Elemento de destino, dentro del cual se creará el diálogo. | Si | `document.body` |
 
 **Devuelve:** [`dialogo`](jsdoc-dialogo)
 
@@ -829,13 +830,14 @@ Elimina o destruye un diálogo construido con construirDialogo().
 |--|--|--|--|--|
 | `dialogo` | [`dialogo`](jsdoc-dialogo) |  |  |  |
 
-### `construirMenu(items[,clase])`
+### `construirMenu(items[,clase,destino])`
 Construye un menú.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `items` | `Object[]` | Items del menú. |  |  |
 | `clase` | `string` | Clase CSS. | Si |  |
+| `destino` | `Node` | Elemento de destino. | Si | `ui.obtenerCuerpo()` |
 #### Propiedades de `items[]`
 | Propiedad | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
@@ -875,7 +877,7 @@ Abre un menú.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `obj` | `Object[]`\|`Object` | Array de items de menú, un menú generado con ui.construirMenu() o cualquier elemento del DOM compatible. |  |  |
-| `posicion` | `Node`\|`Element`\|`Object` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
+| `posicion` | `Node`\|`Object` | Si se especifica un elemento del DOM, se posicionará el menú sobre el mismo; en caso contrario, debe especificarse un objeto con las propiedades {x,y}. | Si |  |
 | `clase` | `string` | Clase CSS. | Si |  |
 
 **Devuelve:** [`ui`](jsdoc-ui)
