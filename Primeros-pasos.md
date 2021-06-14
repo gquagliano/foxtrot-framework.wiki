@@ -1,5 +1,7 @@
 **[Video de introducción](https://youtu.be/j0hDNhlKW3Q):** Instalación, descripción del gestor, el editor y la estructura del sistema, y vistazo general a las principales funciones.
 
+También te recomendamos la guía en inglés, más concreta, estilo tutorial: https://github.com/gquagliano/foxtrot-framework-en/wiki/Installing-Foxtrot
+
 > ### ¡Muy importante!  
 >
 > El gestor está pensado para uso personal en un servidor local, por lo que no presenta ningún tipo de seguridad. Implementar el directorio `/gestor/` en un servidor público o compartido deja abierta la posibilidad de cargar código arbitrario.
