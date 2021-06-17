@@ -101,13 +101,13 @@ Establece que se deben incluir en la selección los registros con baja lógica.
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `forzarRelaciones($campos)`
+### `forzarRelaciones(...$campos)`
 Establece que se debe forzar el procesamiento de determinados campos relacionales, aunque las relaciones estén desactivadas. Este
 parámetro afecta únicamente las consultas de selección.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` |  |  |  |  |
+| `...$campos` | `string` | Nombres de los campos. |  |  |
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -137,12 +137,12 @@ Abre un grupo de condiciones o paréntesis.
 Cierra un grupo de condiciones o paréntesis.  
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `seleccionar($campos)`
+### `seleccionar(...$campos)`
 Establece los campos a seleccionar.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$campos` |  |  |  |  |
+| `...$campos` | `string` | Nombres de los campos. |  |  |
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
@@ -260,12 +260,13 @@ Establece que se va a reutilizar la consulta preparada con nuevos parámetros.
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `bloquear($modo)`
+### `bloquear($modo,...$modelos)`
 Realiza el bloqueo de tablas.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$modo` | `int` | Modo (`modeloBase::soloLectura`, `modeloBase::lecturaEscritura`). |  |  |
+| `...$modelos` | `string` | Instancias de los modelos a bloquear, nombres de las tablas o `['nombre de la tabla','alias']`. Opcional, si se omite, se realizará el bloqueo de la tabla de esta modelo y de los modelos relacionados *hasta el momento*. Nótese que el bloqueo se ejecutará inmediatamente (no al realizar la consulta). |  |  |
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 

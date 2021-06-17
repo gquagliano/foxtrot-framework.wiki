@@ -50,12 +50,12 @@ Agrega parámetros a la solicitud.
 |--|--|--|--|--|
 | `$parametros` | `array` | Parámetros a agregar. |  |  |
 
-### `removerParametros($parametros)` (estático)
+### `removerParametros(...$parametros)` (estático)
 Remueve parámetros de la solicitud.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$parametros` |  |  |  |  |
+| `...$parametros` | `string` | Listado de nombres de parámetro a remover. |  |  |
 
 ### `obtenerCuerpo()` (estático)
 Devuelve los parámetros del cuerpo de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null. Nota: Los nombres
@@ -69,12 +69,12 @@ Agrega parámetros al cuerpo de la solicitud.
 |--|--|--|--|--|
 | `$parametros` | `array` | Parámetros a agregar. |  |  |
 
-### `removerCuerpo($parametros)` (estático)
+### `removerCuerpo(...$parametros)` (estático)
 Remueve parámetros del cuerpo de la solicitud.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$parametros` |  |  |  |  |
+| `...$parametros` | `string` | Listado de nombres de parámetro a remover. |  |  |
 
 ### `obtenerArchivos()` (estático)
 Devuelve los archivos adjuntos en la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.  
@@ -96,12 +96,12 @@ Agrega una cookie.
 | `$ruta` | `string` |  | Si | `null` |
 | `$dominio` | `string` |  | Si | `null` |
 
-### `removerCookie($nombres)` (estático)
+### `removerCookie(...$nombres)` (estático)
 Remueve una cookie.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `...$nombres` |  |  |  |  |
+| `...$nombres` | `string` | Listado de nombres de cookie a remover. |  |  |
 
 ### `obtenerMétodo()` (estático)
 Devuelve el método de la solicitud actual. En el caso de estar ejecutándose desde la línea de comandos, devolverá null.  

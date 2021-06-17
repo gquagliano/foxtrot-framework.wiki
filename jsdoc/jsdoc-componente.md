@@ -619,8 +619,13 @@ Devuelve la configuración del tipo de componente.
 
 ### `foco()`
 Da foco al componente.  
-### `habilitado()`
-Devuelve si el componente se encuentra habilitado.  
+### `habilitado([habilitado])`
+Devuelve o establece si el componente se encuentra o no habilitado.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `habilitado` | `boolean` | Si se especifica, habilitará (`true`) o deshabilitará (`false`) el componente. | Si |  |
+
 **Devuelve:** `boolean`
 
 ### `habilitar()`
