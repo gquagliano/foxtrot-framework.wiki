@@ -5,8 +5,13 @@ Extiende: [`\entidadBase`](phpdoc-entidadbase)
 
 ## Métodos
 
-### `procesarValores()`
+### `procesarValores($operacion)`
 Realiza post-procesamiento de los valores tras ser asignados. Si se sobreescribe, *debe* invocarse `parent::procesarValores()`.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$operacion` | `int` | Operación que se realizará (`modelo::crear`, `modelo::seleccionar`, `modelo::eliminar`). |  |  |
+
 **Devuelve:** [`\entidad`](phpdoc-entidad)
 
 ### `prepararValores($operacion)`
@@ -15,7 +20,7 @@ Realiza pre-procesamiento de los valores antes de una operación de alta o actua
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$operacion` | `int` | Operación que se realizará (`modelo::crear`, `modelo::actualizar`, `modelo::seleccionar`). |  |  |
+| `$operacion` | `int` | Operación que se realizará (`modelo::crear`, `modelo::actualizar`). |  |  |
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
 

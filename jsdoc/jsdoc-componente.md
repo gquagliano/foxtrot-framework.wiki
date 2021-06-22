@@ -733,12 +733,12 @@ Devuelve un elemento del origen de datos correspondiente a un índice o, en el c
 
 **Devuelve:** `Object`|`null`
 
-### `agregarElemento(obj)`
+### `agregarElemento([obj])`
 Agrega un nuevo elemento.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `obj` | `*` | Elemento a insertar. |  |  |
+| `obj` | `*` | Elemento a insertar. | Si |  |
 
 **Devuelve:** [`componente`](jsdoc-componente)
 

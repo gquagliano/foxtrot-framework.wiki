@@ -29,6 +29,10 @@
 - [`\eventos`](phpdoc-eventos)
 - [`\foxtrot`](phpdoc-foxtrot)
 - [`\http`](phpdoc-http)
+- [`\idioma`](phpdoc-idioma)
+- [`\idiomaBase`](phpdoc-idiomabase)
+- [`\idiomas\espanol`](phpdoc-idiomas-espanol)
+- [`\idiomas\ingles`](phpdoc-idiomas-ingles)
 - [`\manejador`](phpdoc-manejador)
 - [`\modelo`](phpdoc-modelo)
 - [`\modeloBase`](phpdoc-modelobase)
@@ -60,4 +64,4 @@
 - [`\util`](phpdoc-util)
 
 
-*Autogenerado por el script de documentación de Foxtrot el 17 de Junio de 2021*
+*Autogenerado por el script de documentación de Foxtrot el 22 de Junio de 2021*

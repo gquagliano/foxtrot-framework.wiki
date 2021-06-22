@@ -18,8 +18,13 @@ Agrega una relación.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-### `guardar()`
-Guarda los valores actualmente asignados. Actualizará o creará el registro según esté asignada o no el campo `id`.  
+### `guardar([$id])`
+Guarda los valores actualmente asignados. Actualizará o creará el registro según esté asignada o no el campo `id` o el parámetro `$id`.   
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$id` | `int` | ID a actualizar. | Si | `null` |
+
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
 ### `oDonde()`

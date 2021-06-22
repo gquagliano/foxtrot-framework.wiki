@@ -132,6 +132,9 @@ Enrutador concreto predeterminado.
 ### [`expresion`](jsdoc-expresion) \*
 Intérprete de expresiones.
 
+### [`idioma`](jsdoc-idioma) \*
+
+
 ### `modulo`
 
 

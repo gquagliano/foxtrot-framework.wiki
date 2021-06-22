@@ -196,6 +196,16 @@ Establece los valores para la operación de inserción o actualización. Solo se
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
+### `asignarPropiedades($valores,...$nombres)`
+Asigna propiedades que no son campos de la base de datos en la instancia de la entidad con la que se está trabajando actualmente.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$valores` | `object`\|`array`\|[`\entidadBase`](phpdoc-entidadbase) | Valores como objeto, array asociativo o instancia de una entidad. |  |  |
+| `...$nombres` | `string` | Listado de nombres de propiedades a asignar. Solo se tomarán estas propiedades, si están presentes, desde `$valores`. |  |  |
+
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
+
 ### `establecerValoresPublicos($valores[,$reemplazar])`
 Establece los valores para la operación de inserción o actualización, considerando únicamente los campos que sean válidos, públicos (es
 decir, que presenten `@publico`) y cuyo valor no sea `null`. Este método debe utilizarse cuando se reciban valores
@@ -423,7 +433,7 @@ Agrega todos los campos a la próxima operación de selección.
 Prepara el constructor para una operación de selección estándar.  
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `filaAObjeto($fila[,$comoObjetoEstandar,$modelo,$procesarRelaciones])` (protegido)
+### `filaAObjeto($fila[,$comoObjetoEstandar,$modelo,$procesarRelaciones,$operacion])` (protegido)
 Procesa una fila o registro de resultados.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -432,6 +442,7 @@ Procesa una fila o registro de resultados.
 | `$comoObjetoEstandar` | `bool` | Si es `false`, devolverá una instancia de la entidad. | Si | `false` |
 | `$modelo` | [`\modeloBase`](phpdoc-modelobase) | Modelo del cual extraer el listado de campos. Opcional; si se omite, se asume el modelo actual. | Si | `null` |
 | `$procesarRelaciones` | `bool` | Solo si es `true` se procesarán los campos relacionales. | Si | `true` |
+| `$operacion` | `int` | Operación. | Si | `self::seleccionar` |
 
 **Devuelve:** `object`|[`\entidadBase`](phpdoc-entidadbase)
 
