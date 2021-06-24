@@ -164,6 +164,8 @@ Tendrá los efectos:
 
 `@orden` En las propiedades relacionales `1:n`, la etiqueta `@orden columna asc|desc` permite configurar el orden del listado.
 
+`@recursion` Por defecto, las relaciones son procesadas solo en el primer nivel. Es decir, si una entidad está relacionada a una entidad que, a su vez, está relacionada a otras entidades, los campos relacionales de la entidad foránea no estarán asignados. Utilizando `@recursion n` (donde `n` es un número mayor a 1) se puede especificar la profundidad para procesar las relaciones recursivamente. No es posible hacerlo en forma ilimitada para ayudar a prevenir relaciones cíclicas.
+
 Existen otras otras etiquetas opcionales que son utilizadas por los asistentes:
 
 `@etiqueta` Etiqueta del campo. Por defecto, se utilizará el nombre de la propiedad.
