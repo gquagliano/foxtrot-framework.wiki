@@ -137,8 +137,6 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 `@publico` Solo los campos que cuenten con esta etiqueta podrán ser asignados mediante `establecerValoresPublicos()`. Nótese que `e` y los campos de fecha automáticos nunca pueden ser públicos, como así tampoco cualquier otra propiedad de la entidad que no sea un campo.
 
-> **¡Cuidado! `id` siempre es público**. Esto implica que el cliente puede establecer libremente el ID de la entidad cuando se utilice `establecerValores()`. Si este comportamiento no es el deseado, debe anularse la propiedad (`$entidad->id=null`, `unset($entidad->id)`, `$modelo->establecerValores(['id'=>null])`, etc .) antes de guardar.
-
 `@busqueda campo[,campo2,campo3...]` Generará una columna donde se almacenará automáticamente información (*caché*) para búsqueda fonética (*Soundex*) entre los campos especificados, con el índice correspondiente (no es necesario agregar `@indice` ni `@tipo`). Cuando se filtre por esta columna, por ejemplo mediante `donde(['campoBusqueda'=>'texto a buscar'])`, automáticamente se realizará la búsqueda, en lugar de filtrarse por coincidencia exacta. Asimismo, la columna será actualizada automáticamente cuando el valor de cualquiera de los campos sea modificado. *Nota:* El valor de la columna de búsqueda sólo será actualizado cuando todos los campos comprendidos mismo estén definidas en la consulta de actualización o inserción.
 
 *Nota:* Para que el valor del campo de búsqueda se cree o actualice, todas las propiedades deben estar establecidas *a la vez*.
