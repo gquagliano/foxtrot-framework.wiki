@@ -36,19 +36,6 @@ Actualiza el componente.
 | `tamano` |  |  |  |  |
 | `valorAnterior` |  |  |  |  |
 
-### `sincronizar(parametros)`
-Sincroniza el componente con otros componentes Agenda.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `parametros` |  |  |  |  |
-
-**Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
-
-### `obtenerParametros()`
-Devuelve los parámetros para la sincronización.  
-**Devuelve:** `Object`
-
 ### `actualizarIterativo()`
 Actualiza el componente.  
 **Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
@@ -113,5 +100,48 @@ Genera y posiciona los elementos para cubrir los horarios deshabilitados.
 
 ### `senalarHoraActual()`
 Genera el indicador de la hora actual, si corresponde.  
+**Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
+
+### `establecerDatos(obj[,actualizar,dispersar,ignorarPropiedad])`
+Establece el origen de datos.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `obj` | `Object` | Objeto a asignar. |  |  |
+| `actualizar` | `boolean` | Actualizar el componente luego de establecer el origen de datos. | Si | `true` |
+| `dispersar` | `boolean` | Si es `true`, los datos serán aplicados a toda la descendencia en forma recursiva. Por defecto, `false` para componentes iterativos, `true` para todos los demás. | Si |  |
+| `ignorarPropiedad` | `boolean` | Si es `true` no tendrá en cuenta el valor de la propiedad *Propiedad* (`propiedad`) del componente. | Si | `false` |
+
+**Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
+
+### `intentarSincronizacion()`
+Verifica si corresponde realizar la sincronización y la ejecuta en caso afirmativo.  
+**Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
+
+### `realizarSincronizacion([parametros])`
+Ejecuta la sincronización con los parámetros dados.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `parametros` | `Object` | Parámetros. | Si |  |
+
+**Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
+
+### `sincronizar(parametros)`
+Sincroniza el componente con otros componentes Agenda.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `parametros` | `Object` | Parámetros a incorporar. |  |  |
+
+**Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
+
+### `obtenerParametros()`
+Devuelve los parámetros para la sincronización.  
+**Devuelve:** `Object`
+
+### `actualizacionPadreCompleta()`
+Evento invocado por el componente iterativo en cada uno de los componentes autogenerados *luego* de finalizada la actualización de su
+origen de datos.  
 **Devuelve:** [`componenteAgenda`](jsdoc-componenteagenda)
 

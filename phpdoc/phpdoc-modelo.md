@@ -10,7 +10,7 @@ Agrega una relación.
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `$tipo` | `int` | Tipo de relación: `modelo::relacion1N` (`1:N`), `modelo::relacion11` (`1:1`), `modelo::relacion10 (`1:0`, es decir `1:1 o nulo`). |  |  |
+| `$tipo` | `int` | Tipo de relación: `modelo::relacion1N` (`1:N`), `modelo::relacion11` (`1:1`), `modelo::relacion10` (`1:0`, es decir `1:1` o nulo). |  |  |
 | `$modelo` | `string` | Nombre del modelo foráneo. |  |  |
 | `$alias` | `string` | Alias del modelo foráneo. |  |  |
 | `$condicion` | `string` | Condición como SQL. |  |  |

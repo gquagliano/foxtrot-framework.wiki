@@ -15,8 +15,13 @@ Constructor.
 | `$nombre` | `string` | Nombre del modelo de datos. Parámetro de uso interno (normalmente debe omitirse). | Si | `null` |
 | `$tipoEntidad` | `string` | Nombre completo del tipo de las entidades. Parámetro de uso interno (normalmente debe omitirse). | Si | `null` |
 
-### `fabricarEntidad()`
+### `fabricarEntidad([$valores])`
 Devuelve una nueva instancia de las entidades de este modelo.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$valores` | `object`\|`array` | Valores a asignar. | Si | `null` |
+
 **Devuelve:** [`\entidadBase`](phpdoc-entidadbase)
 
 ### `fabricarModeloCampo($campo)` (protegido)
@@ -123,6 +128,20 @@ Establece que se deben eliminar los registros de las tablas foráneas cuando las
 ### `obtenerEntidad()`
 Devuelve la entidad actual.  
 **Devuelve:** [`\entidadBase`](phpdoc-entidadbase)
+
+### `relacionarValoresPublicos([$activar])`
+Establece si las entidades relacionadas se deben, o no, asumir públicos los datos asignados a los campos relacionales. Esto significa que, si
+está activado, los campos se asignarán siempre mediante `establecerValoresPublicos()`, o mediante `establecerValores()` en caso contrario.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$activar` | `bool`\|`null` | Activa o desactiva este comportamiento, o si es `null` lo mantiene en automático (se activa si en algún punto es invocado `establecerValoresPublicos()`). | Si | `true` |
+
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
+
+### `valorRelacionesValoresPublicos()`
+Devuelve la configuración actual sobre relacionar con valores públicos únicamente (ver `relacionarValoresPublicos()`).  
+**Devuelve:** `bool`|`null`
 
 ### `abrirGrupo([$union])`
 Abre un grupo de condiciones o paréntesis.  
@@ -497,6 +516,19 @@ Procesa los campos relacionales postarior a la ejecución de la consulta.
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
 | `$operacion` | `int` | Operación que se realizó (`modeloBase::seleccionar`, etc.). |  |  |
+
+**Devuelve:** [`\modeloBase`](phpdoc-modelobase)
+
+### `procesarRelacionesRecursivamente($modelo,$entidad,$operacion[,$niveles,$nivel])` (protegido)
+Procesa las relaciones recursivamente, si corresponde en cada campo (según la etiqueta `@recursion`).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$modelo` | [`\modeloBase`](phpdoc-modelobase) |  |  |  |
+| `$entidad` | [`\entidadBase`](phpdoc-entidadbase) |  |  |  |
+| `$operacion` | `int` |  |  |  |
+| `$niveles` | `int` |  | Si | `null` |
+| `$nivel` | `int` |  | Si | `1` |
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 

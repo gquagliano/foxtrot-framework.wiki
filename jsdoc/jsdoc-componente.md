@@ -99,6 +99,14 @@ Indica si el componente concreto es una estructura que itere su contenido.
 **Tipo:** `*[]`  
 Listado de items autogenerados por el componente iterativo.
 
+### `plantilla`
+**Tipo:** `boolean`  
+Indica si es un componente que será utilizado como plantilla de otro componente iterativo.
+
+### `autogenerado`
+**Tipo:** `boolean`  
+Indica si es un componente que fue autogenerado por otro componente iterativo.
+
 ### `contenedorItems`
 **Tipo:** `Node`  
 Contenedor de los items autogenerados del componente iterativo. Por defecto, será coincidente con `elemento`.
@@ -649,18 +657,12 @@ Oculta el componente (acceso directo a establecer la propiedad visibilidad=ocult
 Muestra el componente (acceso directo a establecer la propiedad visibilidad=visible).  
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `obtenerHijos([filtro])`
+### `obtenerHijos([recursivo])`
 Devuelve un array de componentes hijos, o un listado de componentes de su descendencia que coincidan con el filtro.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|
-| `filtro` | `Object` | Filtro para la búsqueda en la asecendencia. Si se omite, solo devolverá la descendencia directa. | Si |  |
-#### Propiedades de `filtro`
-| Propiedad | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `componente` | `string` | Tipo de componente. | Si |  |
-| `nombre` | `string` | Nombre del componente. | Si |  |
-| `elemento` | `Object` | Filtro por propiedades del elemento del DOM (filtro compatible con `Node.es()`). | Si |  |
+| `recursivo` | `boolean` | Buscar recursivamente toda la descendencia. | Si | `false` |
 
 **Devuelve:** [`componente[]`](jsdoc-componente)
 
@@ -827,5 +829,14 @@ Genera los items del componente iterativo.
 | `nivel` | [`int`](jsdoc-int) | Nivel actual. | Si |  |
 | `ruta` | [`int[]`](jsdoc-int) | Ruta actual, como listado de índices. | Si |  |
 
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `actualizandoPadre()`
+Evento invocado por el componente iterativo en cada uno de los componentes autogenerados durante la actualización de su origen de datos.  
+**Devuelve:** [`componente`](jsdoc-componente)
+
+### `actualizacionPadreCompleta()`
+Evento invocado por el componente iterativo en cada uno de los componentes autogenerados *luego* de finalizada la actualización de su
+origen de datos.  
 **Devuelve:** [`componente`](jsdoc-componente)
 
