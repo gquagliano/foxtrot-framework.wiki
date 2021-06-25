@@ -129,6 +129,8 @@ Puede omitirse este comportamiento definiendo en la entidad concreta:
 
 `@campo` (preferido) o `@columna` (deprecado) Columna de la tabla. Las propiedades que reciben el elemento foráneo no deben necesariamente coincidir con los nombres de las columnas. Sin embargo, *se requiere* que exista una propiedad para las columnas especificadas. Por defecto, se realizará la relación por la columna especificada contra la clave primaria (`id`). Nótese que cuando la relación es `1:n`, `@campo` hace referencia a la columna de la tabla foránea. Cabe mencionar que la clase del modelo permite establecer relaciones más complejas en forma manual.
 
+`@campoForaneo` Similar a `@campo`, permite especificar la columna de la tabla *foránea*.
+
 `@predeterminado` Valor predeterminado. Si se omite, será `NULL`, o `0` para los campos booleanos. *Nota:* No es necesario utilizar comillas para el valor predeterminado; puede espeficiarse una cadena, un valor numérico o simplemente `@predeterminado` (sin valor) para una cadena vacía en lugar de `NULL`.
 
 `@oculto` Omitirá el campo al seleccionar filas a menos que explícitamente se invoque `incluirOcultos()` previo a ejecutar la consulta. Nótese la diferencia con `@omitir` (omite *las relaciones*) y `@privado` (lo omite únicamente *de cara al cliente*).  `$entidad->obtenerObjeto()` también excluirá los campos con `@oculto`. Ejemplo de caso de uso: Campo de hash de contraseña (solo lo necesitamos durante el inicio de sesión, en cualquier otra consulta es innecesario seleccionarlo).
