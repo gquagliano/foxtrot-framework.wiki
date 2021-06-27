@@ -407,7 +407,7 @@ Agrega una condición como un fragmento de código SQL.
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `agregarRelacion($tipo,$modelo,$alias,$campo,$campoForaneo)`
+### `agregarRelacion($tipo,$modelo,$alias,$campo,$campoForaneo[,$destino])`
 Agrega una relación con un modelo foráneo.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -417,10 +417,11 @@ Agrega una relación con un modelo foráneo.
 | `$alias` | `string` | Alias. |  |  |
 | `$campo` | `string` | Nombre del campo local. |  |  |
 | `$campoForaneo` | `string` | Nombre del campo foráneo. |  |  |
+| `$destino` | `string` | Nombre de la propiedad en la que se asignará la entidad foránea (por defecto, será igual al nombrer del modelo). | Si | `null` |
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 
-### `agregarRelacionSql($tipo,$modelo,$alias,$condicion[,$parametros,$tipos])`
+### `agregarRelacionSql($tipo,$modelo,$alias,$condicion[,$parametros,$tipos,$destino])`
 Agrega una relación cuya condición (`ON ...`) es un fragmento de código SQL.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -431,6 +432,7 @@ Agrega una relación cuya condición (`ON ...`) es un fragmento de código SQL.
 | `$condicion` | `string` | Código SQL de la condición. |  |  |
 | `$parametros` | `array` | Parámetros utilizados en la sentencia, como `['nombre'=>valor]`. | Si | `null` |
 | `$tipos` | `array` | Tipos de los valores, como `['nombre'=>tipo]` (ver constantes `constructor::tipo`).  Opcional; si se omite, se estimarán los tipos automáticamente. | Si | `null` |
+| `$destino` | `string` | Nombre de la propiedad en la que se asignará la entidad foránea (por defecto, será igual al nombrer del modelo). | Si | `null` |
 
 **Devuelve:** [`\modeloBase`](phpdoc-modelobase)
 

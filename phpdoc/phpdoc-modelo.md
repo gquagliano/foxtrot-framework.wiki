@@ -5,7 +5,7 @@ Extiende: [`\modeloBase`](phpdoc-modelobase)
 
 ## Métodos
 
-### `relacionar($tipo,$modelo,$alias,$condicion[,$parametros])`
+### `relacionar($tipo,$modelo,$alias,$condicion[,$parametros,$destino])`
 Agrega una relación.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -15,6 +15,20 @@ Agrega una relación.
 | `$alias` | `string` | Alias del modelo foráneo. |  |  |
 | `$condicion` | `string` | Condición como SQL. |  |  |
 | `$parametros` | `array`\|`object` | Parámetros para la condición (opcional). | Si | `null` |
+| `$destino` | `string` | Nombre de la propiedad en la que se asignará la entidad foránea (por defecto, será igual al nombrer del modelo). | Si | `null` |
+
+**Devuelve:** [`\modelo`](phpdoc-modelo)
+
+#### Sobrecarga 2: `relacionar($tipo,$modelo,$alias,$condicion[,$parametros])`
+Agrega una relación.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$tipo` | `int` | Tipo de relación: `modelo::relacion1N` (`1:N`), `modelo::relacion11` (`1:1`), `modelo::relacion10` (`1:0`, es decir `1:1` o nulo). |  |  |
+| `$modelo` | `string` | Nombre del modelo foráneo. |  |  |
+| `$alias` | `string` | Alias del modelo foráneo. |  |  |
+| `$condicion` | `string` | Condición como SQL. |  |  |
+| `$parametros` | `string` | Nombre de la propiedad en la que se asignará la entidad foránea (por defecto, será igual al nombrer del modelo). | Si | `null` |
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 

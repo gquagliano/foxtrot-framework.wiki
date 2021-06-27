@@ -62,6 +62,17 @@ Devuelve el nombre de la aplicación.
 | `$aplicacion` |  |  | Si | `null` |
 
 ### `instanciarAplicacion()` (protegido, estático)
+### `incluirDirectorio($ruta[,$excluirPub])` (estático)
+Incluye todos los archivos `.php` de un directorio recursivamente. **Advertencia:** Este método no realiza verificaciones de seguridad,
+fue concebido para uso interno y debe utilizarse con precaución.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `$ruta` | `string` | Ruta. |  |  |
+| `$excluirPub` | `bool` | Excluir archivos `.pub.php`. | Si | `true` |
+
+**Devuelve:** `array`
+
 ### `fabricarEnrutador($enrutador,$uri,$params)` (estático)
 Crea la instancia del enrutador. Devuelve la URI final, en caso de que haya sido removida la base (prefijo).  
 
