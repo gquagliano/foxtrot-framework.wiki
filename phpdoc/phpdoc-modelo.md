@@ -262,30 +262,7 @@ Agrega una condición.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 7: `donde($campo,$operador,$valor)`
-Agrega una condición `Y` (`AND`).  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$campo` | `string` | Campo. |  |  |
-| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
-| `$valor` | `mixed` | Valor. |  |  |
-
-**Devuelve:** [`\modelo`](phpdoc-modelo)
-
-#### Sobrecarga 8: `donde($union,$campo,$operador,$valor)`
-Agrega una condición.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
-| `$campo` | `string` | Campo. |  |  |
-| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
-| `$valor` | `mixed` | Valor. |  |  |
-
-**Devuelve:** [`\modelo`](phpdoc-modelo)
-
-#### Sobrecarga 9: `donde($sql,$parametros,$valor)`
+#### Sobrecarga 7: `donde($sql,$parametros,$valor)`
 Agrega una condición `Y` (`AND`).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -296,7 +273,7 @@ Agrega una condición `Y` (`AND`).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 10: `donde($union,$sql,$parametros,$valor)`
+#### Sobrecarga 8: `donde($union,$sql,$parametros,$valor)`
 Agrega una condición.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -373,30 +350,7 @@ Agrega una condición `HAVING`.
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 7: `teniendo($campo,$operador,$valor)`
-Agrega una condición `HAVING` `Y` (`AND`).  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$campo` | `string` | Campo. |  |  |
-| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
-| `$valor` | `mixed` | Valor. |  |  |
-
-**Devuelve:** [`\modelo`](phpdoc-modelo)
-
-#### Sobrecarga 8: `teniendo($union,$campo,$operador,$valor)`
-Agrega una condición `HAVING`.  
-
-| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
-|--|--|--|--|--|
-| `$union` | `int` | Unión (`modelo::y`, `modelo:o`, `modelo::ox`). |  |  |
-| `$campo` | `string` | Campo. |  |  |
-| `$operador` | `int` | Operador (`=`, `<`, `<=`, `>`, `>=`, `<>`, `modelo::como`, `modelo::noComo`). |  |  |
-| `$valor` | `mixed` | Valor. |  |  |
-
-**Devuelve:** [`\modelo`](phpdoc-modelo)
-
-#### Sobrecarga 9: `teniendo($sql,$parametros,$valor)`
+#### Sobrecarga 7: `teniendo($sql,$parametros,$valor)`
 Agrega una condición `HAVING` `Y` (`AND`).  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -407,7 +361,7 @@ Agrega una condición `HAVING` `Y` (`AND`).
 
 **Devuelve:** [`\modelo`](phpdoc-modelo)
 
-#### Sobrecarga 10: `teniendo($union,$sql,$parametros,$valor)`
+#### Sobrecarga 8: `teniendo($union,$sql,$parametros,$valor)`
 Agrega una condición `HAVING`.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |

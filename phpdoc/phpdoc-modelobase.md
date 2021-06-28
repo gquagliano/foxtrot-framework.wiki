@@ -6,7 +6,7 @@ Clase base de `\modelo`. Separamos la funcionalidad de la siguiente forma simple
 
 ## Métodos
 
-### `__construct([$bd,$nombre,$tipoEntidad])`
+### `__construct([$bd,$nombre,$tipoEntidad,$tabla])`
 Constructor.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
@@ -14,6 +14,7 @@ Constructor.
 | `$bd` | [`\datos\bd`](phpdoc-datos-bd) | Instancia de la base de datos a utilizar. Opcional; si se omite, se utilizará la instancia global. | Si | `null` |
 | `$nombre` | `string` | Nombre del modelo de datos. Parámetro de uso interno (normalmente debe omitirse). | Si | `null` |
 | `$tipoEntidad` | `string` | Nombre completo del tipo de las entidades. Parámetro de uso interno (normalmente debe omitirse). | Si | `null` |
+| `$tabla` | `string` | Nombre de la tabla (normalmente debe omitirse). | Si | `null` |
 
 ### `fabricarEntidad([$valores])`
 Devuelve una nueva instancia de las entidades de este modelo.  
