@@ -126,6 +126,8 @@ En el campo *Incluir módulos* deben específicarse los nombres de los [módulos
 
 Es posible especificar la ruta al directorio `www` de la aplicación Cordova, en cuyo caso intentará copiar los archivos, y preparar y ejecutar la aplicación. Para que esto sea posible, la ruta debe estar dentro del alcance de PHP.
 
+ > **Nota:** Debido a su naturaleza de script ejecutado por el servicio de Apache, el gestor no puede ejecutar aplicaciones interactivas (con *GUI*) como Electron o emuladores Android. Sí puede preparar todo para que solo reste ejecutar manualmente, por ejemplo, `cordova run electron`.
+
 *Nota:* No hace falta construir la aplicación antes de construir la versión embebible.
 
 *Requisitos:* `shell_exec()` debe estar habilitado y tanto JRE (Java) como Cordova deben estar disponibles en PATH para poder compilar el código JavaScript (cuando se desmarque el modo de depuración) y construir la aplicación.
