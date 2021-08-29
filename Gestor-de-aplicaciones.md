@@ -128,6 +128,8 @@ Es posible especificar la ruta al directorio `www` de la aplicación Cordova, en
 
  > **Nota:** Debido a su naturaleza de script ejecutado por el servicio de Apache, el gestor no puede ejecutar aplicaciones interactivas (con *GUI*) como Electron o emuladores Android. Sí puede preparar todo para que solo reste ejecutar manualmente, por ejemplo, `cordova run electron`.
 
+ > *Nota:* Al trabajar con Electron, Foxtrot provee un método simple para acceder a la ventana de Electron, la cual es inaccesible en Cordova: `ui.obtenerElectron()`.
+
 *Nota:* No hace falta construir la aplicación antes de construir la versión embebible.
 
 *Requisitos:* `shell_exec()` debe estar habilitado y tanto JRE (Java) como Cordova deben estar disponibles en PATH para poder compilar el código JavaScript (cuando se desmarque el modo de depuración) y construir la aplicación.
