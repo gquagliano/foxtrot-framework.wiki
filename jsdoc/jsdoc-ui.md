@@ -592,6 +592,10 @@ Invoca el método correspondiente al evento en todos los componentes.
 **Devuelve:** `boolean`
 
 ### `establecerCordova()`
+### `obenerElectron()`
+Devuelve la instancia de la propia ventana de Electron.  
+**Devuelve:** `Object`|`null`
+
 ### `salir()`
 Si es Cordova o cliente de escritorio, cierra la aplicación.  
 **Devuelve:** [`ui`](jsdoc-ui)
