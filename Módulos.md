@@ -24,7 +24,7 @@ Para obtener un módulo desde el controlador JS:
 
 Es posible invocar métodos públicos del módulo del lado del servidor mediante la propiedad `servidor`, por ejemplo:
 
-    var modulo=ui.obtenerInstanciaModulo("nombre")
+    var modulo=ui.obtenerInstanciaModulo("nombre");
     modulo.servidor.metodoPublico(function(retorno) {
         //...
     });
@@ -33,7 +33,7 @@ Es posible invocar métodos públicos del módulo del lado del servidor mediante
 
 Para obtener un módulo desde un controlador PHP:
 
-    \foxtrot::obtenerInstanciaModulo('nombre');
+    \foxtrot::fabricarModulo('nombre');
 
 ### Compilar/copiar módulos a producción y aplicación embebible (Cordova)
 
