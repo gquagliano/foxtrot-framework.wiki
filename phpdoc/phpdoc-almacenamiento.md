@@ -22,7 +22,7 @@ Limpia un nombre de archivos para remover caracteres especiales o riesgosos.
 **Devuelve:** `string`
 
 ### `obtenerNombreLibre($directorio[,$nombre])` (estático)
-Reserva y devuelve un nombre de archivo libre.  
+Reserva y devuelve un nombre de archivo libre. Devuelve solo el nombre de archivo, sin la ruta.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
 |--|--|--|--|--|

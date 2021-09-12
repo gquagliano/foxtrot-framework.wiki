@@ -24,3 +24,5 @@ Realiza pre-procesamiento de los valores antes de una operación de alta o actua
 
 **Devuelve:** [`\entidad`](phpdoc-entidad)
 
+### `instalar()`
+Inicializa la tabla luego de la primer sincronización desde el gestor de aplicaciones.  

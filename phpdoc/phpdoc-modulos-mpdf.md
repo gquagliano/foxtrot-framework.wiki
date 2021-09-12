@@ -34,7 +34,7 @@ Escribe el código HTML en el archivo PDF.
 
 **Devuelve:** [`\modulos\mpdf`](phpdoc-modulos-mpdf)
 
-### `gregarPagina([$formato])`
+### `agregarPagina([$formato])`
 Agrega un salto de página.  
 
 | Parámetro | Tipo | Descripción | Opcional | Predeterminado |
