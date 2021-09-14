@@ -698,8 +698,13 @@ Establece toda la descendencia como oculta.
 
 **Devuelve:** [`componente`](jsdoc-componente)
 
-### `obtenerValores()`
+### `obtenerValores([incluirOcultos])`
 Busca todos los componentes con nombre que desciendan de este componente y devuelve un objeto con sus valores.  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `incluirOcultos` | `boolean` | Incluir componentes ocultos. | Si | `false` |
+
 **Devuelve:** `Object`
 
 ### `establecerValores(valores[,inclusoOcultos])`

@@ -64,6 +64,10 @@ Devuelve la cantidad de filas seleccionadas o afectadas en la última consulta.
 **Devuelve:** `int`|`null`
 
 ### `obtenerId()`
+Devuelve el ID del último registro insertado o actualizado.  
+**Devuelve:** `int`|`null`
+
+### `obtenerIdInsertado()`
 Devuelve el ID del último registro insertado.  
 **Devuelve:** `int`|`null`
 

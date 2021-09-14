@@ -49,6 +49,20 @@ Genera el encabezado de la tabla
 
 **Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
 
+### `obtenerColumna(nombre)`
+Devuelve el componente correspondiente a una columna dado su nombre de columna (propiedad `columna`; no confundir con el
+nombre del componente *Columna de tabla*).  
+
+| Parámetro | Tipo | Descripción | Opcional | Predeterminado |
+|--|--|--|--|--|
+| `nombre` | `string` | Nombre de columna a buscar. |  |  |
+
+**Devuelve:** [`componente`](jsdoc-componente)|`null`
+
+### `limpiarOrdenamiento()`
+Elimina el valor de la propiedad `orden` de todas las columnas.  
+**Devuelve:** [`componenteTabla`](jsdoc-componentetabla)
+
 ### `generarFila(indice)`
 Genera o actualiza una fila de la tabla.  
 
